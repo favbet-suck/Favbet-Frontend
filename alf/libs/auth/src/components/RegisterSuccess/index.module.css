@@ -1,0 +1,23 @@
+.wrapper {
+  width: 100%;
+  max-width: 426px;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.buttonLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.visaMasterCard {
+  width: 84px;
+  height: 42px;
+}
+
+.stepperWrapperClassName {
+  height: 100%;
+}

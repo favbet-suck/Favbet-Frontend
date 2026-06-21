@@ -1,0 +1,39 @@
+.noDataWrapper {
+  max-width: 350px;
+}
+
+.buttonsWrapper {
+  max-width: 200px;
+}
+
+.historyButton {
+  width: 100%;
+  margin: 0;
+}
+
+.emptyBonusListWrapper,
+.emptyBonusListHistoryWrapper {
+  width: 100%;
+  height: calc(100vh - 40px - var(--header-height) - var(--navbar-height));
+}
+
+@media (--mobileTablet) {
+
+  .noDataWrapper {
+    padding: 0 var(--b-spacing-m);
+  }
+}
+
+@media (--desktop) {
+
+  .emptyBonusListWrapper {
+    height: calc(100vh - (var(--b-spacing-ms) * 2) - var(--header-height));
+  }
+
+  .emptyBonusListHistoryWrapper {
+    height: calc(
+      100vh - (var(--b-spacing-ms) * 2) - var(--header-height) - 40px -
+        var(--b-spacing-m)
+    );
+  }
+}

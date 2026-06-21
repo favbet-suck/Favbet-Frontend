@@ -1,0 +1,12 @@
+.isNotActive {
+  opacity: 0.3;
+}
+
+.cursor {
+  cursor: pointer;
+  user-select: none;
+}
+
+.iconsName {
+  margin: auto;
+}

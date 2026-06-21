@@ -1,0 +1,26 @@
+.loadingWrapper {
+  top: var(--b-spacing-l);
+}
+
+.selfExcludedNotification {
+  padding-top: 20%;
+}
+
+.fastBetSelfExcludedNotification {
+  padding: var(--b-spacing-xl) 0;
+}
+
+@media (--desktop) {
+
+  .loadingWrapper {
+    position: relative;
+    min-height: 400px;
+  }
+}
+
+@supports (padding: env(safe-area-inset-bottom)) {
+
+  .container {
+    padding-bottom: env(safe-area-inset-bottom, 16px);
+  }
+}

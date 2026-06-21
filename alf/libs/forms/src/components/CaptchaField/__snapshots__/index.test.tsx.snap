@@ -1,0 +1,48 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/Captcha should render with label 1`] = `
+<div>
+  <mocked
+    direction="column"
+    originalcomponent="Box"
+  >
+    <div
+      originalcomponent="AText"
+    >
+      testLabel
+    </div>
+    <div
+      errorcode=""
+      originalcomponent="Captcha"
+    />
+    <div
+      classnames="[object Object]"
+      label=""
+      name=""
+      originalcomponent="_default"
+      rules="[object Object]"
+    />
+  </mocked>
+</div>
+`;
+
+exports[`forms/src/components/Captcha should render without props 1`] = `
+<div>
+  <mocked
+    direction="column"
+    originalcomponent="Box"
+  >
+    <div
+      errorcode=""
+      originalcomponent="Captcha"
+    />
+    <div
+      classnames="[object Object]"
+      label=""
+      name=""
+      originalcomponent="_default"
+      rules="[object Object]"
+    />
+  </mocked>
+</div>
+`;

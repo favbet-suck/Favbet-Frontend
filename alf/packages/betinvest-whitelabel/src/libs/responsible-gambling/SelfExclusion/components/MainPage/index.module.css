@@ -1,0 +1,16 @@
+.toggleWrapper {
+  width: 100%;
+  padding: var(--b-spacing-mxxs);
+  border-radius: var(--b-border-radius-xl);
+  background-color: var(--input_bg_color_1);
+}
+
+.formHeader {
+  margin-bottom: var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-m);
+  border-bottom: var(--b-border-width-s) solid var(--po_line_1);
+}
+
+.labelClassName {
+  margin-bottom: 0;
+}

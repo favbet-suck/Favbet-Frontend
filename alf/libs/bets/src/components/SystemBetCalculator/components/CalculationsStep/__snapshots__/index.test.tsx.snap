@@ -1,0 +1,7 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`bets/components/SystemBetCalculator/CalculationsStep should render CalculationsStep 1`] = `
+<div>
+  <div />
+</div>
+`;

@@ -1,0 +1,7 @@
+.button + .button {
+  margin-inline-start: var(--b-spacing-ms);
+}
+
+.active {
+  opacity: 0.3;
+}

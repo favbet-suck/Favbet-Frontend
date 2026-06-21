@@ -1,0 +1,42 @@
+.formWrapperInner {
+  max-width: 456px;
+}
+
+.list {
+  padding: 0;
+}
+
+.fieldWrap {
+  margin-top: var(--b-spacing-m);
+}
+
+.formWrap {
+  width: 100%;
+  max-width: 456px;
+}
+
+.form {
+  margin-top: var(--b-spacing-m);
+}
+
+.saveBtn {
+  margin-top: var(--b-spacing-ms);
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.confirm .confirmDeleteBtn {
+  background-color: var(--state_error);
+}
+
+.confirm .confirmDeleteBtn:not(:disabled):hover {
+  background-color: var(--state_error);
+}
+
+.confirmBtn {
+  width: 100%;
+}
+
+.confirmDeleteBtn + .confirmBtn {
+  margin-inline-start: var(--b-spacing-s);
+}

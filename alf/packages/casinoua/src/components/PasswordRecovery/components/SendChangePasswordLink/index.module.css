@@ -1,0 +1,8 @@
+.labelClassName {
+  margin-top: var(--b-spacing-ms);
+  text-align: center;
+}
+
+.captchaClassName {
+  margin: var(--b-spacing-ms) 0;
+}

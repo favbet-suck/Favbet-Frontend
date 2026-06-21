@@ -1,0 +1,131 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "guest",
+        "logged-out"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false,
+      "routes": [
+        {
+          "path": "/register/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "register"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "register-banner"
+        }
+      },
+      "register": {
+        "type": "register",
+        "config": {
+          "hideNeedHelpLabel": true,
+          "isShowSupport": true,
+          "isShowStepsLine": true,
+          "isShowStepLineOnSuccess": false,
+          "isWithCloseButton": true,
+          "afterSuccessAction": "autoLogin",
+          "steps": [
+            {
+              "type": "welcome",
+              "config": {
+                "isShowNeedHelp": true
+              }
+            },
+            {
+              "type": "personal-info",
+              "config": {
+                "isShowNeedHelp": true,
+                "minDateOffset": {
+                  "years": 90
+                },
+                "maxDateOffset": {
+                  "years": 18
+                },
+                "defaultCountryCode": "RO",
+                "disableCountrySelect": true
+              }
+            },
+            {
+              "type": "secret-question",
+              "config": {
+                "isShowNeedHelp": true
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "register"
+        ]
+      ]
+    },
+    "components": {
+      "register": {
+        "type": "register",
+        "config": {
+          "hideNeedHelpLabel": true,
+          "isShowSupport": true,
+          "isShowStepsLine": true,
+          "isShowStepLineOnSuccess": false,
+          "isWithCloseButton": true,
+          "afterSuccessAction": "autoLogin",
+          "steps": [
+            {
+              "type": "welcome",
+              "config": {
+                "isShowNeedHelp": true
+              }
+            },
+            {
+              "type": "personal-info",
+              "config": {
+                "isShowNeedHelp": true,
+                "minDateOffset": {
+                  "years": 90
+                },
+                "maxDateOffset": {
+                  "years": 18
+                },
+                "defaultCountryCode": "RO",
+                "disableCountrySelect": true
+              }
+            },
+            {
+              "type": "secret-question",
+              "config": {
+                "isShowNeedHelp": true
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

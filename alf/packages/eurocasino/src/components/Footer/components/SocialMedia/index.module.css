@@ -1,0 +1,24 @@
+.socialMedia {
+  row-gap: var(--b-spacing-mxxs);
+  flex-direction: column;
+}
+
+.supportTitle {
+  text-align: center;
+}
+
+@media (min-width: 481px) {
+
+  .supportTitle {
+    text-align: left;
+  }
+}
+
+@media (min-width: 1180px) {
+
+  .socialMedia {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    max-width: 250px;
+  }
+}

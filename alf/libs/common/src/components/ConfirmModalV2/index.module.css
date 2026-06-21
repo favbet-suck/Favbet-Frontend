@@ -1,0 +1,44 @@
+.formPopup {
+  position: fixed;
+  z-index: 22;
+  bottom: 0;
+  width: 100%;
+  padding: var(--confirm-modal-padding, var(--b-spacing-l) var(--b-spacing-ms));
+  border-top-left-radius: var(
+    --confirm-modal-mobile-radius,
+    var(--b-border-radius-xl)
+  );
+  border-top-right-radius: var(
+    --confirm-modal-mobile-radius,
+    var(--b-border-radius-xl)
+  );
+  background: var(--body_color_1);
+  box-shadow: var(--confirm-modal-shadow, none);
+}
+
+.title {
+  font-size: var(--confirm-modal-title-size, var(--b-font-size-xl));
+}
+
+.overlay {
+  position: fixed;
+  z-index: 25;
+  background-color: var(--popup_bg);
+}
+
+.buttonsWrapper {
+  width: 100%;
+  gap: var(--confirm-modal-gap);
+}
+
+@media (--tablet), (--desktop) {
+
+  .formPopup {
+    top: 50%;
+    bottom: unset;
+    left: 50%;
+    max-width: 400px;
+    transform: translate(-50%, -50%);
+    border-radius: var(--confirm-modal-radius, none);
+  }
+}

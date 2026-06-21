@@ -1,0 +1,10 @@
+.root {
+  padding-top: var(--b-spacing-xxl);
+}
+
+@media (--desktop) {
+
+  .root {
+    padding-top: calc(var(--b-spacing-xxl) + var(--b-spacing-m));
+  }
+}

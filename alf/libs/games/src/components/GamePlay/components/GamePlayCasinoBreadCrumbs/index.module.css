@@ -1,0 +1,14 @@
+.casinoBreadCrumbsContainer {
+  width: calc(100vw - (100vw - 960px) / 2);
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+@media (--mobileTablet) {
+
+  .casinoBreadCrumbsContainer {
+    width: 100%;
+    padding-right: var(--b-spacing-m);
+    padding-left: var(--b-spacing-m);
+  }
+}

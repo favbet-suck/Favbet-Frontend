@@ -1,0 +1,139 @@
+.root {
+  background-color: var(--input_bg_color_1);
+  border-radius: var(--select-trigger-border-radius, var(--b-border-radius-m));
+  border: var(--b-control-border-width, var(--b-border-width-xs)) solid
+    var(--input_border_color_1);
+  padding: var(
+    --select-trigger-padding,
+    var(--b-spacing-s) var(--b-spacing-ms) var(--b-spacing-s) var(--b-spacing-s)
+  );
+  cursor: pointer;
+  width: 100%;
+}
+
+html[dir='rtl'] .root {
+  padding: var(--b-spacing-s) var(--b-spacing-m) var(--b-spacing-s)
+    var(--b-spacing-l);
+}
+
+.root.secondary {
+  background-color: var(--input_02_bg_color_1);
+  border: var(--b-control-border-width, var(--b-border-width-xs)) solid
+    var(--input_02_border_color_1);
+}
+
+.root.additional {
+  background-color: transparent;
+  border: none;
+}
+
+.error.root {
+  border-bottom: var(--b-border-width-s) solid var(--input_border_error_1);
+}
+
+.error.root.secondary {
+  border-bottom: var(--b-border-width-s) solid var(--input_02_border_error_1);
+}
+
+.success.root {
+  border-bottom: var(--b-border-width-s) solid var(--input_border_success_1);
+}
+
+.success.root.secondary {
+  border-bottom: var(--b-border-width-s) solid var(--input_02_border_success_1);
+}
+
+.disabled {
+  pointer-events: none;
+  cursor: default;
+  background: var(--input_bg_color_2);
+}
+
+.disabled.secondary {
+  background: var(--input_02_bg_color_2);
+}
+
+.xs {
+  height: 30px;
+}
+
+.s {
+  height: 40px;
+}
+
+.m {
+  height: 48px;
+}
+
+.icon {
+  position: absolute;
+  color: var(--input_txt);
+}
+
+.xs .icon {
+  right: var(--select-trigger-icon-space, var(--b-spacing-s));
+}
+
+.s .icon {
+  right: var(--select-trigger-icon-space, var(--b-spacing-s));
+}
+
+.m .icon {
+  right: var(--select-trigger-icon-space, var(--b-spacing-s));
+}
+
+.icon.secondary {
+  color: var(--input_02_txt);
+}
+
+.disabled .icon {
+  color: var(--input_txt_placeholder);
+}
+
+.disabled.secondary .icon {
+  color: var(--input_02_txt_placeholder);
+}
+
+[dir='rtl'] .xs .icon,
+[dir='rtl'] .s .icon,
+[dir='rtl'] .m .icon {
+  left: var(--select-trigger-icon-space, var(--b-spacing-s));
+  right: initial;
+}
+
+.openedIcon {
+  transform: rotate(180deg);
+}
+
+.activeSelect.focusInput {
+  border-radius: var(--select-trigger-border-radius, var(--b-border-radius-m))
+    var(--select-trigger-border-radius, var(--b-border-radius-m)) 0 0;
+  border-bottom: var(--b-border-width-s) solid var(--input_border_color_1);
+}
+
+.searchInput.focusInput {
+  border-bottom: var(--b-border-width-s) solid var(--input_border_focus_1);
+}
+
+.focusInput.secondary {
+  border-bottom: var(--b-border-width-s) solid var(--input_border_focus_1);
+}
+
+.activeSelect {
+  border: var(
+    --select-trigger-active,
+    var(--b-control-border-width, var(--b-border-width-xs)) solid
+      var(--input_border_color_1)
+  );
+  border-bottom: var(--input-active-border-width, var(--b-border-width-s)) solid
+    var(--input_border_focus_1);
+}
+
+.activeSelect.secondary {
+  border-bottom: var(--input-active-border-width, var(--b-border-width-s)) solid
+    var(--input_02_border_focus_1);
+}
+
+.activeSelect.additional {
+  border-bottom: none;
+}

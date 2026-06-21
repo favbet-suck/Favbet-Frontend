@@ -1,0 +1,51 @@
+:root {
+  --card-width: 92px;
+  --card-gap: var(--b-spacing-s);
+}
+
+.realTimeWinItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: var(--card-width);
+  height: 154px;
+  margin-inline-end: var(--card-gap);
+  padding: var(--b-spacing-xs) var(--b-spacing-s) var(--b-spacing-xs)
+    var(--b-spacing-s);
+  border: 1px solid var(--line_color_5);
+  cursor: pointer;
+  gap: var(--b-spacing-xs);
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.winAmountWrapper {
+  display: flex;
+  position: absolute;
+  bottom: 0;
+  align-items: flex-end;
+  justify-content: center;
+  width: 75px;
+  height: 40px;
+  padding: 0 var(--b-spacing-s) var(--b-spacing-xs) var(--b-spacing-s);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000 100%);
+}
+
+.gameName {
+  align-self: center;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (--desktop) {
+
+  .realTimeWinItem:hover {
+    border: 1px solid var(--accent_color_1);
+  }
+}

@@ -1,0 +1,45 @@
+.container {
+  width: 100%;
+}
+
+.wrapper {
+  padding: 0;
+}
+
+.stepperWrapper {
+  width: 100%;
+}
+
+.stepWrapper {
+  margin-top: 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 426px;
+}
+
+.form > *:not(:first-child) {
+  margin-top: var(--b-spacing-m);
+}
+
+.submitButtonClassName {
+  margin-top: var(--b-spacing-s) !important;
+}
+
+.cancelButtonClassNames {
+  margin-top: var(--b-spacing-m) !important;
+}
+
+.mobileTitle {
+  margin-right: auto;
+  margin-bottom: var(--b-spacing-mxxs);
+  text-align: start;
+}
+
+.successMobileTitle {
+  margin-bottom: var(--b-spacing-ms);
+  text-align: center;
+}

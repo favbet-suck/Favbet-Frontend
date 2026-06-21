@@ -1,0 +1,39 @@
+.container {
+  max-width: 100%;
+}
+
+.wrapper {
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  padding: 0;
+  padding-inline-end: var(--b-spacing-ms);
+}
+
+@media (--desktop) {
+  .wrapper {
+    overflow: hidden;
+  }
+}
+.icon {
+  color: var(--bg_color_4);
+}
+
+.icon:hover {
+  color: var(--bg_color_1);
+}
+
+.arrow {
+  padding: var(--b-spacing-xs);
+  height: 100%;
+  background-color: transparent;
+}
+.nextDisabled:after {
+  content: none;
+}
+.slider {
+  width: 100%;
+  height: 100%;
+  transform: translateX(0);
+  transition: transform 0.7s ease-out;
+}

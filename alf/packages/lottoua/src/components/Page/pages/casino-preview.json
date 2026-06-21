@@ -1,0 +1,68 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "game-play"
+        ]
+      ]
+    },
+    "components": {
+      "game-play": {
+        "type": "game-play",
+        "config": {
+          "casinoType": "casino",
+          "defaultFeed": "main_casino_feed",
+          "showBackgroundImage": true,
+          "showBackgroundColor": true,
+          "showDescriptionTranslation": true,
+          "showDescriptionSnippet": true,
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "promotionsURL": "",
+          "tournamentsURL": "",
+          "segmentedFeeds": []
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "game-play"
+        ]
+      ]
+    },
+    "components": {
+      "game-play": {
+        "type": "game-play",
+        "config": {
+          "casinoType": "casino",
+          "defaultFeed": "main_casino_feed",
+          "showBackgroundImage": false,
+          "showBackgroundColor": false,
+          "showDescriptionTranslation": false,
+          "showDescriptionSnippet": true,
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "promotionsURL": "/promos1",
+          "tournamentsURL": "",
+          "segmentedFeeds": []
+        }
+      }
+    }
+  }
+}

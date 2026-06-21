@@ -1,0 +1,36 @@
+.stepContainer {
+  max-width: 72px;
+}
+
+.title {
+  margin-top: var(--b-spacing-xs);
+  word-break: normal;
+  text-align: center;
+  width: 100px;
+  top: 100%;
+  left: auto;
+}
+
+.connector {
+  width: 60px;
+  height: 1px;
+  border-top: var(--b-border-width-xs) solid var(--line_stepper_default);
+  margin: 22px var(--b-spacing-m) 0 var(--b-spacing-m);
+}
+
+.step {
+  width: 42px;
+  height: 42px;
+  border: var(--b-border-width-xs) solid var(--line_stepper_default);
+  border-radius: 50%;
+  font-size: var(--b-font-size-xl);
+}
+
+.activeStep {
+  border: var(--b-border-width-xs) solid var(--line_stepper_active);
+}
+
+.finishedStep {
+  background-color: var(--line_stepper_active);
+  border: var(--b-border-width-xs) solid var(--line_stepper_active);
+}

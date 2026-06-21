@@ -1,0 +1,1487 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "sport",
+      "pageTitle": "sport",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/sports/sport"
+        },
+        {
+          "path": "/sports/sport/:sportName"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+            "4f16ef6b-f0ee-4ebb-827e-4ec8feb34ba7",
+            "ac6a21ec-b88d-4559-8b25-3fb7c62f9a5b",
+            "f5d00de8-664f-42cf-8c7e-43edafc96908",
+            "b6a00afe-722a-4075-b476-bb2871b1048b"
+        ],
+        [
+            "331c1326-349f-4e0a-9e15-989c3cd82b2d",
+            "899ccf09-1f3e-4c4d-b08f-00fcb2a2472a",
+            "29addfcc-99c5-4c45-8073-a55bbbc032c3",
+            "66794782-e443-45c7-b9bc-7cb6e589df01",
+            "8eeaf1a2-c593-4229-b8b7-4f84bad44c1a",
+            "2264c21e-f2ba-4d2a-924f-172ea279fe6f"
+        ],
+        [
+            "531ac5bc-071c-43ef-88cf-6609b55e5658"
+        ]
+    ],
+      "stickyComponents": [
+          "531ac5bc-071c-43ef-88cf-6609b55e5658"
+      ],
+      "columnsWithIndependentScroll": [
+          true,
+          false,
+          false
+      ]
+  },
+    "components": {
+      "4f16ef6b-f0ee-4ebb-827e-4ec8feb34ba7": {
+          "target": [
+              "page",
+              "header"
+          ],
+          "category": "General",
+          "config": {},
+          "title": "Custom",
+          "type": "sports-book-search",
+          "id": "4f16ef6b-f0ee-4ebb-827e-4ec8feb34ba7"
+      },
+      "f5d00de8-664f-42cf-8c7e-43edafc96908": {
+          "target": [
+              "page",
+              "header"
+          ],
+          "category": "General",
+          "config": {
+              "showCategories": true
+          },
+          "title": "Custom",
+          "type": "preMatch-filter-menu",
+          "id": "f5d00de8-664f-42cf-8c7e-43edafc96908"
+      },
+      "331c1326-349f-4e0a-9e15-989c3cd82b2d": {
+          "target": [
+              "page",
+              "header"
+          ],
+          "category": "General",
+          "config": {
+              "mainMenu": [
+                  {
+                      "id": "sports",
+                      "title": "sports",
+                      "link": "/sports/sport"
+                  },
+                  {
+                      "id": "results",
+                      "title": "results",
+                      "link": "/results"
+                  }
+              ],
+              "secondMenu": []
+          },
+          "title": "Custom",
+          "type": "submenu",
+          "id": "331c1326-349f-4e0a-9e15-989c3cd82b2d"
+      },
+      "66794782-e443-45c7-b9bc-7cb6e589df01": {
+          "target": [
+              "page",
+              "header"
+          ],
+          "category": "General",
+          "config": {},
+          "title": "Custom",
+          "type": "live-events-button",
+          "id": "66794782-e443-45c7-b9bc-7cb6e589df01"
+      },
+      "8eeaf1a2-c593-4229-b8b7-4f84bad44c1a": {
+          "target": [
+              "page",
+              "header"
+          ],
+          "category": "General",
+          "config": {
+              "paginationType": "showMore",
+              "sortingView": "dropdown",
+              "sortingTypes": [],
+              "filters": {
+                  "hours": [
+                      180,
+                      360,
+                      720
+                  ],
+                  "days": [
+                      0,
+                      1,
+                      2,
+                      3,
+                      4
+                  ],
+                  "isShowAll": true,
+                  "isShowStartingSoon": true,
+                  "default": "today"
+              },
+              "isShowEventGroup": false,
+              "activeHeadGroupsAmount": 3,
+              "isHeadGroupsSortingEnabled": true,
+              "oddFormats": [
+                  "decimal"
+              ]
+          },
+          "title": "Custom",
+          "type": "sports-book-preMatch-events",
+          "id": "8eeaf1a2-c593-4229-b8b7-4f84bad44c1a"
+      },
+      "531ac5bc-071c-43ef-88cf-6609b55e5658": {
+          "target": [
+              "page",
+              "header"
+          ],
+          "category": "General",
+          "config": {
+              "tabsConfig": {
+                  "components": [
+                      {
+                          "type": "betslip",
+                          "config": {
+                              "showPredefinedAmounts": true,
+                              "defaultPredefinedAmounts": [
+                                  "10",
+                                  "20",
+                                  "50"
+                              ],
+                              "isShowCategoryName": false,
+                              "isShowTournamentName": false,
+                              "shouldCalculateCoef": true,
+                              "isConvertOutcomeName": false,
+                              "isShowEventGroup": false,
+                              "winAmountCalcType": "full",
+                              "presetBetAmountType": "replace",
+                              "hasSystemTypes": true,
+                              "isShowBetterOddsButton": false,
+                              "isNullifyStoreAmount": true,
+                              "shouldClearSuccessCoupon": false,
+                              "showOneClickBet": false,
+                              "isAuthenticationRequired": true,
+                              "isNewPresetCoefs": false,
+                              "fastBetAmounts": [],
+                              "isShowPossibleBets": false,
+                              "isShowRetainButton": false
+                          }
+                      },
+                      {
+                          "type": "mybets",
+                          "config": {
+                              "enableCashout": true,
+                              "isShowCategoryName": true,
+                              "isShowTournamentName": true,
+                              "isShowOddsType": false,
+                              "isConvertOutcomeName": false,
+                              "presetBetAmountType": "replace"
+                          }
+                      },
+                      {
+                          "type": "multiple-of-the-day"
+                      }
+                  ],
+                  "defaultTabIndex": 0,
+                  "privateTabs": [
+                      "mybets"
+                  ],
+                  "footerComponents": [
+                      {
+                          "type": "html-snippet",
+                          "config": {
+                              "id": "widget.right"
+                          }
+                      }
+                  ]
+              }
+          },
+          "title": "Custom",
+          "type": "betslip-local",
+          "id": "531ac5bc-071c-43ef-88cf-6609b55e5658"
+      },
+      "29addfcc-99c5-4c45-8073-a55bbbc032c3": {
+          "target": [
+              "page",
+              "header"
+          ],
+          "category": "General",
+          "config": {
+              "sortingView": "dropdown",
+              "sortingTypes": [],
+              "isShowEventGroup": false,
+              "activeHeadGroupsAmount": 3,
+              "isHeadGroupsSortingEnabled": true,
+              "oddFormats": [
+                  "decimal"
+              ]
+          },
+          "title": "Custom",
+          "type": "sports-book-popular-bets-events",
+          "id": "29addfcc-99c5-4c45-8073-a55bbbc032c3"
+      },
+      "b6a00afe-722a-4075-b476-bb2871b1048b": {
+          "target": [
+              "page",
+              "header",
+              "footer"
+          ],
+          "_id": "6081212b8a154a00238d55ef",
+          "category": "General",
+          "config": {},
+          "title": "Custom",
+          "type": "prematch-breadcrumbs-microdata",
+          "id": "b6a00afe-722a-4075-b476-bb2871b1048b"
+      },
+      "ac6a21ec-b88d-4559-8b25-3fb7c62f9a5b": {
+          "target": [
+              "nativeScreen",
+              "page",
+              "header",
+              "footer"
+          ],
+          "category": "General",
+          "config": {
+              "presetsListName": "sports",
+              "slides": [
+                  {
+                      "presetName": "bet-on-yours",
+                      "userSegments": [],
+                      "_id": "67a46af4eb1dc6921dc26b2a"
+                  },
+                  {
+                      "presetName": "barcelona",
+                      "userSegments": [],
+                      "_id": "67a46af4eb1dc6921dc26b3d"
+                  },
+                  {
+                      "presetName": "aston-arsenal",
+                      "userSegments": [
+                          "presets for ukraine"
+                      ],
+                      "_id": "67a46af4eb1dc6921dc26b3f"
+                  },
+                  {
+                      "presetName": "barcelona-bilbao",
+                      "userSegments": [],
+                      "_id": "67a46af4eb1dc6921dc26b42"
+                  },
+                  {
+                      "presetName": "championsleague",
+                      "userSegments": [],
+                      "_id": "67a46af4eb1dc6921dc26b56"
+                  },
+                  {
+                      "presetName": "italy",
+                      "userSegments": [],
+                      "_id": "67a46af4eb1dc6921dc26b61"
+                  },
+                  {
+                      "presetName": "spain",
+                      "userSegments": [],
+                      "_id": "67a46af4eb1dc6921dc26b62"
+                  },
+                  {
+                      "presetName": "championsleaguespecials",
+                      "userSegments": [],
+                      "_id": "67a46af4eb1dc6921dc26b6f"
+                  },
+                  {
+                      "presetName": "tennis",
+                      "userSegments": [],
+                      "_id": "67a46af4eb1dc6921dc26b7c"
+                  },
+                  {
+                      "presetName": "tennis-wta",
+                      "userSegments": [],
+                      "_id": "67a46af4eb1dc6921dc26b7d"
+                  },
+                  {
+                      "presetName": "counterstrike",
+                      "userSegments": [],
+                      "_id": "67a46af4eb1dc6921dc26b7e"
+                  },
+                  {
+                      "presetName": "hockey",
+                      "userSegments": [],
+                      "_id": "67a46af4eb1dc6921dc26b87"
+                  },
+                  {
+                      "presetName": "biathlon",
+                      "userSegments": [],
+                      "_id": "67a46af4eb1dc6921dc26b8b"
+                  }
+              ],
+              "_id": "65eae864be6a4f6e1a9ddf74"
+          },
+          "title": "Custom",
+          "type": "presets",
+          "id": "ac6a21ec-b88d-4559-8b25-3fb7c62f9a5b",
+          "_id": "ac6a21ec-b88d-4559-8b25-3fb7c62f9a5b"
+      },
+      "0b73506e-add5-4ffa-96e0-8b4fa45da28e": {
+          "target": [
+              "page"
+          ],
+          "category": "Sports",
+          "title": "Teasers",
+          "type": "teasers",
+          "config": {
+              "rotationDelay": 5,
+              "pauseRotationOnFocus": false,
+              "navigation": "bulletsAndArrows",
+              "height": "200px",
+              "slides": [
+                  {
+                      "id": "652b1350-a459-476c-80e0-b695cbab2f04",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/new-welcome/new-welcome-shakhtar-3-players/banner/new/teaser_eng.jpg",
+                      "defaultImageLinkDark": "/minio/list-promotions/new-welcome/new-welcome-shakhtar-3-players/banner/new/teaser_eng.jpg",
+                      "images": [
+                          {
+                              "lang": "en",
+                              "imagePath": "/minio/list-promotions/new-welcome/new-welcome-shakhtar-3-players/banner/new/teaser_eng.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/new-welcome/new-welcome-shakhtar-3-players/banner/new/teaser_eng.jpg"
+                          },
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/list-promotions/new-welcome/new-welcome-shakhtar-3-players/banner/new/teaser_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/new-welcome/new-welcome-shakhtar-3-players/banner/new/teaser_ua.jpg"
+                          }
+                      ],
+                      "url": "/promos/promo/new_welcome/",
+                      "from": null,
+                      "to": "2025-12-31T20:59:00.000Z",
+                      "userSegments": [
+                          "guest"
+                      ]
+                  },
+                  {
+                      "id": "fc48f8bf-6c09-48ad-8538-93bc46caf63e",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/wheel/510x275_teaser_en.jpg",
+                      "defaultImageLinkDark": "/minio/list-promotions/wheel/510x275_teaser_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/list-promotions/wheel/510x275_teaser_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/wheel/510x275_teaser_ua.jpg"
+                          }
+                      ],
+                      "url": "/promos/promo/wheel/",
+                      "from": "2025-02-12T13:00:00.000Z",
+                      "to": "2025-12-31T20:59:00.000Z",
+                      "userSegments": [
+                          "wheel-user-no-vip-39-41"
+                      ]
+                  },
+                  {
+                      "id": "06213a5b-b0f5-4749-9751-34b25d79574f",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/vip-tour/GOLDEN-TWENTY/new/510x275_teaser_en.jpg",
+                      "defaultImageLinkDark": "/minio/list-promotions/vip-tour/GOLDEN-TWENTY/new/510x275_teaser_en.jpg",
+                      "images": [
+                          {
+                              "lang": "en",
+                              "imagePath": "/minio/list-promotions/vip-tour/GOLDEN-TWENTY/new/510x275_teaser_en.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/vip-tour/GOLDEN-TWENTY/new/510x275_teaser_en.jpg"
+                          },
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/list-promotions/vip-tour/GOLDEN-TWENTY/new/510x275_teaser_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/vip-tour/GOLDEN-TWENTY/new/510x275_teaser_ua.jpg"
+                          }
+                      ],
+                      "url": "/promos/promo/vip_tour/",
+                      "from": null,
+                      "to": "2025-12-31T21:59:00.000Z",
+                      "userSegments": [
+                          "only_vip"
+                      ]
+                  },
+                  {
+                      "id": "a01d2362-0f50-4c18-ae11-9e726d6d29ac",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/tournament/your-dream-league-25/510x275_ua.jpg",
+                      "images": [
+                          {
+                              "lang": "en",
+                              "imagePath": "/minio/list-promotions/tournament/your-dream-league-25/510x275_en.jpg",
+                              "imagesPerCurrency": []
+                          }
+                      ],
+                      "url": "/promos/promo/your_dream_league_25/",
+                      "from": "2025-02-17T10:00:00.000Z",
+                      "to": "2025-03-02T21:59:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "675a07e9-7eb3-4c95-8685-c0023b552961",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/tournament/hall-of-fame-cluj-napoca/510x275_ua.jpg",
+                      "images": [
+                          {
+                              "lang": "en",
+                              "imagePath": "/minio/list-promotions/tournament/hall-of-fame-cluj-napoca/510x275_en.jpg",
+                              "imagesPerCurrency": []
+                          }
+                      ],
+                      "url": "/promos/tournament/hall_of_fame_cluj_napoca/",
+                      "from": null,
+                      "to": "2025-02-23T21:59:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "81035ed5-18fa-4783-8a47-c9844faa959b",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/hall-of-fame/february/510x275 teaser_en.jpg",
+                      "defaultImageLinkDark": "/minio/list-promotions/hall-of-fame/february/510x275 teaser_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/list-promotions/hall-of-fame/february/510x275 teaser_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/hall-of-fame/february/510x275 teaser_ua.jpg"
+                          }
+                      ],
+                      "url": "/promos/promo/hall_of_fame/",
+                      "from": "2025-02-10T10:00:00.000Z",
+                      "to": "2025-02-20T22:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "f1ca4a5f-dfb3-478b-98c9-c61697ff24ed",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/tournament/set-for-victory/510x275 teaser_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/list-promotions/tournament/set-for-victory/510x275 teaser_ua.jpg",
+                              "imagesPerCurrency": []
+                          }
+                      ],
+                      "url": "/promos/tournament/set_for_victory/",
+                      "from": "2025-02-17T10:00:00.000Z",
+                      "to": "2025-03-01T22:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "d3c7e606-5d68-48e0-9bf4-1c7116197a3f",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/fantasy-sport/02-2025/510x275_ua.jpg",
+                      "defaultImageLinkDark": "",
+                      "images": [
+                          {
+                              "lang": "en",
+                              "imagePath": "/minio/list-promotions/fantasy-sport/02-2025/510x275_en.jpg",
+                              "imagesPerCurrency": []
+                          }
+                      ],
+                      "url": "/fantasy-football/",
+                      "from": null,
+                      "to": null,
+                      "userSegments": []
+                  },
+                  {
+                      "id": "346ddcd7-944a-4cde-9acd-0c33fcd2c17d",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/safebox/510x275_teaser_en.jpg",
+                      "defaultImageLinkDark": "/minio/list-promotions/safebox/510x275_teaser_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/list-promotions/safebox/510x275_teaser_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/safebox/510x275_teaser_ua.jpg"
+                          }
+                      ],
+                      "url": "/personal-office/balance/safebox/",
+                      "from": null,
+                      "to": "2025-12-31T22:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "fe8e962f-8699-4937-a2ad-857cd3e69699",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/cashout/banner/510x275_en.jpg",
+                      "defaultImageLinkDark": "/minio/list-promotions/cashout/banner/510x275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "en",
+                              "imagePath": "/minio/list-promotions/cashout/banner/510x275_en.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/cashout/banner/510x275_en.jpg"
+                          },
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/list-promotions/cashout/banner/510x275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/cashout/banner/510x275_ua.jpg"
+                          }
+                      ],
+                      "url": "/promos/promo/cashout/",
+                      "from": "2024-05-24T11:30:00.000Z",
+                      "to": "2025-12-31T21:59:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "9b29ad35-b3af-4f65-aca3-a867dc56d3f3",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/top-express/img-2025/510x275_teaser_en.jpg",
+                      "defaultImageLinkDark": "/minio/list-promotions/top-express/img-2025/510x275_teaser_en.jpg",
+                      "images": [
+                          {
+                              "lang": "en",
+                              "imagePath": "/minio/list-promotions/top-express/img-2025/510x275_teaser_en.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/top-express/img-2025/510x275_teaser_en.jpg"
+                          },
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/list-promotions/top-express/img-2025/510x275_teaser_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/top-express/img-2025/510x275_teaser_ua.jpg"
+                          }
+                      ],
+                      "url": "/promos/promo/top_express/",
+                      "from": null,
+                      "to": "2025-12-31T21:59:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "1611965f-f572-4741-835b-bb46d3fcf4e9",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/birthday/new/510x275_ua.jpg",
+                      "defaultImageLinkDark": "/minio/list-promotions/birthday/new/510x275_ua.jpg",
+                      "images": [
+                          {
+                              "lang": "en",
+                              "imagePath": "/minio/list-promotions/birthday/new/510x275_en.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/birthday/new/510x275_en.jpg"
+                          },
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/list-promotions/birthday/new/510x275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/list-promotions/birthday/new/510x275_ua.jpg"
+                          }
+                      ],
+                      "url": "/promos/promo/birthday/",
+                      "from": "2024-11-25T14:00:00.000Z",
+                      "to": "2025-12-31T21:59:00.000Z",
+                      "userSegments": [
+                          "birhday-all-vip-support"
+                      ]
+                  },
+                  {
+                      "id": "c8a1b52e-bf35-464f-afa4-aa26e5cbe8c8",
+                      "source": "Teaser",
+                      "teaserName": "ecstatic-favbet",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "a8cb93f8-23fa-4249-825c-b8fbabf8b458",
+                      "source": "Teaser",
+                      "teaserName": "vitality-eternal",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "70a8977b-ad45-4906-840a-6203289f3071",
+                      "source": "Teaser",
+                      "teaserName": "siniakova-ostapenko",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "b4e8223c-9424-4eac-9fef-5e38e7ef4dbd",
+                      "source": "Teaser",
+                      "teaserName": "pain-virtus",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "abb0409e-9d29-478d-8124-0e8d1cf5526a",
+                      "source": "Teaser",
+                      "teaserName": "yastremska-ruzic",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "fedfb90a-b1ec-43e3-adff-e81eb2183938",
+                      "source": "Teaser",
+                      "teaserName": "talon-liquid",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "a3f79bc1-c6ab-464f-8031-468888a8ca25",
+                      "source": "Teaser",
+                      "teaserName": "jabeur-ostapenko",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "822679c9-b7b1-485e-b45d-e58a92fda341",
+                      "source": "Teaser",
+                      "teaserName": "rybakina-volynets",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "2ed324a4-5ac5-403b-9ac0-e0b1afbadcf6",
+                      "source": "Teaser",
+                      "teaserName": "rangers-boston",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "db32c02b-8b30-4808-abf6-16d25638f230",
+                      "source": "Teaser",
+                      "teaserName": "fenerbahce-real",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "b19d9a13-c750-4254-ac93-fe1ab839b274",
+                      "source": "Teaser",
+                      "teaserName": "gauff-kostyuk",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "3def9811-36e8-4fee-9bab-d8e124cd2ea0",
+                      "source": "Teaser",
+                      "teaserName": "foden-bellingham",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "52ea37fc-5528-416a-affd-d7757a656514",
+                      "source": "Teaser",
+                      "teaserName": "indiana-knicks",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "224b9886-4957-4c01-b0cc-466791822c5b",
+                      "source": "Teaser",
+                      "teaserName": "haaland-mbappe",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "f2daa139-3cc5-4f1e-bc4f-8ae02bf4bbd1",
+                      "source": "Teaser",
+                      "teaserName": "boston-spurs",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "deb0b971-4d00-48e6-9f59-5e9539c2a86d",
+                      "source": "Teaser",
+                      "teaserName": "canada-sweden",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "5bc79e7b-688f-4807-b32c-fe0602683073",
+                      "source": "Teaser",
+                      "teaserName": "utah-lakers",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "486edd03-d1b0-4d6c-8c32-19bc8e6ae601",
+                      "source": "Teaser",
+                      "teaserName": "fenerbahce-anderlecht",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "08b00ec4-60e7-40cd-a5bd-32dfd0401281",
+                      "source": "Teaser",
+                      "teaserName": "porto-roma",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "e5850731-c785-4ec7-b50d-cc429bbe43ae",
+                      "source": "Teaser",
+                      "teaserName": "midtjylland-sociedad",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "8a43439a-c5fd-46ad-81e9-970b16e29fb5",
+                      "source": "Teaser",
+                      "teaserName": "gent-betis",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "f361e12b-4c76-4795-a704-598d3b188a4b",
+                      "source": "Teaser",
+                      "teaserName": "mora-dovbyk",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "4e9e8ab2-0d70-4a2a-9b37-ff85742c8d78",
+                      "source": "Teaser",
+                      "teaserName": "alkmaar-galatasaray",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "7a0282d9-f615-4769-ba61-58ff76802f5a",
+                      "source": "Teaser",
+                      "teaserName": "usa-finland",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "c1f7630c-7ce5-4414-a7c7-8bd31173abe2",
+                      "source": "Teaser",
+                      "teaserName": "rockets-warriors",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "ba6c72b6-3965-4788-a6b8-3f8aa06a47aa",
+                      "source": "Teaser",
+                      "teaserName": "mouz-big",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "f45f9fe2-8b2c-4967-ae9a-651c9af6f750",
+                      "source": "Teaser",
+                      "teaserName": "3dmax-virtus",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "4389dd2d-7b2d-4faf-bc28-7d07df2a6d87",
+                      "source": "Teaser",
+                      "teaserName": "dmytrenko-auchentaller",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "1a6fecac-da7f-47f9-aef3-f235ff42621f",
+                      "source": "Teaser",
+                      "teaserName": "brighton-chelsea",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "c3f82314-7c8f-4a6b-ae8d-8bb4bc3a6f52",
+                      "source": "Teaser",
+                      "teaserName": "falcons-quest",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "9cbbdc3a-d40a-4bec-887f-4cccac6eb7ca",
+                      "source": "Teaser",
+                      "teaserName": "girona-getafe",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "c860c6ab-d19f-49dd-9a85-8ba718f3120e",
+                      "source": "Teaser",
+                      "teaserName": "mongolz-complexity",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "237499d7-b5bf-49a4-95f0-1340f07a8f93",
+                      "source": "Teaser",
+                      "teaserName": "augsburg-leipzig",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "991d788d-9b9d-4542-a965-8e08002b178f",
+                      "source": "Teaser",
+                      "teaserName": "pain-astralis",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "1c167a96-5f7f-4639-9499-6aec41875578",
+                      "source": "Teaser",
+                      "teaserName": "bologna-torino",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "fb2ff3e7-019a-4d92-874b-1268ef3480df",
+                      "source": "Teaser",
+                      "teaserName": "berrettini-griekspoor",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "930a80ba-a5aa-47e5-9a74-835fed413a58",
+                      "source": "Teaser",
+                      "teaserName": "yastremska-bronzetti",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "b5922419-ee81-46f2-9177-0b2e61844e0e",
+                      "source": "Teaser",
+                      "teaserName": "berinchyk-davis",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "46084f47-7aec-4dde-8a59-de24fe500ca5",
+                      "source": "Teaser",
+                      "teaserName": "leicester-arsenal",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "88edcba1-07a7-463f-ae04-8376c770bdee",
+                      "source": "Teaser",
+                      "teaserName": "bayer-bayern",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "eb314c2b-fcaa-4d8f-9579-8104254688f1",
+                      "source": "Teaser",
+                      "teaserName": "manchester-newcastle",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "c4c3f1f3-414e-4c91-a14f-ae831bc3002f",
+                      "source": "Teaser",
+                      "teaserName": "boe-laegreid",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "0ad237a3-7c53-448e-ac36-c2d044d23471",
+                      "source": "Teaser",
+                      "teaserName": "osasuna-real",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "ee5da966-86a3-46c3-8a64-4fa67af8bc7b",
+                      "source": "Teaser",
+                      "teaserName": "pidruchnyi-hartweg",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "d6315632-7307-4e02-99fa-5c70bd2c0ec7",
+                      "source": "Teaser",
+                      "teaserName": "southampton-bournemouth",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "c1f17d84-b23c-4589-9561-a643e45e880b",
+                      "source": "Teaser",
+                      "teaserName": "lazio-napoli",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "cfab92c7-d439-41cd-ae86-be618605a539",
+                      "source": "Teaser",
+                      "teaserName": "crystal_palace-everton",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "cdb161c6-49cc-4916-a414-e19423286616",
+                      "source": "Teaser",
+                      "teaserName": "atletico-celta",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "d925a687-4f41-4d35-834b-32309e3c6905",
+                      "source": "Teaser",
+                      "teaserName": "finland-sweden",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "9e5eb5bd-451c-4a96-8efd-98bbafad58d9",
+                      "source": "Teaser",
+                      "teaserName": "milan-verona",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "268526c7-c13b-4a37-95e9-830f80fdea4f",
+                      "source": "Teaser",
+                      "teaserName": "toulouse-paris",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "da562a55-b0f2-4222-b838-7ee4611832b9",
+                      "source": "Teaser",
+                      "teaserName": "usa-canada",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "0fec85b2-87b4-458d-8e8a-212998aa78eb",
+                      "source": "Teaser",
+                      "teaserName": "rodrigues-cannonier",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "80c37069-ec3d-41c2-8514-70816438bf14",
+                      "source": "Teaser",
+                      "teaserName": "liverpool-wolverhampton",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "7f16a87e-48ee-40d3-a72d-e32b3362b603",
+                      "source": "Teaser",
+                      "teaserName": "parma-roma",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "3c737485-3216-4b7d-8c49-4fd54dce8229",
+                      "source": "Teaser",
+                      "teaserName": "tottenham-manchester_united",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "9057e057-14e0-426f-b2f3-53d6c69d54e2",
+                      "source": "Teaser",
+                      "teaserName": "juventus-internazionale",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "65e72574-a7a9-435e-ab42-415b9ddd66b8",
+                      "source": "Teaser",
+                      "teaserName": "canada-finland",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "a6989e11-b10e-4d4a-841c-cd0e95e9fe43",
+                      "source": "Teaser",
+                      "teaserName": "barcelona-rayo",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "547398f1-50f3-4ce5-93f8-0f3f48083c77",
+                      "source": "Teaser",
+                      "teaserName": "genoa-venezia",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "b0e915b9-de39-4683-9717-698d35a5e794",
+                      "source": "Teaser",
+                      "teaserName": "sweden-usa",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "ff87082a-8602-4f87-9e04-82ffa04fdc16",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/betonyors/4.10/510Ñ275en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/betonyors/4.10/510Ñ275en.jpg",
+                      "images": [
+                          {
+                              "lang": "en",
+                              "imagePath": "/minio/teaser/match/betonyors/4.10/510Ñ275en.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/betonyors/4.10/510Ñ275en.jpg"
+                          },
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/betonyors/4.10/510Ñ275ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/betonyors/4.10/510Ñ275ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/top/bet-on-yours/",
+                      "from": null,
+                      "to": "2024-12-31T21:59:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "ff31a674-b798-4711-8aa5-9c95e88733ff",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/Porto-Roma/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/Porto-Roma/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/Porto-Roma/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/Porto-Roma/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/event/soccer/41768656/",
+                      "from": null,
+                      "to": "2025-02-13T20:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "3cf9a7e6-3a83-4a84-8157-8a4adbc10c37",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/BrightonandHoveAlbion-Chelsea/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/BrightonandHoveAlbion-Chelsea/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/BrightonandHoveAlbion-Chelsea/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/BrightonandHoveAlbion-Chelsea/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/event/soccer/41746048/",
+                      "from": null,
+                      "to": "2025-02-14T20:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "8e05a313-7688-40e9-97cc-73836106acaa",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/ManchesterCity-NewcastleUnited/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/ManchesterCity-NewcastleUnited/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/ManchesterCity-NewcastleUnited/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/ManchesterCity-NewcastleUnited/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/event/soccer/41746066/",
+                      "from": null,
+                      "to": "2025-02-15T15:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "61231c7b-dad0-4d87-9a6a-0783dde97292",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/Leverkusen-BayernMunchen/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/Leverkusen-BayernMunchen/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/Leverkusen-BayernMunchen/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/Leverkusen-BayernMunchen/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/event/soccer/41671045/",
+                      "from": null,
+                      "to": "2025-02-15T17:30:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "c4f5f462-0a0f-439e-a510-28489789ce18",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/Juventus-Internazionale/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/Juventus-Internazionale/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/Juventus-Internazionale/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/Juventus-Internazionale/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/event/soccer/41775451/",
+                      "from": null,
+                      "to": "2025-02-16T19:45:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "fb0b2335-d367-4916-934d-fcb4a74b987d",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/Berinchyk-Davis/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/Berinchyk-Davis/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/Berinchyk-Davis/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/Berinchyk-Davis/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/event/boxing/41680730/",
+                      "from": null,
+                      "to": "2025-02-15T04:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "5023d532-0ad1-45ef-86e3-92deff580562",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/Barcelona-RayoVallecano/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/Barcelona-RayoVallecano/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/Barcelona-RayoVallecano/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/Barcelona-RayoVallecano/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/event/soccer/41549070/",
+                      "from": null,
+                      "to": "2025-02-17T20:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "d35733f6-270f-43e0-b6f4-1990f8137442",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/LC18/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/LC18/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/LC18/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/LC18/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/tournament/soccer/17409/?timeFilter=%7B\"all\"%3A\"all\"%7D",
+                      "from": null,
+                      "to": "2025-02-19T20:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "8e87a134-8342-4adb-9207-3d44513d858d",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/EL/510Ñ275__EN_ PT_ ES.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/EL/510Ñ275__EN_ PT_ ES.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/EL/510Ñ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/EL/510Ñ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/tournament/soccer/17428/?timeFilter=%7B\"all\"%3A\"all\"%7D",
+                      "from": null,
+                      "to": "2025-02-13T20:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "2b9c3203-7d90-4789-989d-69637d38c59c",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/CCT/510Ñ275_EN PT ES.png",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/CCT/510Ñ275_EN PT ES.png",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/CCT/510Ñ275_UA.png",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/CCT/510Ñ275_UA.png"
+                          }
+                      ],
+                      "url": "/e-sports/tournament/1800/3320199/?timeFilter=%7B\"all\"%3A\"all\"%7D",
+                      "from": null,
+                      "to": "2025-02-23T20:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "530b2295-1265-4282-a7b7-51490fd0d5ab",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/PGL.Cluj-Napoca/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/PGL.Cluj-Napoca/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/PGL.Cluj-Napoca/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/PGL.Cluj-Napoca/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/e-sports/tournament/1800/3330072/",
+                      "from": "2025-02-14T02:00:00.000Z",
+                      "to": "2025-02-23T20:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "4b3a195e-5322-4bb8-8de4-7c281986939b",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/WTA.Dubai/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/WTA.Dubai/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/WTA.Dubai/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/WTA.Dubai/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/tournament/tennis/18214/?timeFilter=%7B\"all\"%3A\"all\"%7D",
+                      "from": null,
+                      "to": "2025-02-22T20:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "6779e10e-5e7a-4729-8aec-19f415b27975",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/Dota2.DreamLeague/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/Dota2.DreamLeague/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/Dota2.DreamLeague/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/Dota2.DreamLeague/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/e-sports/tournament/1537/23343/?timeFilter=%7B\"all\"%3A\"all\"%7D",
+                      "from": "2025-02-16T02:00:00.000Z",
+                      "to": "2025-03-02T20:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "13ce3ad6-a7e0-48d4-9961-ed5110a64db6",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/November24/NBA/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/November24/NBA/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/November24/NBA/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/November24/NBA/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/tournament/basketball/17745/?timeFilter=%7B\"all\"%3A\"all\"%7D",
+                      "from": null,
+                      "to": "2025-02-13T00:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "5af56b82-2d76-45da-8eb4-c0b326d52031",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/NBA/RisingStars/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/NBA/RisingStars/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/NBA/RisingStars/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/NBA/RisingStars/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/tournament/basketball/159576/?timeFilter=%7B\"all\"%3A\"all\"%7D",
+                      "from": null,
+                      "to": "2025-02-17T05:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "e302cea2-d098-4358-aa8d-19d88f7c0a2d",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/February25/NBA/All-Star-Weekend/510âÃâ275_en.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/February25/NBA/All-Star-Weekend/510âÃâ275_en.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/February25/NBA/All-Star-Weekend/510âÃâ275_ua.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/February25/NBA/All-Star-Weekend/510âÃâ275_ua.jpg"
+                          }
+                      ],
+                      "url": "/sports/tournament/basketball/160221/?timeFilter=%7B\"all\"%3A\"all\"%7D",
+                      "from": null,
+                      "to": "2025-02-17T05:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "5eaf0fad-d649-4bbb-9c3b-c11e8c4176bd",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/teaser/match/January25/NHL/510Ñ275_EN.jpg",
+                      "defaultImageLinkDark": "/minio/teaser/match/January25/NHL/510Ñ275_EN.jpg",
+                      "images": [
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/teaser/match/January25/NHL/510Ñ275_UA.jpg",
+                              "imagesPerCurrency": [],
+                              "imagePathDark": "/minio/teaser/match/January25/NHL/510Ñ275_UA.jpg"
+                          }
+                      ],
+                      "url": "/sports/tournament/ice-hockey2/18124/?timeFilter=%7B\"all\"%3A\"all\"%7D",
+                      "from": null,
+                      "to": "2025-02-28T06:00:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "479206a8-44de-4261-9e02-4148740daccf",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/express-of-day/new-none-date/510x275_ua.jpg",
+                      "defaultImageLinkDark": "/minio/list-promotions/express-of-day/new-none-date/510x275_ua.jpg",
+                      "images": [
+                          {
+                              "lang": "en",
+                              "imagePath": "/minio/list-promotions/express-of-day/new-none-date/510x275_en.jpg",
+                              "imagePathDark": "/minio/list-promotions/express-of-day/new-none-date/510x275_en.jpg"
+                          },
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/list-promotions/express-of-day/new-none-date/510x275_ua.jpg",
+                              "imagePathDark": "/minio/list-promotions/express-of-day/new-none-date/510x275_ua.jpg"
+                          }
+                      ],
+                      "url": "/promos/promo/express-of-day/",
+                      "from": null,
+                      "to": "2025-12-31T21:59:00.000Z",
+                      "userSegments": []
+                  },
+                  {
+                      "id": "31406950-8a95-4dec-9825-d28d09d8f6ab",
+                      "source": "Image",
+                      "defaultImageLink": "/minio/list-promotions/highodds/new-none-date/510x275_ua.jpg",
+                      "defaultImageLinkDark": "/minio/list-promotions/highodds/new-none-date/510x275_ua.jpg",
+                      "images": [
+                          {
+                              "lang": "en",
+                              "imagePath": "/minio/list-promotions/highodds/new-none-date/510x275_en.jpg",
+                              "imagePathDark": "/minio/list-promotions/highodds/new-none-date/510x275_en.jpg"
+                          },
+                          {
+                              "lang": "uk",
+                              "imagePath": "/minio/list-promotions/highodds/new-none-date/510x275_ua.jpg",
+                              "imagePathDark": "/minio/list-promotions/highodds/new-none-date/510x275_ua.jpg"
+                          }
+                      ],
+                      "url": "/promos/promo/highodds/",
+                      "from": null,
+                      "to": "2025-12-31T21:59:00.000Z",
+                      "userSegments": []
+                  }
+              ]
+          },
+          "id": "0b73506e-add5-4ffa-96e0-8b4fa45da28e",
+          "_id": "0b73506e-add5-4ffa-96e0-8b4fa45da28e"
+      },
+      "b68b3ba5-cfe3-4fdc-92d1-be18a8a8676f": {
+          "target": [
+              "nativeScreen",
+              "page",
+              "header",
+              "footer"
+          ],
+          "_id": "b68b3ba5-cfe3-4fdc-92d1-be18a8a8676f",
+          "category": "General",
+          "config": {},
+          "title": "Custom",
+          "type": " top-events-microdata",
+          "id": "b68b3ba5-cfe3-4fdc-92d1-be18a8a8676f"
+      }
+  },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "3c35946f-4c98-4072-9931-9f694f390dc6",
+          "11134743-71aa-4ee5-97d0-933c3731ea91",
+          "138b8e19-2b0d-42b9-a6db-dde80ec53b70",
+          "924c12ea-1c93-42d9-97ec-2edf3d9c7a80",
+          "854d39a4-9d49-403f-ab1d-90165a20d711",
+          "72ce6750-0695-4d25-afbc-d1c5dfd674d8"
+        ]
+      ]
+    },
+    "components": {
+      "3c35946f-4c98-4072-9931-9f694f390dc6": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {
+          "forActiveSport": true
+        },
+        "title": "Custom",
+        "type": "back-header",
+        "id": "3c35946f-4c98-4072-9931-9f694f390dc6"
+      },
+      "11134743-71aa-4ee5-97d0-933c3731ea91": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "sports-book-cards-popular-bets-events",
+        "id": "11134743-71aa-4ee5-97d0-933c3731ea91"
+      },
+      "138b8e19-2b0d-42b9-a6db-dde80ec53b70": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "live-events-button",
+        "id": "138b8e19-2b0d-42b9-a6db-dde80ec53b70"
+      },
+      "924c12ea-1c93-42d9-97ec-2edf3d9c7a80": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              180,
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "today"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": [
+            "decimal"
+          ]
+        },
+        "title": "Custom",
+        "type": "sports-book-preMatch-events",
+        "id": "924c12ea-1c93-42d9-97ec-2edf3d9c7a80"
+      },
+      "854d39a4-9d49-403f-ab1d-90165a20d711": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "preMatch-sports-categories-menu",
+        "id": "854d39a4-9d49-403f-ab1d-90165a20d711"
+      },
+      "72ce6750-0695-4d25-afbc-d1c5dfd674d8": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "title": "Custom",
+        "type": "betslip-global",
+        "id": "72ce6750-0695-4d25-afbc-d1c5dfd674d8"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

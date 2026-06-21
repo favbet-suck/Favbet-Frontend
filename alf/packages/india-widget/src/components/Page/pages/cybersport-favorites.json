@@ -1,0 +1,148 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "user",
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isFooterVisible": true
+    },
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "sports-book-search-23",
+          "sports-menu-63"
+        ],
+        [
+          "sports-book-submenu-1",
+          "sports-book-cybersport-live-favorite-events-1",
+          "sports-book-cybersport-preMatch-favorite-events-2"
+        ],
+        [
+          "betslip-local-1"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-1"
+      ]
+    },
+    "components": {
+      "sports-book-search-23": {
+        "type": "sports-book-search"
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "live",
+              "title": "live",
+              "link": "/live/all"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "sports-book-cybersport-live-favorite-events-1": {
+        "type": "sports-book-cybersport-live-favorite-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isUserGroupsEnabled": false,
+          "groupsAmount": 3
+        }
+      },
+      "sports-book-cybersport-preMatch-favorite-events-2": {
+        "type": "sports-book-cybersport-preMatch-favorite-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isUserGroupsEnabled": false,
+          "groupsAmount": 3
+        }
+      },
+      "sports-menu-63": {
+        "type": "cybersport-menu",
+        "config": {
+          "showAll": true,
+          "showCategories": true
+        }
+      },
+      "sports-book-live-favorite-events-3": {
+        "type": "sports-book-live-favorite-events",
+        "config": {
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-local-1": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "back-header-2",
+          "cyber-sport-slider-1",
+          "sports-book-cybersport-live-favorite-events-1",
+          "sports-book-cybersport-preMatch-favorite-events-2",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "cyber-sport-slider-1": {
+        "type": "cyber-sport-slider",
+        "config": {
+          "isShowAll": true
+        }
+      },
+      "back-header-2": {
+        "type": "cybersport-back-header",
+        "config": {
+          "forActiveSport": true,
+          "title": "sportsbook.menu.cybersportfavorites",
+          "theme": "light"
+        }
+      },
+      "sports-book-cybersport-live-favorite-events-1": {
+        "type": "sports-book-cybersport-live-favorite-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isUserGroupsEnabled": false,
+          "groupsAmount": 3
+        }
+      },
+      "sports-book-cybersport-preMatch-favorite-events-2": {
+        "type": "sports-book-cybersport-preMatch-favorite-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isUserGroupsEnabled": false,
+          "groupsAmount": 3
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

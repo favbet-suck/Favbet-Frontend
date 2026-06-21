@@ -1,0 +1,11 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`libs/bets/src/components/BetDetails2/components/DetailsInfo/components/ExpandedCell should render "ExpandedCell" 1`] = `
+<div>
+  <div>
+    <div
+      data-testid="amount"
+    />
+  </div>
+</div>
+`;

@@ -1,0 +1,14 @@
+.breadCrumbItem {
+  margin: var(--b-spacing-xs);
+  padding: var(--b-spacing-s);
+  border: var(--b-border-width-xs) solid var(--btn_secondary_color_3);
+  border-radius: var(--b-border-radius-m);
+}
+
+.breadCrumbText {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.closeIcon {
+  cursor: pointer;
+}

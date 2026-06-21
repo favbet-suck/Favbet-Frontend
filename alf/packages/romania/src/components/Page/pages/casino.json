@@ -1,0 +1,382 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "games.head.title",
+      "headerColorScheme": "secondary",
+      "routes": [
+        {
+          "path": "/casino/",
+          "end": true
+        },
+        {
+          "path": "/casino/:categoryId/",
+          "end": true
+        },
+        {
+          "path": "/casino/:providerId/all/",
+          "end": true
+        },
+        {
+          "path": "/casino/collections/:collectionId/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "banner",
+          "casino-games"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "banner",
+        "config": {
+          "height": "300px",
+          "navigation": {
+            "dots": {
+              "background": false,
+              "position": "outside"
+            },
+            "arrows": true
+          },
+          "rotationInterval": 10,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/1/Desktop_Loto.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/1/Desktop_Loto.jpg",
+                  "url": "https://www.favbet.ro/ro/lottery"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/2/Desktop_Greentube.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/2/Desktop_Greentube.jpg",
+                  "url": "https://www.favbet.ro/ro/casino"
+                }
+              ]
+            },
+            {
+              "id": "3",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/3/desktop_30_runde.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/3/desktop_30_runde.jpg",
+                  "url": "https://www.favbet.ro/ro/30_de_runde"
+                }
+              ]
+            },
+            {
+              "id": "4",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/4/Desktop_Pariu_fara_risc.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/4/Desktop_Pariu_fara_risc.jpg",
+                  "url": "https://www.favbet.ro/ro/pariu-fara-risc"
+                }
+              ]
+            },
+            {
+              "id": "5",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/5/desktop_jocuri.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/5/desktop_jocuri.jpg",
+                  "url": "https://www.favbet.ro/ro/casino"
+                }
+              ]
+            },
+            {
+              "id": "6",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/6/Desktop_banner_general_casino.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/6/Desktop_banner_general_casino.jpg",
+                  "url": "https://www.favbet.ro/ro/casino"
+                }
+              ]
+            },
+            {
+              "id": "7",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/7/Desktop_Megacota.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/7/Desktop_Megacota.jpg",
+                  "url": "https://www.favbet.ro/ro/casino"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "casino-games": {
+        "type": "casino-games",
+        "config": {
+          "casinoType": "casino",
+          "defaultFeed": "main_casino_feed",
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "showRecentlyPlayedCategory": false,
+          "showRecommendedCategory": true,
+          "showProviders": true,
+          "showProvidersTags": true,
+          "showGlobalJackpot": true,
+          "showGameProviders": false,
+          "showAnimation": false,
+          "showTags": true,
+          "showGameNames": true,
+          "showJackpotTickers": true,
+          "showInhouseJackpot": false,
+          "showInstaGamesView": false,
+          "globalJackpotImage": "/images/casino/jackpot/jackpot-general-desktop.png",
+          "globalJackpotAction": "/casino/jackpot",
+          "jackpots": [
+            {
+              "providerId": 27,
+              "jackpotCode": "",
+              "jackpotAction": "/casino/egt/all/"
+            },
+            {
+              "providerId": 27,
+              "jackpotCode": "EQ",
+              "jackpotAction": "/casino/launch/egt/egypt-quest-jackpot-mobile/?playMode=real",
+              "jackpotImage": "/images/casino/jackpots/egt_EQ_jackpot_logo.png"
+            },
+            {
+              "providerId": 163,
+              "jackpotCode": "",
+              "jackpotAction": "/casino/ct-gaming/all/"
+            }
+          ],
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "placeholderImage": "/link/to/game-image-stub.png",
+          "promotionsURL": "/promos",
+          "tournamentsURL": "",
+          "positionRecommendedCategory": 1,
+          "segmentedFeeds": [],
+          "categoriesRows": [
+            {
+              "categoryName": "populare",
+              "rows": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "banner",
+          "casino-games"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "banner",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "dots": false,
+            "arrows": false
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/1/Mobil_Loto.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/1/Mobil_Loto.jpg",
+                  "url": "https://favbet.ro/ro/lottery"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/2/Mobil_Greentube.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/2/Mobil_Greentube.jpg",
+                  "url": "https://favbet.ro/ro/casino"
+                }
+              ]
+            },
+            {
+              "id": "3",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/3/mobil_30_runde.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/3/mobil_30_runde.jpg",
+                  "url": "https://www.favbet.ro/ro/30_de_runde"
+                }
+              ]
+            },
+            {
+              "id": "4",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/4/Mobil_Pariu_fara_risc.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/4/Mobil_Pariu_fara_risc.jpg",
+                  "url": "https://www.favbet.ro/ro/pariu-fara-risc"
+                }
+              ]
+            },
+            {
+              "id": "5",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/5/Mobil_jocuri.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/5/Mobil_Jocuri.jpg",
+                  "url": "https://www.favbet.ro/ro/casino"
+                }
+              ]
+            },
+            {
+              "id": "6",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/6/Mobil_banner_general_casino.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/6/Mobil_banner_general_casino.jpg",
+                  "url": "https://www.favbet.ro/ro/casino"
+                }
+              ]
+            },
+            {
+              "id": "7",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/7/Mobil_Megacota.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/7/Mobil_Megacota.jpg",
+                  "url": "https://www.favbet.ro/ro/casino"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "casino-games": {
+        "type": "casino-games",
+        "config": {
+          "casinoType": "casino",
+          "defaultFeed": "main_casino_feed",
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "showRecentlyPlayedCategory": false,
+          "showRecommendedCategory": true,
+          "showProviders": true,
+          "showProvidersTags": false,
+          "showGlobalJackpot": false,
+          "showGameProviders": false,
+          "showAnimation": false,
+          "showTags": true,
+          "showGameNames": true,
+          "showJackpotTickers": false,
+          "showInhouseJackpot": false,
+          "showInstaGamesView": false,
+          "globalJackpotImage": "/images/casino/jackpot/jackpot-general-mobile.png",
+          "globalJackpotAction": "/casino/jackpot",
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "placeholderImage": "/link/to/game-image-stub.png",
+          "promotionsURL": "/promos",
+          "tournamentsURL": "",
+          "positionRecommendedCategory": 1,
+          "jackpots": [
+            {
+              "providerId": 27,
+              "jackpotCode": "",
+              "jackpotAction": "/casino/egt/all/"
+            },
+            {
+              "providerId": 27,
+              "jackpotCode": "EQ",
+              "jackpotAction": "/casino/launch/egt/egypt-quest-jackpot-mobile/?playMode=real",
+              "jackpotImage": "/images/casino/jackpots/egt_EQ_jackpot_logo.png"
+            },
+            {
+              "providerId": 163,
+              "jackpotCode": "",
+              "jackpotAction": "/casino/ct-gaming/all/"
+            }
+          ],
+          "segmentedFeeds": [],
+          "categoriesRows": [
+            {
+              "categoryName": "populare",
+              "rows": 3
+            }
+          ]
+        }
+      }
+    }
+  }
+}

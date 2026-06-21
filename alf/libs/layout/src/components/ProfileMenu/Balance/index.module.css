@@ -1,0 +1,11 @@
+.balanceBlock {
+  width: 100%;
+}
+
+.balance {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.balanceText {
+  margin: 0 var(--b-spacing-xs) 0 0;
+}

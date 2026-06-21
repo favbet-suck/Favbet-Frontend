@@ -1,0 +1,22 @@
+.containerClass {
+  flex: 0 !important;
+}
+
+.link {
+  margin-top: var(--b-spacing-ms);
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  color: var(--btn_quaternary_color_4);
+  font-size: var(--b-font-size-m);
+  text-transform: uppercase;
+}
+
+@media (--desktop) {
+
+  .containerClass {
+    align-items: center;
+  }
+
+  .link {
+    margin-top: 0;
+  }
+}

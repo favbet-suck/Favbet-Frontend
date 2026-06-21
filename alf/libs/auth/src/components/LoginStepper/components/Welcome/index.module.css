@@ -1,0 +1,11 @@
+.captchaWrapper {
+  margin: var(--b-spacing-s) 0 var(--b-spacing-ms);
+}
+
+.phoneInputWrapper input {
+  height: 46px !important;
+}
+
+.phoneInputWrapper {
+  margin-bottom: var(--b-spacing-m);
+}

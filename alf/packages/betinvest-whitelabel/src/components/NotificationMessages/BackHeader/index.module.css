@@ -1,0 +1,40 @@
+.wrapper {
+  width: 100%;
+  min-height: 34px;
+  padding: var(--b-spacing-xxs) var(--b-spacing-m) var(--b-spacing-s)
+    var(--b-spacing-m);
+  background-color: var(--header_bg_color_1);
+}
+
+.backIconWrapper {
+  cursor: pointer;
+}
+
+html[dir='rtl'] .backIconWrapper {
+  transform: scaleX(-1);
+}
+
+.textContainer {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.title {
+  max-width: 100%;
+  text-overflow: ellipsis;
+  white-space: normal;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-s);
+    background-color: var(--po_bg_body);
+  }
+
+  .header {
+    align-items: center;
+  }
+}

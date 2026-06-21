@@ -1,0 +1,20 @@
+.strokeText {
+  position: absolute;
+  z-index: 2;
+  bottom: -4px;
+  left: 0;
+  color: var(--body_color_1);
+  font-size: 150px;
+  font-weight: 900;
+  line-height: 0.8;
+  white-space: nowrap;
+  -webkit-text-stroke-width: 4px;
+  -webkit-text-stroke-color: var(--txt_color_1);
+}
+
+@media (--tabletS), (--mobile) {
+
+  .strokeText {
+    font-size: 88px;
+  }
+}

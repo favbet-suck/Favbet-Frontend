@@ -1,0 +1,79 @@
+.teaser {
+  margin-right: var(--b-spacing-s);
+}
+
+.allButton {
+  margin-right: var(--b-spacing-s);
+}
+
+.widget {
+  display: flex;
+  flex-direction: column;
+  padding: var(--b-spacing-m) var(--b-spacing-m) var(--b-spacing-s);
+  box-shadow: none;
+  gap: var(--b-spacing-mxxs);
+}
+
+.arrow {
+  top: -40px;
+  width: 24px;
+  height: 24px;
+  overflow: hidden;
+  border-radius: var(--button-border-radius-partner);
+  background-color: var(--btn_primary_bg_color_2);
+  cursor: pointer;
+}
+
+.arrow:hover {
+  border-radius: var(--button-border-radius-partner);
+  background-color: var(--btn_primary_bg_hover_2);
+}
+
+.arrow svg {
+  width: 16px;
+  height: 16px;
+}
+
+.arrow > div {
+  background-color: var(--btn_primary_bg_color_2);
+}
+
+.arrow:hover > div {
+  background-color: var(--btn_primary_bg_hover_2);
+}
+
+.leftArrow {
+  right: 32px;
+  left: unset;
+}
+
+.rightArrow {
+  right: 0;
+}
+
+.teaserGeneral {
+  margin: 0;
+  padding: 0;
+}
+
+.imageWrapper {
+  overflow: visible;
+}
+
+.slideContent {
+  background-color: transparent;
+}
+
+@media (--desktop) {
+
+  .widget {
+    padding: var(--b-spacing-ms) var(--b-spacing-l) var(--b-spacing-m);
+  }
+}
+
+@media (--desktop), (--tablet) {
+
+  .teaser {
+    width: 318px;
+  }
+}

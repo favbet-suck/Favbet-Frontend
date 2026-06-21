@@ -1,0 +1,60 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@alf-uikit/src/components/InputCopy should render InputCopy with additional params 1`] = `
+<div>
+  <div
+    class="container"
+  >
+    <div
+      class="box wrapper left s default withIcon"
+      data-role="undefined-wrapper"
+      style="flex-direction: column;"
+    >
+      <input
+        class="input"
+        placeholder=""
+        readonly=""
+        type="text"
+        value=""
+      />
+      <span
+        class="box iconContainer"
+        style="flex-direction: column;"
+      >
+        svg
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/InputCopy should render InputCopy with default params 1`] = `
+<div>
+  <div
+    class="container"
+  >
+    <div
+      class="box wrapper left s default withIcon"
+      data-role="undefined-wrapper"
+      style="flex-direction: column;"
+    >
+      <input
+        class="input"
+        placeholder=""
+        readonly=""
+        type="text"
+        value=""
+      />
+      <span
+        class="box iconContainer"
+        style="flex-direction: column;"
+      >
+        <div
+          class="box icon s_s copyIcon"
+          style="background-color: transparent;"
+        />
+      </span>
+    </div>
+  </div>
+</div>
+`;

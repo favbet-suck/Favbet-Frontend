@@ -1,0 +1,97 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/FormBuilder should render HookedForm without hideButton 1`] = `
+<div>
+  <form
+    autocomplete="off"
+    class=" "
+    data-role=""
+    formmethods="[object Object]"
+    rest="[object Object]"
+  >
+    <div
+      components=""
+      componentsmap="[object Object]"
+      formprops="[object Object]"
+      validationmap="[object Object]"
+    />
+  </form>
+</div>
+`;
+
+exports[`forms/src/components/FormBuilder should render HookedUseForm with hideButton 1`] = `
+<div>
+  <form
+    autocomplete="off"
+    class=" hideButton"
+    config="[object Object]"
+    data-role=""
+    rest="[object Object]"
+  >
+    <div
+      components=""
+      componentsmap="[object Object]"
+      formprops="[object Object]"
+      validationmap="[object Object]"
+    />
+  </form>
+</div>
+`;
+
+exports[`forms/src/components/FormBuilder should render HookedUseForm with passed children 1`] = `
+<div>
+  <form
+    autocomplete="off"
+    class=" "
+    config="[object Object]"
+    data-role=""
+    rest="[object Object]"
+  >
+    <div
+      components="[object Object]"
+      componentsmap="[object Object]"
+      formprops="[object Object]"
+      validationmap="[object Object]"
+    />
+    <div />
+  </form>
+</div>
+`;
+
+exports[`forms/src/components/FormBuilder should render HookedUseForm without passed children 1`] = `
+<div>
+  <form
+    autocomplete="off"
+    class=" "
+    data-role=""
+    formmethods="[object Object]"
+    rest="[object Object]"
+  >
+    <div
+      components=""
+      componentsmap="[object Object]"
+      formprops="[object Object]"
+      validationmap="[object Object]"
+    />
+  </form>
+</div>
+`;
+
+exports[`forms/src/components/FormBuilder should render with default params 1`] = `
+<div>
+  <form
+    autocomplete="off"
+    class=" "
+    config="[object Object]"
+    data-role=""
+    rest="[object Object]"
+  >
+    <div
+      components=""
+      componentsmap="[object Object]"
+      formprops="[object Object]"
+      validationmap="[object Object]"
+    />
+  </form>
+</div>
+`;

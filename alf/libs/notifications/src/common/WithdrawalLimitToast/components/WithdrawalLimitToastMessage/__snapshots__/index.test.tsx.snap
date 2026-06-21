@@ -1,0 +1,61 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`WithdrawalLimitToastMessage should render correct layout if isPassportInVerification is false 1`] = `
+<div>
+  <div
+    class="box wrapper"
+    style="gap: 16px; flex-direction: column;"
+  >
+    <div
+      class="box"
+      style="gap: 8px;"
+    >
+      <div
+        class="box content"
+        style="flex-direction: column;"
+      >
+        <span
+          class="base general f_m left"
+        >
+          web.balance.withdrawal.notification.notverified
+        </span>
+        <button
+          class="button secondary m color5 button"
+          type="button"
+        >
+          <span
+            class="box content"
+          >
+            web.balance.withdrawal.notification.notverified.button
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`WithdrawalLimitToastMessage should render correct layout if isPassportInVerification is true 1`] = `
+<div>
+  <div
+    class="box wrapper"
+    style="gap: 16px; flex-direction: column;"
+  >
+    <div
+      class="box"
+      style="gap: 8px;"
+    >
+      <div
+        class="box content"
+        style="flex-direction: column;"
+      >
+        <span
+          class="base general f_m left"
+        >
+          web.balance.withdrawal.notification.inverification
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+`;

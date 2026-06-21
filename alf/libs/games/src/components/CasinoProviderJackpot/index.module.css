@@ -1,0 +1,10 @@
+.providerJackpotBannerContainer {
+  margin-bottom: var(--b-spacing-l);
+}
+
+@media (--mobileTablet) {
+
+  .providerJackpotBannerContainer {
+    margin-bottom: var(--b-spacing-ms);
+  }
+}

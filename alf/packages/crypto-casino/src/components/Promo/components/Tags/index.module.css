@@ -1,0 +1,20 @@
+.wrapper {
+  position: absolute;
+  top: var(--b-spacing-s);
+  left: 0;
+}
+
+.promotionsItemTag {
+  margin-inline-end: var(--b-spacing-xs);
+  padding: var(--b-spacing-xxs) var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+}
+
+.promotionsItemTag:first-child {
+  padding-inline-start: var(--b-spacing-m);
+  border-radius: 0 var(--b-border-radius-s) var(--b-border-radius-s) 0;
+}
+
+.youAreInTag {
+  border-radius: var(--b-border-radius-s);
+}

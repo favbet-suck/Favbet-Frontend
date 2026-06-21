@@ -1,0 +1,37 @@
+.casinoPlay {
+  width: calc(100vw - (100vw - 960px) / 2);
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.loader {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.casinoPlayContent {
+  position: relative;
+  align-items: center;
+  margin-top: var(--b-spacing-m);
+  margin-bottom: var(--b-spacing-m);
+}
+
+.fullscreenCasinoPlayContent {
+  position: relative;
+  flex-direction: column;
+  background-color: var(--bg_color_7);
+}
+
+@media screen and (max-width: 1023px) {
+
+  .casinoPlay {
+    width: 100%;
+    max-width: 992px;
+  }
+}
+
+@media (--desktop) {
+
+  .casinoPlayContent {
+    margin-top: 0;
+  }
+}

@@ -1,0 +1,27 @@
+.container {
+  position: static;
+}
+
+.header {
+  position: static;
+
+  .close {
+    top: var(--b-spacing-s);
+    right: var(--b-spacing-s);
+  }
+}
+
+.count {
+  width: 24px;
+  height: 24px;
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--btn_secondary_color_2);
+}
+
+.subtext {
+  margin: 0;
+
+  span {
+    color: var(--accent_color_2);
+  }
+}

@@ -1,0 +1,25 @@
+@import '~@namespace/layout/src/components/App/css/index.css' layer(root);
+@import '~@namespace/themes/src/themes/casinoua_dark.css' layer(root);
+@import './custom_var.css' layer(root);
+
+@layer root {
+
+  * {
+    font-family: 'Gilroy', Arial, Helvetica, sans-serif;
+  }
+
+  :root {
+    --fontFamily: 'Gilroy', Arial, Helvetica, sans-serif;
+    --b-font-family-base: 'Gilroy', Arial, Helvetica, sans-serif;
+    --header-height: 48px !important;
+    --oneColumnLayoutWidth: 1440px;
+  }
+
+  @media (width >= 1024px) {
+    /* hack for :root */
+
+    :root {
+      --header-height: 54px !important;
+    }
+  }
+}

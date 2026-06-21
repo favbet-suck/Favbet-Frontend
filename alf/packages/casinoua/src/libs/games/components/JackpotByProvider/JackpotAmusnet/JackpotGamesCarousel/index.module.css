@@ -1,0 +1,46 @@
+.wrapper {
+  width: 338px;
+}
+
+.carousel {
+  width: 100%;
+  height: 100px;
+}
+
+@media screen and (max-width: 1550px) {
+
+  .wrapper {
+    width: 200px;
+  }
+}
+
+@media screen and (max-width: 1320px) {
+
+  .wrapper {
+    display: none;
+  }
+}
+
+@media (--tabletS) {
+
+  .wrapper {
+    display: flex;
+    width: 387px;
+  }
+
+  .carousel {
+    height: 90px;
+  }
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    display: flex;
+    width: 300px;
+  }
+
+  .carousel {
+    height: 80px;
+  }
+}

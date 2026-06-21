@@ -1,0 +1,9 @@
+.notes {
+  display: flex;
+  flex-direction: column;
+  padding-top: 12px;
+}
+
+.legalText {
+  opacity: 0.7;
+}

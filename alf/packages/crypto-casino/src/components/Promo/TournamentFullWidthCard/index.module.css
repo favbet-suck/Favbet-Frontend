@@ -1,0 +1,163 @@
+.promotionsItemWrapper {
+  width: 100%;
+  max-height: 245px;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-l);
+  background: var(--po_bg_card);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.tournamentImageWrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.tournamentInfoWrapper {
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  padding: var(--b-spacing-ms);
+}
+
+.tournamentTitleDescriptionWrapper {
+  align-self: flex-start;
+}
+
+.tournamentImage {
+  width: 100%;
+  object-fit: cover;
+}
+
+.tags {
+  top: var(--b-spacing-m);
+}
+
+.leaderboardWrapper {
+  width: 100%;
+  margin-bottom: auto;
+}
+
+.tournamentImageOverlay {
+  visibility: hidden;
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.tournamentImagePrizeAndTimer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  min-height: 124px;
+  padding: var(--b-spacing-m);
+  background: linear-gradient(0deg, #030304 9.16%, rgba(0, 0, 0, 0) 72.59%);
+}
+
+.tournamentImagePrizeTxt {
+  font-weight: var(--b-font-weight-black);
+}
+
+.progressBarContainerClassName {
+  height: 6px;
+}
+
+.promotionsItemWrapper:hover {
+  cursor: pointer;
+}
+
+.dateTimeWrapper {
+  height: auto;
+  margin: 0;
+}
+
+.qualificationProgressWrapper {
+  flex-grow: 1;
+  justify-content: flex-end;
+  width: 100%;
+  padding: var(--b-spacing-ms) 0 0 0;
+}
+
+.takePartBtnWrapper {
+  width: 100%;
+}
+
+.promoTitle,
+.shortDescription {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.promoTitle {
+  -webkit-line-clamp: 2;
+}
+
+.shortDescription {
+  -webkit-line-clamp: 3;
+}
+
+@media (width < 1280px) {
+
+  .promotionsItemWrapper {
+    flex-direction: column;
+    max-height: 100%;
+  }
+
+  .tournamentImage {
+    width: 100%;
+    height: auto;
+  }
+
+  .tournamentInfoWrapper {
+    flex: 1;
+    padding: var(--b-spacing-m);
+  }
+
+  .tournamentImageWrapper {
+    height: auto;
+  }
+
+  .tournamentItemTitlePrize {
+    display: flex;
+  }
+
+  .tournamentImagePrizeAndTimer {
+    min-height: 100px;
+    padding: 0 var(--b-spacing-m);
+    background: linear-gradient(0deg, #252630 9.16%, rgba(0, 0, 0, 0) 87.19%);
+  }
+
+  .tournamentImagePrizeTxt {
+    padding-top: var(--b-spacing-s);
+    font-size: var(--b-font-size-l);
+  }
+}
+
+@media (width < 1280px) and (width >= 768px) {
+
+  .tournamentInfoWrapper {
+    justify-content: space-between;
+  }
+}
+
+@media (width >= 1280px) {
+
+  .tournamentInfoWrapper {
+    max-width: 400px;
+  }
+
+  .tournamentInfoWrapperLeaderboard {
+    padding: var(--b-spacing-ms);
+  }
+
+  .qualificationProgressWrapper {
+    width: 100%;
+    padding: var(--b-spacing-m) 0 0 0;
+  }
+}

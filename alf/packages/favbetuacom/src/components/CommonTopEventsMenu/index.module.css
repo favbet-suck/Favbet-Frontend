@@ -1,0 +1,58 @@
+@media (--mobileTablet) {
+
+  .eventsWrapper {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+
+  .event {
+    flex-direction: column;
+    justify-content: space-between !important;
+  }
+
+  .title {
+    margin: 0 !important;
+  }
+}
+
+@media (--tablet) {
+
+  .event {
+    width: 160px;
+    height: 136px;
+    gap: var(--b-spacing-s);
+    padding: var(--b-spacing-s) var(--b-spacing-m);
+  }
+
+  .icon,
+  .iconImage {
+    width: 64px !important;
+    height: 64px !important;
+  }
+
+  .title {
+    height: 44px;
+    font-size: var(--b-font-size-xl) !important;
+  }
+}
+
+@media (--mobile) {
+
+  .event {
+    width: 104px;
+    height: 82px;
+    gap: var(--b-spacing-xs);
+    padding: var(--b-spacing-mxxs) var(--b-spacing-xxs);
+  }
+
+  .icon,
+  .iconImage {
+    width: 30px !important;
+    height: 30px !important;
+  }
+
+  .title {
+    height: 24px;
+    font-size: var(--b-font-size-xs) !important;
+  }
+}

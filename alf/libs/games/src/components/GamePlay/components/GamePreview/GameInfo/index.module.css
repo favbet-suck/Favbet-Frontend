@@ -1,0 +1,139 @@
+.header {
+  padding-inline-end: var(--b-spacing-m);
+}
+
+.favoriteButton {
+  margin: 0 var(--b-spacing-s);
+}
+
+.name + .favoriteButton {
+  margin-inline-start: auto;
+}
+
+.name {
+  margin-inline-start: var(--b-spacing-m);
+  overflow: hidden;
+  color: var(--txt_color_3);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  max-width: 841px;
+  margin: 0 auto;
+}
+
+.wrapper .controls {
+  flex-direction: row;
+  width: auto;
+  margin-top: 0;
+}
+
+@media (--desktop) {
+
+  .name {
+    display: flex;
+    text-transform: uppercase;
+  }
+
+  .wrapper .control {
+    flex-shrink: 0;
+    width: auto;
+    min-width: 160px;
+    max-width: 180px;
+    font-weight: var(--b-font-weight-bold);
+  }
+}
+
+.wrapper .control {
+  height: 40px;
+  padding: 0 var(--b-spacing-s);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.control + .control {
+  margin-inline-start: var(--b-spacing-s);
+  border: var(--b-border-width-xs) solid var(--accent_color_3);
+  color: var(--accent_color_3);
+}
+
+.control:first-child,
+.control:first-child:hover {
+  background-color: var(--accent_color_3);
+  color: var(--txt_color_4);
+}
+
+.control + .control:hover {
+  border: var(--b-border-width-xs) solid var(--accent_color_3);
+  color: var(--accent_color_3);
+}
+
+.header .control + .control {
+  margin-top: 0;
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.image + .controls,
+.unavailablePlayContainer + .controls {
+  margin: var(--b-spacing-m) auto 0 auto;
+}
+
+.headerLeft {
+  width: 100%;
+  min-width: 0;
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+@media (--mobileS) {
+
+  .wrapper .control {
+    width: 135px;
+  }
+}
+
+@media (--tabletS), (--mobile) {
+
+  .wrapper .control {
+    width: 168px;
+  }
+}
+
+@media (--tablet) {
+
+  .wrapper .control {
+    width: 200px;
+  }
+}
+
+@media (--desktop) {
+
+  .wrapper .control {
+    flex-shrink: 0;
+    width: auto;
+    min-width: 160px;
+    max-width: 180px;
+    font-weight: var(--b-font-weight-bold);
+  }
+
+  .control + .control {
+    margin-top: var(--b-spacing-s);
+  }
+
+  .wrapper {
+    padding: 0 var(--b-spacing-l);
+  }
+
+  .name {
+    display: flex;
+    text-transform: uppercase;
+  }
+
+  .description {
+    padding: 20px 0;
+    color: var(--txt_color_7);
+    font-size: var(--b-font-size-m);
+  }
+}

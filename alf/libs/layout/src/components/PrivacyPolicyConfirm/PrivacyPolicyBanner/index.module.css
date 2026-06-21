@@ -1,0 +1,39 @@
+.contentClassOverlay {
+  align-items: end;
+}
+
+.contentClassOverlay > div {
+  max-height: 100%;
+}
+
+.contentClassOverlay > div > *:nth-child(2) {
+  overflow: scroll;
+  scrollbar-width: none;
+}
+
+.contentClassOverlay > div > *:nth-child(2)::-webkit-scrollbar {
+  display: none;
+}
+
+.wrapperClassOverlay {
+  position: fixed;
+  z-index: 100;
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.contentWrapper {
+  max-height: 70vh;
+  overflow: auto;
+}
+
+.modalDialogContent {
+  padding: var(--b-spacing-l) var(--b-spacing-ms);
+}
+
+@media (--tablet), (--desktop) {
+
+  .contentClassOverlay {
+    align-items: center;
+  }
+}

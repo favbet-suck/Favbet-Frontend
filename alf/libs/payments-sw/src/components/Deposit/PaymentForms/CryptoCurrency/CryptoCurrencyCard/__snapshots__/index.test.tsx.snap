@@ -1,0 +1,56 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CryptoCurrencyCard renders correctly on desktop 1`] = `
+<div>
+  <div
+    class="box cardWrapper"
+    data-role="cryptoCurrency-USD"
+    style="flex-direction: column;"
+  >
+    <div
+      class="walletInfo"
+      currency="[object Object]"
+      data-testid="CryptoCurrencyInfo"
+    >
+      CryptoCurrencyInfo
+    </div>
+    <div
+      address="some-address"
+      symbol="BTC"
+      tag="some-tag"
+    >
+      CryptoCurrencyForm
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CryptoCurrencyCard renders correctly on mobile 1`] = `
+<div>
+  <div
+    class="box card"
+    data-role="cryptoCurrency-USD"
+    style="flex-direction: column;"
+  >
+    <div
+      class="walletInfo"
+      currency="[object Object]"
+    >
+      CryptoCurrencyInfoMobile
+    </div>
+    <div
+      class="box justify_center align_center"
+      style="padding: 4px;"
+    >
+      <div
+        color="po_txt_color_1"
+        name="icons/general/nav/arrow-down"
+      >
+        Icon
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CryptoCurrencyCard renders nothing if no address is provided 1`] = `<div />`;

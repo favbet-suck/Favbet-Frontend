@@ -1,0 +1,68 @@
+:root {
+  --section-button-spacing-inline-start: 0;
+  --section-button-spacing-inline-end: var(--b-spacing-xl);
+}
+
+[dir='rtl'] {
+  --section-button-spacing-inline-start: var(--b-spacing-xl);
+  --section-button-spacing-inline-end: 0;
+}
+
+.container {
+  padding: var(--b-spacing-m) var(--b-spacing-s) var(--b-spacing-s);
+  cursor: pointer;
+}
+
+.buttonContainer {
+  height: 48px;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-xs);
+}
+
+.eventsCount {
+  position: absolute;
+  padding: 0 var(--b-spacing-m);
+  inset-inline-end: 0;
+}
+
+.liveEventsButton {
+  width: 100%;
+  max-width: 360px;
+  box-shadow: var(--b-box-shadow-2);
+}
+
+.sportName {
+  padding: 0 var(--section-button-spacing-inline-end) 0
+    var(--section-button-spacing-inline-start);
+  border: var(--b-border-width-s) solid var(--btn_crossection_line_color);
+  background: var(--btn_crossection_bg_color);
+}
+
+.sportNameFirstHalf {
+  margin-inline-end: var(--b-spacing-xs);
+  padding: var(--b-spacing-xs);
+}
+
+.sportNameSecondHalf {
+  padding: var(--b-spacing-xs);
+  padding-inline-start: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--btn_crossection_accent_color);
+}
+
+.secondHalfIcon {
+  width: 8px;
+  height: 8px;
+  margin-inline-start: var(--b-spacing-s);
+}
+
+[dir='rtl'] .eventsCountIcon {
+  rotate: 180deg;
+}
+
+@media (--desktop) {
+
+  .sportName {
+    padding: 0 var(--section-button-spacing-inline-end);
+  }
+}

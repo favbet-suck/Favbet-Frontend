@@ -1,0 +1,61 @@
+:root {
+  --calculated-top: calc(
+    var(--header-height) + 40px - var(--b-border-width-s) + 40px
+  );
+  --drawer-wrapper-height: calc(100% - var(--calculated-top));
+}
+
+.drawerWrapper {
+  position: fixed;
+  top: unset;
+  bottom: 0;
+  left: 0;
+  height: var(--drawer-wrapper-height);
+  background-color: var(--body_color_1);
+}
+
+.drawerTitle {
+  height: 60px;
+  padding: var(--b-spacing-m) calc(var(--b-spacing-s) + var(--b-spacing-xs))
+    var(--b-spacing-m) var(--b-spacing-ms);
+}
+
+.drawerFooterWrapper {
+  padding: var(--b-spacing-m);
+  box-shadow: none;
+}
+
+/*.drawerFooterWrapper::before {*/
+/*  content: '';*/
+/*  position: absolute;*/
+/*  bottom: 100%;*/
+/*  left: 0;*/
+/*  width: 100%;*/
+/*  height: 60px;*/
+/*  background: linear-gradient(180deg, rgba(28, 28, 53, 0.00) 0%, #1C1C35 100%);*/
+/*  z-index: 2;*/
+/*  pointer-events: none;*/
+/*}*/
+
+.drawerFooterContainer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.drawerFooterButton {
+  flex: 1;
+  text-transform: none;
+}
+
+.overlayWrapper {
+  position: fixed;
+  z-index: 21;
+  background: var(--popup_bg);
+}
+
+.closeIcon {
+  position: absolute;
+  right: var(--b-spacing-s);
+  margin-inline-end: unset;
+}

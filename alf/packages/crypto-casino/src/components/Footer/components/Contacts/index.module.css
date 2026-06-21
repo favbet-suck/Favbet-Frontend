@@ -1,0 +1,47 @@
+.emailInfoWrapper {
+  position: relative;
+  width: 100%;
+  height: 40px;
+}
+
+.emailWrapper {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  height: 100%;
+  padding: var(--b-spacing-s) var(--b-spacing-mxxs);
+  border-radius: var(--b-border-radius-s);
+  background: rgba(199, 202, 255, 0.1);
+  cursor: pointer;
+  gap: var(--b-spacing-s);
+}
+
+.email {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.contactsWrapper {
+  margin-top: auto;
+  row-gap: var(--b-spacing-m);
+  padding: var(--b-spacing-m);
+}
+
+.title {
+  font-weight: var(--b-font-weight-black);
+}
+
+@media (hover: hover) {
+
+  .emailWrapper:hover :is(.icon, .email) {
+    color: var(--txt_link) !important;
+  }
+}
+
+@media (--desktop) {
+
+  .contactsWrapper {
+    padding: unset;
+  }
+}

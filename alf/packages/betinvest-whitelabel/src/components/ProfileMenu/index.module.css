@@ -1,0 +1,103 @@
+.formClassName {
+  padding: var(--b-spacing-ms) var(--b-spacing-m);
+}
+
+.profileMenuHeaderWrapper {
+  height: 64px;
+}
+
+.label {
+  display: block;
+}
+
+.formClassName > * {
+  margin-bottom: var(--b-spacing-m) !important;
+}
+
+.formContainerClassName {
+  align-items: center;
+  width: 100%;
+  margin-top: var(--b-spacing-s);
+}
+
+.registerBlock {
+  flex-direction: row;
+  padding: var(--b-spacing-m) 0 0;
+  border-bottom: 0;
+}
+
+.bottomPopupOverlay {
+  background: rgba(191, 191, 203, 0.3);
+}
+
+.buttonLogOutClassName {
+  font-weight: var(--b-font-weight-regular);
+  text-transform: unset;
+}
+
+.profileMenuItemsContainer {
+  grid-template-columns: repeat(3, 1fr);
+  padding: var(--b-spacing-m);
+}
+
+.twoItemContainer {
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: auto;
+}
+
+.profileMenuFooterWrapper {
+  padding: var(--b-spacing-m);
+}
+
+.wagerPercentage {
+  font-size: var(--b-font-size-xl) !important;
+}
+
+.containerClassName {
+  width: 100%;
+  padding: var(--b-spacing-s) 0;
+  border-top: none;
+}
+
+.wagerOptions {
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-regular) !important;
+}
+
+.bonusName {
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-regular);
+  text-align: start;
+}
+
+.wagerDescriptionWrapper {
+  align-items: center;
+  justify-content: start !important;
+  margin: var(--b-spacing-s) 0 !important;
+}
+
+.progressBarContainerClassName {
+  height: 4px;
+}
+
+.profileMenuUserBlock {
+  gap: var(--b-spacing-s);
+  padding: var(--b-spacing-m) var(--b-spacing-m) 0;
+}
+
+.forgotPassword {
+  display: block;
+  height: auto;
+  margin: 0;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  font-weight: var(--b-font-weight-bold) !important;
+  text-align: center;
+}
+
+.haveAnAccountTitleClassName {
+  color: var(--po_menutxt_color_5) !important;
+}
+
+.buttonClassName {
+  font-weight: var(--b-font-weight-bold) !important;
+}

@@ -1,0 +1,47 @@
+:root {
+  --calculated-top: calc(
+    var(--header-height) + 40px - var(--b-border-width-s) + 40px
+  );
+  --drawer-wrapper-height: calc(100% - var(--calculated-top));
+}
+
+.drawerWrapper {
+  position: fixed;
+  top: unset;
+  bottom: 0;
+  left: 0;
+  height: var(--drawer-wrapper-height);
+  background-color: var(--body_color_1);
+}
+
+.drawerTitle {
+  height: 40px;
+  padding: var(--b-spacing-m) calc(var(--b-spacing-s) + var(--b-spacing-xs))
+    var(--b-spacing-m) var(--b-spacing-ms);
+  background-color: var(--bg_color_1);
+}
+
+.drawerFooterWrapper {
+  padding: 16px;
+  box-shadow: var(--b-box-shadow-4);
+}
+
+.drawerFooterContainer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.drawerFooterButton {
+  width: 49%;
+}
+
+.overlayWrapper {
+  position: fixed;
+  z-index: 21;
+  background-color: var(--popup_bg);
+}
+
+.closeIcon {
+  margin-inline-end: unset;
+}

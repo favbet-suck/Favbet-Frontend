@@ -1,0 +1,117 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "in-play",
+      "pageTitle": "in-play",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [
+        true,
+        false,
+        true
+      ],
+      "columns": [
+        [
+          "7f750eda-2b77-40d1-9dfa-19c4086aaeb8",
+          "8ec348f1-85e9-45f4-81bf-8e21983f16e9",
+          "3d03d15d-0dd5-42c7-a96a-a04f0aa24f60"
+        ],
+        [
+          "845259cc-ccd1-420a-8089-70ffd85c5629",
+          "4a4550c6-9fb7-4069-bcb0-959cd27f2932",
+          "live-breadcrumbs-microdata"
+        ],
+        [
+          "betslip-local-7"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-7"
+      ]
+    },
+    "components": {
+      "live-breadcrumbs-microdata": {
+        "type": "live-breadcrumbs-microdata",
+        "config": {}
+      },
+      "7f750eda-2b77-40d1-9dfa-19c4086aaeb8": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "845259cc-ccd1-420a-8089-70ffd85c5629": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "in-play",
+              "title": "in-play",
+              "link": "/live/all"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "8ec348f1-85e9-45f4-81bf-8e21983f16e9": {
+        "type": "sports-book-top-live-events",
+        "config": {
+          "pageSize": 3,
+          "type": "vertical",
+          "isShowMore": true
+        }
+      },
+      "3d03d15d-0dd5-42c7-a96a-a04f0aa24f60": {
+        "type": "live-sports-menu",
+        "config": {
+          "isShowAll": false,
+          "showCategories": false
+        }
+      },
+      "4a4550c6-9fb7-4069-bcb0-959cd27f2932": {
+        "type": "sports-book-live-calendar"
+      },
+      "betslip-local-7": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "4a695c72-f200-4ded-be5f-55f5ba6cc4cc",
+          "690e985d-ea20-49e8-9c19-18e1a19deef7"
+        ]
+      ]
+    },
+    "components": {
+      "4a695c72-f200-4ded-be5f-55f5ba6cc4cc": {
+        "type": "sports-book-live-calendar"
+      },
+      "690e985d-ea20-49e8-9c19-18e1a19deef7": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

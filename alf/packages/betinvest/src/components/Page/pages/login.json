@@ -1,0 +1,82 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "guest"
+      ],
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "login"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "login-banner-1"
+        }
+      },
+      "login": {
+        "type": "login-stepper",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showForgotPasswordSection": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "login"
+        ]
+      ]
+    },
+    "components": {
+      "login": {
+        "type": "login-stepper",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showForgotPasswordSection": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

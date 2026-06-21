@@ -1,0 +1,34 @@
+.submitButton {
+  max-width: 448px;
+  margin-top: var(--b-spacing-m);
+}
+
+.amountInputWrapper {
+  max-width: 448px;
+  margin-top: var(--b-spacing-m);
+}
+
+.autoAmountButton {
+  margin-top: var(--b-spacing-m);
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.autoAmountConvertedButton {
+  padding: var(--b-spacing-xxs) var(--b-spacing-s);
+}
+
+.hintClassName {
+  font-size: var(--b-font-size-s);
+}
+
+.img {
+  max-width: 75px;
+  max-height: 30px;
+}
+
+@media (--mobileTablet) {
+
+  .wrapperForm {
+    width: 100%;
+  }
+}

@@ -1,0 +1,61 @@
+@keyframes skeletShimmer {
+  0% {
+    background-position: -1200px 0;
+  }
+  100% {
+    background-position: 1200px 0;
+  }
+}
+
+.skeletTableWrapper {
+  width: 100%;
+}
+
+.skeletAnimation {
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 40%,
+      var(--line_skeleton_2) 33%
+    );
+  background-size: 100% 40px;
+  animation: skeletShimmer 6s both infinite linear;
+  opacity: 0.7;
+}
+
+.skeletTableItem {
+  height: 80px;
+  margin-top: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xs);
+}
+
+@media (--mobileS) {
+  .skeletAnimation {
+    animation: skeletShimmer 10s both infinite linear;
+  }
+}
+
+@media (--desktop) {
+  .skeletTableWrapper {
+    margin-top: var(--b-spacing-s);
+  }
+  .skeletTableItem {
+    margin-top: 0;
+    height: 37px;
+    margin-bottom: var(--b-spacing-xs);
+    border-radius: var(--b-border-radius-xs);
+  }
+}
+
+@media (--desktopL) {
+  .skeletAnimation {
+    animation: skeletShimmer 3.5s both infinite linear;
+  }
+}
+
+@media (--desktopXL) {
+  .skeletAnimation {
+    animation: skeletShimmer 3s both infinite linear;
+  }
+}

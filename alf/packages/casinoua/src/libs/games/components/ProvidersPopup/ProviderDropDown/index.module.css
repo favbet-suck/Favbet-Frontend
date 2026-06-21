@@ -1,0 +1,32 @@
+.drawerWrapper {
+  z-index: 20;
+  left: 0;
+  background-color: var(--body_color_1);
+}
+
+.drawerTitle {
+  flex-shrink: 0;
+  height: 40px;
+  padding: var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-s);
+}
+
+.close {
+  margin-inline-end: 0;
+  cursor: pointer;
+}
+
+@media (--desktop) {
+
+  .drawerWrapper {
+    top: calc(50% - 320px);
+    right: 0;
+    left: 0;
+    width: 80%;
+    max-width: 1600px;
+    height: auto;
+    max-height: 650px;
+    margin: 0 auto;
+    border-radius: var(--b-border-radius-l);
+  }
+}

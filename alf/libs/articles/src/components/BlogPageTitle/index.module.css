@@ -1,0 +1,26 @@
+.titleWrapper {
+  padding: 0 var(--b-spacing-m) var(--b-spacing-s);
+}
+
+.titleButton {
+  align-items: center;
+  gap: var(--b-spacing-s);
+}
+
+@media (--desktop), (--tablet) {
+
+  .titleWrapper {
+    padding: var(--b-spacing-m);
+  }
+}
+
+@media (--desktop) {
+
+  .titleWrapper {
+    padding: var(--b-spacing-m) var(--b-spacing-xl);
+  }
+
+  .titleButtonArticleDetails {
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/live/event/:sportName/:eventId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "sports-book-search-23",
+          "sports-book-top-live-events-23",
+          "sports-menu-63"
+        ],
+        [
+          "sports-book-submenu-1",
+          "live-one-event-32"
+        ],
+        [
+          "betslip-local-1"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-1"
+      ]
+    },
+    "components": {
+      "sports-book-top-live-events-23": {
+        "type": "sports-book-top-live-events",
+        "config": {
+          "pageSize": 3,
+          "type": "vertical",
+          "isShowMore": true
+        }
+      },
+      "sports-book-search-23": {
+        "type": "sports-book-search"
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "in-play",
+              "title": "in-play",
+              "link": "/live/all"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/page/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/page/help-center"
+            }
+          ]
+        }
+      },
+      "sports-menu-63": {
+        "type": "live-sports-menu",
+        "config": {
+          "showCategories": false,
+          "isShowAll": true
+        }
+      },
+      "live-one-event-32": {
+        "type": "live-one-event",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              180,
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-local-1": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "live-one-event-32",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "live-one-event-32": {
+        "type": "live-one-event",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              180,
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@pankeeper/src/components/PanKeeperForm/Card Card render 1`] = `
+<div>
+  <div
+    formconfig="[object Object]"
+  >
+    <mocked
+      align="center"
+      class="wrapper"
+      direction="column"
+      margin="0 0 m"
+      originalcomponent="Box"
+    >
+      <div
+        breed="BM"
+        class="title"
+        originalcomponent="AText"
+      >
+        panKeeper.addCard.topText
+      </div>
+      <div
+        align="center"
+        margin="0 0 s"
+        originalcomponent="Box"
+      >
+        <div
+          class="cardForward"
+          direction="column"
+          justify="between"
+          originalcomponent="Box"
+        >
+          <div
+            customfieldname="dateField"
+            maxdate="Thu Dec 31 2099 00:00:00 GMT+0000 (Coordinated Universal Time)"
+            mindate="Sat Jan 01 2000 00:00:00 GMT+0000 (Coordinated Universal Time)"
+            originalcomponent="CardFrontEdit"
+          />
+        </div>
+      </div>
+      <div
+        originalcomponent="AText"
+      >
+        panKeeper.addCard.bottomText
+      </div>
+    </mocked>
+  </div>
+</div>
+`;

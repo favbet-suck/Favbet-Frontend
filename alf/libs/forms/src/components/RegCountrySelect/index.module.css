@@ -1,0 +1,4 @@
+.flag {
+  min-width: 16px;
+  margin-inline-end: var(--b-spacing-s);
+}

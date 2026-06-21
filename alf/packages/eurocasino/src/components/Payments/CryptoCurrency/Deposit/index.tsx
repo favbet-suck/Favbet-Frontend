@@ -1,0 +1,46 @@
+import { useState } from 'react';
+import { Box } from '@alf/uikit';
+import {
+  PAYMENT_TYPES,
+  PaymentFormWrapper,
+  useGetPaymentService
+} from '@namespace/payments-sw';
+import CryptoCurrencyCard from './CryptoCurrencyCard';
+
+export const CryptoCurrencyDepositForm = () => {
+  const { currency: fiatCurrency, cryptoCurrencies = [] } =
+    useGetPaymentService(PAYMENT_TYPES.DEPOSIT);
+  const [activeCurrency, setActiveCurrency] = useState<string | null>(null);
+  const toggleCurrency = (currency: string) => {
+    setActiveCurrency(activeCurrency === currency ? null : currency);
+  };
+
+  return (
+    <PaymentFormWrapper
+      isFullWidthMessage={true}
+      customInfoMessage="web.personalOffice.balance.sw.deposit.crypto_info"
+      isCrypto={true}
+      haveServiceProperties={false}
+      infoMessageProps={{
+        icon: null,
+        breed: 'B'
+      }}
+    >
+      <Box direction="column">
+        {cryptoCurrencies.map((limits) => {
+          const { name: currency } = limits;
+          return (
+            <CryptoCurrencyCard
+              key={`cryptoCurrency-${currency}`}
+              currency={currency}
+              fiatCurrency={fiatCurrency as string}
+              handleExpand={() => toggleCurrency(currency)}
+              active={activeCurrency === currency}
+              limits={limits}
+            />
+          );
+        })}
+      </Box>
+    </PaymentFormWrapper>
+  );
+};

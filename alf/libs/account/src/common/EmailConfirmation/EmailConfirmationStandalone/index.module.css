@@ -1,0 +1,27 @@
+.wrapper {
+  width: 100%;
+  padding: var(--email-confirm-padding, 0);
+}
+
+.container {
+  width: 100%;
+  max-width: 450px;
+}
+
+.icon {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    width: 100%;
+    height: var(--email-confirm-height, auto);
+  }
+
+  .container {
+    max-width: 330px;
+  }
+}

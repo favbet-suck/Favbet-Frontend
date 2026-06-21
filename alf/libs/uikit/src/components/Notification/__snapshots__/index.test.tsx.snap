@@ -1,0 +1,51 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/Notification should render Notification with additional params 1`] = `
+<div>
+  <div
+    class="box notification justify_center align_center"
+  >
+    <div
+      class="box align_center"
+    >
+      <span
+        class="message base general f_l left l_normal"
+        data-role=""
+      />
+      <button
+        class="button secondary s color4 button"
+        data-role=""
+        type="button"
+      >
+        <span
+          class="box content"
+        >
+          test
+        </span>
+      </button>
+    </div>
+    svg
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Notification should render Notification with default params 1`] = `
+<div>
+  <div
+    class="box notification justify_center align_center"
+  >
+    <div
+      class="box align_center"
+    >
+      <span
+        class="message base general f_l left l_normal"
+        data-role=""
+      />
+    </div>
+    <div
+      class="box icon s_s closeIcon"
+      style="background-color: transparent;"
+    />
+  </div>
+</div>
+`;

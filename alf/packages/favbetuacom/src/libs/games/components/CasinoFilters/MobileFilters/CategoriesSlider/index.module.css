@@ -1,0 +1,38 @@
+.mobileItem {
+  flex-shrink: 0;
+  min-width: 60px;
+  height: 60px;
+  padding: 6px var(--b-spacing-xxs);
+  overflow: hidden;
+  border-radius: 8px;
+  border-color: var(--sm_bg_color_2);
+  background: var(--sm_bg_color_3);
+}
+
+.mobileItemActive {
+  background-color: var(--accent_color_3);
+}
+
+.categoryImgWrapper {
+  width: 20px;
+  height: 20px;
+  min-height: 20px;
+}
+
+.categoryImg {
+  width: 100%;
+  height: auto;
+}
+
+.mobileItemTextWrapper {
+  height: 100%;
+}
+
+.mobileItemText {
+  color: var(--sm_txt_color_1);
+  font-weight: 600;
+}
+
+.mobileItemTextActive {
+  color: var(--sm_txt_color_4);
+}

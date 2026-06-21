@@ -1,0 +1,38 @@
+.active::after {
+  height: var(--b-border-width-m);
+  background: var(--po_accent_color_1) !important;
+}
+
+.tabsWrapper {
+  justify-content: center;
+  margin-bottom: var(--b-spacing-s);
+  padding: 0 !important;
+  column-gap: var(--b-spacing-s);
+  border-radius: unset;
+  background: var(--po_bg_color_2) !important;
+}
+
+.tabClassName {
+  width: 100%;
+  height: 44px;
+  padding: 0;
+  color: var(--po_txt_color_3);
+}
+
+.tabLinkClassName {
+  width: 100%;
+  max-width: 200px;
+  padding: 0 var(--b-spacing-s);
+}
+
+.tabClassName.active {
+  color: var(--po_txt_color_1);
+}
+
+@media (--desktop) {
+
+  .tabsWrapper {
+    margin-bottom: var(--b-spacing-m);
+    border-radius: var(--b-border-radius-m);
+  }
+}

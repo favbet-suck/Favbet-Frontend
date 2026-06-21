@@ -1,0 +1,95 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "routes": [
+        {
+          "path": "/virtual-sports/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "virtual-sports-sub-menu-1",
+          "virtual-sports-lobby-1"
+        ]
+      ]
+    },
+    "components": {
+      "virtual-sports-sub-menu-1": {
+        "type": "virtual-sports-sub-menu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "virtualSports",
+              "title": "virtual-lobby",
+              "link": "/virtual-sports"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "virtual-sports-lobby-1": {
+        "type": "virtual-sports-lobby",
+        "config": {}
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "virtual-sports-sub-menu-1",
+          "virtual-sports-lobby"
+        ]
+      ]
+    },
+    "components": {
+      "virtual-sports-sub-menu-1": {
+        "type": "virtual-sports-sub-menu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "virtualSports",
+              "title": "virtual-lobby",
+              "link": "/virtual-sports"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "virtual-sports-lobby": {
+        "type": "virtual-sports-lobby",
+        "config": {}
+      }
+    }
+  }
+}

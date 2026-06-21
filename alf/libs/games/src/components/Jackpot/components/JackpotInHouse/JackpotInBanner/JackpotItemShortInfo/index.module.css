@@ -1,0 +1,57 @@
+@import '../../constants.css';
+
+.itemWrapper {
+  width: 100%;
+  height: 56px;
+  padding: 0 var(--b-spacing-m) 0 var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+}
+
+.mini {
+  border: var(--b-border-width-xs) solid var(--border-color-mini-jackpot);
+  box-shadow: var(--box-shadow-mini-jackpot);
+}
+
+.minor {
+  border: var(--b-border-width-xs) solid var(--border-color-minor-jackpot);
+  box-shadow: var(--box-shadow-minor-jackpot);
+}
+
+.major {
+  border: var(--b-border-width-xs) solid var(--border-color-major-jackpot);
+  box-shadow: var(--box-shadow-major-jackpot);
+}
+
+.mega {
+  border: var(--b-border-width-xs) solid var(--border-color-mega-jackpot);
+  box-shadow: var(--box-shadow-mega-jackpot);
+}
+
+.jackpotTypeImage {
+  width: 40px;
+  height: 40px;
+}
+
+.currencySign {
+  padding-inline-start: var(--b-spacing-xs);
+}
+
+.typeLabel {
+  padding-inline-end: 14px;
+}
+
+.typeLabel-mini {
+  color: var(--label-color-mini-jackpot);
+}
+
+.typeLabel-minor {
+  color: var(--label-color-minor-jackpot);
+}
+
+.typeLabel-major {
+  color: var(--label-color-major-jackpot);
+}
+
+.typeLabel-mega {
+  color: var(--label-color-mega-jackpot);
+}

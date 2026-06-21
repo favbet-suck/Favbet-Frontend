@@ -1,0 +1,30 @@
+{
+  "meta": [
+    {
+      "name": "google-site-verification",
+      "content": "A1SvqYM_48-NVtmX-kHXnVwSl2cye1ZCYRMFpA9Lkhs"
+    }
+  ],
+  "loaderImage": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCAzNCAzNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTIyLjQ1MDMgMjguMzEzNUwzMS42NDkzIDIyLjg5NDhMMzAuNjQ2OSAyNS41OTgzTDIzLjM1MjkgMjkuODk5NEwyOS42OTgxIDI4LjE2NzlMMjguOTE4NCAzMC4yNzMyTDIzLjgxNzcgMzEuNjY2MkgyOC40MDc2TDI3LjcyNzcgMzMuNUg2LjI1MzA1TDUuNTg0NzMgMzEuNjY2MkgxMC4xNzQ3TDUuMDY2MiAzMC4yNzMyTDQuMjg2NDkgMjguMTU2MUwxMC42NDcxIDI5Ljg5OTRMMy4zMzc3OCAyNS41OTgzTDIuMzQyOTcgMjIuODk0OEwxMS41NDIgMjguMzEzNUwwLjAwNzY4MTg4IDE2LjU0MzVMMCAxNi41MjM4TDEuMzEzNiAxNS4yODgyTDEyLjgyMTEgMjcuMDMwNkw0LjQ5MDA2IDEyLjI5NzVMNS44MzQzOSAxMS4wMjI1TDE0LjM2OSAyNi4xMjE2TDkuNTAyNDkgNy41Njc0OUwxMC45ODg5IDYuMTY2NTlMMTYuMTA1MSAyNS42NDU1VjEuMzQyMTJMMTcgMC41TDE3Ljg5NDkgMS4zNDIxMlYyNS42NDU1TDIzLjAwMzQgNi4xNjY1OUwyNC40ODk4IDcuNTU5NjJMMTkuNjIzNCAyNi4xMjE2TDI4LjE2NTYgMTEuMDIyNUwyOS41MDk5IDEyLjI5NzVMMjEuMTc4OSAyNy4wMzA2TDMyLjY4NjQgMTUuMjg4MkwzNCAxNi41MjM4TDIyLjQ1MDMgMjguMzEzNVoiIGZpbGw9IiMwMEZGMDAiLz4KPC9zdmc+Cg==",
+  "newrelic": {
+    "accountID": "1233461",
+    "trustKey": "1233461",
+    "agentID": "1835013322",
+    "licenseKey": "1f1c4c8342",
+    "applicationID":"1835013322"
+  },
+  "googleTag": {
+    "default": {
+      "GTM": "GTM-TBW7FGPJ"
+    }
+  },
+  "headHtmlSnippet": "<!-- Meta Pixel Code -->\n<script>\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window, document,'script',\n'https://connect.facebook.net/en_US/fbevents.js');\nfbq('init', '788391876938492');\nfbq('track', 'PageView');\n</script>\n<noscript><img height=\"1\" width=\"1\" style=\"display:none\"\nsrc=\"https://www.facebook.com/tr?id=788391876938492&ev=PageView&noscript=1\"\n/></noscript>\n<!-- End Meta Pixel Code -->",
+  "fingerprintjs": {
+    "enabled": true
+  },
+  "colorSchemes": {
+    "dark": "#000036"
+  },
+  "darkThemeBackground": "#000036",
+  "fontLink": "/fonts/connectFont.css"
+}

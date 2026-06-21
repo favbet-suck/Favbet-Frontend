@@ -1,0 +1,118 @@
+.buttonWrapper {
+  position: static;
+}
+
+.depositButton {
+  z-index: 1;
+  width: 40px;
+  height: 40px;
+  padding-top: -1 * var(--b-spacing-xs);
+  padding-bottom: -1 * var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-custom-button);
+}
+
+.balanceContainer {
+  position: relative;
+  opacity: 0.7;
+  pointer-events: none;
+  filter: blur(3px);
+}
+
+.loader {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40px;
+  transform: translate(-50%, -50%);
+  animation: l3 1s infinite linear;
+  background:
+    var(--_g) 0% 50%,
+    var(--_g) 50% 50%,
+    var(--_g) 100% 50%;
+  background-size: calc(100% / 3) 50%;
+  aspect-ratio: 2;
+  --_g: no-repeat radial-gradient(circle closest-side, #000 90%, #0000);
+}
+@keyframes l3 {
+
+  20% {
+    background-position:
+      0% 0%,
+      50% 50%,
+      100% 50%;
+  }
+
+  40% {
+    background-position:
+      0% 100%,
+      50% 0%,
+      100% 50%;
+  }
+
+  60% {
+    background-position:
+      0% 50%,
+      50% 100%,
+      100% 0%;
+  }
+
+  80% {
+    background-position:
+      0% 50%,
+      50% 50%,
+      100% 100%;
+  }
+}
+
+.depositButtonText {
+  display: none;
+}
+
+.amountSection {
+  position: relative;
+  align-items: center;
+  height: 40px;
+  border-top-left-radius: var(--b-border-radius-m);
+  border-bottom-left-radius: var(--b-border-radius-m);
+  background: var(--header_balance_bg);
+  cursor: pointer;
+  user-select: none;
+}
+
+.onlyCurrency {
+  padding: 0 var(--b-spacing-s) 0 var(--b-spacing-xs);
+}
+
+.backBg {
+  content: '';
+  position: absolute;
+  right: -20px;
+  width: 20px;
+  height: 100%;
+  background: var(--header_accent_color_3);
+}
+
+.currencyIcon {
+  width: 16px;
+  min-width: 16px;
+  height: 16px;
+  min-height: 16px;
+}
+
+@media (--desktop), (--tablet) {
+
+  .depositButtonText {
+    display: block;
+  }
+
+  .depositButton {
+    width: auto;
+    height: 40px;
+  }
+}
+
+.icon {
+  padding: var(--b-spacing-s) var(--b-spacing-s) var(--b-spacing-s)
+    var(--b-spacing-xs);
+  cursor: pointer;
+}

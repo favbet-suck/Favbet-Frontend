@@ -1,0 +1,26 @@
+.captchaWrapper {
+  margin: var(--b-spacing-s) 0 var(--b-spacing-ms);
+}
+
+.haveAnAccountClassName {
+  margin-inline-start: 0;
+  font-weight: var(--b-font-weight-semibold);
+  text-transform: none;
+}
+
+.authViaSocialClassName {
+  margin-top: var(--b-spacing-lg);
+  margin-bottom: var(--b-spacing-s);
+}
+
+.gambleawere {
+  margin-top: var(--b-spacing-m);
+}
+
+.phoneInputWrapper input {
+  height: 46px !important;
+}
+
+.loginTypeRadioWrapper {
+  width: 100%;
+}

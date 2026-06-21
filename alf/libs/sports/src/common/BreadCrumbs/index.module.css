@@ -1,0 +1,16 @@
+.link {
+  display: inline-block;
+  margin: var(--b-spacing-ms) var(--b-spacing-s) var(--b-spacing-m);
+  font-size: var(--b-font-size-m);
+  word-wrap: break-word;
+}
+
+.link > :not(:last-child)::after {
+  content: '>';
+  padding: var(--b-spacing-xxs);
+  color: var(--line_infotxt_5);
+}
+
+.link > :last-child {
+  pointer-events: none;
+}

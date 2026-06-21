@@ -1,0 +1,33 @@
+.loader {
+  padding: 50px 0;
+  animation: scaling 0.7s infinite alternate;
+  text-align: center;
+}
+
+.emptyStateWrapper {
+  width: 100%;
+}
+
+.emptyStateBorder {
+  border-bottom: var(--b-border-width-xs) solid var(--line_color_3);
+}
+
+.emptyStateText {
+  text-align: center;
+}
+
+.emptyStateImage {
+  width: var(--sportsbook-filters-empty-state-image-size);
+  height: var(--sportsbook-filters-empty-state-image-size);
+}
+
+@keyframes scaling {
+
+  from {
+    transform: scale(0.8);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}

@@ -1,0 +1,15 @@
+.noDataHintText {
+  margin: 0;
+  padding: 0 var(--b-spacing-m);
+}
+
+.noDataTitle {
+  font-weight: var(--no-data-title-font-weight, var(--b-font-weight-bold));
+}
+
+@media (--mobileTablet) {
+
+  .wrap {
+    padding-top: var(--b-spacing-xl);
+  }
+}

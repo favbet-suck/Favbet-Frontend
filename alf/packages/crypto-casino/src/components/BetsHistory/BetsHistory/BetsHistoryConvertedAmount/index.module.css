@@ -1,0 +1,29 @@
+.itemWrapper {
+  flex-grow: 1;
+  padding-inline-start: var(--b-spacing-m);
+}
+
+.detailPage {
+  width: 50%;
+  min-width: 130px;
+  max-width: 150px;
+  padding: 0 0 var(--b-spacing-s) var(--b-spacing-s);
+}
+
+.sum {
+  flex-direction: column;
+}
+
+.line {
+  padding-inline-start: 0;
+  padding-inline-end: var(--b-spacing-m);
+  border-right: 1px solid var(--po_line_1);
+}
+
+@media (--desktopL) {
+
+  .sum {
+    flex-direction: row;
+    align-items: end;
+  }
+}

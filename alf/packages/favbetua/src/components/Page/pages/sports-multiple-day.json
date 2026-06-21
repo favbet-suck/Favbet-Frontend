@@ -1,0 +1,77 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "multiple-day",
+      "pageTitle": "multiple-day",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [
+        true,
+        false,
+        true
+      ],
+      "columns": [
+        [
+          "8213c1ab-f99e-4bfb-abe6-db4f132870f1"
+        ]
+      ]
+    },
+    "components": {
+      "8213c1ab-f99e-4bfb-abe6-db4f132870f1": {
+        "config": {
+          "link": "/sports/multiple-day",
+          "redirectLink": "/sports/sport"
+        },
+        "type": "redirect"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "433c6562-6d76-4eb6-af12-5f2a381d511d",
+          "4b74e6e2-3fdb-4e4c-9b4e-3e4bd829bc66",
+          "461e8be5-0a40-4abb-9cc4-37845f9d1a47"
+        ]
+      ]
+    },
+    "components": {
+      "433c6562-6d76-4eb6-af12-5f2a381d511d": {
+        "config": {
+          "title": "expressDay.teaser.title"
+        },
+        "type": "back-header"
+      },
+      "4b74e6e2-3fdb-4e4c-9b4e-3e4bd829bc66": {
+        "config": {},
+        "type": "multiple-of-the-day"
+      },
+      "461e8be5-0a40-4abb-9cc4-37845f9d1a47": {
+        "type": "betslip-global"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

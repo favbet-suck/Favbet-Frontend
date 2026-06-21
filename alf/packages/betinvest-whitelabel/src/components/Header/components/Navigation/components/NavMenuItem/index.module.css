@@ -1,0 +1,50 @@
+.link {
+  display: flex;
+  position: relative;
+  align-items: center;
+  height: 36px;
+  padding: 0 var(--b-spacing-m);
+  border-radius: var(--b-border-radius-s);
+  gap: var(--b-spacing-s);
+}
+
+.active {
+  background-color: var(--header_accent_color_1);
+}
+
+.linkContainer {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.title {
+  color: var(--header_txt_1);
+  white-space: nowrap;
+}
+
+.icon {
+  color: var(--header_txt_1);
+}
+
+.active .title,
+.active .icon,
+.activeNewButton .titleIcon,
+.activeNewButton .title,
+.link:hover .title,
+.link:hover .icon,
+.link:hover .titleIcon {
+  color: var(--header_active_txt);
+}
+
+.animationButtonBorder {
+  position: relative;
+  overflow: hidden;
+}
+
+.activeNewButton {
+  border-radius: var(--b-border-width-s);
+  background: var(--header_accent_color_1) !important;
+}
+
+.activeNewButton:after {
+  content: none;
+}

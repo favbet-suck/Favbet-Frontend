@@ -1,0 +1,11 @@
+.wrapper {
+  width: 100%;
+}
+
+.goToMainBtn {
+  width: 100%;
+}
+
+.goToMainText {
+  margin: var(--b-spacing-ms) 0;
+}

@@ -1,0 +1,67 @@
+.profileData {
+  height: 100%;
+  border-top: 1px solid var(--po_line_1);
+  background: var(--po_bg_body);
+}
+
+.form {
+  width: 100%;
+  max-width: 456px;
+}
+
+.fieldWrap + .fieldWrap,
+.answerWrapper {
+  margin-top: 20px;
+}
+
+.saveBtn {
+  margin-top: 40px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.phone::-webkit-outer-spin-button,
+.phone::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.radioGroup {
+  display: flex;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.hr {
+  height: 1px;
+  border-radius: 1px;
+  background-color: var(--po_line_1);
+}
+
+.select {
+  color: var(--input_txt);
+}
+
+.info {
+  margin-inline-start: 50px;
+}
+
+.info svg path,
+.info svg ellipse {
+  fill: var(--txt_color_7);
+}
+
+@media (--desktop) {
+
+  .form {
+    min-width: 456px;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .info {
+    margin: 0;
+    padding: 20px 0;
+  }
+}

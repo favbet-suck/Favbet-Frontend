@@ -1,0 +1,22 @@
+.filterDropdownContainer {
+  height: 30px;
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.filterDropdownWrapper {
+  position: unset;
+}
+
+.containerClass {
+  border: var(--b-border-width-xs) solid var(--input_border_color_1);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--input_bg_color_1);
+}
+
+.sortTriggerText {
+  color: var(--input_txt);
+}
+
+.listMaxHeight {
+  max-height: 150px;
+}

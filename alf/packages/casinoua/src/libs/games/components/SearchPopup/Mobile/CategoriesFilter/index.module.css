@@ -1,0 +1,8 @@
+.categoriesWrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: var(--b-spacing-s) 0;
+  padding: var(--b-spacing-s) 0;
+  padding-top: 0;
+  gap: var(--b-spacing-m);
+}

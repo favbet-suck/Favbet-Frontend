@@ -1,0 +1,31 @@
+.link {
+  display: inline-block;
+  margin: var(--b-spacing-m) var(--b-spacing-m) 0 0;
+  font-size: var(--b-font-size-m);
+  word-wrap: break-word;
+}
+
+.link > :not(:last-child)::after {
+  content: '•';
+  padding: 0 var(--b-spacing-s);
+  color: var(--footer_txt_1);
+}
+
+.link > :last-child {
+  pointer-events: none;
+}
+
+.linkItem {
+  color: var(--footer_txt_1);
+}
+
+.linkItem:hover {
+  color: var(--footer_txt_2);
+}
+
+@media (min-width: 1180px) {
+
+  .link {
+    margin: var(--b-spacing-ms) var(--b-spacing-s) var(--b-spacing-m);
+  }
+}

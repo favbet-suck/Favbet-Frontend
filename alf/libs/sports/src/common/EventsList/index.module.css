@@ -1,0 +1,15 @@
+.vertical {
+  flex-direction: column;
+}
+
+.vertical .card {
+  margin: 0;
+}
+
+.vertical .card + .card {
+  margin-top: 10px;
+}
+
+.pagination {
+  margin-top: 8px;
+}

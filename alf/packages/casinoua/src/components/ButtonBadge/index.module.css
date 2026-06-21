@@ -1,0 +1,17 @@
+.badgeWrapper {
+  display: flex;
+  position: absolute;
+  top: 0;
+  right: 15px;
+  align-items: center;
+  justify-content: center;
+  padding: var(--b-spacing-xxs) var(--b-spacing-xs);
+  transform: translateY(-50%);
+  border-radius: 10px;
+  background-color: var(--tag_bg_1);
+}
+
+.badgeContent {
+  font-size: var(--b-font-size-xxs);
+  line-height: 1.5;
+}

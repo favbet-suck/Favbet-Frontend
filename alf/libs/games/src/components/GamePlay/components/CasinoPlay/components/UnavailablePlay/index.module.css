@@ -1,0 +1,8 @@
+.wrapper {
+  padding: var(--b-spacing-xxxl) var(--b-spacing-l);
+}
+
+.button,
+.title {
+  margin-top: var(--b-spacing-l);
+}

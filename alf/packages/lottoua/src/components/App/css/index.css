@@ -1,0 +1,4 @@
+@import '~@namespace/layout/src/components/App/css/index.css' layer(root);
+@import '~@namespace/themes/src/themes/favbet_light.css' layer(root);
+@import '~@namespace/themes/src/themes/favbet_dark.css' layer(root);
+@import '~@namespace/themes/src/lmt/LMTWidget.css' layer(root);

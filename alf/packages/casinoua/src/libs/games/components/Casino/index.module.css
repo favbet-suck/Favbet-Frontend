@@ -1,0 +1,41 @@
+.games {
+  position: relative;
+  width: 100%;
+  max-width: 100vw; /* fix for content stretching when open burger menu */
+  min-height: 50vh;
+  margin-bottom: -20px;
+  padding-bottom: var(--b-spacing-l);
+  background-color: var(--body_color_1);
+}
+
+@media (--desktop) {
+
+  .games {
+    margin-bottom: 0;
+  }
+}
+
+.games .content {
+  width: 100%;
+  margin: 0 auto;
+  margin-top: var(--b-spacing-s);
+  padding: 0 var(--b-spacing-s);
+}
+
+.games .content.filters {
+  margin-top: var(--b-spacing-xs);
+  padding-top: var(--b-spacing-m);
+}
+
+@media screen and (--desktop) {
+
+  .games .content {
+    padding: 0 var(--b-spacing-m) 0 var(--b-spacing-s);
+  }
+}
+@media (--mobileTablet) {
+
+  .games .content {
+    margin-top: var(--b-spacing-m);
+  }
+}

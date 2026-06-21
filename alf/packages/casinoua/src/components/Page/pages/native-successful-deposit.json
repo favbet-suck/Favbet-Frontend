@@ -1,0 +1,85 @@
+{
+  "general": {
+      "pageConfig": {
+          "pageName": "successful-deposit-native",
+          "pageTitle": "success-deposit",
+          "pageTitleTranslation": "seo.success-deposit.title",
+          "userSegments": [],
+          "canonicalTag": [],
+          "routes": [
+            {
+              "path": "/native/successful-deposit/"
+            },
+            {
+              "path": "/native/successful-deposit/:id/"
+            }
+          ]
+      }
+  },
+  "desktop": {
+      "layout": {
+          "type": "oneColumnFullWidth",
+          "columns": [
+              [
+                  "success-deposit-native-1"
+              ]
+          ],
+          "columnsWithIndependentScroll": []
+      },
+      "components": {
+          "success-deposit-native-1": {
+              "_id": "success-deposit-native-1",
+              "category": "General",
+              "title": "HTML Snippet",
+              "type": "html-snippet",
+              "target": [
+                  "page",
+                  "footer"
+              ],
+              "config": {
+                  "id": "success-deposit-native",
+                  "title": ""
+              },
+              "id": "success-deposit-native-1"
+          }
+      },
+      "pageConfig": {
+          "isHeaderVisible": false,
+          "isFooterVisible": false,
+          "isNavMenuVisible": false
+      }
+  },
+  "mobile": {
+      "layout": {
+          "type": "oneColumn",
+          "columns": [
+              [
+                  "success-deposit-native-2"
+              ]
+          ],
+          "columnsWithIndependentScroll": []
+      },
+      "components": {
+          "success-deposit-native-2": {
+              "category": "General",
+              "title": "HTML Snippet",
+              "type": "html-snippet",
+              "target": [
+                  "page",
+                  "footer"
+              ],
+              "config": {
+                  "id": "success-deposit-native",
+                  "title": ""
+              },
+              "id": "success-deposit-native-2",
+              "_id": "success-deposit-native-2"
+          }
+      },
+      "pageConfig": {
+          "isHeaderVisible": false,
+          "isFooterVisible": false,
+          "isNavMenuVisible": false
+      }
+  }
+}

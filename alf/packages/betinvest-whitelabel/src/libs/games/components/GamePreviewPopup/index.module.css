@@ -1,0 +1,44 @@
+.gameItemWrapper {
+  width: 112px;
+  min-width: 112px;
+  height: 170px;
+  min-height: 170px;
+  overflow: hidden;
+}
+
+.name {
+  margin-block: 0;
+}
+
+.contentWrapper {
+  height: 100%;
+}
+
+.rightGameContent {
+  width: 100%;
+}
+
+.favoriteButton,
+.closeButton {
+  padding: 0;
+}
+
+.favoriteButton {
+  width: 24px;
+  height: 24px;
+}
+
+.gamesSectionHeader {
+  padding-inline-start: 0;
+}
+
+.sliderContainer {
+  padding: 0;
+}
+
+@media (--tabletM) {
+
+  .controlsWrapper {
+    padding: var(--b-spacing-ms) 0 var(--b-spacing-s);
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "guest",
+        "logged-out"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "short-reg"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "short-reg-banner"
+        }
+      },
+      "short-reg": {
+        "type": "short-reg",
+        "config": {
+          "confirmAgeSnippetId": "confirm-age",
+          "defaultCountryCode": "UA",
+          "phoneCodesFallback": [
+            {
+              "countryCode": "ua",
+              "iso1Code": "UA",
+              "gdpr": 0,
+              "phoneCode": "380",
+              "countryName": "Ukraine"
+            }
+          ],
+          "snippetId": "short-reg-title",
+          "phoneMaskAllowedCountries": [
+            "ua"
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "short-reg"
+        ]
+      ]
+    },
+    "components": {
+      "short-reg": {
+        "type": "short-reg",
+        "config": {
+          "confirmAgeSnippetId": "confirm-age",
+          "defaultCountryCode": "UA",
+          "phoneCodesFallback": [
+            {
+              "countryCode": "ua",
+              "iso1Code": "UA",
+              "gdpr": 0,
+              "phoneCode": "380",
+              "countryName": "Ukraine"
+            }
+          ],
+          "snippetId": "short-reg-title",
+          "phoneMaskAllowedCountries": [
+            "ua"
+          ]
+        }
+      }
+    }
+  }
+}

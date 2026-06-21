@@ -1,0 +1,16 @@
+.balanceBlockWrapperClassName {
+  margin: var(--b-spacing-xs) 0 var(--b-spacing-xs) var(--b-spacing-xs);
+  padding-inline-end: var(--b-spacing-s);
+}
+
+.bonusBalanceBlockWrapperClassName {
+  padding-inline-start: var(--b-spacing-xs);
+}
+
+.balanceBlockWrapperClassNameWithBonusBalance {
+  border-right: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.textTitle {
+  margin-bottom: var(--b-spacing-xs);
+}

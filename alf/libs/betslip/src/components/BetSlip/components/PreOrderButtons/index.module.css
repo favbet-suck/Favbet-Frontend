@@ -1,0 +1,12 @@
+.buttons {
+  z-index: 5;
+  width: 100%;
+}
+
+.firstButtonContainer {
+  padding-inline-end: var(--b-spacing-xxs);
+}
+
+.secondButtonContainer {
+  padding-inline-start: var(--b-spacing-xxs);
+}

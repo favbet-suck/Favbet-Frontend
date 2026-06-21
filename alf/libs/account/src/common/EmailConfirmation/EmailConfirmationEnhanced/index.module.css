@@ -1,0 +1,21 @@
+.wrapper {
+  height: calc(100vh - 164px);
+  padding: 0 var(--b-spacing-m);
+  background: var(--bg_color_7);
+}
+
+.wrapperWhenHideSupportChat {
+  height: calc(100vh - 60px);
+}
+
+.container {
+  max-width: 375px;
+}
+
+.info {
+  margin: var(--b-spacing-ms) 0;
+}
+
+.chatContainer {
+  background: var(--bg_color_7);
+}

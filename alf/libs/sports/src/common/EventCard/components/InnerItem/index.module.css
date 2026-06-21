@@ -1,0 +1,20 @@
+.event {
+  width: 292px;
+  height: 145px;
+  overflow: hidden;
+  border-radius: var(--sports-menu-border-radius, var(--b-border-radius-xs));
+  background-color: var(--line_bg_1);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.event:first-child {
+  margin-inline-start: 0;
+}
+
+.event:last-child {
+  margin-inline-end: 0;
+}
+
+.favorite {
+  margin-inline-end: var(--b-spacing-s);
+}

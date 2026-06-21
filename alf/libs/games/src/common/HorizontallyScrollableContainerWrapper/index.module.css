@@ -1,0 +1,11 @@
+.defaultScrollableCarousel {
+  display: flex;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.defaultScrollableCarousel::-webkit-scrollbar {
+  display: none;
+}

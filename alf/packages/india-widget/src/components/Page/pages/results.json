@@ -1,0 +1,69 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "sports-book-submenu-1",
+          "sports-results-1"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "live",
+              "title": "live",
+              "link": "/live/all"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ]
+        }
+      },
+      "sports-results-1": {
+        "type": "sports-results",
+        "config": {
+          "isShowCategoryName": true,
+          "isShowTournamentName": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "sports-results-1"
+        ]
+      ]
+    },
+    "components": {
+      "sports-results-1": {
+        "type": "sports-results",
+        "config": {
+          "isShowCategoryName": true,
+          "isShowTournamentName": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+.wrapper {
+  align-items: center;
+  margin-left: auto;
+}
+
+.bidType {
+  margin-left: 3px;
+  padding: var(--b-spacing-xxs) 6px;
+  border-radius: var(--b-spacing-xxs);
+  background-color: var(--header_bg_color_1);
+  text-wrap: nowrap;
+}
+
+.dots {
+  margin-left: 3px;
+}

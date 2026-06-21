@@ -1,0 +1,33 @@
+.wrapper {
+  justify-content: center;
+  height: 100%;
+}
+
+.titleClass {
+  padding: var(--b-spacing-xxs) var(--b-spacing-m) var(--b-spacing-s);
+}
+
+.buttonText {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.placeholderImage {
+  width: 120px;
+  height: 120px;
+}
+
+.textBlock {
+  gap: var(--b-spacing-m);
+}
+
+.warningBlock {
+  width: 100%;
+  max-width: 1000px;
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    padding: var(--b-spacing-m);
+  }
+}

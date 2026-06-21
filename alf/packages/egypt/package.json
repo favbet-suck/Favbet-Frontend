@@ -1,0 +1,15 @@
+{
+  "name": "@partner/egypt",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "yarn g:start",
+    "build": "yarn g:build",
+    "dev-build": "yarn g:dev-build",
+    "serve": "yarn g:serve",
+    "ssr:prod-build": "yarn run -T cross-env NODE_ENV=production webpack --mode=production --config webpack.server.js",
+    "ssr:dev-build": "yarn run -T cross-env NODE_ENV=development webpack --mode=development --config webpack.server.js",
+    "ssr:start": "node ./server-build/index.js",
+    "ssr": "yarn dev-build && yarn ssr:dev-build && yarn ssr:start"
+  }
+}

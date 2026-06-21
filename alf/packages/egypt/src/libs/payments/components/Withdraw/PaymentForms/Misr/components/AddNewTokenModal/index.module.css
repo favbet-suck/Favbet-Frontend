@@ -1,0 +1,33 @@
+.modalClassName {
+  max-width: 400px;
+  border-radius: var(--b-border-radius-xl);
+}
+
+.headerClassName {
+  border-top-left-radius: var(--b-border-radius-xl);
+  border-top-right-radius: var(--b-border-radius-xl);
+  background-color: var(--po_bg_color_2);
+}
+
+.formWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-spacing-m);
+  width: 100%;
+}
+
+.fieldLabel {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.flag {
+  min-width: 16px;
+  margin-inline-end: var(--b-spacing-s);
+}
+
+@media (--mobile) {
+
+  .modalClassName {
+    max-width: none;
+  }
+}

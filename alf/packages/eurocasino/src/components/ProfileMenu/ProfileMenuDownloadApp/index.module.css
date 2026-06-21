@@ -1,0 +1,22 @@
+.wrapper {
+  flex-direction: column;
+  align-items: center;
+  gap: var(--b-spacing-s);
+}
+
+.menuWrapper {
+  flex-direction: column;
+  align-items: center;
+  gap: var(--b-spacing-s);
+}
+
+.image {
+  width: auto;
+  height: 32px;
+}
+
+.fsBonus {
+  align-items: center;
+  padding: var(--b-spacing-xs) 0;
+  gap: var(--b-spacing-s);
+}

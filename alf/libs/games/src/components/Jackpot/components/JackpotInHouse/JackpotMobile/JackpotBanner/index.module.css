@@ -1,0 +1,62 @@
+.wrapper {
+  position: relative;
+  max-height: 140px;
+}
+
+.jackpotBannerWrapper {
+  position: absolute;
+  top: 50%;
+  left: 7%;
+  transform: translateY(-50%);
+}
+
+.jackpotBackgroundImage {
+  width: 100%;
+  height: auto;
+}
+
+.jackpotBannerCurrency {
+  padding-inline-start: var(--b-spacing-xxs);
+}
+
+.jackpotBannerAmount {
+  font-size: var(--b-font-size-xxxl);
+}
+
+@media (--tablet) {
+
+  .wrapper {
+    max-height: 205px;
+  }
+
+  .jackpotBannerWrapper {
+    left: 5%;
+  }
+
+  .jackpotBannerLabel {
+    font-size: var(--b-font-size-xxl);
+  }
+
+  .jackpotBannerAmount {
+    font-size: var(--b-font-size-xxxxl);
+  }
+
+  .jackpotBannerCurrency {
+    font-size: var(--b-font-size-xl);
+  }
+}
+
+@media (--tabletS), (--mobile) {
+
+  .jackpotBannerLabel {
+    font-size: var(--b-font-size-l);
+  }
+
+  .jackpotBannerAmount {
+    font-size: var(--b-font-size-xxxl);
+  }
+
+  .jackpotBannerCurrency {
+    font-size: var(--b-font-size-l);
+  }
+}

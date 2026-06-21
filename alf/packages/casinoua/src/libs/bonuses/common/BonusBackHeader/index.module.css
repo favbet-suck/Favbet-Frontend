@@ -1,0 +1,24 @@
+.wrapper {
+  width: 100%;
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.header {
+  height: 40px;
+  background-color: var(--po_bg_body);
+}
+
+.backIconWrapper {
+  padding: var(--b-spacing-s);
+}
+
+.backIcon {
+  cursor: pointer;
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    margin-bottom: var(--b-spacing-m);
+  }
+}

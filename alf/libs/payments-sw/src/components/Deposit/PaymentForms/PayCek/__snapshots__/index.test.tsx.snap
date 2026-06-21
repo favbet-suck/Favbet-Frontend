@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@payments-sw/src/components/Deposit/PaymentForms/PayCek should render form 1`] = `
+<div>
+  <div
+    custominfomessage="personalOffice.balance.sw.deposit.paycek.forms.attentionMessage"
+  >
+    <mocked
+      components="[object Object],[object Object],[object Object]"
+      formconfig="[object Object]"
+      formprops="[object Object]"
+      originalcomponent="FormBuilder"
+      wrapperclassname="wrapperForm"
+    />
+  </div>
+</div>
+`;

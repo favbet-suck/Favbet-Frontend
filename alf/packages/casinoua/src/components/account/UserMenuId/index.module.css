@@ -1,0 +1,12 @@
+.wrapper {
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+}
+
+.icon {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.wrapperVip {
+  border: var(--b-border-width-xs) solid var(--accent_color_4);
+  border-radius: var(--b-border-radius-xxl);
+}

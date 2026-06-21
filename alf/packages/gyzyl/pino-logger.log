@@ -1,0 +1,7 @@
+{"level":"info","time":"2023-11-27T11:54:23.419Z","pid":21899,"hostname":"b08-dit-2091622.local","logId":1,"msg":"Successfully connected to Redis"}
+{"level":"info","time":"2023-11-27T12:01:34.342Z","pid":22148,"hostname":"b08-dit-2091622.local","logId":1,"msg":"Successfully connected to Redis"}
+{"level":"info","time":"2023-11-27T12:08:13.032Z","pid":22452,"hostname":"b08-dit-2091622.local","logId":1,"msg":"Successfully connected to Redis"}
+{"level":"info","time":"2023-11-27T12:10:00.413Z","pid":22513,"hostname":"b08-dit-2091622.local","logId":1,"msg":"Successfully connected to Redis"}
+{"level":"info","time":"2023-11-27T12:11:39.164Z","pid":22609,"hostname":"b08-dit-2091622.local","logId":1,"msg":"Successfully connected to Redis"}
+{"level":"info","time":"2023-11-27T12:17:26.131Z","pid":22863,"hostname":"b08-dit-2091622.local","logId":1,"msg":"Successfully connected to Redis"}
+{"level":"info","time":"2023-11-27T12:17:26.171Z","pid":22863,"hostname":"b08-dit-2091622.local","logId":2,"msg":"Server started on PORT: 6000"}

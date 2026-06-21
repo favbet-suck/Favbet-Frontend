@@ -1,0 +1,8 @@
+.infoButton {
+  position: absolute;
+  z-index: 1;
+  top: var(--b-spacing-m);
+  right: var(--b-spacing-m);
+  height: 20px;
+  padding: 0;
+}

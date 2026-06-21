@@ -1,0 +1,22 @@
+.link {
+  cursor: pointer;
+}
+
+.haveAnAccountClassName {
+  font-weight: var(--b-font-weight-semibold);
+  text-transform: none;
+}
+
+.checkboxRootClassName {
+  align-items: flex-start;
+}
+
+.labelClassName {
+  color: var(--txt_color_1) !important;
+}
+
+.mobileTitle {
+  width: 100%;
+  max-width: 426px !important;
+  text-align: start;
+}

@@ -1,0 +1,33 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`addColorScheme should correctly replace placeholders and add color scheme classes 1`] = `
+"<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mock data</title>
+</head>
+<body class="crypto_casino dark">
+  <main>
+    <h1>Mock response data</h1>
+  </main>
+  
+      <script>
+        window.colorScheme = {"activeColorScheme":"dark","selectedColorMode":"dark"};
+      </script>
+      
+</body>
+</html>"
+`;
+
+exports[`addColorScheme should replace active theme and active color scheme placeholders 1`] = `
+"<body class="crypto_casino dark">
+        <div>Active theme: crypto_casino</div>
+        <div>Active color scheme: dark</div>
+        
+      <script>
+        window.colorScheme = {"activeColorScheme":"dark","selectedColorMode":"dark"};
+      </script>
+      
+      </body>"
+`;

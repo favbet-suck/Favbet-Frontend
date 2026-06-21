@@ -1,0 +1,105 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "guest",
+        "logged-out"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "login"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "banner-default"
+        }
+      },
+      "login": {
+        "type": "login-stepper",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowSupport": true,
+          "hideNeedHelpLabel": false,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showForgotPasswordSection": true,
+                  "snippetId": "login-title"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "auth-header",
+          "banner",
+          "login"
+        ]
+      ]
+    },
+    "components": {
+      "auth-header": {
+        "type": "auth-header",
+        "config": {
+          "id": "auth-header-default"
+        }
+      },
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "mob-banner-default"
+        }
+      },
+      "login": {
+        "type": "login-stepper",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowSupport": true,
+          "hideNeedHelpLabel": false,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showForgotPasswordSection": true,
+                  "snippetId": "login-title"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+.wrapper {
+  width: 100%;
+}
+
+.lastBonusDetailsItem {
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.bonusDetailsItem {
+  flex: unset !important;
+}
+
+.wagerOnSeparateLine {
+  align-items: center;
+}
+
+.cashBackCard {
+  display: grid;
+  grid-auto-rows: 40px;
+  grid-template-columns: repeat(auto-fill, 150px);
+}
+
+@media (--mobile), (--tablet) {
+
+  .bonusDetailsItemRows {
+    width: 50%;
+  }
+
+  .preparedDetailsList {
+    flex-wrap: wrap;
+    row-gap: var(--b-spacing-s);
+  }
+}

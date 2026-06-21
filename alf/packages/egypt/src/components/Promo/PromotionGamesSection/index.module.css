@@ -1,0 +1,41 @@
+.wrapper {
+  width: 100%;
+  margin: var(--b-spacing-m) 0 0;
+}
+
+.sectionTitleWrapper {
+  max-width: 100%;
+}
+
+.sectionContent {
+  width: 100%;
+}
+
+.gamesListWrapper {
+  width: 100%;
+}
+
+.takePartButtonWrapper {
+  width: 100%;
+}
+
+.takePartButton {
+  width: 100%;
+  max-width: 300px;
+}
+
+.showMoreClassName {
+  border-radius: var(--b-border-radius-m);
+}
+
+.showMoreTextClassName {
+  color: var(--accent_color_2);
+  font-size: var(--b-font-size-l);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    margin-top: var(--b-spacing-l);
+  }
+}

@@ -1,0 +1,361 @@
+:root {
+  --layout-3cols-smallCol-width: 308px;
+}
+
+.isWidgetBodyClass::-webkit-scrollbar {
+  display: none !important;
+}
+
+.container {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+.oneColumnWrapper {
+  height: 100%;
+}
+
+.scrollableColumn {
+  position: sticky;
+  top: var(--header-height);
+  max-height: var(--page-height);
+  overflow-y: auto;
+}
+
+.oneColumnFullWidth {
+  flex-direction: column;
+  width: 100%;
+  max-width: unset;
+}
+
+.oneColumnFullHd {
+  flex-direction: column;
+  width: 100%;
+  max-width: 1920px;
+}
+
+.oneColumn {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: var(--oneColumnLayoutWidth);
+  height: auto;
+  background: var(--body_color_1);
+}
+
+@media (--tablet) {
+
+  .oneColumn {
+    height: auto;
+    min-height: var(--page-height);
+    padding-bottom: 0;
+
+    &.isWidget {
+      min-height: auto;
+    }
+  }
+}
+
+.twoColumn {
+  display: flex;
+  flex: 1 1 auto;
+  justify-content: space-between;
+  max-width: 1355px;
+
+  & .column {
+
+    &:nth-child(1) {
+      min-width: 285px;
+      padding: 0;
+      background: var(--body_color_2);
+    }
+
+    &:nth-child(2) {
+      width: 100%;
+      background: var(--body_color_2);
+      color: var(--txt_color_2);
+    }
+  }
+}
+
+.twoColumnFullHd {
+  display: flex;
+  flex: 1 1 auto;
+  max-width: 1920px;
+
+  & .column {
+
+    &:nth-child(2) {
+      flex: 1 1 auto;
+      overflow: hidden;
+    }
+  }
+}
+
+.twoColumn50_50_fixed {
+  display: flex;
+  width: 100%;
+  max-width: none;
+  min-height: var(--page-height);
+
+  & .column {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: auto;
+    background: var(--bg_color_7);
+
+    &:first-child {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      min-height: var(--page-height);
+    }
+
+    & + .column {
+      min-height: var(--page-height);
+      margin-inline-start: auto;
+    }
+  }
+}
+
+.twoColumn50_50 {
+  display: flex;
+  width: 100%;
+  max-width: none;
+
+  & .column {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: auto;
+    background: var(--bg_color_7);
+
+    &:first-child {
+      flex: 1 1;
+    }
+
+    & + .column {
+      margin-inline-start: auto;
+
+      & > * {
+        min-height: auto;
+      }
+    }
+  }
+}
+
+.twoColumn40_60 {
+  display: flex;
+  width: 100%;
+  max-width: none;
+
+  & .column {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    height: 100%;
+
+    &:first-child {
+      flex: 1 1;
+      width: 40%;
+    }
+
+    & + .column {
+      margin-inline-start: auto;
+
+      & > * {
+        min-height: auto;
+      }
+    }
+  }
+}
+
+/*
+  threeColumn,
+  threeColumnFullHd,
+  threeColumnFullHdSmallFooter,
+  oneColumnThreeColumn,
+  oneColumnThreeColumnFullHd
+*/
+
+.threeColumn,
+.oneColumnThreeColumn {
+  max-width: 1355px;
+}
+
+.oneColumnThreeColumn,
+.oneColumnThreeColumnFullHd {
+  flex-direction: column;
+
+  & .oneColumnContainer {
+    width: 100%;
+  }
+}
+
+.threeColumn,
+.threeColumnFullHd,
+.threeColumnFullHdSmallFooter,
+.oneColumnThreeColumn .threeColumnsContainer,
+.oneColumnThreeColumnFullHd .threeColumnsContainer {
+  display: flex;
+  flex: 1 1 auto;
+  justify-content: space-between;
+}
+
+.threeColumn,
+.threeColumnFullHd,
+.threeColumnFullHdSmallFooter,
+.oneColumnThreeColumn,
+.oneColumnThreeColumnFullHd {
+
+  & .column {
+    min-width: 0;
+
+    &:nth-child(1),
+    &:nth-child(3) {
+      flex: 0 1 var(--layout-3cols-smallCol-width);
+      min-width: var(--layout-3cols-smallCol-width);
+    }
+
+    &:nth-child(1) {
+      background: var(--sm_bg_color_1);
+    }
+
+    /* NB WARNING. Setting overflow on a column to anything other than 'visible' will break StickyContainer.
+    This happens because overflow defines new scrolling container and 'top' for sticky will count from it. */
+
+    &:nth-child(2) {
+      display: flex;
+      z-index: 1;
+      flex: 1 1 auto;
+      flex-direction: column;
+      padding-bottom: 30px;
+      background-color: var(--bg_color_7);
+    }
+
+    &:nth-child(3) {
+      background: var(--betslip_bg_color_1);
+      box-shadow: var(--b-box-shadow-6);
+    }
+  }
+}
+
+.threeColumnFullHdSmallFooter .column:nth-child(2) {
+  padding-bottom: 0;
+}
+
+/* twoColumn70_30 */
+
+.twoColumn70_30 {
+  display: flex;
+  flex: 1 1 auto;
+  justify-content: space-between;
+  max-width: 1355px;
+
+  & .column {
+
+    &:nth-child(1) {
+      width: 100%;
+      background: var(--body_color_3);
+    }
+
+    &:nth-child(2) {
+      width: 256px;
+      min-width: 256px;
+      background: var(--body_color_2);
+    }
+  }
+}
+
+.twoColumnOneColum {
+  width: 100%;
+  max-width: 1355px;
+}
+
+.twoColumnOneColumnFullHd {
+  width: 100%;
+  max-width: 1920px;
+}
+
+.twoColumn70_30FullHd {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+
+  & .column {
+
+    &:nth-child(1) {
+      flex-grow: 1;
+      overflow: hidden;
+    }
+
+    &:nth-child(2) {
+      max-width: 35%;
+      padding-inline-start: var(--b-spacing-s);
+    }
+  }
+}
+
+.twoColumn80_20fullHeightTwoColumn20_60FullHd,
+.twoColumn20fullHeight_80TwoColumn60_20FullHd {
+  display: grid;
+  grid-template-columns: var(--layout-3cols-smallCol-width) auto var(
+      --layout-3cols-smallCol-width
+    );
+  grid-template-rows: max-content auto;
+  gap: 0 0;
+
+  & .column {
+
+    &:nth-child(1),
+    &:nth-child(2),
+    &:nth-child(3),
+    &:nth-child(4) {
+      display: block;
+    }
+
+    &:nth-child(1) {
+      grid-area: first;
+    }
+
+    &:nth-child(2) {
+      grid-area: second;
+    }
+
+    &:nth-child(3) {
+      grid-area: third;
+    }
+
+    &:nth-child(4) {
+      grid-area: fourth;
+    }
+  }
+}
+
+.twoColumn80_20fullHeightTwoColumn20_60FullHd {
+  grid-template-areas:
+    'first first fourth'
+    'second third fourth';
+}
+
+.twoColumn20fullHeight_80TwoColumn60_20FullHd {
+  grid-template-areas:
+    'first second second'
+    'first third fourth';
+}
+
+/* personalOffice */
+
+.personalOffice {
+  width: 100%;
+}
+
+@media (--mobile) {
+
+  .personalOffice {
+    height: auto;
+  }
+}

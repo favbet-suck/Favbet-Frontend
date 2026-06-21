@@ -1,0 +1,240 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "aboutUs.head.title",
+      "routes": [
+        {
+          "path": "/about-us/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "threeColumn",
+      "columns": [
+        [
+          "content-page-menu"
+        ],
+        [
+          "content-block-1"
+        ]
+      ],
+      "stickyComponents": [
+        "content-page-menu"
+      ]
+    },
+    "components": {
+      "content-block-1": {
+        "type": "html-snippet",
+        "config": {
+          "id": "about-us",
+          "title": "contentPage.title.about-us"
+        }
+      },
+      "content-page-menu": {
+        "type": "content-page-menu",
+        "config": {
+          "items": [
+            {
+              "title": "contentPage.menu.about-us",
+              "link": "/about-us"
+            },
+            {
+              "title": "contentPage.menu.license",
+              "link": "/license"
+            },
+            {
+              "title": "contentPage.menu.terms-and-conditions",
+              "link": "/terms-and-conditions"
+            },
+            {
+              "title": "contentPage.menu.privacy-policy",
+              "link": "/privacy-policy"
+            },
+            {
+              "title": "contentPage.menu.amlKyc",
+              "link": "/aml_kyc"
+            },
+            {
+              "title": "contentPage.menu.cookie-policy",
+              "link": "/cookie-policy"
+            },
+            {
+              "title": "contentPage.menu.games-info",
+              "link": "/rules",
+              "children": [
+                {
+                  "title": "contentPage.menu.games-info-greentube",
+                  "link": "/rules-greentube"
+                },
+                {
+                  "title": "contentPage.menu.games-info-egt",
+                  "link": "/rules-egt"
+                },
+                {
+                  "title": "contentPage.menu.games-info-oryx",
+                  "link": "/rules-oryx"
+                },
+                {
+                  "title": "contentPage.menu.games-info-kalamba",
+                  "link": "/rules-kalamba"
+                },
+                {
+                  "title": "contentPage.menu.games-info-gamomat",
+                  "link": "/rules-gamomat"
+                },
+                {
+                  "title": "contentPage.menu.games-info-evolution",
+                  "link": "/rules-evolution"
+                },
+                {
+                  "title": "contentPage.menu.games-info-netent",
+                  "link": "/rules-netent"
+                }
+              ]
+            },
+            {
+              "title": "contentPage.menu.responsible-gaming",
+              "link": "/responsible-gambling"
+            },
+            {
+              "title": "contentPage.menu.rules-regulament",
+              "link": "/rules-regulament"
+            },
+            {
+              "title": "contentPage.menu.payments",
+              "link": "/payments",
+              "children": [
+                {
+                  "title": "contentPage.menu.deposit-neteller",
+                  "link": "/deposit-neteller"
+                },
+                {
+                  "title": "contentPage.menu.deposit-skrill",
+                  "link": "/deposit-skrill"
+                },
+                {
+                  "title": "contentPage.menu.deposit-safecharge",
+                  "link": "/deposit-safecharge"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "content-page-menu",
+          "content-block-1"
+        ]
+      ]
+    },
+    "components": {
+      "content-block-1": {
+        "type": "html-snippet",
+        "config": {
+          "id": "about-us",
+          "title": "contentPage.title.about-us"
+        }
+      },
+      "content-page-menu": {
+        "type": "content-page-menu",
+        "config": {
+          "items": [
+            {
+              "title": "contentPage.menu.about-us",
+              "link": "/about-us"
+            },
+            {
+              "title": "contentPage.menu.license",
+              "link": "/license"
+            },
+            {
+              "title": "contentPage.menu.terms-and-conditions",
+              "link": "/terms-and-conditions"
+            },
+            {
+              "title": "contentPage.menu.privacy-policy",
+              "link": "/privacy-policy"
+            },
+            {
+              "title": "contentPage.menu.amlKyc",
+              "link": "/aml_kyc"
+            },
+            {
+              "title": "contentPage.menu.cookie-policy",
+              "link": "/cookie-policy"
+            },
+            {
+              "title": "contentPage.menu.games-info",
+              "link": "/rules",
+              "children": [
+                {
+                  "title": "contentPage.menu.games-info-greentube",
+                  "link": "/rules-greentube"
+                },
+                {
+                  "title": "contentPage.menu.games-info-egt",
+                  "link": "/rules-egt"
+                },
+                {
+                  "title": "contentPage.menu.games-info-oryx",
+                  "link": "/rules-oryx"
+                },
+                {
+                  "title": "contentPage.menu.games-info-kalamba",
+                  "link": "/rules-kalamba"
+                },
+                {
+                  "title": "contentPage.menu.games-info-gamomat",
+                  "link": "/rules-gamomat"
+                },
+                {
+                  "title": "contentPage.menu.games-info-evolution",
+                  "link": "/rules-evolution"
+                },
+                {
+                  "title": "contentPage.menu.games-info-netent",
+                  "link": "/rules-netent"
+                }
+              ]
+            },
+            {
+              "title": "contentPage.menu.responsible-gaming",
+              "link": "/responsible-gambling"
+            },
+            {
+              "title": "contentPage.menu.rules-regulament",
+              "link": "/rules-regulament"
+            },
+            {
+              "title": "contentPage.menu.payments",
+              "link": "/payments",
+              "children": [
+                {
+                  "title": "contentPage.menu.deposit-neteller",
+                  "link": "/deposit-neteller"
+                },
+                {
+                  "title": "contentPage.menu.deposit-skrill",
+                  "link": "/deposit-skrill"
+                },
+                {
+                  "title": "contentPage.menu.deposit-safecharge",
+                  "link": "/deposit-safecharge"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

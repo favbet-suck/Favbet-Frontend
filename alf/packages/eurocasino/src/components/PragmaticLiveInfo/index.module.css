@@ -1,0 +1,29 @@
+.pragmaticContainer {
+  position: absolute;
+  bottom: var(--b-spacing-xs);
+  width: 100%;
+  padding: 0 var(--b-spacing-xxs);
+}
+
+.liveDataItem {
+  align-items: center;
+  padding: var(--b-spacing-xxs);
+  border-radius: var(--b-border-radius-xs);
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.liveDataItemText {
+  font-size: var(--b-font-size-xs);
+}
+
+@media (--mobile) {
+
+  .liveDataItemText {
+    font-size: var(--b-font-size-xxs);
+  }
+
+  .liveDataItemIcon {
+    width: 8px;
+    height: 8px;
+  }
+}

@@ -1,0 +1,7 @@
+.active {
+  background-color: var(--state_success);
+}
+
+.inactive {
+  background-color: var(--state_warning);
+}

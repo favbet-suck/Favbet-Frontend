@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`libs/bets/BetDetails/DetailsInfo/ExpandedBox should render ExpandedBox content 1`] = `
+<div>
+  <div>
+    <div>
+      <div />
+      <div />
+      <div />
+      <div />
+    </div>
+  </div>
+</div>
+`;

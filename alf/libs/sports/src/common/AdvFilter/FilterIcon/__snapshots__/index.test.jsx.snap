@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`FilterIcon should not render red dot if saved filter is empty 1`] = `
+<div>
+  <div
+    class="box"
+  >
+    svg
+  </div>
+</div>
+`;
+
+exports[`FilterIcon should render FilterIcon 1`] = `
+<div>
+  <div
+    class="box"
+  >
+    <div
+      class="box icon s_s "
+      style="background-color: transparent;"
+    />
+  </div>
+</div>
+`;
+
+exports[`FilterIcon should render red dot if saved filter exists 1`] = `
+<div>
+  <div
+    class="box"
+  >
+    svg
+    <div
+      class="box icon s_s iconActive"
+      style="background-color: transparent;"
+    />
+  </div>
+</div>
+`;

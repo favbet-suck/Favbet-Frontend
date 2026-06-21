@@ -1,0 +1,36 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`FullScreenPopup renders NavMenu when popup=nav-menu and applies navMenu class 1`] = `
+<div>
+  <div
+    class="fullScreenPopup withMenu navMenu"
+    data-testid="box"
+  >
+    <div
+      data-testid="nav-menu"
+    >
+      NavMenu:
+      true
+    </div>
+  </div>
+</div>
+`;
+
+exports[`FullScreenPopup renders ProfileMenu when popup=profile-menu 1`] = `
+<div>
+  <div
+    class="fullScreenPopup withMenu"
+    data-testid="box"
+  >
+    <div
+      data-testid="profile-menu"
+    >
+      ProfileMenu
+    </div>
+  </div>
+</div>
+`;
+
+exports[`FullScreenPopup renders null when popup is not set 1`] = `<div />`;
+
+exports[`FullScreenPopup returns null for a popup in POPUP_TYPES_WITHOUT_MENU 1`] = `<div />`;

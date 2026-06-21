@@ -1,0 +1,12 @@
+.info {
+  max-width: 448px;
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.toggle {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.extensionForm {
+  gap: var(--b-spacing-m);
+}

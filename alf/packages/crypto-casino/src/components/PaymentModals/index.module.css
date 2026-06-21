@@ -1,0 +1,11 @@
+.wrapper {
+  flex-direction: row;
+  width: 100%;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    width: 976px;
+  }
+}

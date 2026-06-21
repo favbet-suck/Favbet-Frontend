@@ -1,0 +1,7 @@
+.btn {
+  width: 100%;
+}
+
+.info {
+  margin: 0 var(--b-spacing-xxs);
+}

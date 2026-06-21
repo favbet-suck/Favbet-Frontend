@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`CheckboxLabel should render correct layout 1`] = `
+<div>
+  <div
+    component="span"
+  >
+    web.personaloffice.documents.consent.reading1
+     
+    <div
+      color="txt_link"
+      target="_blank"
+      to="/notice-of-biometric-data-consent"
+    >
+      web.personaloffice.documents.consent.reading2
+    </div>
+    web.personaloffice.documents.consent.reading3
+  </div>
+</div>
+`;

@@ -1,0 +1,25 @@
+.container {
+  max-width: 340px;
+  margin: 100px auto;
+  background: var(--bg_color_7);
+  color: var(--txt_color_3);
+  text-align: center;
+}
+
+.icon {
+  margin: 0 auto;
+}
+
+.congrats {
+  color: var(--txt_color_3);
+  font-size: var(--b-font-size-l);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.createdMessage {
+  color: var(--txt_color_3);
+}
+
+.playButton {
+  width: 100%;
+}

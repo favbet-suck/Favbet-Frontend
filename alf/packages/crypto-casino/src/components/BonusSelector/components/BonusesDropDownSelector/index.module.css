@@ -1,0 +1,91 @@
+.bonusWrapper {
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-m);
+  background: var(--bg_color_9);
+
+  &::before {
+    content: '';
+    position: absolute;
+    transition: opacity 0.2s ease;
+    opacity: 1;
+    background: linear-gradient(
+        90deg,
+        var(--bonus-gradient-color-1) 0%,
+        var(--bonus-gradient-color-2) 100%
+      ),
+      var(--bg_color_9);
+    inset: 0;
+  }
+
+  &.autoselectedBonus::before {
+    background: linear-gradient(
+        90deg,
+        var(--bonus-gradient-color-3) 0%,
+        var(--bonus-gradient-color-4) 100%
+      ),
+      var(--bg_color_9);
+  }
+}
+
+.bonusSelectorItem {
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  padding: 0 var(--b-spacing-s);
+  cursor: pointer;
+  gap: var(--b-spacing-mxxs);
+}
+
+.bonusImage {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+
+  &.noBonus {
+    opacity: 0.6;
+  }
+}
+
+.itemText {
+  flex-grow: 1;
+}
+
+.iconWrapper {
+  width: 44px;
+  height: 44px;
+}
+
+.toggleIcon {
+  transform: rotate(90deg);
+  transition: transform 0.2s ease;
+}
+
+.bonusesDropdown {
+  overflow: hidden;
+}
+
+.dropdownOpenned {
+
+  &.bonusWrapper::before {
+    opacity: 0;
+  }
+
+  .toggleIcon {
+    transform: rotate(-90deg);
+  }
+}
+
+.singleItem {
+
+  .bonusSelectorItem {
+    cursor: default;
+  }
+}
+
+@media (--mobileS) {
+
+  .bonusSelectorItem {
+    gap: var(--b-spacing-s);
+  }
+}

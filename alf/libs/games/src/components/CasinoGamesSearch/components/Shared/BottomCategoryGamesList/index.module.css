@@ -1,0 +1,36 @@
+.bottomCategoryGames {
+  padding-bottom: var(--b-spacing-s);
+  padding-inline-start: var(--b-spacing-m);
+  padding-inline-end: var(--b-spacing-m);
+}
+
+.bottomCategoryGamesMinimised {
+  padding-right: var(--b-spacing-s);
+  padding-left: var(--b-spacing-s);
+}
+
+.searchGameSectionTitle {
+  font-size: var(--b-font-size-l);
+}
+
+.searchGameSectionTitleWrapper {
+  padding-bottom: var(--b-spacing-s);
+}
+
+.recommendedHeaderDesktop {
+  padding-top: var(--b-spacing-mxxs);
+}
+
+@media (--desktop) {
+
+  .searchGamesList {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+@media (--mobileTablet) {
+
+  .bottomCategoryGames {
+    padding-bottom: var(--b-spacing-l);
+  }
+}

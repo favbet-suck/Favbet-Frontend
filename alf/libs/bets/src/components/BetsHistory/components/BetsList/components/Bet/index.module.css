@@ -1,0 +1,46 @@
+.container {
+  margin-bottom: var(--b-spacing-m);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.betItemContainer {
+  width: 50%;
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.betItem,
+.moreEventsButton,
+.betItemContainer {
+  background: var(--po_bg_card);
+}
+
+.multipleItem:nth-child(odd):after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: var(--b-border-width-xs);
+  height: 100%;
+  background: var(--po_line_1);
+}
+
+[dir='rtl'] .multipleItem:nth-child(odd):after {
+  right: auto;
+  left: 0;
+}
+
+[dir='rtl'] .eventsButtonIcon {
+  transform: rotate(180deg);
+}
+
+.singleItem {
+  width: 100%;
+}
+
+@media (--desktop) {
+
+  .container {
+    overflow: var(--bets-border-overflow, visible);
+    border-radius: var(--bets-border-radius, 0);
+  }
+}

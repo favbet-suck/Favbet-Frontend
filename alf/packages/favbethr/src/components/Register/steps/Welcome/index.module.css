@@ -1,0 +1,11 @@
+.helpHint {
+  margin-top: var(--b-spacing-ms) !important;
+}
+
+.haveAnAccount {
+  text-decoration: underline;
+}
+
+.rulesWrapper {
+  margin-top: var(--b-spacing-s);
+}

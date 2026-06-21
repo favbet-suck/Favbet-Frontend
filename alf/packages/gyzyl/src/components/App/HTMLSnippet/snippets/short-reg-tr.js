@@ -1,0 +1,1 @@
+export default '<span class="cookie-privacy">Jedelleri ýerleşdirmek we pul çykarmak üçin şahsy maglumatlary dolduryň <a href="/uk/personal-office/profile/data" class="link" target="_blank" rel="noopener noreferrer">Профілі</a>.</span><style> .cookie-privacy{color: var(--txt_color_4);} .link{color: var(--accent_color_5); text-decoration: underline}</style>';

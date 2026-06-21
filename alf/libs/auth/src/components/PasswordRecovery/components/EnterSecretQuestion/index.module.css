@@ -1,0 +1,22 @@
+.submitButton {
+  margin-top: var(--b-spacing-ms);
+}
+
+.questionLabel {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.errorWrap {
+  margin-top: var(--b-spacing-l);
+}
+
+.error {
+  color: var(--state_error);
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-regular);
+}
+
+.submitButton:disabled {
+  opacity: var(--opacityDisabled);
+  cursor: not-allowed;
+}

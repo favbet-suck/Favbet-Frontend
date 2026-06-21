@@ -1,0 +1,62 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "free-spin-bonuses-history-list-2"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "free-spin-bonuses-history-list-2": {
+        "type": "free-spin-bonuses-history-list",
+        "config": {
+          "isHeaderBackShow": false
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "free-spin-bonuses-history-list-2"
+        ]
+      ]
+    },
+    "components": {
+      "free-spin-bonuses-history-list-2": {
+        "type": "free-spin-bonuses-history-list",
+        "config": {
+          "isHeaderBackShow": false
+        }
+      }
+    }
+  }
+}

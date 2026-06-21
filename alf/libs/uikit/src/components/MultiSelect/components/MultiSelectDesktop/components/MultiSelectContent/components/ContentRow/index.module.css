@@ -1,0 +1,62 @@
+.option {
+  padding: var(--b-spacing-s);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.option + .option {
+  border-top: var(--b-border-width-xs) solid var(--input_dropdown_border);
+}
+
+.secondary.option + .option {
+  border-top: var(--b-border-width-xs) solid var(--input_02_dropdown_border);
+}
+
+.xs {
+  height: 30px;
+}
+
+.s {
+  height: 40px;
+}
+
+.m {
+  height: 48px;
+}
+
+.option .labelClassName,
+.option .checkboxClassName {
+  color: var(--b-checkbox-label-color, var(--input_help_txt));
+}
+
+.checkedClassName .checkboxClassName {
+  color: var(--accent_color_2);
+}
+
+.checkedClassName .labelClassName {
+  color: var(--b-checkbox-label-color, var(--input_dropdown_txt_2));
+}
+
+.option:hover .checkboxClassName {
+  color: var(--accent_color_2);
+}
+
+.option:hover .labelClassName {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.option .labelClassNameSecondary,
+.option .checkboxClassNameSecondary {
+  color: var(--input_02_help_txt);
+}
+
+.checkedClassNameSecondary .checkboxClassNameSecondary,
+.checkedClassNameSecondary .labelClassNameSecondary,
+.option:hover .labelClassNameSecondary,
+.option:hover .checkboxClassNameSecondary {
+  color: var(--input_02_dropdown_txt_2);
+}
+
+.hideCheckbox {
+  display: none;
+}

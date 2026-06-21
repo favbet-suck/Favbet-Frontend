@@ -1,0 +1,32 @@
+.sliderImage {
+  box-shadow: none;
+}
+
+.slider {
+  padding: var(--b-spacing-xxs) var(--b-spacing-mxxs);
+}
+
+@media (--tablet), (--desktop) {
+
+  .sliderContainer {
+    padding: 0;
+  }
+}
+
+@media (--tablet) {
+
+  .sliderWrapper {
+    padding: 0;
+  }
+}
+
+@media (--desktop) {
+
+  .slider {
+    padding: 0;
+  }
+
+  .sliderWrapper {
+    padding: var(--b-spacing-xxs) var(--b-spacing-m);
+  }
+}

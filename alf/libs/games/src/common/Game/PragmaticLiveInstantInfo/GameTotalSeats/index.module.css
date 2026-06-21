@@ -1,0 +1,26 @@
+.totalSeats {
+  position: absolute;
+  z-index: 1;
+  top: 8px;
+  left: 0;
+  padding: var(--b-spacing-xxs) var(--b-spacing-xs);
+  border-radius: 0 var(--b-spacing-xxs) var(--b-spacing-xxs) 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: var(--txt_color_4);
+}
+
+.totalSeatsUnderTags {
+  top: 36px;
+}
+
+.totalSeatsUnderTagsMinimisedGameCard {
+  top: 31px;
+}
+
+.totalSeatsUnderTwoTags {
+  top: 59px;
+}
+
+.icon {
+  margin-inline-end: 2px;
+}

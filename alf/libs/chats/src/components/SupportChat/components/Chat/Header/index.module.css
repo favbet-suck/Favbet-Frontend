@@ -1,0 +1,5 @@
+.header {
+  flex-grow: 0;
+  background-color: var(--bg_color_1);
+  color: var(--txt_color_4);
+}

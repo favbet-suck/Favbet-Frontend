@@ -1,0 +1,25 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`GlobalError adds wrapper class name when classNames includes wrapper property 1`] = `
+<div>
+  <div
+    class="box wrapper wrapperClass"
+  >
+    <div
+      data-testid="AlertNotification"
+    />
+  </div>
+</div>
+`;
+
+exports[`GlobalError does not add wrapper class name when classNames does not include wrapper property 1`] = `
+<div>
+  <div
+    class="box wrapper"
+  >
+    <div
+      data-testid="AlertNotification"
+    />
+  </div>
+</div>
+`;

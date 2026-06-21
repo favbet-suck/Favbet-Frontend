@@ -1,0 +1,45 @@
+.ro-footer--brandWrap {
+  display: flex;
+  justify-content: center;
+  min-height: 50px;
+}
+
+.ro-footer--brandInfo {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  max-width: 930px;
+}
+
+.ro-footer--brandInfo__txt {
+  color: #7085ae;
+  font-size: 14px;
+  text-align: center;
+}
+
+.ro-footer--brandInfo__icon {
+  width: 100%;
+  height: 100%;
+}
+
+@media screen and (max-width: 950px) {
+  .ro-footer--brandInfo {
+    padding-inline-start: 20px;
+    padding-inline-end: 20px;
+  }
+}
+
+@media screen and (max-width: 630px) {
+  .ro-footer--partners__imgWrap {
+    max-width: 45px;
+    height: 22px;
+    margin-inline-end: 8px;
+    margin-inline-start: 8px;
+  }
+}
+
+.copyright {
+  margin: 9px 0;
+  font-size: 12px;
+  color: #7085ae;
+}

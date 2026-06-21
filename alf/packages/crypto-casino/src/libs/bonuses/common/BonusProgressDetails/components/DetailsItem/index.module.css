@@ -1,0 +1,11 @@
+.noOpacity {
+  opacity: 1;
+}
+
+.notDisabled {
+  opacity: 1 !important;
+}
+
+.itemValueText {
+  height: var(--b-spacing-l);
+}

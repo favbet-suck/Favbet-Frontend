@@ -1,0 +1,16 @@
+.panKeeper {
+  position: relative;
+  min-height: 230px;
+}
+
+.link {
+  text-decoration: underline;
+}
+
+.link:hover {
+  text-decoration: none;
+}
+
+.dropDownIcon {
+  margin-inline-end: var(--b-spacing-s);
+}

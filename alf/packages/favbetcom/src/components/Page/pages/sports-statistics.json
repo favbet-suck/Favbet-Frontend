@@ -1,0 +1,58 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "statistics",
+      "pageTitle": "Statistics",
+      "pageTitleTranslation": "seo.statistics.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["f5b690c5-d27a-48b5-adb3-ff9ed8cff110"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "f5b690c5-d27a-48b5-adb3-ff9ed8cff110": {
+        "_id": "f5b690c5-d27a-48b5-adb3-ff9ed8cff110",
+        "category": "General",
+        "config": {},
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "pandascore-iframe-proxy",
+        "id": "f5b690c5-d27a-48b5-adb3-ff9ed8cff110"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false,
+      "headerColorScheme": ""
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["94533ea4-da83-41bf-ba9a-1bd0196a4f82"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "94533ea4-da83-41bf-ba9a-1bd0196a4f82": {
+        "_id": "94533ea4-da83-41bf-ba9a-1bd0196a4f82",
+        "category": "General",
+        "config": {},
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "pandascore-iframe-proxy",
+        "id": "94533ea4-da83-41bf-ba9a-1bd0196a4f82"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false
+    }
+  }
+}

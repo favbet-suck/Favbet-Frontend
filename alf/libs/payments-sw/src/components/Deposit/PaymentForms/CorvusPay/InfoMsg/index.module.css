@@ -1,0 +1,14 @@
+.link {
+  margin-inline-start: var(--b-spacing-xxs);
+  color: var(--po_txt_color_1);
+}
+
+.corvusLink {
+  margin-inline-end: var(--b-spacing-xxs);
+}
+
+.cardIcon {
+  width: auto;
+  height: 30px;
+  margin-inline-end: var(--b-spacing-m);
+}

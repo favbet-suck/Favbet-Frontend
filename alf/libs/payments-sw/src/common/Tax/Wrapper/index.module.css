@@ -1,0 +1,15 @@
+.container {
+  padding-bottom: var(--b-spacing-s);
+  border-bottom: var(--b-border-width-xs) solid var(--line_color_3);
+}
+
+.header {
+  margin-top: var(--b-spacing-m);
+  padding: var(--b-spacing-xs) 0;
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.body {
+  padding: var(--b-spacing-s) 0;
+}

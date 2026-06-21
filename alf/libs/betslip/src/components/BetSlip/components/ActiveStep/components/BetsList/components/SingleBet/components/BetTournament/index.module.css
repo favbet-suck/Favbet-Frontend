@@ -1,0 +1,14 @@
+.header {
+  background-color: var(--betslip_bg_color_4);
+}
+
+.sportIcon {
+  flex-shrink: 0;
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.tournament {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

@@ -1,0 +1,31 @@
+.showMoreButton {
+  margin: var(--b-spacing-m) auto 0;
+}
+
+.skeletWrapper {
+  margin-top: 0;
+  padding: var(--b-spacing-ms);
+}
+
+.skeletHeight {
+  height: 207px;
+  margin-top: var(--b-spacing-s);
+}
+
+.skeletHeight:first-child {
+  margin-top: 0;
+}
+
+@media (--mobileS) {
+
+  .skeletHeight {
+    height: 217px;
+  }
+}
+
+@media (--desktopBonuses) {
+
+  .skeletHeight {
+    height: 132px;
+  }
+}

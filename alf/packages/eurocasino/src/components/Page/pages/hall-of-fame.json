@@ -1,0 +1,107 @@
+{
+  "/hall-of-fame": {
+      "general": {
+          "pageConfig": {
+              "pageName": "hall-of-fame",
+              "pageTitle": "hall-of-fame",
+              "pageTitleTranslation": "seo.hall-of-fame.title",
+              "userSegments": [],
+              "canonicalTag": []
+          }
+      },
+      "desktop": {
+          "layout": {
+              "type": "oneColumn",
+              "columns": [
+                  [
+                      "7a672af3-202a-41df-9524-725046a80bac",
+                      "481772bd-6fc8-4ce0-9aa9-53c30f5ba0qw"
+                  ]
+              ],
+              "columnsWithIndependentScroll": []
+          },
+          "components": {
+              "7a672af3-202a-41df-9524-725046a80bac": {
+                  "_id": "7a672af3-202a-41df-9524-725046a80bac",
+                  "category": "General",
+                  "config": {},
+                  "target": [
+                      "nativeScreen",
+                      "page",
+                      "header",
+                      "footer"
+                  ],
+                  "title": "Custom",
+                  "type": "hall-of-fame",
+                  "id": "7a672af3-202a-41df-9524-725046a80bac"
+              },
+              "481772bd-6fc8-4ce0-9aa9-53c30f5ba0qw": {
+                    "_id": "481772bd-6fc8-4ce0-9aa9-53c30f5ba0qw",
+                    "category": "General",
+                    "config": {},
+                    "target": [
+                        "nativeScreen",
+                        "page",
+                        "header",
+                        "footer"
+                    ],
+                    "title": "Custom",
+                    "type": "footer-breadcrumbs-microdata",
+                    "id": "481772bd-6fc8-4ce0-9aa9-53c30f5ba0qw"
+                }
+          },
+          "pageConfig": {
+              "isHeaderVisible": true,
+              "isFooterVisible": true,
+              "isNavMenuVisible": true
+          }
+      },
+      "mobile": {
+          "layout": {
+              "type": "oneColumn",
+              "columns": [
+                  [
+                      "b221ff92-29f1-4a51-8ef0-4614aa826567",
+                      "481772bd-6fc8-4ce0-9aa9-53c30f5ba0tt"
+                  ]
+              ],
+              "columnsWithIndependentScroll": []
+          },
+          "components": {
+              "b221ff92-29f1-4a51-8ef0-4614aa826567": {
+                  "category": "General",
+                  "config": {},
+                  "target": [
+                      "nativeScreen",
+                      "page",
+                      "header",
+                      "footer"
+                  ],
+                  "title": "Custom",
+                  "type": "hall-of-fame",
+                  "id": "b221ff92-29f1-4a51-8ef0-4614aa826567",
+                  "_id": "b221ff92-29f1-4a51-8ef0-4614aa826567"
+              },
+              "481772bd-6fc8-4ce0-9aa9-53c30f5ba0tt": {
+                    "_id": "481772bd-6fc8-4ce0-9aa9-53c30f5ba0tt",
+                    "category": "General",
+                    "config": {},
+                    "target": [
+                        "nativeScreen",
+                        "page",
+                        "header",
+                        "footer"
+                    ],
+                    "title": "Custom",
+                    "type": "footer-breadcrumbs-microdata",
+                    "id": "481772bd-6fc8-4ce0-9aa9-53c30f5ba0tt"
+                }
+          },
+          "pageConfig": {
+              "isHeaderVisible": true,
+              "isFooterVisible": true,
+              "isNavMenuVisible": true
+          }
+      }
+  }
+}

@@ -1,0 +1,9 @@
+.track {
+  position: absolute;
+  transform: translate(0%, -50%);
+  height: 10px;
+  z-index: 1;
+  background-color: var(--txt_color_2);
+  border-radius: 5px;
+  cursor: pointer;
+}

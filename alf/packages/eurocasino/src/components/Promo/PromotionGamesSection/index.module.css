@@ -1,0 +1,60 @@
+.wrapper {
+  width: 100%;
+}
+
+.gamesContainer {
+  padding: var(--b-spacing-l) var(--b-spacing-m);
+}
+
+.sectionTitleWrapper {
+  max-width: 100%;
+}
+
+.sectionContent {
+  width: 100%;
+}
+
+.gamesListWrapper {
+  width: 100%;
+}
+
+.gamesListClass {
+  margin: calc(-1 * 5px);
+}
+
+.gameItemClass {
+  margin: var(--b-spacing-s) var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xs);
+}
+
+.takePartButtonWrapper {
+  width: 100%;
+}
+
+.takePartButton {
+  width: 100%;
+  max-width: 328px;
+}
+
+.showMoreClass {
+  margin: var(--b-spacing-s) var(--b-spacing-xs);
+  padding: var(--b-spacing-m);
+  border-radius: var(--b-border-radius-m);
+  background: var(--bg_color_2);
+}
+
+.showMoreTextClass {
+  color: var(--accent_color_2) !important;
+  text-align: center;
+}
+
+@media (--desktop), (--tablet) {
+
+  .gameItemClass {
+    margin: var(--b-spacing-mxxs) var(--b-spacing-xs);
+  }
+
+  .showMoreClass {
+    margin: var(--b-spacing-mxxs) var(--b-spacing-s);
+  }
+}

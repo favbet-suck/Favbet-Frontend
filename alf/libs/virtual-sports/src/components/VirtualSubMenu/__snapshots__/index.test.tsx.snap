@@ -1,0 +1,40 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`VirtualSubMenu should filter menu items by user segments 1`] = `
+<div>
+  <mocked
+    mainmenuitems="[object Object]"
+    originalcomponent="SubMenu"
+    secondaryitems="[object Object]"
+  />
+</div>
+`;
+
+exports[`VirtualSubMenu should render SubMenu with correct props on desktop 1`] = `
+<div>
+  <mocked
+    mainmenuitems="[object Object]"
+    originalcomponent="SubMenu"
+    secondaryitems="[object Object]"
+  />
+</div>
+`;
+
+exports[`VirtualSubMenu should render SubMenu without UserSettings on mobile 1`] = `
+<div>
+  <mocked
+    mainmenuitems="[object Object]"
+    originalcomponent="SubMenu"
+  />
+</div>
+`;
+
+exports[`VirtualSubMenu should render menu items from feed providers 1`] = `
+<div>
+  <mocked
+    mainmenuitems="[object Object]"
+    originalcomponent="SubMenu"
+    secondaryitems="[object Object]"
+  />
+</div>
+`;

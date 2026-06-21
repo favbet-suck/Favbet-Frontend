@@ -1,0 +1,122 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "guest",
+        "logged-out"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "register"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "register-banner"
+        }
+      },
+      "register": {
+        "type": "register",
+        "config": {
+          "isShowStepsLine": true,
+          "afterSuccessAction": "autoLogin",
+          "isSubHeaderShown": false,
+          "isShowSupport": false,
+          "isWithCloseButton": true,
+          "steps": [
+            {
+              "type": "welcome",
+              "config": {
+                "snippetId": "register-first-step-title"
+              }
+            },
+            {
+              "type": "personal-info",
+              "config": {
+                "minDateOffset": {
+                  "years": 90
+                },
+                "maxDateOffset": {
+                  "years": 18
+                },
+                "defaultCountryCode": "TM",
+                "disableCountrySelect": true,
+                "isNeedValidButton": true,
+                "phoneMaskAllowedCountries": [
+                  "ua"
+                ]
+              }
+            },
+            {
+              "type": "secret-question"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "register"
+        ]
+      ]
+    },
+    "components": {
+      "register": {
+        "type": "register",
+        "config": {
+          "isShowStepsLine": true,
+          "isSubHeaderShown": false,
+          "afterSuccessAction": "autoLogin",
+          "isShowSupport": false,
+          "isWithCloseButton": true,
+          "steps": [
+            {
+              "type": "welcome",
+              "config": {
+                "snippetId": "register-first-step-title"
+              }
+            },
+            {
+              "type": "personal-info",
+              "config": {
+                "minDateOffset": {
+                  "years": 90
+                },
+                "maxDateOffset": {
+                  "years": 18
+                },
+                "defaultCountryCode": "TM",
+                "disableCountrySelect": true,
+                "isNeedValidButton": true,
+                "phoneMaskAllowedCountries": [
+                  "ua"
+                ]
+              }
+            },
+            {
+              "type": "secret-question"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

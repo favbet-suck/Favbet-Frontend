@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@account/src/components/VerificationDocuments should render VerificationDocuments without "isShowNeedHelpLink" 1`] = `
+<div>
+  <div
+    class="stepperContainer"
+  />
+</div>
+`;

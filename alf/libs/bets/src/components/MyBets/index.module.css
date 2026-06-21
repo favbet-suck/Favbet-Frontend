@@ -1,0 +1,17 @@
+.container {
+  /*background: var(--betslip_bg_color_1);*/
+}
+
+.accordion {
+  background: transparent;
+}
+
+.line,
+.openBody {
+  border-bottom: var(--b-border-width-xs) solid var(--betslip_line_1);
+}
+
+.link {
+  display: flex;
+  width: 100%;
+}

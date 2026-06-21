@@ -1,0 +1,12 @@
+.promoTitle {
+  width: 100%;
+  min-height: 75px;
+}
+
+.titleWrapper {
+  width: 100%;
+}
+
+.subTitle {
+  text-transform: none;
+}

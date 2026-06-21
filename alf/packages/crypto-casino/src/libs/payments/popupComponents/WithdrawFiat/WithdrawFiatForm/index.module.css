@@ -1,0 +1,47 @@
+.formWrapper {
+  height: 100%;
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-spacing-ms);
+  height: 100%;
+}
+
+.stickyFooter {
+  position: sticky;
+  z-index: 5;
+  bottom: 0;
+  width: 100%;
+  margin-top: auto;
+  padding-top: var(--b-spacing-s);
+  background: var(--bg_color_1);
+}
+
+.amountInput {
+  padding-right: var(--b-spacing-xxl);
+}
+
+.amountContainer {
+  flex: 1;
+  gap: var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .stickyFooter {
+    padding-top: var(--b-spacing-ms);
+    padding-bottom: var(--b-spacing-m);
+  }
+}
+
+.infoMessageWrapper {
+  border: none;
+  background-color: var(--po_bg_color_2);
+}
+
+.infoMessageText {
+  color: var(--input_help_txt) !important;
+  font-size: var(--b-font-size-s);
+}

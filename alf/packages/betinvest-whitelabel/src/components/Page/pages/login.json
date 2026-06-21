@@ -1,0 +1,170 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "login",
+      "pageTitle": "login",
+      "pageTitleTranslation": "seo.head.title",
+      "userSegments": [
+        "guest",
+        "logged-out"
+      ],
+      "metaDescription": null,
+      "canonicalTag": [],
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "login"
+        ]
+      ]
+    },
+    "components": {
+      "login": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowSupport": false,
+          "isNewHeaderGuestSections": true,
+          "hideNeedHelpLabel": true,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showCaptchaSection": false,
+                  "showForgotPasswordSection": true,
+                  "snippetId": "login-title"
+                }
+              }
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "login-stepper",
+        "id": "login"
+      },
+      "banner": {
+        "target": [
+          "page",
+          "footer"
+        ],
+        "category": "General",
+        "title": "HTML Snippet",
+        "type": "html-snippet",
+        "config": {
+          "id": "login-banner",
+          "title": ""
+        },
+        "id": "banner"
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "header",
+          "banner",
+          "login"
+        ]
+      ]
+    },
+    "components": {
+      "login": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowSupport": false,
+          "isNewHeaderGuestSections": true,
+          "hideNeedHelpLabel": true,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showForgotPasswordSection": true,
+                  "snippetId": "login-title"
+                }
+              }
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "login-stepper",
+        "id": "login"
+      },
+      "banner": {
+        "target": [
+          "page"
+        ],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "2px",
+          "navigation": {
+            "arrows": false,
+            "dots": {
+              "background": false,
+              "position": "outside"
+            }
+          },
+          "rotation": "slides",
+          "slides": [
+            {
+              "name": "Main banner 1",
+              "source": "Image",
+              "defaultImageLink": "/minio/claps/Banners/Sign-In-Sign-Up-Banners/sign-in-banner/sign-in-mob.webp",
+              "defaultImageLinkDark": "/minio/claps/Banners/Sign-In-Sign-Up-Banners/sign-in-banner/sign-in-mob.webp",
+              "images": [],
+              "tablet": {
+                "defaultImageLink": "/minio/claps/Banners/Sign-In-Sign-Up-Banners/sign-in-banner/sign-in-mob.webp"
+              },
+              "userSegments": [],
+              "from": "2021-12-22T16:35:00.000Z",
+              "to": null
+            }
+          ]
+        },
+        "id": "banner-2"
+      },
+      "header": {
+        "category": "General",
+        "config": {},
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "title": "Custom",
+        "type": "header-close",
+        "id": "header"
+      }
+    }
+  }
+}

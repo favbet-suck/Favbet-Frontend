@@ -1,0 +1,24 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`payments-sw/src/common/PaymentCarousel/PaymentMethodSlide should render text passed with props 1`] = `
+<div>
+  <div
+    align="center"
+    class="methodSlide "
+    data-role="slide"
+    data-testid="targetBox"
+    direction="column"
+    justify="end"
+  >
+    <mocked
+      align="center"
+      breed="R"
+      class="paymentMethodName"
+      color="po_txt_color_3"
+      originalcomponent="AText"
+    >
+      Epay
+    </mocked>
+  </div>
+</div>
+`;

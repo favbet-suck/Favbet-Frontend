@@ -1,0 +1,20 @@
+.itemWrapper {
+  align-items: center;
+  height: 44px;
+  margin-right: var(--b-spacing-xs);
+  padding: var(--b-spacing-s);
+}
+
+.activeCurrency {
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--po_bg_card);
+}
+
+@media (--desktop) {
+
+  .itemWrapper:hover {
+    border-radius: var(--b-border-radius-m);
+    background-color: var(--po_bg_card);
+    cursor: pointer;
+  }
+}

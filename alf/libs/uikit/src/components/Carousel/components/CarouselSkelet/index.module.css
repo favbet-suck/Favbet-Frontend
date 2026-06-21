@@ -1,0 +1,24 @@
+@keyframes skeletShimmer {
+  0% {
+    background-position: -100vw 0;
+  }
+  100% {
+    background-position: 100vw 0;
+  }
+}
+.skeletBlock {
+  width: 100vw;
+  height: 100%;
+  animation: skeletShimmer 4s both infinite linear;
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 18%,
+      var(--line_skeleton_2) 33%
+    );
+  background-size: 100vw 300px;
+  position: absolute;
+  left: 0;
+  top: 0;
+}

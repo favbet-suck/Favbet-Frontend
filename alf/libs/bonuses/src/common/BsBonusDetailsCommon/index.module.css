@@ -1,0 +1,48 @@
+.root {
+  max-width: 520px;
+}
+
+.status {
+  --paddingLeft: var(--b-spacing-ms);
+  position: relative;
+  top: -5px; /* should be 4, but wrapper has some strange invisible 1px border */
+  left: calc(-1 * var(--paddingLeft));
+  align-self: flex-start;
+  padding: 0 var(--b-spacing-m) 0 var(--paddingLeft);
+}
+
+.bonusProgressDetails {
+  margin: 0;
+}
+
+.descriptionTitle {
+  width: 100%;
+  margin-bottom: var(--b-spacing-s);
+  padding-bottom: var(--b-spacing-s);
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.acceptButtonContainer {
+  width: 100%;
+  padding-top: var(--b-spacing-m);
+  background: var(--po_bg_body);
+}
+
+.acceptButtonContainer.withNavMenu {
+  bottom: 70px;
+}
+
+@media (--mobile) {
+
+  .status {
+    --paddingLeft: var(--b-spacing-m);
+  }
+
+  .acceptButtonContainer {
+    position: sticky;
+    z-index: 5;
+    bottom: 0;
+    left: 0;
+    padding: 0;
+  }
+}

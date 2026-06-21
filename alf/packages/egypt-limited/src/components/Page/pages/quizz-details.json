@@ -1,0 +1,80 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "quizz-details",
+      "pageTitle": "quizz-details",
+      "pageTitleTranslation": "seo.quizz-details.title",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/quizz-details/:quizId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["quizzes-details"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "quizzes-details": {
+        "target": ["nativeScreen", "page"],
+        "_id": "quizzes-details-1",
+        "category": "Quizzes",
+        "title": "Quizzes Details",
+        "type": "quizzes-details",
+        "id": "quizzes-details-1"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  },
+  "tablet": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["quizzes-details-2"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "quizzes-details-2": {
+        "target": ["nativeScreen", "page"],
+        "_id": "quizzes-details-2",
+        "category": "Quizzes",
+        "title": "Quizzes Details",
+        "type": "quizzes-details",
+        "id": "quizzes-details-2"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["quizzes-details-3"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "quizzes-details-3": {
+        "target": ["nativeScreen", "page"],
+        "_id": "quizzes-details-3",
+        "category": "Quizzes",
+        "title": "Quizzes Details",
+        "type": "quizzes-details",
+        "id": "quizzes-details-3"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  }
+}

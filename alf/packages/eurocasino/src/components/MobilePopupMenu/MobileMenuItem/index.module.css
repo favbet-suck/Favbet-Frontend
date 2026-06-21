@@ -1,0 +1,10 @@
+.itemContainer {
+  width: 100%;
+  padding: 10px;
+  background-color: var(--casino_menu_bg);
+}
+
+.itemImg {
+  width: 24px;
+  height: 24px;
+}

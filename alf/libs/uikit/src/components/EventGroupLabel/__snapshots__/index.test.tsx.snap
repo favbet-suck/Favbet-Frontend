@@ -1,0 +1,43 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/EventGroupLabel should render EventGroupLabel with default params 1`] = `
+<div>
+  <div
+    class="box label firstGroup  justify_center align_center"
+  >
+    <span
+      class="base general f_xs center bold l_normal"
+    >
+      1
+    </span>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/EventGroupLabel should render EventGroupLabel with event eventGroup 1`] = `
+<div>
+  <div
+    class="box label secondGroup  justify_center align_center"
+  >
+    <span
+      class="base general f_xs center bold l_normal"
+    >
+      2
+    </span>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/EventGroupLabel should render EventGroupLabel with event eventGroup equal 3 1`] = `
+<div>
+  <div
+    class="box label thirdGroup  justify_center align_center"
+  >
+    <span
+      class="base general f_xs center bold l_normal"
+    >
+      3
+    </span>
+  </div>
+</div>
+`;

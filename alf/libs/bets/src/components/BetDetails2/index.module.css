@@ -1,0 +1,10 @@
+.detailsWrapper {
+  width: 100%;
+}
+
+@media (--mobileTablet) {
+
+  .betsHistoryDetails {
+    padding: var(--b-spacing-m) var(--b-spacing-s);
+  }
+}

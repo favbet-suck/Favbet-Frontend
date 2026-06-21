@@ -1,0 +1,36 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@payments-sw/src/components/CheckboxLabel should render correct layout when withoutToken is true 1`] = `
+<div>
+  <span
+    class="base general f_m left"
+  >
+    web.balance.deposit.abon.accept
+     
+    <a
+      class="base general f_m left"
+      href="accept_info"
+      rel="noopener noreferrer"
+      target="_blank"
+    >
+      web.balance.deposit.abon.terms
+    </a>
+  </span>
+</div>
+`;
+
+exports[`@payments-sw/src/components/CheckboxLabel should renders CheckboxLabel 1`] = `
+<div>
+  <div>
+    balance.deposit.form.abon.accept
+    <a
+      class="link"
+      href="accept_info"
+      rel="noopener noreferrer"
+      target="_blank"
+    >
+      balance.deposit.form.abon.terms
+    </a>
+  </div>
+</div>
+`;

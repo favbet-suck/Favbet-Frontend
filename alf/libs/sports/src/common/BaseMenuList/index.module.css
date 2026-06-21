@@ -1,0 +1,7 @@
+.wrapper {
+  margin-bottom: var(--b-spacing-xs);
+  padding: 0 var(--b-spacing-s) var(--b-spacing-s) var(--b-spacing-s);
+  border-bottom-right-radius: var(--b-border-radius-xs);
+  border-bottom-left-radius: var(--b-border-radius-xs);
+  background: var(--sm_bg_color_4);
+}

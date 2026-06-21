@@ -1,0 +1,34 @@
+.currencyWrapper {
+  width: fit-content;
+  min-width: 112px;
+  height: 48px;
+  margin-top: var(--b-spacing-ms);
+  border-radius: var(--b-border-radius-custom);
+  background-color: var(--input_bg_color_1);
+}
+
+.currencyContainer {
+  justify-content: flex-end;
+  height: 100%;
+  padding: var(--b-spacing-xs);
+}
+
+.currencyDisplay {
+  cursor: pointer;
+}
+
+.currencyText {
+  text-wrap: nowrap;
+}
+
+.icon {
+  padding: var(--b-spacing-s) var(--b-spacing-s) var(--b-spacing-s)
+    var(--b-spacing-ms);
+}
+
+@media (--mobileTablet) {
+
+  .customScreenPopupClass {
+    top: 0;
+  }
+}

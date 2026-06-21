@@ -1,0 +1,137 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "category",
+      "pageTitle": "category",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/sports/tournament/:sportName/:tournamentId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [false, false, true],
+      "columns": [
+        ["casino-categories-sidebar"],
+        [
+          "fe8cce43-3eb3-490a-b9e4-c911589457a0",
+          "491f1dea-9625-47a7-94d7-5b9468a1f79b",
+          "prematch-breadcrumbs-microdata"
+        ],
+        ["betslip-local-8"]
+      ],
+      "stickyComponents": ["betslip-local-8"]
+    },
+    "components": {
+      "casino-categories-sidebar": {
+        "_id": "casino-categories-sidebar",
+        "category": "General",
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "casino-categories-sidebar",
+        "id": "casino-categories-sidebar"
+      },
+      "prematch-breadcrumbs-microdata": {
+        "type": "prematch-breadcrumbs-microdata"
+      },
+      "fe8cce43-3eb3-490a-b9e4-c911589457a0": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "491f1dea-9625-47a7-94d7-5b9468a1f79b": {
+        "type": "sports-book-preMatch-tournament-events",
+        "config": {
+          "paginationType": false,
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": ["decimal"]
+        }
+      },
+      "betslip-local-8": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "cd299590-cae0-48c4-9b13-411386f84a36",
+          "a60ff110-d133-4d58-9313-8f86a28f882b",
+          "prematch-breadcrumbs-microdata"
+        ]
+      ]
+    },
+    "components": {
+      "prematch-breadcrumbs-microdata": {
+        "type": "prematch-breadcrumbs-microdata"
+      },
+      "cd299590-cae0-48c4-9b13-411386f84a36": {
+        "type": "sports-book-preMatch-category-events-extended",
+        "config": {
+          "paginationType": false,
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": ["decimal"]
+        }
+      },
+      "a60ff110-d133-4d58-9313-8f86a28f882b": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

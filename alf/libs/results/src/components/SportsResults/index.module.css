@@ -1,0 +1,23 @@
+.container {
+  background-color: var(--sports-result-bg, var(--bg_color_6));
+}
+
+.showMoreContainer {
+  margin-top: var(--b-spacing-s);
+  padding: var(--b-spacing-s) 0 var(--b-spacing-xl);
+  border-top: 1px solid var(--line_color_1);
+}
+
+.showMore {
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-bold);
+}
+
+@media (--desktop) {
+
+  .showMoreContainer {
+    margin-top: 0;
+    padding: var(--b-spacing-m) 0 var(--b-spacing-xxl);
+    border-top: none;
+  }
+}

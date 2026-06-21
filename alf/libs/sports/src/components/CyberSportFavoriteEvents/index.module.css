@@ -1,0 +1,17 @@
+.widget {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.live {
+  min-width: 50px;
+  padding: var(--b-spacing-xxs) var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--line_accent_color_1);
+  color: var(--line_bg_1);
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.userLoader {
+  height: 372px;
+}

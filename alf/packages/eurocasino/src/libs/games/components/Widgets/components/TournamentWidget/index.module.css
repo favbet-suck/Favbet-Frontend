@@ -1,0 +1,117 @@
+.wrapper {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 116px;
+  padding: var(--b-spacing-m);
+  overflow: hidden;
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--bg_color_2);
+  gap: var(--b-spacing-m);
+}
+
+.bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('./images/bg-desktop.png');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+.tournamentTitle {
+  align-items: start;
+  max-width: 300px;
+  margin-bottom: calc(-1 * var(--b-spacing-s));
+}
+
+.prizeSize {
+  font-size: var(--b-font-size-xxl);
+}
+
+.timerWrapper {
+  margin-left: auto;
+}
+
+.title {
+  text-align: center;
+}
+
+.wrapperCarousel {
+  width: 338px;
+}
+
+.carousel {
+  width: 100%;
+  height: 100px;
+}
+
+@media screen and (max-width: 1300px) {
+
+  .wrapperCarousel {
+    width: 200px;
+  }
+}
+
+@media screen and (max-width: 1150px) {
+
+  .wrapperCarousel {
+    display: none;
+  }
+}
+
+@media (--tabletS) {
+
+  .wrapperCarousel {
+    display: flex;
+    width: 387px;
+  }
+
+  .carousel {
+    height: 90px;
+  }
+}
+
+@media (--mobile) {
+
+  .wrapperCarousel {
+    display: flex;
+    width: 300px;
+  }
+
+  .carousel {
+    height: 80px;
+  }
+
+  .wrapper {
+    gap: var(--b-spacing-ms) !important;
+  }
+}
+
+@media (--tabletS), (--mobile) {
+
+  .bg {
+    background-image: url('./images/bg-mobile.png');
+  }
+
+  .wrapper {
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: auto;
+    min-height: 249px;
+    gap: var(--b-spacing-m);
+  }
+
+  .tournamentTitle {
+    margin-right: auto;
+  }
+
+  .timerWrapper {
+    margin-top: auto;
+  }
+}

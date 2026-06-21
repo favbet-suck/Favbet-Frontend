@@ -1,0 +1,32 @@
+.infoMessage {
+  max-width: 100%;
+  padding: var(--info-message-padding);
+  font-weight: var(--info-message-font-weight, var(--b-font-weight-bold));
+}
+
+.iconWrap {
+  display: flex;
+}
+
+.additionalInfoBlock {
+  padding: var(--payments-view-additional-message-padding, var(--b-spacing-s));
+  border-radius: var(--b-border-radius-m);
+  background-color: var(
+    --payments-view-additional-message-background-color,
+    var(--notification_bg_color_1)
+  );
+}
+
+@media (--desktop) {
+
+  .pageWrap {
+    padding: var(--b-spacing-m);
+  }
+}
+
+@media (--mobileTablet) {
+
+  .pageWrap {
+    padding: var(--b-spacing-s) 0;
+  }
+}

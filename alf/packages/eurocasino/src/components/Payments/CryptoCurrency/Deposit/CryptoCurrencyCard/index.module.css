@@ -1,0 +1,19 @@
+.cardWrapper {
+  margin-top: var(--b-spacing-s);
+  border: var(--b-border-width-xs) solid var(--po_line_1);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--po_bg_card);
+}
+
+.walletInfo {
+  height: 60px;
+  cursor: pointer;
+}
+
+@media (--mobileTablet) {
+
+  .walletInfo {
+    height: auto;
+    border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+  }
+}

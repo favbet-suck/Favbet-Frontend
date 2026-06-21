@@ -1,0 +1,42 @@
+.general {
+  width: 100%;
+  margin-bottom: var(--b-spacing-m);
+  padding-inline-start: var(--b-spacing-s);
+}
+
+.showMoreOverflow {
+  max-height: 74px;
+  overflow: hidden;
+}
+
+.typesContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--b-spacing-xs);
+  width: 100%;
+  margin-top: var(--b-spacing-xs);
+}
+
+.showMoreSystems {
+  margin-top: var(--b-spacing-xs);
+}
+
+.singleBet {
+  display: inline-block;
+}
+
+.singleBet .changeTypeContainer {
+  margin-top: var(--b-spacing-xs);
+  margin-inline-start: var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .general {
+    padding-inline-start: 0;
+  }
+
+  .singleBet .changeTypeContainer {
+    margin-inline-start: 0;
+  }
+}

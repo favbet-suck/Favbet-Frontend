@@ -1,0 +1,15 @@
+.fakeBackground {
+  width: 100%;
+  height: 500px;
+  background-color: #ffe4c4ff;
+}
+
+.overlayContent {
+  width: 300px;
+  height: 300px;
+}
+
+.overlayContentWrapper {
+  display: flex;
+  flex-direction: column;
+}

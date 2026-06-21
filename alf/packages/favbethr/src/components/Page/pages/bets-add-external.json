@@ -1,0 +1,41 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": []
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "bets-from-external"
+        ]
+      ]
+    },
+    "components": {
+      "bets-from-external": {
+        "type": "bets-from-external",
+        "config": {}
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "bets-from-external"
+        ]
+      ]
+    },
+    "components": {
+      "bets-from-external": {
+        "type": "bets-from-external",
+        "config": {}
+      }
+    }
+  }
+}

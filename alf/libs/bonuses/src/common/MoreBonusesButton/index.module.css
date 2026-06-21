@@ -1,0 +1,14 @@
+.moreBonusesButton {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--b-spacing-s);
+}
+
+@media (--desktopBonuses) {
+
+  .moreBonusesButton {
+    min-width: 160px;
+    margin: 0 auto;
+    margin-top: var(--b-spacing-ms);
+  }
+}

@@ -1,0 +1,68 @@
+.container {
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 48px;
+  background: var(--line_bg_8);
+}
+
+.participants {
+  width: 100%;
+  padding-inline-start: var(--b-spacing-xs);
+}
+
+.participantMain {
+  display: grid;
+  padding: var(--b-spacing-xs) 0;
+  line-height: var(--b-line-height-normal);
+}
+
+.participantName {
+  height: 16px;
+  padding-inline-end: var(--b-spacing-s);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.sportIconWrapper {
+  position: absolute;
+  inset: 0 0 0 auto;
+}
+
+html[dir='rtl'] .sportIconWrapper {
+  inset: 0 auto 0 0;
+}
+
+.sportIcon {
+  display: block;
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+}
+
+html[dir='rtl'] .sportIcon {
+  right: unset;
+  left: -6px;
+  transform: rotateY(180deg);
+}
+
+.serving:after {
+  content: '';
+  display: inline-block;
+  position: absolute;
+  z-index: 1;
+  top: calc(50% - 3px);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--state_favorite);
+  inset-inline-start: calc(100% - 8px);
+}
+
+.redCard {
+  position: absolute;
+  top: calc(50% - var(--b-spacing-s));
+  right: 0;
+  width: 10px;
+  height: 14px;
+  border-radius: var(--b-border-radius-xs);
+  background: var(--state_error);
+}

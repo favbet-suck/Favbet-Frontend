@@ -1,0 +1,61 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/promos/promotions/"
+        },
+        {
+          "path": "/promos/promotions/all/"
+        },
+        {
+          "path": "/promos/promotions/casino/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "promotions",
+          "recently-completed-promotions"
+        ]
+      ]
+    },
+    "components": {
+      "promotions": {
+        "type": "promotions",
+        "config": {}
+      },
+      "recently-completed-promotions": {
+        "type": "recently-completed-promotions",
+        "config": {}
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "promotions",
+          "recently-completed-promotions"
+        ]
+      ]
+    },
+    "components": {
+      "promotions": {
+        "type": "promotions",
+        "config": {}
+      },
+      "recently-completed-promotions": {
+        "type": "recently-completed-promotions",
+        "config": {}
+      }
+    }
+  }
+}

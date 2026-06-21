@@ -1,0 +1,735 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "casino-gm",
+      "pageTitle": "casino",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/casino-test-for-auditors/"
+        },
+        {
+          "path": "/casino-test-for-auditors/:categoryId/"
+        },
+        {
+          "path": "/casino-test-for-auditors/:providerId/all/"
+        },
+        {
+          "path": "/casino-test-for-auditors/collections/:collectionId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumnFullHd",
+      "columns": [
+        ["casino-categories-sidebar"],
+        ["banner-1", "casino-games-1", "casino-bread-crumbs-microdata-1"]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "casino-categories-sidebar": {
+        "target": [],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-categories-sidebar",
+        "id": "casino-categories-sidebar",
+        "_id": "casino-categories-sidebar"
+      },
+      "casino-bread-crumbs-microdata-1": {
+        "target": ["page", "header", "footer"],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-bread-crumbs-microdata",
+        "id": "casino-bread-crumbs-microdata-1",
+        "_id": "casino-bread-crumbs-microdata-1"
+      },
+      "casino-games-1": {
+        "target": ["nativeScreen", "page"],
+        "_id": "casino-games-1",
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "casino",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "main_casino_feed",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/allGamesCasino.png",
+            "lobbyActive": "/minio/games/categories-icons/allGamesCasinoActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favorites.png",
+            "recentlyPlayed": "/",
+            "recentlyPlayedActive": "/",
+            "recommended": "/minio/games/categories-icons/recommended.png",
+            "recommendedActive": "/minio/games/categories-icons/recommendedActive.png"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "/",
+          "showRecommendedCategory": true,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": true,
+          "inhouseJackpotImage": "/",
+          "showJackpotTickers": true,
+          "jackpots": [
+            {
+              "providerId": "10231",
+              "jackpotCode": "",
+              "jackpotImage": "/minio/jackpot/pateplay_jp_logo@2x.png",
+              "jackpotAction": "/casino/pateplay/all"
+            }
+          ],
+          "showAnimation": false,
+          "showTags": true,
+          "showProvidersTags": true,
+          "showGameNames": false,
+          "promotionsURL": "/promos/promotions/casino/",
+          "categoriesRows": [
+            {
+              "rows": 3,
+              "categoryName": "hot"
+            }
+          ],
+          "positionRecommendedCategory": 2
+        },
+        "type": "casino-games",
+        "id": "casino-games-1"
+      },
+      "banner-1": {
+        "target": ["page"],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "350px",
+          "navigation": {
+            "arrows": true,
+            "dots": {
+              "background": false,
+              "position": "inside"
+            }
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": true,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "14323e1f-244a-4ba3-b9fc-e228bcbc7562",
+              "name": "Happy Monday (не удалять)",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/happymonday/1852x350_desktop_eng.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/happymonday/1852x350_desktop_ua (2).png",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/happy_monday/",
+              "userSegments": [],
+              "from": "2023-10-09T00:00:00.000Z",
+              "to": "2023-10-09T23:59:00.000Z"
+            },
+            {
+              "id": "193d5e00-0076-46b0-83ca-19a8c51aaab5",
+              "name": "Amusnet Grand Tournament",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/amusnet.grand.tournament/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/amusnet.grand.tournament/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/tournament/amusnet_grand_tournament/",
+              "userSegments": [],
+              "from": "2023-10-04T00:00:00.000Z",
+              "to": "2023-10-09T23:59:00.000Z"
+            },
+            {
+              "id": "72d1a5df-b697-47e9-a11c-fdd6938cde40",
+              "name": "Octoberfest",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/octoberfest/1852x350_desktop_eng.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/octoberfest/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/tournament/octoberfest/",
+              "userSegments": [],
+              "from": "2023-10-02T00:00:00.000Z",
+              "to": "2023-10-09T23:59:00.000Z"
+            },
+            {
+              "id": "159c9bc9-86ff-48f1-8ae5-810c2cd1da1f",
+              "name": "Cash Blast",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/playson/cash.blast/1852x350_desktop_eng.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/playson/cash.blast/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/cash_blast/",
+              "userSegments": [],
+              "from": "2023-10-05T00:00:00.000Z",
+              "to": "2023-10-08T23:59:00.000Z"
+            },
+            {
+              "id": "75daecb8-395b-46cf-bbcf-ccd10a437d72",
+              "name": "Big Money Bang",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/3oaks/bmb.october/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/3oaks/bmb.october/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/big_money_bang_october/",
+              "userSegments": [],
+              "from": "2023-10-05T00:00:00.000Z",
+              "to": "2023-10-11T23:59:00.000Z"
+            },
+            {
+              "id": "4349239d-0bc0-49d0-a8e8-3943f29698fb",
+              "name": "Golden Fortune",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/smartsoft/goldenfortune/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/smartsoft/goldenfortune/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/golden_gortune/",
+              "userSegments": [],
+              "from": "2023-10-05T00:00:00.000Z",
+              "to": "2023-10-30T23:59:00.000Z"
+            },
+            {
+              "id": "e7f768c5-c440-44c2-8fd3-e6413d08d66e",
+              "name": "Grand Holiday",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/spinomenal/grandholiday/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/spinomenal/grandholiday/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/grand_holiday/",
+              "userSegments": [],
+              "from": "2023-10-02T00:00:00.000Z",
+              "to": "2024-02-28T23:59:00.000Z"
+            },
+            {
+              "id": "06607835-bb0c-424c-b54e-59fccb4a2ba1",
+              "name": "Boldplay",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/porv/bold.play/1852x350_desktop_eng@2x.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/porv/bold.play/1852x350_desktop_ukr@2x.png",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/casino/boldplay/all/",
+              "userSegments": [],
+              "from": "2023-09-27T00:00:00.000Z",
+              "to": "2023-10-12T23:59:00.000Z"
+            },
+            {
+              "id": "b5a0f70f-0b60-4d74-be2c-56cc184b621e",
+              "name": "Jackpot",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/jackpot/eng.update/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/jackpot/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/favbet_jackpot/",
+              "userSegments": [],
+              "from": "2023-10-03T00:00:00.000Z",
+              "to": "2023-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "b906ca4f-bce5-4282-bb4e-6d2f97a93592",
+              "name": "aviatrix",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/aviatrix/updateprize.flight/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/aviatrix/updateprize.flight/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/prize_flight/",
+              "userSegments": [],
+              "from": "2023-08-30T00:00:00.000Z",
+              "to": "2023-11-30T23:59:00.000Z"
+            },
+            {
+              "id": "c09c0a01-f313-4df4-b3bf-3a0f29f91be0",
+              "name": "Non Stop Drop",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/playson/nonstopdrop/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/playson/nonstopdrop/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/non_stop_drop/",
+              "userSegments": [],
+              "from": "2023-08-14T00:00:00.000Z",
+              "to": "2024-06-30T23:59:00.000Z"
+            },
+            {
+              "id": "e0065a86-fa83-47d2-b2b5-245629e743f4",
+              "name": "DnW24",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/pragmatic.play/dropsandwins.2324/1852x350_desktop_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/pragmatic.play/dropsandwins.2324/1852x350_desktop_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/drops_wins/",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2024-03-06T23:59:00.000Z"
+            },
+            {
+              "id": "f7928682-240c-4af6-8f0c-bf2f2b3d6a19",
+              "name": "game-copy",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/spinomenal/new.games/25ua/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/game.promo/spinomenal/new.games/25ua/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/casino/show-game/spinomenal/wolf-fang-ancient-greece/?playMode=real",
+              "userSegments": [],
+              "from": "2023-08-17T00:00:00.000Z",
+              "to": "2023-09-05T23:59:00.000Z"
+            },
+            {
+              "id": "08fd56ab-7636-421e-89dd-29bb613f2c67",
+              "name": "Game promo",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/yggdrasil/3ua/1852x350_desktop_eng@2x.jpg",
+              "images": [],
+              "action": "URL",
+              "url": "/casino/launch-redirect/yggdrasil/?playMode=real&desktopGameCode=orcas-wild-bonanza&mobileGameCode=orcas-wild-bonanza",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-06-06T23:59:00.000Z"
+            }
+          ]
+        },
+        "id": "banner-1",
+        "_id": "banner-1"
+      },
+      "97e77bd8-3503-4aea-be0c-3a182ee9cf29": {
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "_id": "97e77bd8-3503-4aea-be0c-3a182ee9cf29",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-in-house-jackpot-in-banner",
+        "id": "97e77bd8-3503-4aea-be0c-3a182ee9cf29"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        ["banner-2", "casino-games-2", "casino-bread-crumbs-microdata-2"]
+      ],
+      "stickyComponents": [],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "casino-bread-crumbs-microdata-2": {
+        "target": ["page", "header", "footer"],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-bread-crumbs-microdata",
+        "id": "casino-bread-crumbs-microdata-2",
+        "_id": "casino-bread-crumbs-microdata-2"
+      },
+      "casino-games-2": {
+        "target": ["nativeScreen", "page"],
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "casino",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "main_casino_feed",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/allGamesCasino.png",
+            "lobbyActive": "/minio/games/categories-icons/allGamesCasinoActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favorites.png",
+            "recentlyPlayed": "/",
+            "recentlyPlayedActive": "/",
+            "recommended": "/minio/games/categories-icons/recommended.png",
+            "recommendedActive": "/minio/games/categories-icons/recommendedActive.png"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "/",
+          "showRecommendedCategory": true,
+          "positionRecommendedCategory": 2,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": true,
+          "inhouseJackpotImage": "/minio/jackpot/jackpot-in-house-mobile.png",
+          "showJackpotTickers": true,
+          "jackpots": [
+            {
+              "providerId": "10231",
+              "jackpotCode": "",
+              "jackpotImage": "/minio/jackpot/pateplay_jp_logo@2x.png",
+              "jackpotAction": "/casino/pateplay/all"
+            }
+          ],
+          "showAnimation": false,
+          "showTags": true,
+          "showProvidersTags": true,
+          "showGameNames": false,
+          "promotionsURL": "/promos/promotions/casino/",
+          "tournamentsURL": "",
+          "categoriesRows": [
+            {
+              "rows": 4,
+              "categoryName": "hot"
+            }
+          ]
+        },
+        "type": "casino-games",
+        "id": "casino-games-2",
+        "_id": "casino-games-2"
+      },
+      "banner-2": {
+        "target": ["page"],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "arrows": false,
+            "dots": {
+              "background": false,
+              "position": "inside"
+            }
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": true,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "8b29bd2e-0103-46cf-bd56-3d5f67e9253c",
+              "name": "Happy Monday (не удалять)",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/happymonday/812x150_mobile_eng.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/happymonday/812x150_mobile_ua (2).png",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/happy_monday/",
+              "userSegments": [],
+              "from": "2023-10-09T00:00:00.000Z",
+              "to": "2023-10-09T23:59:00.000Z"
+            },
+            {
+              "id": "d292c652-6d88-45ba-9da1-5771a938cb5e",
+              "name": "Amusnet Grand Tournament",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/amusnet.grand.tournament/812x150_mobile_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/amusnet.grand.tournament/812x150_mobile_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/tournament/amusnet_grand_tournament/",
+              "userSegments": [],
+              "from": "2023-10-04T00:00:00.000Z",
+              "to": "2023-10-09T23:59:00.000Z"
+            },
+            {
+              "id": "76cc317d-1d5a-44e4-8bf5-408c6c059b5f",
+              "name": "Octoberfest",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/octoberfest/812x150_mobile_eng.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/octoberfest/812x150_mobile_ua.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/tournament/octoberfest/",
+              "userSegments": [],
+              "from": "2023-10-02T00:00:00.000Z",
+              "to": "2023-10-09T23:59:00.000Z"
+            },
+            {
+              "id": "4757b447-511e-4f63-9a1d-e1bfc6a72fa9",
+              "name": "Cash Blast",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/playson/cash.blast/812x150_mobile_eng.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/playson/cash.blast/812x150_mobile_ua.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/cash_blast/",
+              "userSegments": [],
+              "from": "2023-10-05T00:00:00.000Z",
+              "to": "2023-10-08T23:59:00.000Z"
+            },
+            {
+              "id": "bdfa776c-e175-47c9-b622-7fdd4f66a51c",
+              "name": "Big Money Bang",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/3oaks/bmb.october/812x150_mobile_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/3oaks/bmb.october/812x150_mobile_ua.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/big_money_bang_october/",
+              "userSegments": [],
+              "from": "2023-10-05T00:00:00.000Z",
+              "to": "2023-10-11T23:59:00.000Z"
+            },
+            {
+              "id": "071284d7-4936-4172-92d3-5c5b9672736b",
+              "name": "Golden Fortune",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/smartsoft/goldenfortune/812x150_mobile_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/smartsoft/goldenfortune/812x150_mobile_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/golden_gortune/",
+              "userSegments": [],
+              "from": "2023-10-05T00:00:00.000Z",
+              "to": "2023-10-30T23:59:00.000Z"
+            },
+            {
+              "id": "e75bdf3c-3cb4-44d5-8ced-5b2648a0c265",
+              "name": "Grand Holiday",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/spinomenal/grandholiday/812x150_mobile_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/spinomenal/grandholiday/812x150_mobile_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/grand_holiday/",
+              "userSegments": [],
+              "from": "2023-10-02T00:00:00.000Z",
+              "to": "2024-02-28T23:59:00.000Z"
+            },
+            {
+              "id": "19c1e287-df7d-4403-bc90-3feddc1e13ed",
+              "name": "Boldplay",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/porv/bold.play/812x150_mobile_eng@2x.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/porv/bold.play/812x150_mobile_ukr@2x.png",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/casino/boldplay/all/",
+              "userSegments": [],
+              "from": "2023-09-27T00:00:00.000Z",
+              "to": "2023-10-12T23:59:00.000Z"
+            },
+            {
+              "id": "596e1b54-bb5b-4b79-94fe-03fc25346d28",
+              "name": "Jackpot",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/jackpot/eng.update/812x150_mobile_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/jackpot/812x150_mobile_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/favbet_jackpot/",
+              "userSegments": [],
+              "from": "2023-10-03T00:00:00.000Z",
+              "to": "2023-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "12359988-8098-49ef-b940-4cb45e67964e",
+              "name": "aviatrix",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/aviatrix/updateprize.flight/812x150_mobile_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/aviatrix/updateprize.flight/812x150_mobile_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/prize_flight/",
+              "userSegments": [],
+              "from": "2023-08-30T00:00:00.000Z",
+              "to": "2023-11-30T23:59:00.000Z"
+            },
+            {
+              "id": "29e71833-9901-440e-a63d-7f09a25db87e",
+              "name": "Non Stop Drop",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/playson/nonstopdrop/812x150_mobile_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/playson/nonstopdrop/812x150_mobile_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/non_stop_drop/",
+              "userSegments": [],
+              "from": "2023-08-14T00:00:00.000Z",
+              "to": "2024-06-30T23:59:00.000Z"
+            },
+            {
+              "id": "f4499c6b-d21a-4953-8128-a515d0252b84",
+              "name": "dnw24",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/pragmatic.play/dropsandwins.2324/812x150_mobile_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/pragmatic.play/dropsandwins.2324/812x150_mobile_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/drops_wins/",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2024-03-06T23:59:00.000Z"
+            },
+            {
+              "id": "e505fcd4-2729-47d9-9e0e-e63f9d50486c",
+              "name": "Game promo",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/yggdrasil/3ua/812x150_mobile_eng@2x.jpg",
+              "images": [],
+              "action": "URL",
+              "url": "/casino/launch-redirect/yggdrasil/?playMode=real&desktopGameCode=orcas-wild-bonanza&mobileGameCode=orcas-wild-bonanza",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-06-06T23:59:00.000Z"
+            }
+          ]
+        },
+        "id": "banner-2",
+        "_id": "banner-2"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  }
+}

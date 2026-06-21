@@ -1,0 +1,43 @@
+{
+  "general": {
+      "pageConfig": {
+          "pageName": "deposit-native",
+          "pageTitle": "deposit",
+          "pageTitleTranslation": "seo.deposit.title",
+          "userSegments": [],
+          "canonicalTag": [],
+          "routes": []
+      }
+  },
+  "desktop": {
+      "layout": {
+          "type": "oneColumnFullWidth",
+          "columns": [
+              []
+          ],
+          "columnsWithIndependentScroll": []
+      },
+      "components": {},
+      "pageConfig": {
+          "isHeaderVisible": false,
+          "isFooterVisible": false,
+          "isNavMenuVisible": false
+      }
+  },
+  "mobile": {
+      "layout": {
+          "type": "oneColumn",
+          "columns": [
+              []
+          ],
+          "columnsWithIndependentScroll": []
+      },
+      "components": {
+      },
+      "pageConfig": {
+          "isHeaderVisible": false,
+          "isFooterVisible": false,
+          "isNavMenuVisible": false
+      }
+  }
+}

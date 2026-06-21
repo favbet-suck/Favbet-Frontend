@@ -1,0 +1,27 @@
+.backBtn {
+  align-self: flex-start;
+}
+
+.backImage {
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.currencySign {
+  padding-inline-start: var(--b-spacing-xs);
+}
+
+.jackpotsInfoWindowWrapper {
+  position: fixed;
+  z-index: 11;
+  top: var(--header-height);
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  overflow-y: auto;
+  background-color: var(--bg_color_1);
+}
+
+.jackpotItemsWrapper {
+  width: 100%;
+}

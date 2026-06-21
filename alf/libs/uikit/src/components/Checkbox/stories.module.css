@@ -1,0 +1,32 @@
+.storyWrapper {
+  background-color: #fff;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+
+.checkboxWrapper .labelClassName,
+.checkboxWrapper .checkboxClassName {
+  opacity: 0.8;
+  color: var(--txt_color_1);
+}
+
+.checkedClassName .checkboxClassName,
+.checkedClassName .labelClassName,
+.checkboxWrapper:hover .labelClassName,
+.checkboxWrapper:hover .checkboxClassName {
+  color: var(--txt_color_1);
+}
+
+.checkboxWrapperSecond .labelClassNameSecond,
+.checkboxWrapperSecond .checkboxClassNameSecond {
+  opacity: 0.8;
+  color: var(--txt_color_3);
+}
+
+.checkedClassNameSecond .checkboxClassNameSecond,
+.checkedClassNameSecond .labelClassNameSecond,
+.checkboxWrapperSecond:hover .label,
+.checkboxWrapperSecond:hover .checkboxClassNameSecond {
+  color: var(--txt_color_3);
+}

@@ -1,0 +1,79 @@
+.general {
+  width: 100%;
+  background-color: var(--input_bg_color_1);
+}
+
+.triggerWrapper {
+  border-radius: var(--b-border-radius-xs);
+  border: var(--b-border-width-xs) solid var(--input_border_color_1);
+}
+
+.contentClass {
+  width: 100%;
+}
+
+.error .triggerWrapper {
+  border-bottom: var(--b-border-width-s) solid var(--input_border_error_1);
+}
+
+.success .triggerWrapper {
+  border-bottom: var(--b-border-width-s) solid var(--input_border_success_1);
+}
+
+.disabled {
+  pointer-events: none;
+  cursor: default;
+  background-color: var(--input_bg_color_2);
+}
+
+.plus {
+  line-height: var(--b-line-height-normal);
+  color: var(--input_txt);
+  font-family: var(--b-font-family-base);
+  font-weight: var(--b-font-weight-regular);
+}
+
+.s .plus {
+  font-size: var(--b-font-size-m);
+}
+
+.m .plus {
+  font-size: var(--b-font-size-l);
+}
+
+.code {
+  max-width: 100px;
+  min-width: 90px;
+  padding: 0 var(--b-spacing-s);
+  border-right: var(--b-border-width-xs) solid var(--input_border_color_1);
+  flex-basis: 20%;
+}
+
+.inputCode,
+.inputCode:focus {
+  border: none !important;
+  padding: 0;
+  padding-inline-start: var(--b-spacing-s);
+}
+
+.inputNumber,
+.inputNumber:focus {
+  border: none !important;
+}
+
+.icon {
+  z-index: 1;
+}
+
+.arrowDown {
+  z-index: 1;
+  cursor: pointer;
+}
+
+.arrowDown path {
+  fill: var(--input_txt);
+}
+
+.arrowUp {
+  transform: rotate(180deg);
+}

@@ -1,0 +1,29 @@
+.header {
+  font-size: var(--b-font-size-xxl);
+}
+
+.wrapper {
+  width: 100%;
+  gap: var(--b-spacing-m);
+}
+
+.infoText {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.loginButton,
+.loginButtonWrapper {
+  width: 100%;
+}
+
+@media (--tablet), (--desktop) {
+
+  .wrapper {
+    max-width: 490px;
+    gap: var(--b-spacing-ms);
+  }
+
+  .header {
+    font-size: var(--b-font-size-xxxxl);
+  }
+}

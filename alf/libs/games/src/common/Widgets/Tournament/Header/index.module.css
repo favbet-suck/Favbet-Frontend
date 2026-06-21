@@ -1,0 +1,41 @@
+.tournamentTitle {
+  align-items: flex-start;
+  max-width: 260px;
+}
+
+.title {
+  margin-bottom: var(--b-spacing-xxs);
+}
+
+.prizeSize {
+  margin-right: var(--b-spacing-mxs);
+  font-size: var(--b-font-size-xxxxl);
+}
+
+.infoIcon {
+  margin-left: var(--b-spacing-s);
+  cursor: pointer;
+}
+
+@media (max-width: 820px) {
+
+  .tournamentTitle {
+    max-width: 240px;
+  }
+}
+
+@media (max-width: 786px) {
+
+  .prizeSize {
+    margin-right: var(--b-spacing-s);
+    font-size: var(--b-font-size-xxxl);
+  }
+}
+
+@media (--tabletS), (--mobile) {
+
+  .tournamentTitle {
+    align-items: center;
+    max-width: 260px;
+  }
+}

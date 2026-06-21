@@ -1,0 +1,9 @@
+.toggleButton {
+  margin: 0 1px; /* to align with the counter */
+  color: var(--txt_color_1);
+}
+
+.categoriesDropdown {
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out;
+}

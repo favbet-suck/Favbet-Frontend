@@ -1,0 +1,135 @@
+.headerWrapper {
+  z-index: 24;
+  border-bottom: none !important;
+  background-color: var(--header_bg_color_1) !important;
+  box-shadow: unset !important;
+}
+
+.pageContainer {
+  background-color: var(--body_color_1);
+}
+
+.infoMessage {
+  align-items: center;
+  padding-top: 0;
+  padding-bottom: var(--b-spacing-m);
+  border-bottom: var(--b-border-width-s) solid var(--po_line_1);
+}
+
+.depositResultToast {
+  top: calc(var(--header-height) + var(--b-spacing-m));
+  padding: var(--b-spacing-mxxs);
+  border-radius: var(--b-border-radius-xl);
+}
+
+.depositResultToastCloseIcon {
+  display: none;
+}
+
+.depositResultToastMessage {
+  gap: var(--b-spacing-s);
+}
+
+.slide {
+  border-radius: var(--b-border-radius-m);
+}
+
+.notificationWrapper {
+  border-radius: var(--b-border-radius-m);
+}
+
+.notificationStatusWrapper {
+  background-color: var(--state_success);
+}
+
+.triggerContentActive {
+  border: 1px solid var(--input_border_focus_1);
+}
+
+.additionSelectContentStyle {
+  top: var(--b-spacing-xs);
+  border: 1px solid var(--line_color_1);
+  border-radius: var(--b-border-radius-xl);
+}
+
+/*AlertNotification styles */
+
+.typeIcon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+/*DefaultToast styles */
+
+.defaultToastClassName {
+  top: calc(var(--header-height) + var(--b-spacing-ms));
+  right: var(--b-spacing-ms);
+  left: auto;
+  width: 375px;
+  padding: var(--b-spacing-mxxs);
+  transform: none;
+}
+
+[dir='rtl'] .depositResultToast,
+[dir='rtl'] .withdrawalLimitToast {
+  right: unset;
+  left: 0;
+}
+
+@media (--tablet) {
+
+  .defaultToastClassName {
+    right: var(--b-spacing-m);
+    left: var(--b-spacing-m);
+    width: calc(100% - (var(--b-spacing-m) * 2));
+    max-width: 375px;
+  }
+
+  html[dir='rtl'] .defaultToastClassName {
+    right: auto;
+    left: var(--b-spacing-m);
+  }
+}
+
+@media (--mobileTablet) {
+
+  .defaultToastClassName {
+    top: calc(var(--header-height) + var(--b-spacing-m));
+    right: var(--b-spacing-m);
+    left: auto;
+    width: calc(100% - (var(--b-spacing-m) * 2));
+  }
+}
+
+.modalPageContentClassName {
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: var(--body_color_1);
+}
+
+.modalPageOverlayClassName {
+  backdrop-filter: blur(7.5px);
+}
+
+@media (--desktop) {
+
+  .modalPageContentClassName {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    min-height: 660px;
+    overflow: hidden;
+    border-radius: var(--b-border-radius-xxxxl);
+    background-color: var(--bg_color_2);
+    box-shadow: 0px 24px 250px 0px rgba(226, 112, 14, 0.3);
+  }
+
+  html[dir='rtl'] .defaultToastClassName {
+    right: unset;
+    left: var(--b-spacing-ms);
+  }
+
+  .infoMessage {
+    padding-top: var(--b-spacing-m);
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/casino/",
+          "end": true
+        },
+        {
+          "path": "/casino/:categoryId/",
+          "end": true
+        },
+        {
+          "path": "/casino/:providerId/all/",
+          "end": true
+        },
+        {
+          "path": "/casino/collections/:collectionId/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "banner",
+          "casino-games",
+          "casino-bread-crumbs-microdata"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "banner",
+        "config": {
+          "height": "300px",
+          "navigation": {
+            "dots": {
+              "background": false,
+              "position": "outside"
+            },
+            "arrows": true
+          },
+          "rotationInterval": 10,
+          "pauseRotationOnFocus": false,
+          "showOnlyFirstSlide": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/live/banner/1/1920x300_desktop_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/live/banner/1/1920x300_desktop_eng.png"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/images/casino/live/banner/1/1920x300_desktop_ukr.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/live/banner/1/1920x300_desktop_rus.png"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/live/banner/2/1920x300_desktop.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/live/banner/2/1920x300_desktop.png"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/images/casino/live/banner/2/1920x300_desktop.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/live/banner/2/1920x300_desktop.png"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "casino-games": {
+        "type": "casino-games",
+        "config": {
+          "casinoType": "casino",
+          "defaultFeed": "main_casino_feed",
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "showRecentlyPlayedCategory": false,
+          "showRecommendedCategory": true,
+          "showWagerSlotsCategory": false,
+          "showProviders": true,
+          "showProvidersTags": true,
+          "showGlobalJackpot": true,
+          "showGameProviders": false,
+          "showAnimation": false,
+          "showTags": true,
+          "showGameNames": true,
+          "showJackpotTickers": true,
+          "showInhouseJackpot": false,
+          "showInstaGamesView": false,
+          "globalJackpotImage": "/images/casino/jackpot/jackpot-general-desktop.png",
+          "globalJackpotAction": "/casino/jackpot",
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "placeholderImage": "/link/to/game-image-stub.png",
+          "promotionsURL": "/promos",
+          "tournamentsURL": "",
+          "positionRecommendedCategory": 1,
+          "jackpots": [
+            {
+              "providerId": "27",
+              "jackpotCode": "",
+              "jackpotAction": "/casino/egt/all/",
+              "jackpotImage": "/"
+            },
+            {
+              "jackpotAction": "/casino/egt/all/",
+              "jackpotImage": "/minio/jackpot/egypt-quest-logo.png",
+              "providerId": "27",
+              "jackpotCode": "EQ"
+            }
+          ],
+          "segmentedFeeds": []
+        }
+      },
+      "casino-bread-crumbs-microdata": {
+        "type": "casino-bread-crumbs-microdata"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "headerColorScheme": "secondary",
+      "isShowFloatingScrollToTopButton": true
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "banner",
+          "casino-games",
+          "casino-bread-crumbs-microdata"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "banner",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "dots": {
+              "background": false,
+              "position": "inside"
+            },
+            "arrows": false
+          },
+          "rotationInterval": 10,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/promo/417",
+              "defaultImageLink": "/images/casino/casino/banner/1/812x150_mobile_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/1/812x150_mobile_eng.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/1/812x150_mobile_rus.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/1/812x150_mobile_ukr.png"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/launch/spribe/aviator",
+              "defaultImageLink": "/images/casino/casino/banner/2/812x150_mobile_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/2/812x150_mobile_eng.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/2/812x150_mobile_rus.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/2/812x150_mobile_ukr.png"
+                }
+              ]
+            },
+            {
+              "id": "3",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/show-game/wazdantellyreels-mobile",
+              "defaultImageLink": "/images/casino/casino/banner/3/812x150_mobile.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/3/812x150_mobile.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/3/812x150_mobile.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/3/812x150_mobile.png"
+                }
+              ]
+            },
+            {
+              "id": "4",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/promo/424",
+              "defaultImageLink": "/images/casino/casino/banner/4/812x150_mobile_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/4/812x150_mobile_eng.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/4/812x150_mobile_rus.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/4/812x150_mobile_ukr.png"
+                }
+              ]
+            },
+            {
+              "id": "5",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/show-game/spinomenalpennyfruitsxtreme-mobile",
+              "defaultImageLink": "/images/casino/casino/banner/5/812x150_mobile_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/5/812x150_mobile_eng.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/5/812x150_mobile_rus.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/5/812x150_mobile_ukr.png"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "casino-games": {
+        "type": "casino-games",
+        "config": {
+          "casinoType": "casino",
+          "defaultFeed": "main_casino_feed",
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "showRecentlyPlayedCategory": false,
+          "showRecommendedCategory": true,
+          "showWagerSlotsCategory": false,
+          "showProviders": true,
+          "showProvidersTags": false,
+          "showGlobalJackpot": true,
+          "showGameProviders": false,
+          "showAnimation": false,
+          "showTags": true,
+          "showGameNames": true,
+          "showJackpotTickers": false,
+          "showInhouseJackpot": false,
+          "showInstaGamesView": false,
+          "globalJackpotImage": "/images/casino/jackpot/jackpot-general-mobile.png",
+          "globalJackpotAction": "/casino/jackpot",
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "placeholderImage": "/link/to/game-image-stub.png",
+          "promotionsURL": "/promos",
+          "tournamentsURL": "",
+          "positionRecommendedCategory": 1,
+          "jackpots": [
+            {
+              "providerId": "27",
+              "jackpotCode": "",
+              "jackpotAction": "/casino/egt/all/",
+              "jackpotImage": "/minio/jackpot/egt.png"
+            },
+            {
+              "jackpotAction": "/casino/egt/all/",
+              "jackpotImage": "/minio/casino/egt_EQ_jackpot_logo.png",
+              "providerId": "27",
+              "jackpotCode": "EQ"
+            }
+          ],
+          "segmentedFeeds": []
+        }
+      },
+      "casino-bread-crumbs-microdata": {
+        "type": "casino-bread-crumbs-microdata"
+      }
+    }
+  }
+}

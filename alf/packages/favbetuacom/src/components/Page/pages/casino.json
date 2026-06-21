@@ -1,0 +1,457 @@
+{
+    "general": {
+      "pageConfig": {
+        "pageName": "casino-gm",
+        "pageTitle": "casino",
+        "pageTitleTranslation": "seo.head.title",
+        "userSegments": [],
+        "metaDescription": null,
+        "canonicalTag": [],
+        "routes": []
+      }
+    },
+    "desktop": {
+      "layout": {
+        "type": "oneColumnFullHd",
+        "columns": [
+          [
+            "c315f7a1-2aba-4921-81d2-fb19827e075b",
+            "949e32c1-1ed8-4891-bb78-161f5d941d41",
+            "0e7ab39e-763a-49eb-9358-7315519967f2"
+          ]
+        ],
+        "columnsWithIndependentScroll": []
+      },
+      "components": {
+        "0e7ab39e-763a-49eb-9358-7315519967f2": {
+          "target": [
+            "page",
+            "header",
+            "footer"
+          ],
+          "category": "General",
+          "config": {},
+          "title": "Custom",
+          "type": "casino-bread-crumbs-microdata",
+          "id": "0e7ab39e-763a-49eb-9358-7315519967f2",
+          "_id": "0e7ab39e-763a-49eb-9358-7315519967f2"
+        },
+        "949e32c1-1ed8-4891-bb78-161f5d941d41": {
+          "target": [
+            "nativeScreen",
+            "page"
+          ],
+          "_id": "949e32c1-1ed8-4891-bb78-161f5d941d41",
+          "category": "Casino",
+          "title": "Casino Games",
+          "config": {
+            "casinoType": "casino",
+            "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+            "defaultFeed": "main_casino_feed",
+            "categoryLogos": {
+              "default": "/minio/games/categories-icons/default.png",
+              "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+              "lobby": "/minio/games/categories-icons/lobby.png",
+              "lobbyActive": "/minio/games/categories-icons/lobbyActive.png",
+              "favorites": "/minio/games/categories-icons/favoritesActive.png",
+              "favoritesActive": "/minio/games/categories-icons/favoritesActive.png",
+              "recentlyPlayed": "/",
+              "recentlyPlayedActive": "/",
+              "recommended": "/minio/games/categories-icons/recommended.png",
+              "recommendedActive": "/minio/games/categories-icons/recommendedActive.png"
+            },
+            "showSearch": true,
+            "showLobbyCategory": true,
+            "showFavoritesCategory": true,
+            "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites_new.png",
+            "showProviders": true,
+            "showRecentlyPlayedCategory": true,
+            "positionRecentlyPlayedCategory": 1,
+            "recentlyPlayedPlaceholderImage": "/",
+            "showRecommendedCategory": true,
+            "positionRecommendedCategory": 2,
+            "segmentedFeeds": [],
+            "showGlobalJackpot": false,
+            "showInhouseJackpot": false,
+            "inhouseJackpotImage": "/",
+            "showJackpotTickers": false,
+            "jackpots": [
+              {
+                "providerId": "10231",
+                "jackpotImage": "/minio/jackpot/pateplay_jp_logo@2x.png",
+                "jackpotAction": "",
+                "showJackpotWidget": true,
+                "showJackpotTickers": true
+              },
+              {
+                "providerId": "27",
+                "jackpotImage": "/",
+                "jackpotAction": "",
+                "showJackpotTickers": true,
+                "showJackpotWidget": true
+              },
+              {
+                "providerId": "27",
+                "jackpotCode": "EQ",
+                "jackpotImage": "/minio/jackpot/egypt-quest-logo.png",
+                "jackpotAction": "",
+                "showJackpotTickers": true,
+                "showJackpotWidget": true
+              },
+              {
+                "providerId": "10219",
+                "jackpotCode": "Clover Chance",
+                "jackpotImage": "/",
+                "showJackpotWidget": true,
+                "showJackpotTickers": true
+              },
+              {
+                "providerId": "147",
+                "jackpotImage": "/",
+                "showJackpotWidget": true,
+                "showJackpotTickers": true
+              },
+              {
+                "providerId": "121",
+                "jackpotImage": "/",
+                "showJackpotWidget": true,
+                "showJackpotTickers": true
+              },
+              {
+                "providerId": "48",
+                "jackpotImage": "/",
+                "showJackpotTickers": true,
+                "showJackpotWidget": true
+              }
+            ],
+            "showAnimation": false,
+            "showTags": true,
+            "showProvidersTags": true,
+            "showGameNames": false,
+            "showInstaGamesView": true,
+            "promotionsURL": "/promos/promotions/casino/",
+            "defaultRowsNumber": 3,
+            "categoriesRows": [
+              {
+                "rows": 3,
+                "categoryName": "hot"
+              }
+            ],
+            "widgetsList": [
+              {
+                "numberOfCategoriesBefore": 2,
+                "type": "realTimeWins",
+                "casinoType": "casino",
+                "delay": 2,
+                "widgetSettings": {}
+              },
+              {
+                "numberOfCategoriesBefore": 1,
+                "type": "tournament",
+                "showLeaderboard": true,
+                "tournamentId": "sweets_of_olympus",
+                "feedName": "pragmatic-promo",
+                "category": "all",
+                "delay": 2,
+                "widgetSettings": {}
+              },
+              {
+                "numberOfCategoriesBefore": 1,
+                "type": "collections",
+                "feedName": "widget-collections",
+                "widgetSettings": {}
+              },
+              {
+                "numberOfCategoriesBefore": 1,
+                "type": "jackpotCarousel",
+                "rotationSpeed": 0,
+                "widgetSettings": {}
+              }
+            ]
+          },
+          "type": "casino-games",
+          "id": "949e32c1-1ed8-4891-bb78-161f5d941d41"
+        },
+        "c315f7a1-2aba-4921-81d2-fb19827e075b": {
+          "_id": "c315f7a1-2aba-4921-81d2-fb19827e075b",
+          "category": "General",
+          "title": "Banner",
+          "type": "banner",
+          "target": [
+            "nativeScreen",
+            "page"
+          ],
+          "config": {
+            "height": "350px",
+            "navigation": {
+              "arrows": true,
+              "dots": {
+                "background": false,
+                "position": "outside"
+              }
+            },
+            "rotationInterval": 5,
+            "pauseRotationOnFocus": true,
+            "rotation": "pages",
+            "slides": [
+              {
+                "id": "4f045b07-c8f1-4cda-9842-a94a4261d894",
+                "name": "Treasures of Sun",
+                "source": "Image",
+                "defaultImageLink": "/images/casino/casino/banner/6/1920x300_desktop_eng.png",
+                "defaultImageLinkDark": "/images/casino/casino/banner/6/1920x300_desktop_eng.png",
+                "images": [
+                  {
+                    "lang": "uk",
+                    "imagePath": "/images/casino/casino/banner/6/1920x300_desktop_ukr.png",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/images/casino/casino/banner/6/1920x300_desktop_ukr.png"
+                  },
+                  {
+                    "lang": "en",
+                    "imagePath": "/images/casino/casino/banner/6/1920x300_desktop_eng.png",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/images/casino/casino/banner/6/1920x300_desktop_eng.png"
+                  }
+                ],
+                "tablet": {},
+                "action": "URL",
+                "url": "/promos/promo/treasures_of_sun/",
+                "userSegments": [],
+                "from": "2026-01-05T00:00:00.000Z",
+                "to": "2026-03-28T23:00:00.000Z"
+              }
+            ]
+          },
+          "id": "c315f7a1-2aba-4921-81d2-fb19827e075b"
+        }
+      },
+      "pageConfig": {
+        "isHeaderVisible": true,
+        "isFooterVisible": true,
+        "headerColorScheme": "secondary"
+      }
+    },
+    "mobile": {
+      "layout": {
+        "type": "oneColumn",
+        "columns": [
+          [
+            "06840ea4-e4aa-4d82-b0a7-bc2f9cfe443d",
+            "bec4d540-f43e-44c6-950f-20b16bfba53a",
+            "019e91d0-9c76-4483-a33a-53f9bc31131d"
+          ]
+        ],
+        "stickyComponents": [],
+        "columnsWithIndependentScroll": []
+      },
+      "components": {
+        "019e91d0-9c76-4483-a33a-53f9bc31131d": {
+          "target": [
+            "page",
+            "header",
+            "footer"
+          ],
+          "category": "General",
+          "config": {},
+          "title": "Custom",
+          "type": "casino-bread-crumbs-microdata",
+          "id": "019e91d0-9c76-4483-a33a-53f9bc31131d",
+          "_id": "019e91d0-9c76-4483-a33a-53f9bc31131d"
+        },
+        "bec4d540-f43e-44c6-950f-20b16bfba53a": {
+          "target": [
+            "nativeScreen",
+            "page"
+          ],
+          "category": "Casino",
+          "title": "Casino Games",
+          "config": {
+            "casinoType": "casino",
+            "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+            "defaultFeed": "main_casino_feed",
+            "categoryLogos": {
+              "default": "/minio/games/categories-icons/default.png",
+              "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+              "lobby": "/minio/games/categories-icons/lobby.png",
+              "lobbyActive": "/minio/games/categories-icons/lobbyActive.png",
+              "favorites": "/minio/games/categories-icons/favoritesActive.png",
+              "favoritesActive": "/minio/games/categories-icons/favoritesActive.png",
+              "recentlyPlayed": "/",
+              "recentlyPlayedActive": "/",
+              "recommended": "/minio/games/categories-icons/recommended.png",
+              "recommendedActive": "/minio/games/categories-icons/recommendedActive.png"
+            },
+            "showSearch": true,
+            "showLobbyCategory": true,
+            "showFavoritesCategory": true,
+            "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites_new.png",
+            "showProviders": true,
+            "showRecentlyPlayedCategory": true,
+            "positionRecentlyPlayedCategory": 1,
+            "recentlyPlayedPlaceholderImage": "/",
+            "showRecommendedCategory": true,
+            "positionRecommendedCategory": 2,
+            "segmentedFeeds": [],
+            "showGlobalJackpot": false,
+            "showInhouseJackpot": false,
+            "inhouseJackpotImage": "/minio/jackpot/jackpot-in-house-mobile.png",
+            "inhouseJackpotImageTablet": "/minio/jackpot/jackpot-in-house-tablet.png",
+            "showJackpotTickers": false,
+            "jackpots": [
+              {
+                "providerId": "10231",
+                "jackpotImage": "/minio/jackpot/pateplay_jp_logo@2x.png",
+                "jackpotAction": "",
+                "showJackpotWidget": true,
+                "showJackpotTickers": true
+              },
+              {
+                "providerId": "27",
+                "jackpotImage": "/",
+                "jackpotAction": "",
+                "showJackpotTickers": true,
+                "showJackpotWidget": true
+              },
+              {
+                "providerId": "27",
+                "jackpotImage": "/minio/jackpot/egypt-quest-logo.png",
+                "jackpotAction": "",
+                "jackpotCode": "EQ",
+                "showJackpotTickers": true,
+                "showJackpotWidget": true
+              },
+              {
+                "providerId": "10219",
+                "jackpotCode": "Clover Chance",
+                "jackpotImage": "/",
+                "showJackpotWidget": true,
+                "showJackpotTickers": true
+              },
+              {
+                "providerId": "147",
+                "jackpotImage": "/",
+                "showJackpotWidget": true,
+                "showJackpotTickers": true
+              },
+              {
+                "providerId": "121",
+                "jackpotImage": "/",
+                "showJackpotWidget": true,
+                "showJackpotTickers": true
+              },
+              {
+                "providerId": "48",
+                "jackpotImage": "/",
+                "showJackpotWidget": true,
+                "showJackpotTickers": true
+              }
+            ],
+            "showAnimation": false,
+            "showTags": true,
+            "showProvidersTags": true,
+            "showGameNames": false,
+            "showInstaGamesView": true,
+            "promotionsURL": "",
+            "tournamentsURL": "",
+            "defaultRowsNumber": 3,
+            "categoriesRows": [
+              {
+                "rows": 4,
+                "categoryName": "hot"
+              }
+            ],
+            "widgetsList": [
+              {
+                "numberOfCategoriesBefore": 2,
+                "type": "realTimeWins",
+                "casinoType": "casino",
+                "delay": 2,
+                "widgetSettings": {}
+              },
+              {
+                "numberOfCategoriesBefore": 1,
+                "type": "tournament",
+                "showLeaderboard": true,
+                "tournamentId": "sweets_of_olympus",
+                "feedName": "pragmatic-promo",
+                "category": "all",
+                "delay": 2,
+                "widgetSettings": {}
+              },
+              {
+                "numberOfCategoriesBefore": 1,
+                "type": "collections",
+                "feedName": "widget-collections",
+                "widgetSettings": {}
+              },
+              {
+                "numberOfCategoriesBefore": 1,
+                "type": "jackpotCarousel",
+                "rotationSpeed": 0,
+                "widgetSettings": {}
+              }
+            ]
+          },
+          "type": "casino-games",
+          "id": "bec4d540-f43e-44c6-950f-20b16bfba53a",
+          "_id": "bec4d540-f43e-44c6-950f-20b16bfba53a"
+        },
+        "06840ea4-e4aa-4d82-b0a7-bc2f9cfe443d": {
+          "_id": "06840ea4-e4aa-4d82-b0a7-bc2f9cfe443d",
+          "category": "General",
+          "title": "Banner",
+          "type": "banner",
+          "target": [
+            "nativeScreen",
+            "page"
+          ],
+          "config": {
+            "height": "150px",
+            "navigation": {
+              "arrows": false,
+              "dots": false
+            },
+            "rotationInterval": 5,
+            "pauseRotationOnFocus": true,
+            "rotation": "slides",
+            "slides": [
+              {
+                "id": "4f045b07-c8f1-4cda-9842-a94a4261d892",
+                "name": "Flip to Win",
+                "source": "Image",
+                "defaultImageLink": "/images/casino/casino/banner/6/812x150_mobile_eng.png",
+                "defaultImageLinkDark": "/images/casino/casino/banner/6/812x150_mobile_eng.png",
+                "images": [
+                  {
+                    "lang": "uk",
+                    "imagePath": "/images/casino/casino/banner/6/812x150_mobile_ukr.png",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/images/casino/casino/banner/6/812x150_mobile_ukr.png"
+                  },
+                  {
+                    "lang": "en",
+                    "imagePath": "/images/casino/casino/banner/6/812x150_mobile_eng.png",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/images/casino/casino/banner/6/812x150_mobile_eng.png"
+                  }
+                ],
+                "tablet": {},
+                "action": "URL",
+                "url": "/promos/promo/treasures_of_sun/",
+                "userSegments": [],
+                "from": "2026-01-05T00:00:00.000Z",
+                "to": "2026-03-28T23:00:00.000Z"
+              }
+            ]
+          },
+          "id": "06840ea4-e4aa-4d82-b0a7-bc2f9cfe443d"
+        }
+      },
+      "pageConfig": {
+        "isHeaderVisible": true,
+        "isFooterVisible": true,
+        "headerColorScheme": "secondary"
+      }
+    }
+  }

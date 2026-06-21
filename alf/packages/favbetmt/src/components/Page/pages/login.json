@@ -1,0 +1,89 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "guest",
+        "logged-out"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "login"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "login-banner"
+        }
+      },
+      "login": {
+        "type": "login-stepper",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowSupport": false,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showForgotPasswordSection": true,
+                  "snippetId": "login-title"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "login"
+        ]
+      ]
+    },
+    "components": {
+      "login": {
+        "type": "login-stepper",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowSupport": false,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showForgotPasswordSection": true,
+                  "snippetId": "login-title"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

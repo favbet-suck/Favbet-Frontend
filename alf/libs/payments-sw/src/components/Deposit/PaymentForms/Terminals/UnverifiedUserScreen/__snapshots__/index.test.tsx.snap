@@ -1,0 +1,52 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`UnverifiedUserScreen should render correct layout 1`] = `
+<div>
+  <div
+    class="box general justify_center align_center"
+    style="flex-direction: column;"
+  >
+    <div
+      class="box"
+      style="margin-bottom: 16px;"
+    >
+      <div
+        class="icon"
+        name="general/personal-data"
+      >
+        Image
+      </div>
+    </div>
+    <div
+      class="box"
+      style="margin-bottom: 8px;"
+    >
+      <span
+        class="base general f_xl center bold l_normal"
+      >
+        web.balance.sw.forms.unverified.guide.title
+      </span>
+    </div>
+    <div
+      class="box"
+      style="margin-bottom: 16px;"
+    >
+      <span
+        class="base general f_l center l_normal"
+      >
+        web.balance.sw.forms.unverified.guide.text
+      </span>
+    </div>
+    <button
+      class="button secondary m color1"
+      type="button"
+    >
+      <span
+        class="box content"
+      >
+        web.balance.sw.forms.unverified.button.profile
+      </span>
+    </button>
+  </div>
+</div>
+`;

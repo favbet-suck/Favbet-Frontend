@@ -1,0 +1,15 @@
+.noDataWrap {
+  max-width: 300px;
+}
+
+.emptyBonusListWrapper {
+  width: 100%;
+  height: calc(100vh - 40px - var(--header-height) - var(--navbar-height));
+}
+
+@media (--desktop) {
+
+  .emptyBonusListWrapper {
+    height: calc(100vh - (var(--b-spacing-ms) * 2) - var(--header-height));
+  }
+}

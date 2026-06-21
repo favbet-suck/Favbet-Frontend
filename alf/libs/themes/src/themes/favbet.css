@@ -1,0 +1,12 @@
+.favbet {
+  --b-border-width-m: 4px;
+  --b-border-radius-m: 2px; /* Need revert to 6px in next iteration */
+  --b-box-shadow-2: 0px 1px 15px 0px rgba(61, 61, 61, 0.05);
+  --b-box-shadow-3: 0px 4px 3px 0px rgba(0, 0, 0, 0.05);
+  --b-box-shadow-4: 0px 5px 32px 10px rgba(0, 0, 0, 0.1);
+  --b-font-family-fb: 'FB-Display', Arial, Helvetica, sans-serif;
+  --b-input-label-margin: var(--b-spacing-xs);
+  --b-control-border-width: 2px;
+  --b-checkbox-label-color: var(--txt_color_2);
+  --bg_color_9: #05c489;
+}

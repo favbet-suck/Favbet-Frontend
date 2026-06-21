@@ -1,0 +1,24 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.container {
+  width: fit-content;
+  padding: var(--b-spacing-s) var(--b-spacing-mxxs);
+  border-radius: 100px;
+  background-color: var(--sm_bg_color_4);
+}
+
+.decor {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  margin: 0;
+  transform: translateY(-50%);
+  border: none;
+  background-color: var(--sm_bg_color_4);
+}

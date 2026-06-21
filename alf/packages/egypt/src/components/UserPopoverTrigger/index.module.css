@@ -1,0 +1,11 @@
+.opened {
+  border: var(--b-border-width-xs) solid var(--btn_primary_border_hover_2) !important;
+  background: var(--btn_primary_bg_hover_2) !important;
+}
+
+@media (--mobileTablet) {
+
+  .userIcon path:first-child {
+    fill: var(--accent_color_5);
+  }
+}

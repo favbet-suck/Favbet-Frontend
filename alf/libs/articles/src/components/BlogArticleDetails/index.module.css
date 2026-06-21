@@ -1,0 +1,17 @@
+.contentWrapper {
+  flex-direction: column;
+  max-width: 100%;
+  padding: var(--b-spacing-s) var(--b-spacing-m) var(--b-spacing-m);
+}
+
+.articleDetailsWrapper {
+  flex-direction: column;
+  gap: var(--b-spacing-ms);
+}
+
+@media (--desktop) {
+
+  .contentWrapper {
+    padding: var(--b-spacing-xl) var(--b-spacing-xl) var(--b-spacing-xxxl);
+  }
+}

@@ -1,0 +1,24 @@
+.inputHintError {
+  margin-top: var(--b-spacing-xs);
+}
+
+.inputTooltipError {
+  min-width: 90px;
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--state_error);
+  white-space: nowrap;
+}
+
+.inputTooltipError::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  right: var(--b-spacing-m);
+  border-width: 8px;
+  border-style: solid;
+  border-color: var(--state_error) transparent transparent transparent;
+}
+
+.datePickerWrapperClassName {
+  margin-top: 20px;
+}

@@ -1,0 +1,16 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`LanguageSelect render Language select 1`] = `
+<div>
+  <div>
+    <img
+      alt=""
+      src="/minio/logos/logo.svg"
+    />
+    <img
+      alt=""
+      src="/minio/logos/logo.svg"
+    />
+  </div>
+</div>
+`;

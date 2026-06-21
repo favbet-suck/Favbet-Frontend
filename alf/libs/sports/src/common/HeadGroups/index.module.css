@@ -1,0 +1,33 @@
+:root {
+  --head-group-spacing-inline-start: auto;
+  --head-group-spacing-inline-end: 58px;
+}
+
+[dir='rtl'] {
+  --head-group-spacing-inline-start: 58px;
+  --head-group-spacing-inline-end: auto;
+}
+
+.container {
+  margin-inline-start: auto;
+}
+
+.container + .container {
+  margin-inline-start: 0;
+}
+
+@media (--desktop) {
+
+  .container {
+    margin-inline-start: auto;
+    margin-inline-end: 0;
+  }
+}
+
+@media (min-width: 1141px) {
+
+  .container {
+    margin: 0 var(--head-group-spacing-inline-end) 0
+      var(--head-group-spacing-inline-start);
+  }
+}

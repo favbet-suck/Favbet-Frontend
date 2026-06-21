@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/RegSecretAnswerField should render correctly 1`] = `
+<div>
+  <input
+    name=""
+  />
+</div>
+`;

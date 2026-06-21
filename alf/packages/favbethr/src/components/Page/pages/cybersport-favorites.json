@@ -1,0 +1,258 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "E Sports Favorites",
+      "pageTitle": "E Sports Favorites",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [
+        "user"
+      ],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/e-sports/favorites/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "sports-book-search-01",
+          "sports-book-top-events-menu-01",
+          "cybersport-menu-01"
+        ],
+        [
+          "submenu-01",
+          "sports-book-cybersport-live-favorite-events-01",
+          "sports-book-cybersport-preMatch-favorite-events-01"
+        ],
+        [
+          "betslip-local-01"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-01"
+      ]
+    },
+    "components": {
+      "sports-book-search-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "sports-book-search",
+        "id": "sports-book-search-01"
+      },
+      "sports-book-top-events-menu-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "isShowImages": true,
+          "sportIds": [
+            85
+          ]
+        },
+        "title": "Custom",
+        "type": "sports-book-top-events-menu",
+        "id": "sports-book-top-events-menu-01"
+      },
+      "cybersport-menu-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "showAll": true,
+          "showCategories": true
+        },
+        "title": "Custom",
+        "type": "cybersport-menu",
+        "id": "cybersport-menu-01"
+      },
+      "submenu-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "cybersport",
+              "title": "cybersport",
+              "link": "/e-sports"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/nacini-placanja"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/cesto-postavljena-pitanja"
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "submenu",
+        "id": "submenu-01"
+      },
+      "sports-book-cybersport-live-favorite-events-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        },
+        "title": "Custom",
+        "type": "sports-book-cybersport-live-favorite-events",
+        "id": "sports-book-cybersport-live-favorite-events-01"
+      },
+      "sports-book-cybersport-preMatch-favorite-events-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        },
+        "title": "Custom",
+        "type": "sports-book-cybersport-preMatch-favorite-events",
+        "id": "sports-book-cybersport-preMatch-favorite-events-01"
+      },
+      "betslip-local-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "title": "Custom",
+        "type": "betslip-local",
+        "id": "betslip-local-01"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "cybersport-back-header",
+          "sports-book-cybersport-live-favorite-events-01",
+          "sports-book-cybersport-preMatch-favorite-events-01",
+          "betslip-global"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-cybersport-live-favorite-events-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        },
+        "title": "Custom",
+        "type": "sports-book-cybersport-live-favorite-events",
+        "id": "sports-book-cybersport-live-favorite-events-01"
+      },
+      "sports-book-cybersport-preMatch-favorite-events-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        },
+        "title": "Custom",
+        "type": "sports-book-cybersport-preMatch-favorite-events",
+        "id": "sports-book-cybersport-preMatch-favorite-events-01"
+      },
+      "betslip-global": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "title": "Custom",
+        "type": "betslip-global",
+        "id": "betslip-global"
+      },
+      "cybersport-back-header": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "forActiveSport": true,
+          "title": "sportsbook.menu.cybersportfavorites",
+          "theme": "light"
+        },
+        "title": "Custom",
+        "type": "cybersport-back-header",
+        "id": "cybersport-back-header"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

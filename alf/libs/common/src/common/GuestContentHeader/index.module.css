@@ -1,0 +1,23 @@
+.link {
+  position: initial !important;
+}
+
+.headerTitleWrapper {
+  width: 100%;
+  max-width: 426px;
+  padding-bottom: var(--b-spacing-m);
+}
+
+.title {
+  font-weight: var(
+    --guest-content-header-title-weight,
+    var(--b-font-weight-bold)
+  );
+}
+
+@media (--mobileTablet) {
+
+  .headerTitleWrapper {
+    display: none;
+  }
+}

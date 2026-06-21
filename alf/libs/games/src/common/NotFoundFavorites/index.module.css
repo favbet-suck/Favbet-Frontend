@@ -1,0 +1,29 @@
+.wrapper {
+  padding-top: var(--b-spacing-xxl);
+  padding-bottom: var(--b-spacing-xxl);
+  color: var(--txt_color_7);
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    padding-inline-start: var(--b-spacing-l);
+    padding-inline-end: var(--b-spacing-l);
+  }
+}
+
+.img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+}
+
+.title {
+  max-width: 295px;
+  margin-top: var(--b-spacing-xl);
+  margin-bottom: 1em;
+}
+
+.subTitle {
+  max-width: 293px;
+}

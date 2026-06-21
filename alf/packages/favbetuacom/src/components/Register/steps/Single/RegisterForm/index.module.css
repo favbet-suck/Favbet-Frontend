@@ -1,0 +1,22 @@
+.rulesListWrapper {
+  margin-top: var(--b-spacing-s);
+}
+
+.phoneInputWrapper .PhoneSearch_general {
+  max-height: 48px;
+}
+
+.checkboxWrapper label {
+  align-items: flex-start;
+}
+
+.captcha {
+  margin: var(--b-spacing-m) 0;
+  border-radius: var(--b-border-radius-xs);
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+.captchaLabel {
+  color: var(--txt_color_3);
+  font-size: var(--b-font-size-m);
+}

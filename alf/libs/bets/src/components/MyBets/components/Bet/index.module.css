@@ -1,0 +1,27 @@
+.bet {
+  display: block;
+  border-radius: var(--b-border-radius-xs);
+  background: var(--betslip_bg_color_2);
+}
+
+.title {
+  border-bottom: var(--b-border-width-s) solid var(--betslip_line_1);
+}
+
+.titleBlock {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.betItem {
+  border-bottom: var(--b-border-width-xs) solid var(--betslip_line_1);
+}
+
+.cashoutButtonWrapper {
+  flex-grow: 1;
+  justify-content: center;
+  padding: 0 var(--b-spacing-s) var(--b-spacing-s) var(--b-spacing-s);
+}
+
+.cashoutButton {
+  width: 100%;
+}

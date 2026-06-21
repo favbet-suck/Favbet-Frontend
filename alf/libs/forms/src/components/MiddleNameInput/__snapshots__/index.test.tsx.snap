@@ -1,0 +1,11 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/NameFieldInput should render with some props 1`] = `<div />`;
+
+exports[`forms/src/components/NameFieldInput should render without props 1`] = `
+<div>
+  <input
+    name=""
+  />
+</div>
+`;

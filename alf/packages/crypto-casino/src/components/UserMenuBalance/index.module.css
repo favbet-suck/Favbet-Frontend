@@ -1,0 +1,15 @@
+.wrapper {
+  align-items: flex-start;
+  gap: var(--b-spacing-m);
+}
+
+.balanceTitle {
+  margin-bottom: var(--b-spacing-s) !important;
+  color: var(--po_txt_color_1) !important;
+  font-weight: var(--b-font-weight-regular) !important;
+}
+
+.balanceBlockWrapper {
+  align-items: flex-start !important;
+  margin: 0 !important;
+}

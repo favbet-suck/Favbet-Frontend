@@ -1,0 +1,25 @@
+.wrapper {
+  padding: 0 var(--b-spacing-m) !important;
+  border-bottom: none !important;
+  background-color: var(--header_bg_color_1) !important;
+}
+
+.rightMenuClassName {
+  gap: var(--b-spacing-s) !important;
+}
+
+html[dir='rtl'] .rightMenuClassName {
+  flex-shrink: 0;
+}
+
+@media (--desktop), (--tablet) {
+
+  .leftMenuClassName {
+    width: 214px;
+    margin-inline-end: 0;
+  }
+
+  .rightMenuClassName {
+    gap: var(--b-spacing-m) !important;
+  }
+}

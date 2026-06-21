@@ -1,0 +1,7 @@
+.wrapper {
+  width: 100%;
+}
+
+.percentTitle {
+  margin-inline-end: var(--b-spacing-xs);
+}

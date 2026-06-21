@@ -1,0 +1,118 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "top",
+      "pageTitle": "top",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/sports/top/"
+        },
+        {
+          "path": "/sports/top/:id"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [false, false, true],
+      "columns": [
+        ["casino-categories-sidebar"],
+        [
+          "4ed482f9-1325-412b-940a-817ce125f8d0",
+          "e32d86f5-b998-4453-a354-1b4b7a8407f7"
+        ],
+        ["betslip-local-10"]
+      ],
+      "stickyComponents": ["betslip-local-10"]
+    },
+    "components": {
+      "casino-categories-sidebar": {
+        "_id": "casino-categories-sidebar",
+        "category": "General",
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "casino-categories-sidebar",
+        "id": "casino-categories-sidebar"
+      },
+      "e32d86f5-b998-4453-a354-1b4b7a8407f7": {
+        "type": "sports-book-top-events-2",
+        "config": {
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": false,
+          "oddFormats": ["decimal"]
+        }
+      },
+      "betslip-local-10": {
+        "type": "betslip-local"
+      },
+      "4ed482f9-1325-412b-940a-817ce125f8d0": {
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ],
+          "secondMenu": []
+        },
+        "type": "submenu"
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "afd53c6d-d115-4751-b997-aa552a13f907",
+          "29761499-3b98-4bcd-97d8-974d38c2c0c1"
+        ]
+      ]
+    },
+    "components": {
+      "afd53c6d-d115-4751-b997-aa552a13f907": {
+        "config": {
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": false,
+          "oddFormats": ["decimal"]
+        },
+        "type": "sports-book-top-events-2"
+      },
+      "29761499-3b98-4bcd-97d8-974d38c2c0c1": {
+        "type": "betslip-global"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

@@ -1,0 +1,43 @@
+.wrapper {
+  padding: var(--b-spacing-m) var(--b-spacing-m) var(--b-spacing-s);
+}
+
+.infoMessage {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.currencyForm {
+  padding: var(--b-spacing-m);
+  border-top: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.formWrapper {
+  max-width: 448px;
+}
+
+.inputWrapper {
+  margin-top: var(--b-spacing-m);
+}
+
+.submitButton {
+  margin-top: var(--b-spacing-m);
+}
+
+.hintClassName {
+  font-size: var(--b-font-size-s);
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    padding: var(--b-spacing-m) var(--b-spacing-s);
+  }
+
+  .formWrapper {
+    max-width: 100%;
+  }
+
+  .infoMessage {
+    margin-bottom: var(--b-spacing-ms);
+  }
+}

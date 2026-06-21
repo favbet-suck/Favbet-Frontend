@@ -1,0 +1,8 @@
+.realTimeWinsHeaderTitleWrapper {
+  margin: 0;
+}
+
+.carouselContainer {
+  padding: var(--b-spacing-xxxs) 0;
+  border-radius: var(--b-border-radius-l) 0 0 var(--b-border-radius-l);
+}

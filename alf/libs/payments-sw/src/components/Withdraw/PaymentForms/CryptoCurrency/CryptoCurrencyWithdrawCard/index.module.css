@@ -1,0 +1,32 @@
+.card {
+  border: var(--b-border-width-xs) solid var(--po_line_1);
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--po_bg_card);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.cardWrapper {
+  margin-top: var(--b-spacing-s);
+  box-shadow: var(--b-box-shadow-5);
+}
+
+.card + .card {
+  margin-top: var(--b-spacing-s);
+}
+
+.form {
+  border-top: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.walletInfo {
+  height: 60px;
+  cursor: pointer;
+}
+
+@media (--mobileTablet) {
+
+  .walletInfo {
+    height: auto;
+    border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+  }
+}

@@ -1,0 +1,10 @@
+.closeIcon {
+  color: var(--notification-close-icon-color, var(--txt_color_3));
+}
+
+@media (--desktop) {
+
+  .closeIcon {
+    color: var(--notification-close-icon-color, var(--txt_color_4));
+  }
+}

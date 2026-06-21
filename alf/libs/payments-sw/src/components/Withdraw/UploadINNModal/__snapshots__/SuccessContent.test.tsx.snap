@@ -1,0 +1,30 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ErrorContent should render correct layour 1`] = `
+<div>
+  <div
+    class="box align_center"
+    style="flex-direction: column; flex-grow: 1;"
+  >
+    <div
+      class="errorContentImage"
+      name="general/error"
+    />
+    <span
+      class="errorContentMessage base general f_m center bold l_normal"
+    >
+      balance.withdraw.ptin.ptinVerificationWindow.error.internal
+    </span>
+    <button
+      class="button primary m color1 errorContentButton"
+      type="submit"
+    >
+      <span
+        class="box content"
+      >
+        balance.withdraw.ptinVerificationWindow.button.tryAgain
+      </span>
+    </button>
+  </div>
+</div>
+`;

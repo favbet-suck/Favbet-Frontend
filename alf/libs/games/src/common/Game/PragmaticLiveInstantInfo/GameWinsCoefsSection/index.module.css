@@ -1,0 +1,60 @@
+:root {
+  --win-coef-xs-color: #99deb5;
+  --win-coef-s-color: #7493fb;
+  --win-coef-m-color: #f3c162;
+  --win-coef-l-color: #a74aff;
+  --win-coef-xl-color: #f921cd;
+}
+
+.gameWinsCoefsContainer {
+  display: grid;
+  position: absolute;
+  z-index: 1;
+  bottom: 0;
+  grid-gap: var(--b-spacing-xxs);
+  grid-template-columns: repeat(5, 1fr);
+  justify-content: center;
+  width: 100%;
+  padding: var(--b-spacing-xs);
+}
+
+.singleWinCoefBlock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--b-spacing-xxs), var(--b-spacing-xs);
+  border: 1px solid;
+  border-radius: var(--b-spacing-xs);
+}
+
+.coefText {
+  color: var(--txt_color_4);
+  font-size: var(--b-font-size-s);
+}
+
+.singleWinCoefBlock_xs {
+  border-color: var(--win-coef-xs-color);
+}
+
+.singleWinCoefBlock_s {
+  border-color: var(--win-coef-s-color);
+}
+
+.singleWinCoefBlock_m {
+  border-color: var(--win-coef-m-color);
+}
+
+.singleWinCoefBlock_l {
+  border-color: var(--win-coef-l-color);
+}
+
+.singleWinCoefBlock_xl {
+  border-color: var(--win-coef-xl-color);
+}
+
+@media (--mobile) {
+
+  .coefText {
+    font-size: var(--b-font-size-xs);
+  }
+}

@@ -1,0 +1,21 @@
+.comment {
+  padding: 0 var(--b-spacing-xs);
+  border-right: var(--b-border-width-xs) solid var(--line_infotxt_5);
+  font-size: var(--b-font-size-xs);
+}
+
+.comment:last-child {
+  flex-shrink: 1;
+  border: none;
+}
+
+.comment:first-child {
+  padding-inline-start: 0;
+}
+
+@media (--mobileTablet) {
+
+  .container {
+    width: 100vw;
+  }
+}

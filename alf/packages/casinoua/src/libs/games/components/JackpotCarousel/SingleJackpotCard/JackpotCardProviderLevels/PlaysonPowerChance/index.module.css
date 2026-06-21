@@ -1,0 +1,39 @@
+.powerChanceLvl1 {
+  width: 257px;
+  height: 152px;
+  background-image: url('./images/lvl1_desktop.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.powerChanceLvl1AmountCurrency {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+}
+
+.powerChanceLvl1Text {
+  color: #ffc800;
+  font-size: var(--b-font-size-xxxl);
+  text-shadow:
+    0 4px 4px rgba(184, 134, 11, 0.25),
+    0 4px 4px rgba(255, 243, 176, 0.25);
+}
+
+@media (--mobileTablet) {
+
+  .powerChanceLvl1 {
+    width: 196px;
+    height: 116px;
+    background-image: url('./images/lvl1_mobile.png');
+  }
+
+  .powerChanceLvl1AmountCurrency {
+    bottom: 10px;
+  }
+
+  .powerChanceLvl1Text {
+    font-size: var(--b-font-size-xxl);
+  }
+}

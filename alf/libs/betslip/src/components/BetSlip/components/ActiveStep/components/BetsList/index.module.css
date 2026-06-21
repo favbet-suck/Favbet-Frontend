@@ -1,0 +1,57 @@
+.wrapper {
+  z-index: 3;
+  margin-bottom: var(--b-spacing-xs);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    margin-bottom: var(--b-spacing-s);
+  }
+}
+
+.list {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.item + .item {
+  margin-top: var(--b-spacing-xs);
+}
+
+.chanceBetWrap {
+  width: 100%;
+  min-height: 40px;
+  margin-top: var(--b-spacing-xs);
+  border-bottom: var(--b-border-width-xs) solid var(--betslip_line_1);
+  background-color: var(--betslip_bg_color_2);
+}
+
+.chanceBetIcon {
+  color: var(--accent_color_3);
+}
+
+.chanceBetText {
+  margin-inline-start: var(--b-spacing-s);
+  color: var(--betslip_txt_color_1);
+}
+
+.deleteButtonsWrapper {
+  justify-content: center;
+  width: 100%;
+  margin: var(--bets-delete-button-margin, var(--b-spacing-xs) 0 0);
+}
+
+.deleteButton {
+  flex: 1;
+}
+
+@media (--mobile), (--tablet) {
+
+  .deleteButtonsWrapper {
+    padding-inline-start: var(--b-spacing-s);
+    padding-inline-end: var(--b-spacing-s);
+  }
+}

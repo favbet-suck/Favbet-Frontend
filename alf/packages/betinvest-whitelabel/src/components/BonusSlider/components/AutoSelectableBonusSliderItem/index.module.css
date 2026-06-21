@@ -1,0 +1,22 @@
+.itemContainer {
+  height: 100%;
+  border-radius: var(--b-border-radius-m);
+  background-size: cover;
+  background-position-x: 100%;
+}
+
+.itemContainer.default {
+  width: 100px;
+  min-width: 100px;
+}
+
+.itemContainer.active {
+  border: var(--b-border-width-xs) solid var(--accent_color_2);
+  box-shadow:
+    0px 2px 10px 0px rgba(229, 255, 58, 0.3),
+    0px 2px 20px 0px rgba(229, 255, 58, 0.05);
+}
+
+.unavailable {
+  opacity: 0.5;
+}

@@ -1,0 +1,42 @@
+.formPopup {
+  position: fixed;
+  z-index: 22;
+  bottom: 0;
+  width: 100%;
+  max-width: 480px;
+  background: var(--bg_color_7);
+}
+
+.generalBlock {
+  width: 100%;
+  height: 100%;
+}
+
+.secondaryText {
+  margin: var(--b-spacing-ms) 0 var(--b-spacing-l) 0;
+}
+
+.button {
+  margin: var(--b-spacing-s) 0;
+}
+
+.overlay {
+  position: fixed;
+  z-index: 21;
+  background: rgba(191, 191, 203, 0.5);
+}
+
+.closeBtn {
+  text-transform: capitalize;
+}
+
+@media (--tablet), (--desktop) {
+
+  .formPopup {
+    top: 50%;
+    bottom: unset;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: var(--b-border-radius-m);
+  }
+}

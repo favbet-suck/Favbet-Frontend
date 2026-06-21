@@ -1,0 +1,43 @@
+.worthAttentionGamesContainer {
+  display: block;
+  width: calc(100vw - (100vw - 960px) / 2);
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-top: var(--b-spacing-ms);
+}
+
+.worthAttentionGamesItem {
+  display: block;
+  width: 207px;
+  height: 207px;
+}
+
+.gameCard {
+  width: 100%;
+}
+
+.gamesSectionHeader {
+  display: block;
+}
+
+@media (--mobileTablet) {
+
+  .worthAttentionGamesContainer {
+    width: 100%;
+    padding-left: var(--b-spacing-m);
+  }
+
+  .worthAttentionGamesItem {
+    width: 167px;
+    height: 167px;
+    margin-right: var(--b-spacing-s);
+  }
+
+  .worthAttentionGamesItem:last-child {
+    margin-right: var(--b-spacing-m);
+  }
+
+  .gameCard {
+    width: 167px;
+  }
+}

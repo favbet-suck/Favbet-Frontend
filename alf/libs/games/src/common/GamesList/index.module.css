@@ -1,0 +1,187 @@
+:root {
+  --gameCardDefaultMargin: var(--b-spacing-xs);
+}
+
+.wrapper {
+  overflow: hidden;
+}
+
+.gamesList,
+.popularGamesList {
+  display: grid;
+  grid-auto-rows: auto;
+  grid-template-columns: 1fr 1fr;
+  flex: 1 1 auto;
+  width: 100%;
+  height: auto;
+  margin: calc(-1 * var(--gameCardDefaultMargin));
+}
+
+.cardItem,
+.wideCardItem {
+  margin: var(--gameCardDefaultMargin);
+}
+
+.wideCardItem {
+  grid-column-start: span 2;
+}
+
+.wideCardItem:nth-child(even) {
+  grid-column-end: -1;
+}
+
+/* below is polyfill for "aspect-ratio: 2.05 / 1" - "@supports not" doesn't work for some reason so just using polyfill */
+/* > div for game, > img for game skelet element */
+
+.wideCardItem > div,
+.wideCardItem > img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wideCardItem::before {
+  content: '';
+  padding-top: 48.5%; /* formula -> ratio height / ratio width * 100 */
+  float: left;
+}
+
+.wideCardItem::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.popularGamesList {
+  grid-template-columns: repeat(8, 1fr);
+}
+
+.firstGamePreview > .cardItem:first-child {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.oneRow,
+.twoRows,
+.threeRows,
+.rows_1,
+.rows_2,
+.rows_3,
+.rows_4,
+.rows_5,
+.rows_6,
+.rows_7,
+.rows_8,
+.rows_9,
+.rows_10 {
+  grid-auto-rows: 0;
+}
+
+.oneRow,
+.rows_1 {
+  grid-template-rows: 1fr;
+}
+
+.twoRows,
+.rows_2 {
+  grid-template-rows: 1fr auto;
+}
+
+.threeRows,
+.rows_3 {
+  grid-template-rows: 1fr 1fr auto;
+}
+
+.rows_4 {
+  grid-template-rows: repeat(4, 1fr);
+}
+
+.rows_5 {
+  grid-template-rows: repeat(5, 1fr);
+}
+
+.rows_6 {
+  grid-template-rows: repeat(6, 1fr);
+}
+
+.rows_7 {
+  grid-template-rows: repeat(7, 1fr);
+}
+
+.rows_8 {
+  grid-template-rows: repeat(8, 1fr);
+}
+
+.rows_9 {
+  grid-template-rows: repeat(9, 1fr);
+}
+
+.rows_10 {
+  grid-template-rows: repeat(10, 1fr);
+}
+
+@media screen and (min-width: 1752px) {
+
+  .gamesList {
+    grid-template-columns: repeat(8, 1fr);
+  }
+}
+@media screen and (max-width: 1751px) {
+
+  .gamesList {
+    grid-template-columns: repeat(7, 1fr);
+  }
+}
+@media screen and (max-width: 1384px) {
+
+  .gamesList {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+@media screen and (max-width: 1125px) {
+
+  .gamesList {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+@media screen and (max-width: 898px) {
+
+  .gamesList {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media screen and (max-width: 723px) {
+
+  .gamesList {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media screen and (max-width: 491px) {
+
+  .gamesList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width: 320px) {
+
+  .gamesList {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.showMore {
+  width: 280px;
+  margin-top: var(--b-spacing-m);
+}
+
+@media (--tabletS), (--mobile) {
+
+  .popularGamesList {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

@@ -1,0 +1,113 @@
+.lobbyWrapper {
+  width: 100%;
+}
+
+.title {
+  min-height: 40px;
+  padding: 0 var(--b-spacing-m);
+}
+
+.options {
+  padding: 0 var(--b-spacing-s);
+  background: none;
+}
+
+.link {
+  display: flex;
+  position: relative;
+  align-items: center;
+  height: 40px;
+  margin: var(--b-spacing-xxs) 0;
+  padding: 0 var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--sm_bg_color_2);
+  color: var(--sm_txt_color_1);
+  font-size: var(--b-font-size-m);
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.options .link {
+  margin: var(--b-spacing-xxs) 0;
+  border-radius: var(--b-border-radius-xs);
+}
+
+.optionsItem .link {
+  padding: 0 var(--b-spacing-s);
+  background: var(--sm_bg_color_2);
+  color: var(--sm_txt_color_1);
+}
+
+.link:hover {
+  background-color: var(--sm_bg_color_4);
+}
+
+.optionsItem .link:hover,
+.optionsItem .link.optionsItemActive {
+  background-color: var(--sm_bg_color_4);
+  color: var(--sm_txt_color_1);
+}
+
+.optionsItem .icon svg {
+  margin: 0 var(--b-spacing-m) 0 0;
+  fill: var(--sm_txt_color_1);
+}
+
+.optionsItemActive svg > path,
+.optionsItem .link:hover path,
+.optionsItem .link.optionsItemActive svg path,
+.optionsItem .link.optionsItemActive:hover svg path,
+.optionsItem .link:hover .optionsItemSecondary .icon svg path {
+  fill: var(--txt_color_1);
+}
+
+.slider {
+  padding: var(--b-spacing-s);
+  overflow-x: scroll;
+}
+
+.image {
+  width: 40px;
+  height: 35px;
+}
+
+.sliderItem + .sliderItem {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+/* MENU */
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0;
+  padding: 0 var(--b-spacing-s);
+  list-style: none;
+}
+
+.itemTitle {
+  font-weight: var(--b-font-weight-bold);
+  text-transform: uppercase;
+}
+
+.iconWrap {
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.iconWrap .itemCount {
+  display: none;
+}
+
+.icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+  margin: 0 var(--b-spacing-s) 0 0;
+}
+
+.active {
+  background-color: var(--sm_bg_color_4);
+  color: var(--sm_txt_color_2);
+}

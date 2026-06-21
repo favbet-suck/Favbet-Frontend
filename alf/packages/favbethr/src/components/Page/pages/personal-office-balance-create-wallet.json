@@ -1,0 +1,112 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "hasCreateWallet": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "create-wallet-1"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": false,
+          "showQuickDepositButton": false,
+          "snippetIdPromotionLink": "",
+          "showSupportLink": false
+        }
+      },
+      "create-wallet-1": {
+        "type": "create-wallet"
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "wallets",
+              "link": "/personal-office/balance/wallets"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/deposits-history"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/withdrawals-history"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-3",
+          "page-submenu-3",
+          "create-wallet-3"
+        ]
+      ]
+    },
+    "components": {
+      "create-wallet-3": {
+        "type": "create-wallet"
+      },
+      "page-title-3": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-3": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "wallets",
+              "link": "/personal-office/balance/wallets"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/deposits-history"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/withdrawals-history"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

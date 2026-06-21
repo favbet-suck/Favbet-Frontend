@@ -1,0 +1,24 @@
+.wrapper {
+  position: relative;
+  height: 100%;
+  min-height: 100%;
+}
+
+.passwordRecoveryContainer {
+  height: 100%;
+}
+
+.stepsClassNames {
+  padding-bottom: var(--b-spacing-s);
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-regular);
+}
+
+.formWrapper {
+  padding-top: var(--b-spacing-l);
+  padding-bottom: 0;
+}
+
+.passwordRecoveryContainer .closeIconClassName {
+  top: var(--b-spacing-ms);
+}

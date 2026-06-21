@@ -1,0 +1,129 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "all",
+      "pageTitleTranslation": "head.title",
+      "headerColorScheme": "secondary",
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "redirect-1"
+        ]
+      ]
+    },
+    "components": {
+      "redirect-1": {
+        "type": "redirect",
+        "config": {
+          "link": "/casino",
+          "redirectLink": "/casino"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "lobby-menu"
+        ]
+      ]
+    },
+    "components": {
+      "lobby-menu": {
+        "type": "lobby-menu",
+        "config": {
+          "menuItems": [
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/casino.png",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/casino_dark.png",
+              "title": "content.gameslobby.casino",
+              "action": "/casino",
+              "tagId": null,
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/casino-live.png",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/casino-live_dark.png",
+              "title": "content.gameslobby.live-casino",
+              "subTitle": "content.gameslobby.live-casino.subtitle",
+              "action": "/live-casino",
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/aviator.png",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/aviator_dark.png",
+              "action": "/aviator",
+              "tagId": null,
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/instant-games.png",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/instant-games_dark.png",
+              "title": "content.gameslobby.instant-games",
+              "action": "/instant-games",
+              "tagId": null,
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/favx.png",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/favx_dark.png",
+              "action": "/casino/launch/smartsoft/jetx?playMode=real",
+              "tagId": "hot",
+              "userSegments": [
+                "casino-player"
+              ]
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/virtuals.png",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/virtuals_dark.png",
+              "title": "content.gameslobby.virtuals",
+              "action": "/virtual-sports",
+              "tagId": null,
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/tv-bet.png",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/tv-bet_dark.png",
+              "title": "content.gameslobby.tv-bet",
+              "action": "/tv-bet",
+              "tagId": null,
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/bet-games.png",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/bet-games_dark.png",
+              "title": "content.gameslobby.bet-games",
+              "action": "/bet-games",
+              "tagId": null,
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/keno.png",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/keno_dark.png",
+              "title": "content.gameslobby.keno",
+              "action": "/keno",
+              "tagId": null,
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/lotteries.png",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/lotteries_dark.png",
+              "title": "content.gameslobby.lotteries",
+              "action": "/lottery",
+              "tagId": null,
+              "userSegments": []
+            }
+          ]
+        }
+      }
+    }
+  }
+}

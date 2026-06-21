@@ -1,0 +1,61 @@
+.form {
+  width: 100%;
+  max-width: 440px;
+  padding: 0;
+}
+
+@media (--desktop) {
+
+  .form {
+    min-width: 456px;
+  }
+}
+
+.fieldWrap + .fieldWrap,
+.secondFieldWrap + .fieldWrap {
+  margin-top: var(--b-spacing-m);
+}
+
+.secondFieldWrap {
+  margin-top: var(--b-spacing-s);
+}
+
+.radioGroupWrap {
+  margin-top: var(--b-spacing-m);
+  margin-bottom: var(--b-spacing-m);
+}
+
+.saveBtn {
+  margin-top: var(--b-spacing-m);
+}
+
+div.pepFieldWrap {
+  margin-top: var(--b-spacing-s);
+}
+
+.phone::-webkit-outer-spin-button,
+.phone::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.hr {
+  height: 1px;
+  margin-top: var(--b-spacing-m);
+  border-radius: var(--b-border-radius-xxs);
+  background-color: var(--po_line_1);
+}
+
+.verificationFields {
+  margin-bottom: var(--b-spacing-l);
+}
+
+.verificationFields .phoneSubmitButton,
+.verificationFields .emailSubmitButton {
+  width: 120px;
+}
+
+.verificationFields .emailLabel,
+.verificationFields .phoneLabel {
+  margin-bottom: var(--b-spacing-xs);
+}

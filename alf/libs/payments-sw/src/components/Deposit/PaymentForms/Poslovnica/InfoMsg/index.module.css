@@ -1,0 +1,13 @@
+.infoWrapper {
+  width: 100%;
+  max-width: 448px;
+  padding: var(--b-spacing-m) 0;
+}
+
+.rowItem {
+  padding-bottom: var(--b-spacing-m);
+}
+
+.link {
+  text-decoration: underline;
+}

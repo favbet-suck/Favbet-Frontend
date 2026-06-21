@@ -1,0 +1,54 @@
+.messagePageWrapper {
+  border: none;
+}
+
+.filterButton {
+  height: 40px !important;
+  font-size: var(--b-font-size-m) !important;
+}
+
+.filterWrapper {
+  flex: 1;
+  max-width: none;
+}
+
+.messageContainer {
+  background: var(--po_bg_card);
+}
+
+.messageContent {
+  padding: var(--b-spacing-s) var(--b-spacing-m) var(--b-spacing-mxxs)
+    var(--b-spacing-m);
+}
+
+.emptyStateWrapper {
+  margin: auto 0;
+}
+
+.emptyStateImage {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.emptyStateText {
+  font-size: var(--b-font-size-xl) !important;
+}
+
+.emptyStateSubText {
+  margin-top: var(--b-spacing-s) !important;
+  font-size: var(--b-font-size-m) !important;
+}
+
+.detailsButton {
+  background: none;
+}
+
+@media (--desktop) {
+
+  .messageContainer {
+    padding: var(--b-spacing-mxxs) var(--b-spacing-m);
+  }
+
+  .messageContent {
+    padding: 0;
+  }
+}

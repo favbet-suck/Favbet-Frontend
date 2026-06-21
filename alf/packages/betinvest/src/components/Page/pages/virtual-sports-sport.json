@@ -1,0 +1,55 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "all"
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "lobbymenu-1"
+        ],
+        [
+          "virtual-sport-event-1"
+        ],
+        [
+          "betslip-local-1"
+        ]
+      ]
+    },
+    "components": {
+      "lobbymenu-1": {
+        "type": "virtual-sport-lobby-menu",
+        "config": {}
+      },
+      "virtual-sport-event-1": {
+        "type": "virtual-sport-event"
+      },
+      "betslip-local-1": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "virtual-sport-event-1",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "virtual-sport-event-1": {
+        "type": "virtual-sport-event"
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

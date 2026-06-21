@@ -1,0 +1,18 @@
+.header {
+  margin-top: var(--b-spacing-xl);
+}
+
+.headerWithTabs {
+  margin-top: 74px;
+}
+
+@media (--desktop) {
+
+  .header {
+    margin-top: calc(var(--b-spacing-xxxl) - var(--b-spacing-ms));
+  }
+
+  .headerWithTabs {
+    margin-top: 78px;
+  }
+}

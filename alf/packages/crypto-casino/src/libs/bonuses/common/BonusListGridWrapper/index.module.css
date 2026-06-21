@@ -1,0 +1,23 @@
+.wrapper {
+  display: grid;
+  grid-auto-rows: 188px;
+  grid-template-columns: repeat(auto-fit, minmax(0, 354px));
+  align-content: center;
+  justify-content: center;
+  padding-inline: var(--b-spacing-m);
+  gap: var(--b-spacing-mxxs);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    justify-content: start;
+  }
+}
+
+@media (--tablet), (--desktop) {
+
+  .wrapper {
+    padding-inline: unset;
+  }
+}

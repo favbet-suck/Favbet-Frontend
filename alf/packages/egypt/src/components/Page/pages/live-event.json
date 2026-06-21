@@ -1,0 +1,171 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "event",
+      "pageTitle": "event",
+      "pageNameTranslation": "page.name.event",
+      "pageTitleTranslation": "page.title.event",
+      "userSegments": [],
+      "metaDescription": "page.meta.event",
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/live/event/:sportName/:eventId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [true, false, true],
+      "columns": [
+        [
+          "sports-book-search-1",
+          "sports-book-top-live-events-1",
+          "live-sports-menu-1"
+        ],
+        [
+          "submenu-1",
+          "live-one-event-1",
+          "html-snippet-1",
+          "live-breadcrumbs-microdata"
+        ],
+        ["betslip-local-6"]
+      ],
+      "stickyComponents": ["betslip-local-6"]
+    },
+    "components": {
+      "live-breadcrumbs-microdata": {
+        "type": "live-breadcrumbs-microdata",
+        "config": {}
+      },
+      "sports-book-top-live-events-1": {
+        "type": "sports-book-top-live-events",
+        "config": {
+          "pageSize": 3,
+          "type": "vertical",
+          "isShowScoreboard": false,
+          "isShowMore": true
+        }
+      },
+      "sports-book-search-1": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "in-play",
+              "title": "in-play",
+              "link": "/live/all"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "liveCalendar",
+              "title": "liveCalendar",
+              "link": "/live/calendar",
+              "icon": "liveCalendar",
+              "isPrimary": true
+            }
+          ]
+        }
+      },
+      "live-sports-menu-1": {
+        "type": "live-sports-menu",
+        "config": {
+          "showCategories": false,
+          "isShowAll": true
+        }
+      },
+      "live-one-event-1": {
+        "type": "live-one-event",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [180, 360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": ["decimal"]
+        }
+      },
+      "betslip-local-6": {
+        "type": "betslip-local"
+      },
+      "html-snippet-1": {
+        "type": "html-snippet",
+        "config": {
+          "id": "live-information-text",
+          "title": ""
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["live-one-event-2", "betslip-global-1", "html-snippet-2"]]
+    },
+    "components": {
+      "live-one-event-2": {
+        "type": "live-one-event",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "isShowScoreboard": false,
+          "sortingTypes": [],
+          "filters": {
+            "hours": [180, 360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": ["decimal"]
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      },
+      "html-snippet-2": {
+        "type": "html-snippet",
+        "config": {
+          "id": "live-information-text",
+          "title": ""
+        }
+      }
+    }
+  }
+}

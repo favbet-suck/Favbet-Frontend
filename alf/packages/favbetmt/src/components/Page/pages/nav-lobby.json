@@ -1,0 +1,129 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        []
+      ]
+    },
+    "components": {}
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "teasers",
+          "popular-sports",
+          "games-list-widget",
+          "virtual-sports-games-list-widget",
+          "services-list-widget",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "teasers": {
+        "target": [
+          "page"
+        ],
+        "category": "Sports",
+        "title": "Teasers",
+        "type": "teasers",
+        "config": {
+          "rotationDelay": 5,
+          "pauseRotationOnFocus": false,
+          "height": "200px",
+          "slides": [
+            {
+              "id": "db9be76d-e541-4616-a139-0a05d17e2da8",
+              "source": "HTML snippet",
+              "snippetId": "support_zsu",
+              "from": null,
+              "to": null,
+              "userSegments": [
+                "footer-user-ukraine",
+                "footer-logged-out-ukraine"
+              ]
+            }
+          ]
+        },
+        "id": "35f436d3-17e7-45e6-b0e7-ab02af90832b",
+        "_id": "35f436d3-17e7-45e6-b0e7-ab02af90832b"
+      },
+      "popular-sports": {
+        "type": "popular-sports",
+        "config": {
+          "viewAllUrl": "/sports"
+        }
+      },
+      "games-list-widget": {
+        "type": "games-list-widget",
+        "config": {
+          "defaultFeed": "popular_casino_games",
+          "segmentedFeeds": [],
+          "categoryId": "popular",
+          "pageGeneralRouteName": "games",
+          "viewAllUrl": "/casino/withfreespins",
+          "rowsType": "twoRows"
+        }
+      },
+      "virtual-sports-games-list-widget": {
+        "type": "virtual-sports-games-list-widget",
+        "config": {
+          "defaultFeed": "popular-virtual-sport",
+          "segmentedFeeds": [],
+          "categoryId": "popular",
+          "viewAllUrl": "/live-casino/roulette",
+          "rowsType": "oneRow"
+        }
+      },
+      "services-list-widget": {
+        "type": "services-list-widget",
+        "config": {
+          "items": [
+            {
+              "imagePath": "/minio/navigationmenu/gameslobbymenu/tv-bet.png",
+              "imagePathDark": "/minio/navigationmenu/gameslobbymenu/tv-bet_dark.png",
+              "translationKey": "Tv Bet",
+              "link": "/tv-bet/",
+              "userSegments": []
+            },
+            {
+              "imagePath": "/minio/navigationmenu/gameslobbymenu/bet-games.png",
+              "imagePathDark": "/minio/navigationmenu/gameslobbymenu/bet-games_dark.png",
+              "translationKey": "Betgames",
+              "link": "/bet-games/",
+              "userSegments": []
+            },
+            {
+              "imagePath": "/minio/navigationmenu/gameslobbymenu/lotteries.png",
+              "imagePathDark": "/minio/navigationmenu/gameslobbymenu/lotteries_dark.png",
+              "translationKey": "Lotteries",
+              "link": "/lottery/",
+              "userSegments": []
+            },
+            {
+              "imagePath": "/minio/navigationmenu/gameslobbymenu/instant-games.png",
+              "imagePathDark": "/minio/navigationmenu/gameslobbymenu/instant-games_dark.png",
+              "translationKey": "Instant games",
+              "link": "/instant-games/",
+              "userSegments": []
+            }
+          ]
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

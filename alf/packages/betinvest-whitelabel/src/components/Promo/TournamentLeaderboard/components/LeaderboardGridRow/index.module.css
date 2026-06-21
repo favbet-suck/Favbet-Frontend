@@ -1,0 +1,35 @@
+.leaderboardItem {
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  padding: var(--b-spacing-xxs);
+  border-top: 1px solid var(--bg_color_6);
+  background-color: var(--po_bg_card);
+}
+
+.leaderboardItemPrize {
+  overflow: hidden;
+}
+
+.leaderboardItemYou {
+  background-color: var(--bg_color_6);
+}
+
+.leaderboardItemText {
+  white-space: nowrap;
+}
+
+.leaderboardItemTextPrize {
+  display: -webkit-box;
+  overflow: hidden;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: normal;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.leaderboardItemYou .leaderboardItemText {
+  color: var(--txt_color_4);
+}

@@ -1,0 +1,41 @@
+.container {
+  position: relative;
+  height: 100%;
+  margin: 0;
+  overflow-y: hidden;
+  background: var(--bg_color_7);
+}
+
+.body {
+  max-width: 340px;
+  height: 50%;
+  margin: 100px auto;
+  color: var(--txt_color_4);
+  text-align: center;
+}
+
+.wrapper {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  height: 100%;
+  overflow-y: hidden;
+  background: var(--bg_color_7);
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto;
+}
+
+.congrats {
+  color: var(--txt_color_3);
+  font-size: var(--b-font-size-l);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.createdMessage {
+  color: var(--txt_color_3);
+  font-size: var(--b-font-size-m);
+}

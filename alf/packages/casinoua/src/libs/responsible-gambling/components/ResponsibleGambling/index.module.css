@@ -1,0 +1,14 @@
+.wrapper {
+  max-width: 456px;
+  padding-inline-start: var(--b-spacing-m);
+  padding-inline-end: var(--b-spacing-m);
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--po_bg_color_2);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding-top: 0;
+  }
+}

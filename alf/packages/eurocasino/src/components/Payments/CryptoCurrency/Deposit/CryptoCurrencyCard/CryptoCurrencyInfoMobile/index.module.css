@@ -1,0 +1,16 @@
+.walletName {
+  width: 175px;
+  min-width: 175px;
+}
+
+.label {
+  color: var(--po_txt_color_3);
+  font-size: var(--b-font-size-s);
+  white-space: nowrap;
+}
+
+.value {
+  color: var(--po_txt_color_1);
+  font-size: var(--b-font-size-s);
+  font-weight: var(--b-font-weight-bold);
+}

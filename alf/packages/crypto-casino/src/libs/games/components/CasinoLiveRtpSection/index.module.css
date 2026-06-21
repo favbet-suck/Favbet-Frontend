@@ -1,0 +1,32 @@
+.container {
+  width: 100%;
+}
+
+.tooltipContent {
+  position: absolute;
+  z-index: 10;
+  bottom: 22px;
+  width: 435px;
+  border-radius: var(--b-border-radius-s);
+  background: var(--bg_color_4);
+}
+
+.tooltipTrigger {
+  width: 100%;
+}
+
+.sectionHeaderTitle {
+  font-size: var(--b-font-size-xxl);
+}
+
+.headerTitleWrapper {
+  margin-bottom: var(--b-spacing-s);
+}
+
+@media (--mobile) {
+
+  .tooltipContent {
+    width: 100%;
+    max-width: 360px;
+  }
+}

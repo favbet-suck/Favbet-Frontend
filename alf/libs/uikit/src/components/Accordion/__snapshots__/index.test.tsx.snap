@@ -1,0 +1,72 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@alf-uikit/src/components/Accordion should render Accordion with default params 1`] = `
+<div>
+  <div
+    class="box"
+    style="flex-direction: column;"
+  >
+    <div
+      class="box header collapsible align_center"
+      data-role="accordion-handle"
+    />
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Accordion should render Accordion with icon and withArrow collapse 1`] = `
+<div>
+  <div
+    class="box"
+    style="flex-direction: column;"
+  >
+    <div
+      class="box header collapsible align_center"
+      data-role="accordion-handle"
+    >
+      <div
+        class="box iconEnd"
+      >
+        <mocked
+          color="line_txt_2"
+          data-role="collapse-icon"
+          name="icons/general/nav/arrow-up"
+          originalcomponent="Icon"
+        />
+      </div>
+    </div>
+    <div
+      class="box body opened"
+    >
+      <div>
+        Accordion content
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Accordion should render Accordion with icon and withArrow expand 1`] = `
+<div>
+  <div
+    class="box"
+    style="flex-direction: column;"
+  >
+    <div
+      class="box header collapsible align_center"
+      data-role="accordion-handle"
+    >
+      <div
+        class="box iconEnd"
+      >
+        <mocked
+          color="line_txt_2"
+          data-role="expand-icon"
+          name="icons/general/nav/arrow-down"
+          originalcomponent="Icon"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+`;

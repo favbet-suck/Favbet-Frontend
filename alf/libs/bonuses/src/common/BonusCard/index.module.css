@@ -1,0 +1,206 @@
+.bonusCard {
+  position: relative;
+  box-shadow: var(--b-box-shadow-3);
+  cursor: pointer;
+}
+
+.bonusCard + .bonusCard {
+  margin-top: var(--b-spacing-m);
+}
+
+.title {
+  margin-top: var(--b-spacing-m);
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.status {
+  position: absolute;
+  z-index: 1;
+  top: var(--b-spacing-s);
+  left: 0;
+}
+
+.image {
+  align-self: flex-start;
+  width: 130px;
+  min-width: 130px;
+  height: 130px;
+}
+
+.detailsLink {
+  cursor: pointer;
+  /*margin-top: var(--b-spacing-xs);*/
+}
+
+.descriptionList {
+  margin: 0;
+  padding: 0;
+  color: var(--txt_color_7);
+  list-style: none;
+}
+
+.info {
+  padding: 0 8px;
+}
+
+.card_expired .image,
+.card_expired .info .title,
+.card_completed .image,
+.card_completed .info .title,
+.card_canceled .image,
+.card_canceled .info .title,
+.card_completedBS .image,
+.card_completedBS .info .title {
+  opacity: 0.3;
+}
+
+.bonusActionButtonContainer {
+  width: 100%;
+  min-width: 175px;
+  margin-inline-start: auto;
+  padding: var(--b-spacing-s) 0 0;
+}
+
+.bonusDetailsTxt {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.detailsLinkBlock {
+  display: none;
+}
+
+.trimCard {
+  height: 150px;
+  overflow: hidden;
+}
+
+.rightBlock {
+  padding: 0 var(--b-spacing-s);
+}
+
+.wagerTimer {
+  margin: var(--b-spacing-m) 0 0;
+}
+
+.bonusCard .wagerTimer,
+.bonusCard .rightBlock {
+  padding-bottom: var(--b-spacing-s);
+}
+
+@media (--mobile) {
+
+  .trimCard {
+    height: auto;
+  }
+}
+
+@media (--tablet) {
+
+  .bonusActionButtonContainer {
+    padding: var(--b-spacing-s) var(--b-spacing-s) 0;
+  }
+
+  .bonusCard > div:last-child {
+    padding-bottom: var(--b-spacing-s) !important;
+  }
+
+  .rightBlock {
+    padding: 0;
+  }
+
+  .wagerTimer {
+    padding: 0 var(--b-spacing-ms);
+  }
+}
+
+@media (--desktopBonuses) {
+
+  .trimCard {
+    height: auto;
+  }
+
+  .title {
+    margin-top: 0;
+  }
+
+  .detailsLinkBlock {
+    display: block;
+  }
+
+  .detailsLink {
+    display: none;
+  }
+
+  .bonusCard {
+    display: flex;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0;
+  }
+
+  .info {
+    justify-content: flex-start;
+    width: 100%;
+    margin: var(--b-spacing-s) 0 0;
+    padding: 8px;
+  }
+
+  .rightBlock {
+    width: 100%;
+    max-width: 225px;
+    padding: 0 var(--b-spacing-s);
+  }
+
+  .content {
+    align-items: stretch;
+    width: 325px;
+    margin: 0;
+  }
+
+  .bonusActionButtonContainer {
+    width: 185px;
+    padding: 0 var(--b-spacing-s);
+  }
+
+  .wagerTimer {
+    width: 250px;
+    margin: 0 auto;
+  }
+
+  .bonusCard .wagerTimer,
+  .bonusCard .rightBlock {
+    padding-bottom: 0;
+  }
+}
+
+@media (--desktopL) {
+
+  .bonusActionButtonContainer {
+    width: 215px;
+  }
+
+  .rightBlock {
+    max-width: 255px;
+  }
+
+  .info {
+    min-width: 300px;
+  }
+}
+
+@media (--desktopXL) {
+
+  .bonusActionButtonContainer {
+    width: 470px;
+  }
+
+  .rightBlock {
+    max-width: 510px;
+  }
+}
+
+.bonusDetails {
+  margin: var(--b-spacing-s) 0 var(--b-spacing-xs);
+}

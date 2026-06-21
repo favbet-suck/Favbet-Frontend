@@ -1,0 +1,22 @@
+.currencyClassName {
+  position: absolute;
+  right: var(--b-spacing-s);
+  margin-top: 8px;
+  color: var(--input_txt_placeholder) !important;
+  font-size: var(--b-font-size-l);
+  font-weight: var(--b-font-weight-regular);
+}
+
+.mainContentClassName {
+  padding: 0 !important;
+}
+
+.gamblingBlockWrapper {
+  width: 100%;
+  max-width: 448px;
+}
+
+.gamblingBlock {
+  padding: var(--b-spacing-m);
+  border-radius: var(--b-border-radius-s);
+}

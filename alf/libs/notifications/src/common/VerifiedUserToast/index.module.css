@@ -1,0 +1,14 @@
+.text {
+  color: var(--verified-user-tost-color-text, var(--notification_txt_color_1));
+}
+
+.toast {
+  background-color: var(
+    --verified-user-tost-background-color,
+    var(--notification_bg_color_1)
+  );
+}
+
+.toast svg {
+  color: var(--notification-close-icon-color, var(--txt_color_4));
+}

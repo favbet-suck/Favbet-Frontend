@@ -1,0 +1,15 @@
+.wrapper {
+  width: var(--carousel-item-width);
+  height: 100%;
+  cursor: pointer;
+}
+
+.gameItem {
+  width: 100%;
+  height: 100%;
+}
+
+.wrapperClassName {
+  width: 100%;
+  height: 100%;
+}

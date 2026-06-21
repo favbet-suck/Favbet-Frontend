@@ -1,0 +1,29 @@
+.text {
+  text-align: center;
+}
+
+.wrapper {
+  width: 100%;
+  margin-top: var(--b-spacing-xxxl);
+  padding-bottom: var(--b-spacing-xl);
+}
+
+.submitButton {
+  width: 100%;
+}
+
+.wrapperButton {
+  width: 100%;
+}
+
+.icon {
+  margin-top: var(--b-spacing-xl);
+  margin-bottom: var(--b-spacing-s);
+}
+
+@media screen and (max-width: 375px) {
+
+  .wrapper {
+    margin-top: var(--b-spacing-l);
+  }
+}

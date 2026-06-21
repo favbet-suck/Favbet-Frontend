@@ -1,0 +1,100 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "all",
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [
+        true,
+        false,
+        true
+      ],
+      "columns": [
+        [
+          "sports-book-search-23",
+          "sports-book-top-live-events-23",
+          "sports-menu-63"
+        ],
+        [
+          "sports-book-submenu-1",
+          "live-one-event-32"
+        ],
+        [
+          "betslip-local-1"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-1"
+      ]
+    },
+    "components": {
+      "sports-book-top-live-events-23": {
+        "type": "sports-book-top-live-events",
+        "config": {
+          "pageSize": 3,
+          "type": "vertical",
+          "isShowMore": true
+        }
+      },
+      "sports-book-search-23": {
+        "type": "sports-book-search"
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "in-play",
+              "title": "in-play",
+              "link": "/live/all"
+            }
+          ]
+        }
+      },
+      "sports-menu-63": {
+        "type": "live-sports-menu",
+        "config": {
+          "showCategories": false,
+          "isShowAll": true
+        }
+      },
+      "live-one-event-32": {
+        "type": "live-one-event",
+        "config": {
+          "isShowEventGroup": false
+        }
+      },
+      "betslip-local-1": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "live-one-event-32",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "live-one-event-32": {
+        "type": "live-one-event",
+        "config": {
+          "isShowEventGroup": false
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

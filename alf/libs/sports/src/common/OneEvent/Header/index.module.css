@@ -1,0 +1,29 @@
+.root {
+  display: contents; /* note on browser support: this specific case should work everywhere */
+}
+
+.pinnedHeader {
+  display: flex;
+  position: sticky;
+  z-index: 11; /* need to cover pinned submenu above */
+  top: var(--header-height);
+}
+
+.commentsContainer {
+  height: 30px;
+  padding: var(--b-spacing-xs) var(--b-spacing-m);
+  background: var(--line_bg_6);
+  font-size: var(--b-font-size-xs);
+}
+
+@media (--desktop) {
+
+  .commentItemClass {
+    margin: var(--b-spacing-xxs) 0;
+    font-size: var(--b-font-size-s);
+  }
+}
+
+.cachedEventInfo {
+  padding: var(--b-spacing-m);
+}

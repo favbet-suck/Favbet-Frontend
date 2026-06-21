@@ -1,0 +1,29 @@
+.root {
+  position: sticky;
+  z-index: 2;
+  top: var(--header-height);
+}
+
+.widget {
+  position: unset;
+}
+
+.eventResultTextContainer {
+  border-top: var(--b-border-width-xs) solid var(--outcome_btn_border);
+  background: #e5e5e5;
+}
+
+.favoriteStar {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.tabsPanel {
+  min-height: 38px;
+  border-bottom: var(--b-border-width-s) solid var(--line_border);
+  background: var(--line_bg_6);
+}
+
+.additionalStats {
+  border-bottom: var(--b-border-width-xs) solid var(--outcome_btn_border2);
+  background: var(--line_bg_6);
+}

@@ -1,0 +1,139 @@
+.egtCloverLvl1,
+.egtCloverLvl2,
+.egtCloverLvl3,
+.egtCloverLvl4 {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.egtCloverLvl1AmountCurrency,
+.egtCloverLvl2AmountCurrency,
+.egtCloverLvl3AmountCurrency,
+.egtCloverLvl4AmountCurrency {
+  position: absolute;
+  width: 100%;
+}
+
+.egtCloverLvl1 {
+  width: 240px;
+  height: 64px;
+  background-image: url('./images/lvl1_desktop.png');
+}
+
+.egtCloverLvl1AmountCurrency {
+  bottom: var(--b-spacing-s);
+}
+
+.egtCloverLvl1Text {
+  font-size: var(--b-font-size-xxl);
+}
+
+.egtCloverLvl2 {
+  width: 205px;
+  height: 54px;
+  background-image: url('./images/lvl2_desktop.png');
+}
+
+.egtCloverLvl2AmountCurrency {
+  bottom: var(--b-spacing-s);
+}
+
+.egtCloverLvl2Text {
+  font-size: var(--b-font-size-xl);
+}
+
+.egtCloverLvl3And4Wrapper {
+  gap: var(--b-spacing-s);
+}
+
+.egtCloverLvl3 {
+  width: 162px;
+  height: 44px;
+  background-image: url('./images/lvl3_desktop.png');
+}
+
+.egtCloverLvl3AmountCurrency {
+  bottom: var(--b-spacing-xs);
+}
+
+.egtCloverLvl3Text {
+  font-size: var(--b-font-size-xl);
+}
+
+.egtCloverLvl4 {
+  width: 160px;
+  height: 42px;
+  background-image: url('./images/lvl4_desktop.png');
+}
+
+.egtCloverLvl4AmountCurrency {
+  bottom: var(--b-spacing-xs);
+}
+
+.egtCloverLvl4Text {
+  font-size: var(--b-font-size-xl);
+}
+
+@media (--mobileTablet) {
+
+  .egtCloverLvl1 {
+    width: 158px;
+    height: 42px;
+    background-image: url('./images/lvl1_mobile.png');
+  }
+
+  .egtCloverLvl1AmountCurrency {
+    bottom: var(--b-spacing-xs);
+  }
+
+  .egtCloverLvl1Text {
+    font-size: var(--b-font-size-l);
+  }
+
+  .egtCloverLvl2 {
+    width: 144px;
+    height: 38px;
+    background-image: url('./images/lvl2_mobile.png');
+  }
+
+  .egtCloverLvl2AmountCurrency {
+    bottom: var(--b-spacing-xs);
+  }
+
+  .egtCloverLvl2Text {
+    font-size: var(--b-font-size-l);
+  }
+
+  .egtCloverLvl3And4Wrapper {
+    gap: var(--b-spacing-xs);
+  }
+
+  .egtCloverLvl3 {
+    width: 132px;
+    height: 36px;
+    background-image: url('./images/lvl3_mobile.png');
+  }
+
+  .egtCloverLvl3AmountCurrency {
+    bottom: var(--b-spacing-xs);
+  }
+
+  .egtCloverLvl3Text {
+    font-size: var(--b-font-size-l);
+  }
+
+  .egtCloverLvl4 {
+    width: 135px;
+    height: 36px;
+    background-image: url('./images/lvl4_mobile.png');
+  }
+
+  .egtCloverLvl4AmountCurrency {
+    bottom: var(--b-spacing-xs);
+  }
+
+  .egtCloverLvl4Text {
+    font-size: var(--b-font-size-l);
+  }
+}

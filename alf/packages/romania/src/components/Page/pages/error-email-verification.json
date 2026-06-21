@@ -1,0 +1,54 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": true,
+      "isFooterVisible": false,
+      "routes": [
+        {
+          "path": "/error-email-verification/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "email-verification-error-1"
+        ]
+      ]
+    },
+    "components": {
+      "email-verification-error-1": {
+        "type": "email-verification-error",
+        "config": {
+          "hideNeedHelpLabel": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "email-verification-error-1"
+        ]
+      ]
+    },
+    "components": {
+      "email-verification-error-1": {
+        "type": "email-verification-error",
+        "config": {
+          "hideNeedHelpLabel": true
+        }
+      }
+    }
+  }
+}

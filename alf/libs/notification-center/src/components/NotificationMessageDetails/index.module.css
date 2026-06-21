@@ -1,0 +1,46 @@
+.container {
+  width: 100%;
+  min-width: 456px;
+  max-width: 456px;
+  height: 100%;
+}
+
+.infoLabel {
+  margin-inline-end: var(--b-spacing-xxs);
+}
+
+.textContainer {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.team {
+  margin-top: var(--b-spacing-l);
+}
+
+.footer {
+  margin-top: auto;
+  border-top: var(--b-border-width-xs) solid var(--line_color_3);
+}
+
+.messagesFilterAction {
+  width: 32px;
+  height: 32px;
+}
+
+.imageWrap {
+  width: 100%;
+  margin-inline-end: var(--b-spacing-xxxl);
+  padding-top: var(--b-spacing-l);
+}
+
+@media (--mobileTablet) {
+
+  .container {
+    min-width: auto;
+    max-width: 100%;
+  }
+
+  .imageWrap {
+    display: none;
+  }
+}

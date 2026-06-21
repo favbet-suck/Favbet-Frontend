@@ -1,0 +1,24 @@
+.jackpotLevelCounterWrapper {
+  display: flex;
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.jackpotLogo {
+  width: 168px;
+}
+
+.jackpotLevelCounter,
+.currencySign {
+  color: #ffc800;
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+  line-height: 100%;
+  text-shadow:
+    0 0.25px 0 #fff3b0,
+    0 0.25px 0.25px #b8860b;
+}

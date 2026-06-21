@@ -1,0 +1,12 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: var(--b-spacing-m) var(--b-spacing-m) var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-ms) var(--b-spacing-l) var(--b-spacing-m);
+  }
+}

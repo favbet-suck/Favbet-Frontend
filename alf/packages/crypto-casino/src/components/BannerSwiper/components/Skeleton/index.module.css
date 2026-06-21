@@ -1,0 +1,57 @@
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.shimmer {
+  width: 100%;
+  height: 100%;
+  animation: skeletShimmer 2s both infinite linear;
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 18%,
+      var(--line_skeleton_2) 33%
+    );
+  background-size: 900px 284px;
+}
+
+.skeletonWrapper {
+  width: 100%;
+  padding-bottom: 56.9975%;
+}
+
+.skeleton {
+  position: absolute;
+  top: 0;
+  right: var(--b-spacing-mxxs);
+  left: var(--b-spacing-mxxs);
+  width: auto;
+  border-radius: var(--b-border-radius-xl);
+}
+
+@media (--tabletM) {
+
+  .skeletonWrapper {
+    padding-bottom: 28%;
+  }
+}
+
+@media (--desktop) {
+
+  .skeletonWrapper {
+    padding-bottom: 18%;
+  }
+
+  .skeleton {
+    right: var(--b-spacing-m);
+    left: var(--b-spacing-m);
+  }
+}

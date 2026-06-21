@@ -1,0 +1,16 @@
+ARG BASE_IMAGE=node:18.16-alpine3.18
+
+### Build
+FROM ${BASE_IMAGE} as build
+
+WORKDIR /app
+
+COPY . .
+
+RUN yarn config set checksumBehavior "ignore" && yarn install && yarn cache clean
+RUN NODE_OPTIONS=--max_old_space_size=5000 yarn docs:build
+
+### Nginx
+FROM nginx:1.24-alpine-slim
+
+COPY --from=build /app/docs /usr/share/nginx/html

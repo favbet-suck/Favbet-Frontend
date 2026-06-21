@@ -1,0 +1,30 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SuccessContent should render correct layour 1`] = `
+<div>
+  <div
+    class="box align_center"
+    style="flex-direction: column; flex-grow: 1;"
+  >
+    <div
+      class="successContentImage"
+      name="general/success"
+    />
+    <span
+      class="successContentDescription base general f_l center l_normal"
+    >
+      balance.withdraw.ptinVerificationWindow.successNotification.description
+    </span>
+    <span
+      class="base general f_l center bold l_normal"
+    >
+      balance.withdraw.ptinVerificationWindow.successNotification.hint.part1
+    </span>
+    <span
+      class="successContentHint base general f_l center bold l_normal"
+    >
+      balance.withdraw.ptinVerificationWindow.successNotification.hint.part2
+    </span>
+  </div>
+</div>
+`;

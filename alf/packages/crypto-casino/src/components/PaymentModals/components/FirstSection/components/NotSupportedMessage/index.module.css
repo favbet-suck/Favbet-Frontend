@@ -1,0 +1,11 @@
+.wrapper {
+  gap: var(--b-spacing-mxxs);
+  padding: var(--b-spacing-mxs);
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--po_bg_color_8);
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}

@@ -1,0 +1,42 @@
+.container {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.messageItemContainer {
+  width: 100%;
+}
+
+.messageItemContainer:not(:last-child) {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.skeletItem {
+  height: 76px;
+  margin-bottom: var(--b-spacing-m);
+}
+
+.emptyStateText,
+.emptyStateSubText {
+  color: var(--notifications-empty-text-color), var(--po_txt_color_3);
+}
+
+.emptyStateSubText {
+  margin-top: var(--b-spacing-s);
+}
+
+.emptyStateContainer {
+  background: none;
+}
+
+@media (--desktop) {
+
+  .skeletItem {
+    height: 44px;
+  }
+
+  .container {
+    margin-top: var(--b-spacing-ms);
+    margin-bottom: 0;
+    padding-top: var(--b-spacing-m);
+  }
+}

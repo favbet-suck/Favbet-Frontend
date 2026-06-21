@@ -1,0 +1,13 @@
+.gameContent {
+
+  .gameName {
+    padding-right: var(--b-spacing-s);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  & > :last-child {
+    padding-right: 40px;
+  }
+}

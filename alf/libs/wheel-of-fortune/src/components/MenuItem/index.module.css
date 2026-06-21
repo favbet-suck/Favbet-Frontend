@@ -1,0 +1,40 @@
+.container {
+  display: flex;
+  flex-shrink: 0;
+  max-width: 100%;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.icon {
+  margin-right: 0;
+}
+
+.text {
+  display: none;
+  visibility: hidden;
+  width: 0;
+  height: 0;
+  font-weight: var(--b-font-weight-regular);
+}
+
+.isOpen .icon {
+  width: 24px;
+  height: 24px;
+  margin-right: var(--b-spacing-m);
+}
+
+.isOpen .text {
+  display: inline-block;
+  visibility: visible;
+  width: auto;
+  height: auto;
+}
+
+@media (--desktop) {
+
+  .container:hover {
+    color: var(--sm_accent_color_2);
+  }
+}

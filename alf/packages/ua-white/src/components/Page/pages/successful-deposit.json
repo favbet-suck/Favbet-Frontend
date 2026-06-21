@@ -1,0 +1,53 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "routes": [
+        {
+          "path": "/successful-deposit/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "successful-deposit"
+        ]
+      ]
+    },
+    "components": {
+      "successful-deposit": {
+        "type": "successful-deposit",
+        "config": {
+          "snippetId": "success-deposit"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "successful-deposit"
+        ]
+      ]
+    },
+    "components": {
+      "successful-deposit": {
+        "type": "successful-deposit",
+        "config": {
+          "snippetId": "success-deposit"
+        }
+      }
+    }
+  }
+}

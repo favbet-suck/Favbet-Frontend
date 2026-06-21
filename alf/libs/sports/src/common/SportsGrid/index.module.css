@@ -1,0 +1,67 @@
+.xs {
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--b-spacing-xs);
+}
+
+.m {
+  gap: var(--b-spacing-xs);
+}
+
+.l {
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--b-spacing-s);
+}
+
+.header {
+  height: 37px;
+  border-radius: var(--sports-menu-border-radius, var(--b-border-radius-xs));
+  background-color: var(--sm_title_bg);
+}
+
+.header + .xs,
+.header + .m {
+  margin-top: var(--b-spacing-xs);
+}
+
+.header + .l {
+  margin-top: var(--b-spacing-s);
+}
+
+.container {
+  display: grid;
+}
+
+.decorationText {
+  text-transform: var(--sports_menu_text_transform, uppercase);
+}
+
+@media (max-width: 374px) {
+
+  .xs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 480px) {
+
+  .m {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media (min-width: 580px) {
+
+  .m {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.favoritesLink svg {
+  color: var(--state_favorite);
+}
+
+.advFilterBadgeNew {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: var(--sports-menu-border-radius);
+}

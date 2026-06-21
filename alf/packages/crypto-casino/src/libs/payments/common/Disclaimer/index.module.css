@@ -1,0 +1,7 @@
+.disclaimer {
+  width: 100%;
+  max-width: 100%;
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--po_bg_color_2);
+}

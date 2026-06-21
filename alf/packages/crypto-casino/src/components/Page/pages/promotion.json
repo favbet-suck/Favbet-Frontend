@@ -1,0 +1,100 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "promotion",
+      "pageTitle": "promotion",
+      "pageTitleTranslation": "seo.promotion.title",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/promos/promo/:promoId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumnFullHd",
+      "columns": [
+        ["navigation-menu"],
+        ["4bcd6ec6-9f18-4f2c-b9fc-ae5fbed9d79c"]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "navigation-menu": {
+        "_id": "navigation-menu",
+        "category": "General",
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "navigation-menu",
+        "id": "navigation-menu"
+      },
+      "4bcd6ec6-9f18-4f2c-b9fc-ae5fbed9d79c": {
+        "target": ["nativeScreen", "page"],
+        "_id": "4bcd6ec6-9f18-4f2c-b9fc-ae5fbed9d79c",
+        "category": "Promotions",
+        "title": "Promotion",
+        "config": {
+          "showYouMayBeInterestedIn": true
+        },
+        "type": "promotion",
+        "id": "4bcd6ec6-9f18-4f2c-b9fc-ae5fbed9d79c"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  },
+  "tablet": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["2a3649c0-6472-4849-b56b-a423abb7f05b"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "2a3649c0-6472-4849-b56b-a423abb7f05b": {
+        "target": ["nativeScreen", "page"],
+        "_id": "2a3649c0-6472-4849-b56b-a423abb7f05b",
+        "category": "Promotions",
+        "title": "Promotion",
+        "config": {
+          "showYouMayBeInterestedIn": false
+        },
+        "type": "promotion",
+        "id": "2a3649c0-6472-4849-b56b-a423abb7f05b"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["6170e8a0-6b5b-4e6a-bf06-f1f1c615799c"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "6170e8a0-6b5b-4e6a-bf06-f1f1c615799c": {
+        "target": ["nativeScreen", "page"],
+        "_id": "6170e8a0-6b5b-4e6a-bf06-f1f1c615799c",
+        "category": "Promotions",
+        "title": "Promotion",
+        "config": {
+          "showYouMayBeInterestedIn": true
+        },
+        "type": "promotion",
+        "id": "6170e8a0-6b5b-4e6a-bf06-f1f1c615799c"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  }
+}

@@ -1,0 +1,63 @@
+.slideIsNotFullScreenImg {
+  display: block;
+  position: relative;
+  width: 100%;
+}
+
+.slideIsNotFullScreenSkelet {
+  width: 100%;
+}
+
+.carouselClassName {
+  height: auto;
+  max-height: 445px;
+}
+
+.slideLinkClassName {
+  display: block;
+}
+
+.slideIsNotFullScreenImgContainer {
+  padding: 0;
+  overflow-x: hidden;
+  background-color: var(--body_color_1);
+}
+
+@media (--desktop) {
+
+  .slideIsNotFullScreenImgContainer {
+    padding-right: 0;
+    padding-left: var(--b-spacing-l);
+  }
+
+  .slideIsNotFullScreenImg {
+    min-height: 320px;
+  }
+}
+
+@media (--tablet) {
+
+  .slideIsNotFullScreenImg {
+    min-height: 190px;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .slideIsNotFullScreenImgContainer {
+    padding-left: var(--b-spacing-m);
+  }
+}
+
+@media (--mobile) {
+
+  .slideIsNotFullScreenImg {
+    /* var(--b-spacing-m) - left padding */
+    /* --b-spacing-xs - space between slides */
+    /* 0.54 - ration: width of img divided by height of img */
+    /* 1.1 - slidesPerView */
+    height: calc(
+      (100vw - var(--b-spacing-m) - var(--b-spacing-xs)) * 0.54 / 1.1
+    );
+  }
+}

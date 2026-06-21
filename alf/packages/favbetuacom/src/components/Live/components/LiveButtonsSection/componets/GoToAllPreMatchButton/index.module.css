@@ -1,0 +1,38 @@
+.wrapper {
+  padding-inline: var(--b-spacing-s);
+}
+
+.button {
+  max-width: 100%;
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-m);
+  border-color: var(--btn_crossection_line_color) !important;
+  background: var(--btn_crossection_bg_color);
+}
+
+.buttonText {
+  font-weight: var(--b-font-weight-semibold);
+  text-align: center;
+}
+
+.iconWrapper {
+  width: 32px;
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-m);
+  background: var(--btn_crossection_accent_color);
+}
+
+@media (--tablet) {
+
+  .wrapper {
+    background-color: var(--line_bg_1);
+  }
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-s);
+    background-color: var(--line_bg_1);
+  }
+}

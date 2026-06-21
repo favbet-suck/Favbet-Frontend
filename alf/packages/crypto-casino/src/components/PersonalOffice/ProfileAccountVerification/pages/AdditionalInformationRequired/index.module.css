@@ -1,0 +1,8 @@
+.wrapper {
+  width: 100%;
+  max-width: 456px;
+}
+
+.form {
+  margin-top: var(--b-spacing-ms);
+}

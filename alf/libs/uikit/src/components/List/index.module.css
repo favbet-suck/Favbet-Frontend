@@ -1,0 +1,59 @@
+.container {
+  width: 100%;
+}
+
+.item {
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--sm_bg_color_2);
+  padding: 0 var(--b-spacing-s);
+  color: var(--sm_txt_color_1);
+  height: 44px;
+  width: 100%;
+}
+
+.link + .link {
+  margin-top: var(--b-spacing-xs);
+}
+
+.active {
+  background-color: var(--sm_bg_color_4);
+}
+
+.count {
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--sm_accent_color_3);
+  margin-inline-start: var(--b-spacing-s);
+  width: 24px;
+  height: 20px;
+}
+
+.title {
+  flex-grow: 1;
+  margin: 0 var(--b-spacing-s);
+  color: var(--sm_txt_color_1);
+}
+
+.pinIcon {
+  cursor: pointer;
+}
+
+.burgerSubMenuTag {
+  position: absolute;
+  white-space: nowrap;
+  left: calc(100% - var(--b-spacing-xs));
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: var(--b-border-radius-xs);
+  z-index: 1;
+}
+
+.imgWrapper {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  margin: 0 var(--b-spacing-s);
+}
+
+.imgIcon {
+  height: 24px;
+}

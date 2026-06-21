@@ -1,0 +1,12 @@
+.info {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.form > *:not(:first-child) {
+  margin-top: var(--b-spacing-m);
+}
+
+.disabled label,
+.disabled span {
+  opacity: 0.5;
+}

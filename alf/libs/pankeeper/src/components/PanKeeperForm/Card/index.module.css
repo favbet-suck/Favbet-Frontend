@@ -1,0 +1,118 @@
+.wrapper {
+  color: var(--input_help_txt);
+}
+
+.title {
+  margin-bottom: var(--b-spacing-s);
+  color: var(--po_txt_color_1);
+}
+
+.cardIcons {
+  width: 54px;
+}
+
+.cardWrapper {
+  height: 170px;
+}
+
+.inputDateWrapper {
+  padding: var(--b-spacing-xs) 0;
+}
+
+.cardForward,
+.cardBack {
+  position: relative;
+  padding: var(--b-spacing-m);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--bg_color_8);
+}
+
+.cardForward {
+  position: relative;
+  z-index: 1;
+  width: 256px;
+  height: 170px;
+  box-shadow: var(--b-box-shadow-2);
+}
+
+.cardBack {
+  width: 78px;
+  height: 140px;
+}
+
+.line {
+  width: 78px;
+  height: 24px;
+  margin: 0 -16px 38px;
+  background: var(--bg_color_5);
+}
+
+.input {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.inputWrapperDate {
+  padding-top: var(--b-spacing-xs);
+}
+
+.inputWrapperDate,
+.datePickerContainer {
+  width: 70px;
+}
+
+.tooltipClassName {
+  right: auto;
+  left: 0;
+}
+
+.tooltipClassName::after {
+  right: auto !important;
+  left: var(--b-spacing-m);
+}
+
+.inputWrapperCardholder {
+  padding-top: var(--b-spacing-xs);
+}
+
+.inputWrapperCVV {
+  width: 50px;
+}
+
+.inputCVV {
+  -webkit-text-security: disc;
+  text-align: center !important;
+}
+
+.cardIcon {
+  margin-bottom: var(--b-spacing-ms);
+  font-size: var(--b-font-size-m);
+}
+
+.bottom {
+  margin-top: var(--b-spacing-l);
+}
+
+.label {
+  margin: 0 !important;
+  color: var(--txt_color_7);
+  font-size: var(--b-font-size-xxs);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.label > span {
+  font-size: var(--b-font-size-xxs);
+}
+
+.labelCVV {
+  margin: 0 !important;
+  color: var(--txt_color_7);
+  font-size: var(--b-font-size-xxs);
+  text-align: right;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.validUntil {
+  padding-top: var(--b-spacing-xs);
+}

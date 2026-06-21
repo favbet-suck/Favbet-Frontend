@@ -1,0 +1,26 @@
+.wrapper {
+  height: 44px;
+  border-bottom: var(--b-border-width-xs) solid var(--line_color_3);
+  background-color: var(
+    --line_bg_1
+  ); /*https://www.figma.com/design/V0OBMhyIZnkYffS6Ox78LV/Sportsbook-%7C-Favbet?node-id=64-66629&t=V8zfRwDrbF6DCPc3-1*/
+}
+
+.item {
+  padding: var(--b-spacing-m) 0 var(--b-spacing-s);
+  border-bottom: var(--b-border-width-m) solid transparent;
+}
+
+.textClassName:hover,
+.activeItemText {
+  color: var(--accent_color_3);
+}
+
+.active {
+  border-bottom: var(--b-border-width-m) solid var(--accent_color_3);
+}
+
+.buttonClassName {
+  border-radius: 0;
+  background-color: var(--bg_color_7);
+}

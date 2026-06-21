@@ -1,0 +1,35 @@
+.bonusCard {
+  display: flex;
+  align-items: center;
+  padding: var(--b-spacing-mxxs) var(--b-spacing-s);
+  border-radius: var(--b-border-radius-m);
+  background: linear-gradient(
+    90deg,
+    rgba(103, 80, 164, 0.4) 0%,
+    rgba(0, 133, 255, 0.4) 100%
+  );
+  gap: var(--b-spacing-m);
+}
+
+.bonusCardImage {
+  width: 56px;
+  height: 56px;
+}
+
+.bonusCardRightSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-spacing-xs);
+}
+
+.bonusCardRightSectionTopRow {
+  display: flex;
+  gap: var(--b-spacing-xs);
+  align-items: center;
+}
+
+.casinoBadge {
+  padding: 0 var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-s);
+  background: var(--bonuses_tag_casino);
+}

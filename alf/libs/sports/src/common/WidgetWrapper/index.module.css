@@ -1,0 +1,4 @@
+.wrapper {
+  background-color: var(--body_color_1);
+  box-shadow: var(--b-box-shadow-2);
+}

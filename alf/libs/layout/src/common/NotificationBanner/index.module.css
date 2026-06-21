@@ -1,0 +1,54 @@
+.notification {
+  position: fixed;
+  z-index: 21;
+  bottom: 0;
+  width: 100%;
+  padding: var(--b-spacing-ms) var(--b-spacing-lg) var(--b-spacing-ms)
+    var(--b-spacing-m);
+  border-radius: var(
+    --b-radius-pop-up-bottom-sheet,
+    6px 6px 0 0
+  ); /* remove when corner radius epic will be merged */
+  background-color: var(--notification_bg_color_1);
+  box-shadow: var(--b-box-shadow-8);
+  color: var(--txt_color_3);
+  font-size: var(--b-font-size-m);
+  text-size-adjust: 100%;
+}
+
+.content {
+  width: 100%;
+  min-height: 32px;
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.closeButton {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  cursor: pointer;
+}
+
+.htmlSnippet {
+  width: 100%;
+}
+
+@media (--desktop) {
+
+  .notification {
+    top: 0;
+    width: calc(100% - 80px);
+    height: fit-content;
+    margin: var(--b-spacing-l) var(--b-spacing-lg);
+    border-radius: var(
+      --b-radius-pop-up-center,
+      6px
+    ); /* remove when corner radius epic will be merged */
+    font-size: var(--b-font-size-l);
+  }
+
+  .closeButton {
+    top: var(--b-spacing-mxxs);
+    right: var(--b-spacing-mxxs);
+  }
+}

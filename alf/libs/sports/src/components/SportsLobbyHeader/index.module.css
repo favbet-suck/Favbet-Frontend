@@ -1,0 +1,5 @@
+.wrapper {
+  height: 40px;
+  border-bottom: var(--b-border-width-s) solid var(--line_border);
+  background: var(--line_bg_1);
+}

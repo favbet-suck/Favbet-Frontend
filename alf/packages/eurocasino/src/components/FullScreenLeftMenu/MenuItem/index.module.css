@@ -1,0 +1,32 @@
+.itemContainer {
+  width: 100%;
+  padding: var(--b-spacing-s) var(--b-spacing-xs);
+  cursor: pointer;
+}
+
+.itemContainer:hover .title {
+  color: var(--header_active_txt) !important;
+}
+
+.title {
+  font-style: italic;
+}
+
+.itemImg {
+  width: 28px;
+  height: 28px;
+}
+
+.bottomIcon {
+  width: auto;
+  height: auto;
+}
+
+.secondMenuWrapper {
+  position: fixed;
+  top: 76px;
+  left: var(--full-screen-left-menu-width);
+  width: 106px;
+  padding: var(--b-spacing-s);
+  background-color: var(--casino_menu_bg);
+}

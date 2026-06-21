@@ -1,0 +1,51 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "keno-1"
+        ]
+      ]
+    },
+    "components": {
+      "keno-1": {
+        "type": "casino-game-container",
+        "config": {
+          "gameCode": "keno",
+          "launchGameId": 974,
+          "provider": "keno",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "keno-1"
+        ]
+      ]
+    },
+    "components": {
+      "keno-1": {
+        "type": "casino-game-container",
+        "config": {
+          "gameCode": "keno",
+          "launchGameId": 974,
+          "provider": "keno",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  }
+}

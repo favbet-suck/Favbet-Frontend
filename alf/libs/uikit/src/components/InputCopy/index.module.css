@@ -1,0 +1,32 @@
+.container {
+  position: relative;
+}
+
+.tooltip {
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  background: var(--po_bg_color_1);
+  z-index: 2;
+  border-radius: var(--b-border-radius-xs);
+  position: absolute;
+  right: 6px;
+  bottom: calc(
+    100% + 10px + 4px
+  ); /* input height + arrow height + margin from input */
+}
+
+.tooltip:before {
+  content: '';
+  display: block;
+  width: 0;
+  height: 0;
+  position: absolute;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-top: 9px solid var(--po_bg_color_1);
+  right: 8px;
+  top: 100%;
+}
+
+.copyIcon {
+  cursor: pointer;
+}

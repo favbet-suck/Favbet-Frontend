@@ -1,0 +1,9 @@
+.wrapper {
+  margin-top: var(--b-spacing-ms);
+  cursor: pointer;
+  gap: var(--b-spacing-s);
+}
+
+html[dir='rtl'] .backIcon {
+  transform: scaleX(-1);
+}

@@ -1,0 +1,53 @@
+.wrapper {
+  flex-direction: column;
+  width: 100%;
+  background-color: var(--bg_color_1);
+}
+
+.title {
+  line-height: 25px;
+}
+
+.methodsWrapper {
+  display: grid;
+  gap: var(--b-spacing-xs);
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  align-items: stretch;
+}
+
+.currencyListWrapper {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(70px, 1fr));
+  width: 100%;
+}
+
+.collapsedItem {
+  max-height: 0;
+  margin: 0 !important;
+  overflow: hidden;
+  transition:
+    max-height 0.3s ease,
+    opacity 0.2s ease;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.expandedItem {
+  max-height: 104px;
+  transition:
+    max-height 0.3s ease,
+    opacity 0.2s ease;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    background-color: var(--body_color_1);
+  }
+
+  .currencyListWrapper {
+    grid-template-columns: repeat(5, minmax(70px, 1fr));
+  }
+}

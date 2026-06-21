@@ -1,0 +1,93 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`uikit/Dots should render Dots with additional params 1`] = `
+<div>
+  <div
+    class="box dotsMenu dotsInside withBackground"
+    data-role="undefined-dots"
+  >
+    <div
+      class="box small_wrapper dotWrapper"
+    >
+      <div
+        class="box small_dot"
+      />
+    </div>
+    <div
+      class="box small_wrapper dotWrapper"
+    >
+      <div
+        class="box small_dot"
+      />
+    </div>
+    <div
+      class="box small_wrapper dotWrapper"
+    >
+      <div
+        class="box small_dot small_dotActive"
+        data-role="undefined-dots-active"
+      />
+    </div>
+    <div
+      class="box small_wrapper dotWrapper"
+    >
+      <div
+        class="box small_dot"
+      />
+    </div>
+    <div
+      class="box small_wrapper dotWrapper"
+    >
+      <div
+        class="box small_dot"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`uikit/Dots should render Dots with default params 1`] = `
+<div>
+  <div
+    class="box dotsMenu dotsOutside"
+    data-role="undefined-dots"
+  >
+    <div
+      class="box default_wrapper dotWrapper"
+    >
+      <div
+        class="box default_dot default_dotActive"
+        data-role="undefined-dots-active"
+      />
+    </div>
+    <div
+      class="box default_wrapper dotWrapper"
+    >
+      <div
+        class="box default_dot"
+      />
+    </div>
+    <div
+      class="box default_wrapper dotWrapper"
+    >
+      <div
+        class="box default_dot"
+      />
+    </div>
+    <div
+      class="box default_wrapper dotWrapper"
+    >
+      <div
+        class="box default_dot"
+      />
+    </div>
+    <div
+      class="box default_wrapper dotWrapper"
+    >
+      <div
+        class="box default_dot"
+      />
+    </div>
+  </div>
+</div>
+`;

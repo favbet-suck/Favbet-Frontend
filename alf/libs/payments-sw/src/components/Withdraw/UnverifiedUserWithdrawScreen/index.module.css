@@ -1,0 +1,23 @@
+.verifyButton {
+  width: 100%;
+  max-width: 448px;
+  margin-top: var(--b-spacing-m);
+}
+
+.message {
+  margin-top: var(--b-spacing-m);
+}
+
+@media (--mobile) {
+
+  .sliderContainer {
+    padding-top: var(--b-spacing-s);
+  }
+}
+
+@media (--desktop) {
+
+  .sliderContainer {
+    padding-top: 0;
+  }
+}

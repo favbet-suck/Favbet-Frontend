@@ -1,0 +1,15 @@
+@import '~@namespace/layout/src/components/App/css/index.css' layer(root);
+@import '~@namespace/themes/src/themes/favbet_light.css' layer(root);
+@import '~@namespace/themes/src/themes/favbet_dark.css' layer(root);
+@import '~@namespace/themes/src/themes/favbet.css' layer(root);
+@import '~@namespace/themes/src/lmt/LMTWidget.css' layer(root);
+
+@layer root {
+
+  .favbet {
+    --collection-card-bg-image: url('/public/images/collections/collectionCardBgLight.svg');
+    --collection-card-bg-image-dark: url('/public/images/collections/collectionCardBgDark.svg');
+    --widget-tournament-bg-desktop: url('/public/images/widgets-tournament-background/bg-desktop.svg');
+    --widget-tournament-bg-mobile: url('/public/images/widgets-tournament-background/bg-mobile.svg');
+  }
+}

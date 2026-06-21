@@ -1,0 +1,20 @@
+.sliderContainer {
+  width: 100%;
+}
+
+.slideClassName {
+  width: 100%;
+  max-width: 420px;
+}
+
+.titleTxt {
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+@media (--mobileTablet) {
+
+  .titleTxt {
+    font-size: var(--b-font-size-l);
+  }
+}

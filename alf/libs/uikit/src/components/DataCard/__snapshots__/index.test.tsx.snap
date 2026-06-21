@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/DataCard should render DataCard with additional params 1`] = `
+<div>
+  <div
+    class="box card"
+    style="flex-direction: column;"
+  >
+    <div
+      class="box header justify_between align_center"
+      style="padding: 8px;"
+    >
+      test
+    </div>
+    <div
+      class="box content justify_between align_center"
+      style="padding: 8px;"
+    >
+      test
+    </div>
+    <div
+      class="box footer justify_between align_center"
+      style="padding: 8px;"
+    >
+      test
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/DataCard should render DataCard with default params 1`] = `
+<div>
+  <div
+    class="box card"
+    style="flex-direction: column;"
+  />
+</div>
+`;

@@ -1,0 +1,22 @@
+.formWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-spacing-m);
+}
+
+.customFormWrapper {
+  margin-top: 0 !important;
+}
+
+.infoMessage {
+  padding: var(--b-spacing-s);
+  border: 1px solid var(--po_line_1);
+  border-radius: var(--b-border-radius-xl);
+}
+
+@media (--mobile) {
+
+  .infoMessage svg {
+    display: block !important;
+  }
+}

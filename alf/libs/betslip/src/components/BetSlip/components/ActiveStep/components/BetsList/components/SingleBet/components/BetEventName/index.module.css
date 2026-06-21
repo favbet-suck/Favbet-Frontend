@@ -1,0 +1,45 @@
+.root {
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-betslip-item-name, 0);
+}
+
+.liveContainer {
+  flex: 0 0 auto;
+  height: 22px;
+  padding: 0 var(--b-spacing-xs);
+  background-color: var(--betslip_accent_color_1);
+}
+
+.nameContainer {
+  min-width: 0;
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  background-color: var(--betslip_accent_color_2);
+}
+
+.error {
+  gap: var(--b-spacing-xs);
+  padding: 0 var(--b-spacing-s);
+
+  &,
+  & .liveContainer,
+  & .nameContainer {
+    background-color: var(--state_error);
+  }
+
+  & .liveContainer,
+  & .nameContainer {
+    padding: 0;
+  }
+}
+
+.name {
+  max-width: 192px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.eventGroupLabel {
+  height: 22px;
+}

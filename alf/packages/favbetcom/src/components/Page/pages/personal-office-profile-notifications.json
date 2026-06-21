@@ -1,0 +1,120 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true,
+      "routes": [
+        {
+          "path": "/personal-office/profile/notifications/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "user-notifications"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "profile"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "profileData",
+              "link": "/personal-office/profile/data"
+            },
+            {
+              "title": "documents",
+              "link": "/personal-office/profile/documents"
+            },
+            {
+              "title": "changePassword",
+              "link": "/personal-office/profile/changepass"
+            },
+            {
+              "title": "notifications",
+              "link": "/personal-office/profile/notifications"
+            }
+          ]
+        }
+      },
+      "user-notifications": {
+        "type": "user-notifications"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "user-notifications"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "profile"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "profileData",
+              "link": "/personal-office/profile/data"
+            },
+            {
+              "title": "documents",
+              "link": "/personal-office/profile/documents"
+            },
+            {
+              "title": "changePassword",
+              "link": "/personal-office/profile/changepass"
+            }
+          ]
+        }
+      },
+      "user-notifications": {
+        "type": "user-notifications"
+      }
+    }
+  }
+}

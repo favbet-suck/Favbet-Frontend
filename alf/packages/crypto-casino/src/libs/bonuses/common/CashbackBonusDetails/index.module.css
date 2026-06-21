@@ -1,0 +1,39 @@
+.wrapper {
+  width: 100%;
+}
+
+.detailsContent {
+  gap: var(--b-spacing-xs);
+}
+
+.detailsItem {
+  width: calc(50% - var(--b-spacing-xs) / 2);
+}
+
+.detailsItemStatic {
+  flex: unset !important;
+}
+
+@media (--mobile), (--tablet) {
+
+  .bonusDetailsItemRows {
+    width: 50%;
+  }
+
+  .preparedDetailsList {
+    flex-wrap: wrap;
+    row-gap: var(--b-spacing-s);
+  }
+}
+
+@media (--mobile) {
+
+  .detailsContent {
+    flex-wrap: wrap;
+    gap: var(--b-spacing-s);
+  }
+
+  .detailsItemStatic {
+    width: calc(50% - var(--b-spacing-s) / 2);
+  }
+}

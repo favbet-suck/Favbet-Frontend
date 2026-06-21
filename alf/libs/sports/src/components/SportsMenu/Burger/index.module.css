@@ -1,0 +1,46 @@
+.sportItemTitle {
+  padding: var(--b-spacing-s);
+  color: var(--sm_txt_color_3);
+}
+
+.sportItemSubTitle {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+.ItemsWrapper {
+  z-index: 10;
+  margin: var(--b-spacing-s);
+}
+
+.item {
+  margin-top: 0;
+}
+
+.item.active {
+  background-color: var(--sm_bg_color_4);
+}
+
+.item:hover {
+  background-color: var(--sm_bg_color_4);
+}
+
+.itemLiveAll {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.listItem {
+  margin: 0;
+}
+
+@media (--tablet) {
+
+  .ItemsWrapper {
+    margin: var(--b-spacing-m);
+  }
+}
+
+.favoriteItem {
+  height: 44px;
+  margin-top: var(--b-spacing-xs);
+  margin-bottom: var(--b-spacing-xs);
+}

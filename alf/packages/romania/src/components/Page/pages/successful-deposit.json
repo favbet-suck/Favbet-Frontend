@@ -1,0 +1,104 @@
+{
+    "general": {
+        "pageConfig": {
+            "pageName": "successful-deposit",
+            "pageTitle": "successful-deposit",
+            "pageTitleTranslation": "page.title.successful-deposit",
+            "userSegments": [
+                "user"
+            ],
+            "metaDescription": null,
+            "canonicalTag": [],
+            "routes": [
+                {
+                "path": "/successful-deposit/",
+                "end": true
+                }
+            ]
+        }
+    },
+    "desktop": {
+        "layout": {
+            "type": "oneColumnFullWidth",
+            "columns": [
+                [
+                    "370a8b99-947b-4eb4-b8f3-8fea42e343b2123",
+                    "123370a8b99-947b-4eb4-b8f3-8fea42e343b2123"
+                ]
+            ]
+        },
+        "components": {
+            "370a8b99-947b-4eb4-b8f3-8fea42e343b2123": {
+                "category": "General",
+                "title": "HTML Snippet",
+                "type": "html-snippet",
+                "target": [
+                    "page",
+                    "footer"
+                ],
+                "config": {
+                    "id": "Success_deposit",
+                    "title": ""
+                },
+                "id": "370a8b99-947b-4eb4-b8f3-8fea42e343b2123"
+            },
+            "123370a8b99-947b-4eb4-b8f3-8fea42e343b2123": {
+                "type": "deposit-log-component",
+                "target": [
+                    "page",
+                    "footer"
+                ],
+                "config": {
+                    "isSuccessPage": true
+                },
+                "id": "123370a8b99-947b-4eb4-b8f3-8fea42e343b2123"
+            }
+        },
+        "pageConfig": {
+            "isHeaderVisible": false,
+            "isFooterVisible": false
+        }
+    },
+    "mobile": {
+        "layout": {
+            "type": "oneColumn",
+            "columns": [
+                [
+                    "b2443edf-9f7b-41d4-9f3d-a7fe59d24616123",
+                    "123370a8b99-947b-4eb4-b8f3-8fea42e343b2123"
+                ]
+            ]
+        },
+        "components": {
+            "b2443edf-9f7b-41d4-9f3d-a7fe59d24616123": {
+                "category": "General",
+                "title": "HTML Snippet",
+                "type": "html-snippet",
+                "target": [
+                    "page",
+                    "footer"
+                ],
+                "config": {
+                    "id": "Success_deposit_mobile",
+                    "title": ""
+                },
+                "id": "b2443edf-9f7b-41d4-9f3d-a7fe59d24616123"
+            },
+            "123370a8b99-947b-4eb4-b8f3-8fea42e343b2123": {
+                "type": "deposit-log-component",
+                "target": [
+                    "page",
+                    "footer"
+                ],
+                "config": {
+                    "isSuccessPage": true
+                },
+                "id": "123370a8b99-947b-4eb4-b8f3-8fea42e343b2123"
+            }
+        },
+        "pageConfig": {
+            "isHeaderVisible": false,
+            "isFooterVisible": false
+        }
+    }
+}

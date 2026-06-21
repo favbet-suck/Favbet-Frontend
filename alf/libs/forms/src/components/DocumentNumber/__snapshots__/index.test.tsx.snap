@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/DocumentNumber should call onChange handler 1`] = `
+<div>
+  <input
+    class="documentNumber"
+    controlprops="[object Object]"
+    data-role="undefined-document-number"
+    label="_undefined"
+    name="test"
+    placeholder="_undefined"
+  />
+</div>
+`;

@@ -1,0 +1,55 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/List should render List with default params 1`] = `<div />`;
+
+exports[`@alf-uikit/src/components/List should render List with items 1`] = `
+<div>
+  <div
+    class="box container"
+    style="flex-direction: column;"
+  >
+    <a
+      href="test-link"
+    >
+      <div
+        class="box item justify_between align_center"
+        data-role=""
+      >
+        <span>
+          🏠
+        </span>
+        <span
+          class="title  base general f_m left bold uppercase l_normal"
+          data-role=""
+        >
+          Test Item
+        </span>
+        <div
+          class="box burgerSubMenuTag"
+          style="padding: 0px 4px; background-color: green;"
+        >
+          <span
+            class="base general f_xs left bold uppercase l_normal"
+          >
+            New
+          </span>
+        </div>
+        <div
+          class="box"
+        >
+          <div
+            class="box count justify_center align_center"
+          >
+            <span
+              class="base general f_xs left l_normal"
+              data-role=""
+            >
+              5
+            </span>
+          </div>
+        </div>
+      </div>
+    </a>
+  </div>
+</div>
+`;

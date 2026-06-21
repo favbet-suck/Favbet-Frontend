@@ -1,0 +1,34 @@
+.menuButton {
+  display: flex;
+  z-index: 1;
+  height: 60px;
+  margin: 0;
+  box-shadow: var(--b-box-shadow-3);
+}
+
+.titleOpen {
+  height: auto;
+  padding: var(--b-spacing-ms) var(--b-spacing-m) var(--b-spacing-m)
+    var(--b-spacing-m);
+  background: none;
+  color: var(--sm_txt_color_1);
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+  text-transform: none;
+}
+
+.wrapper {
+  top: var(--header-height);
+  height: calc(100% - var(--header-height));
+  background-color: var(--sm_bg_color_5);
+}
+
+.icon {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+}
+
+.body {
+  width: 100%;
+}

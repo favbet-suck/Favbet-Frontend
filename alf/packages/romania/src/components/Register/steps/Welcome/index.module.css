@@ -1,0 +1,15 @@
+.snippet {
+  margin-top: var(--b-spacing-ms);
+}
+
+.iconsContainer {
+  color: var(--po_txt_color_1);
+}
+
+.emailField {
+  margin-top: 0;
+}
+
+.rulesList {
+  margin-top: var(--b-spacing-s);
+}

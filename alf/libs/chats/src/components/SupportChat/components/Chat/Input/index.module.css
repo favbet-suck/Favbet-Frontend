@@ -1,0 +1,39 @@
+.input {
+  flex-grow: 0;
+  background-color: var(--bg_color_7);
+  justify-self: flex-end;
+}
+
+.send {
+  padding: var(--b-spacing-s) var(--b-spacing-l);
+}
+
+.fileList {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-inline-start: 0 !important;
+}
+
+.fileListItem {
+  display: flex;
+  padding-bottom: 0 !important;
+}
+
+.filesContainer {
+  justify-content: center;
+}
+
+@media only screen and (orientation: landscape) and (max-height: 500px) {
+
+  .input {
+    height: 130px;
+  }
+
+  .textarea {
+    height: 60px;
+  }
+}
+
+.uploadDocsButton {
+  margin: 0;
+}

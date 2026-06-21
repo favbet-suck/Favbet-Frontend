@@ -1,0 +1,4 @@
+.breadCrumbTitle {
+  margin-inline-end: var(--b-spacing-xs);
+  white-space: nowrap;
+}

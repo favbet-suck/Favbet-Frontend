@@ -1,0 +1,48 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/RegDatePickerField should work with empty string data 1`] = `
+<div>
+  <input
+    cancellabel="datePicker.cancel"
+    class="dateField"
+    dayplaceholder="dateSelect.selectPlaceholder.day"
+    error=""
+    format="dd.MM.yyyy | HH:mm"
+    label=""
+    maxdate="Invalid Date"
+    maxdatemessage="datePicker.error.dateAfterMaximalDate"
+    mindate="Invalid Date"
+    mindatemessage="datePicker.error.dateBeforeMinimalDate"
+    monthplaceholder="dateSelect.selectPlaceholder.month"
+    name=""
+    oklabel="datePicker.ok"
+    placeholder=""
+    rules="[object Object]"
+    yearplaceholder="dateSelect.selectPlaceholder.year"
+  />
+</div>
+`;
+
+exports[`forms/src/components/RegDatePickerField should work with object data 1`] = `
+<div>
+  <input
+    cancellabel="datePicker.cancel"
+    class="dateField"
+    date="Invalid Date"
+    dayplaceholder="dateSelect.selectPlaceholder.day"
+    error=""
+    format="dd.MM.yyyy | HH:mm"
+    label=""
+    maxdate="Invalid Date"
+    maxdatemessage="datePicker.error.dateAfterMaximalDate"
+    mindate="Invalid Date"
+    mindatemessage="datePicker.error.dateBeforeMinimalDate"
+    monthplaceholder="dateSelect.selectPlaceholder.month"
+    name="1980/05/23"
+    oklabel="datePicker.ok"
+    placeholder=""
+    rules="[object Object]"
+    yearplaceholder="dateSelect.selectPlaceholder.year"
+  />
+</div>
+`;

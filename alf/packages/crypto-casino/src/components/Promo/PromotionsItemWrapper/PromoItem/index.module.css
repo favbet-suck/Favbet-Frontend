@@ -1,0 +1,48 @@
+.wrapper {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: var(--b-spacing-m);
+}
+
+.cardBg {
+  position: absolute;
+  z-index: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.9;
+  background: var(--po_bg_card);
+}
+
+.tags {
+  top: var(--b-spacing-m);
+}
+
+.dateTimeWrapperRow {
+  position: absolute;
+  bottom: var(--b-spacing-xs);
+  justify-content: flex-end;
+}
+
+.dateTimeWrapperColumn {
+  justify-content: space-between;
+  padding-bottom: var(--b-spacing-xs);
+}
+
+.dateTimeTimerWrapper {
+  position: absolute;
+  right: 0;
+}
+
+.dateTimeTimerText {
+  display: block;
+}
+
+.titleWrapper {
+  width: 100%;
+}
+
+.subTitle {
+  text-transform: none;
+}

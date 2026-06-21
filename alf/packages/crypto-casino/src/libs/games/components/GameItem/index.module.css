@@ -1,0 +1,37 @@
+.gameItem {
+  display: flex;
+  position: relative;
+  border-radius: var(--b-border-radius-l);
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+  .gameItem {
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .gameItem:hover {
+    transform: translateY(calc(-1 * var(--b-spacing-s)));
+    cursor: pointer;
+  }
+}
+
+.content {
+  z-index: 1;
+}
+
+.link {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.favoriteWrap {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: var(--b-spacing-s);
+  background-color: rgba(0, 0, 0, 0.25);
+}

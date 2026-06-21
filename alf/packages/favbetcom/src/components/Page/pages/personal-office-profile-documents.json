@@ -1,0 +1,222 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "profile-readonly-documents"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "profile"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "profileData",
+              "link": "/personal-office/profile/data"
+            },
+            {
+              "title": "documents",
+              "link": "/personal-office/profile/documents"
+            },
+            {
+              "title": "changePassword",
+              "link": "/personal-office/profile/changepass"
+            }
+          ]
+        }
+      },
+      "profile-readonly-documents": {
+        "type": "profile-readonly-documents",
+        "config": {
+          "isJumio": false,
+          "showStepLine": false,
+          "hideInfoMessage": true,
+          "infoMessageSnippetId": "info-message-snippet",
+          "isUploadDocuments": true,
+          "allowedJumioUserIds": [],
+          "minFilesCount": 2,
+          "maxFilesCount": 15,
+          "maxFilesSize": 7000000,
+          "allowedFilesFormats": [
+            ".jpeg",
+            ".png",
+            ".webp",
+            ".jpg",
+            ".tiff",
+            ".heic",
+            ".heif",
+            ".zip",
+            ".arj",
+            ".lzh",
+            ".rar",
+            ".uc2",
+            ".tar",
+            ".gz",
+            ".cab",
+            ".ace",
+            ".7z",
+            ".pdf",
+            ".doc",
+            ".docx",
+            ".docm",
+            ".epub",
+            ".rtf",
+            ".pages",
+            ".odt"
+          ],
+          "minDateOffset": {
+            "years": 90
+          },
+          "maxDateOffset": 0,
+          "showInn": false,
+          "defaultCitizenshipCountry": "UA",
+          "noResetFormData": true,
+          "disabledCitizenship": false,
+          "documentsNumberValidationMap": {
+            "1": {
+              "regex": "/^[А-ЯҐЄІЇа-яґєії]{2}\\d{6}$/",
+              "translation": "personalOffice.documents.error.passport.default"
+            },
+            "3": {
+              "regex": "/^[\\d]{9}$/",
+              "translation": "personalOffice.documents.error.cardId.default"
+            }
+          }
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-3",
+          "page-submenu-3",
+          "profile-readonly-documents"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-3": {
+        "type": "page-title",
+        "config": {
+          "title": "profile"
+        }
+      },
+      "page-submenu-3": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "profileData",
+              "link": "/personal-office/profile/data"
+            },
+            {
+              "title": "documents",
+              "link": "/personal-office/profile/documents"
+            },
+            {
+              "title": "changePassword",
+              "link": "/personal-office/profile/changepass"
+            }
+          ]
+        }
+      },
+      "profile-readonly-documents": {
+        "type": "profile-readonly-documents",
+        "config": {
+          "isJumio": false,
+          "showStepLine": false,
+          "hideInfoMessage": true,
+          "infoMessageSnippetId": "info-message-snippet",
+          "isUploadDocuments": true,
+          "allowedJumioUserIds": [],
+          "minFilesCount": 2,
+          "maxFilesCount": 15,
+          "maxFilesSize": 7000000,
+          "allowedFilesFormats": [
+            ".jpeg",
+            ".png",
+            ".webp",
+            ".jpg",
+            ".tiff",
+            ".heic",
+            ".heif",
+            ".zip",
+            ".arj",
+            ".lzh",
+            ".rar",
+            ".uc2",
+            ".tar",
+            ".gz",
+            ".cab",
+            ".ace",
+            ".7z",
+            ".pdf",
+            ".doc",
+            ".docx",
+            ".docm",
+            ".epub",
+            ".rtf",
+            ".pages",
+            ".odt"
+          ],
+          "minDateOffset": {
+            "years": 90
+          },
+          "maxDateOffset": 0,
+          "showInn": false,
+          "defaultCitizenshipCountry": "UA",
+          "noResetFormData": true,
+          "disabledCitizenship": false,
+          "documentsNumberValidationMap": {
+            "1": {
+              "regex": "/^[А-ЯҐЄІЇа-яґєії]{2}\\d{6}$/",
+              "translation": "personalOffice.documents.error.passport.default"
+            },
+            "3": {
+              "regex": "/^[\\d]{9}$/",
+              "translation": "personalOffice.documents.error.cardId.default"
+            }
+          }
+        }
+      }
+    }
+  }
+}

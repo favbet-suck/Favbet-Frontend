@@ -1,0 +1,117 @@
+.container {
+  height: 16px;
+  padding: 0 var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+}
+
+.status {
+  font-weight: var(--b-font-weight-black);
+}
+
+.offer {
+  background: var(--tag_bg_2);
+  color: var(--tag_txt_6);
+}
+
+.available {
+  background: var(--tag_bg_3);
+  color: var(--tag_txt_3);
+}
+
+.inProgress {
+  background: var(--tag_bg_6);
+  color: var(--tag_txt_6);
+}
+
+.spinning {
+  background: var(--tag_bg_3);
+  color: var(--tag_txt_6);
+}
+
+.new {
+  background: var(--tag_new);
+  color: var(--tag_txt_4);
+}
+
+.casino {
+  background: var(--tag_casino);
+  color: var(--tag_txt_2);
+}
+
+.sportsbook {
+  background: var(--tag_sport);
+  color: var(--tag_txt_2);
+}
+
+.completed,
+.expired,
+.canceled,
+.wasNotActivated,
+.wagering,
+.completedBS {
+  background: var(--tag_bg_5);
+}
+
+.expired,
+.completed,
+.completedBS,
+.canceled {
+  color: var(--tag_txt_5);
+}
+
+.accepted {
+  background: var(--tag_bg_3);
+}
+
+/* Alternative colors set - using --bonuses_tag_* variables */
+
+.alternativeColors.new {
+  background: var(--bonuses_tag_new);
+  color: var(--body_color_1);
+}
+
+.alternativeColors.sportsbook {
+  background: var(--bonuses_tag_sportsbook);
+  color: var(--body_color_1);
+}
+
+.alternativeColors.offer {
+  background: var(--bonuses_tag_offer);
+  color: var(--body_color_1);
+}
+
+.alternativeColors.available {
+  background: var(--bonuses_tag_available);
+  color: var(--body_color_1);
+}
+
+.alternativeColors.inProgress {
+  background: var(--bonuses_tag_inProgress);
+  color: var(--body_color_1);
+}
+
+.alternativeColors.casino {
+  background: var(--bonuses_tag_casino);
+  color: var(--body_color_1);
+}
+
+/* When bonus is expired or completed, apply expired color to all labels except canceled */
+
+.alternativeColors.expiredOrCompleted.casino,
+.alternativeColors.expiredOrCompleted.sportsbook,
+.alternativeColors.expiredOrCompleted.expired,
+.alternativeColors.expiredOrCompleted.wasNotActivated {
+  background: var(--bonuses_tag_expired);
+  color: var(--body_color_1);
+}
+
+.alternativeColors.completed,
+.alternativeColors.completedBS {
+  background: var(--bonuses_tag_completed);
+  color: var(--body_color_1);
+}
+
+.alternativeColors.canceled {
+  background: var(--bonuses_tag_canceled);
+  color: var(--body_color_1);
+}

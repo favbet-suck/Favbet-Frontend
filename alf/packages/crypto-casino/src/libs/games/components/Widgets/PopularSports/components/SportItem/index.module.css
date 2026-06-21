@@ -1,0 +1,16 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 96px;
+  padding: var(--b-spacing-m);
+  border: var(--b-border-width-xs) solid transparent;
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--bg_color_1);
+  gap: var(--b-spacing-m);
+}
+
+.wrapper:hover {
+  background-color: var(--popular_sports_hover);
+}

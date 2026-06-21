@@ -1,0 +1,81 @@
+.filters {
+  padding: 0 var(--b-spacing-s) var(--b-spacing-xs);
+  background-color: var(--body_color_1);
+}
+
+.categoriesSliderWrapper {
+  padding: var(--b-spacing-s);
+  background-color: var(--body_color_1);
+}
+
+.mobileButton {
+  flex: 1;
+}
+
+.mobileSmallButton {
+  max-width: 40px;
+  padding: 0;
+}
+
+html body .filters .mobileButtonRewrite {
+  border-color: var(--sm_bg_color_2);
+  background: var(--sm_bg_color_2);
+  color: var(--sm_txt_color_2);
+}
+
+html body .filters .mobileButtonRewrite svg {
+  color: var(--sm_accent_color_2);
+}
+
+.mobileButtonContent {
+  display: -webkit-box;
+  width: 100%;
+  overflow: hidden;
+  font-weight: var(--b-font-weight-regular);
+  text-align: left;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.mobileSmallButtonContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  overflow: hidden;
+}
+
+.mobileSticky .filters {
+  padding-top: var(--b-spacing-xs);
+}
+
+.mobileSticky {
+  position: fixed;
+  z-index: 11;
+  top: var(--header-height);
+  left: 0;
+  width: 100%;
+  /* same transition speed as in MobileAppBanner .container for smoother transition */
+  transition: top 1s;
+}
+
+.stickyDoubleHeader {
+  top: calc(var(--header-height) + 60px);
+}
+
+.stickyDoubleHeaderExtraSpace {
+  top: calc(var(--header-height) + 84px);
+}
+
+.filterWrapper {
+  /* search (40px) + categories (86px) + padding (4px) */
+  min-height: 130px;
+}
+
+@media (--desktop) {
+
+  .filterWrapper {
+    /* search bar 40px */
+    min-height: 40px;
+  }
+}

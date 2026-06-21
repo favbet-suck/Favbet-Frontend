@@ -1,0 +1,57 @@
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -550px 0;
+  }
+
+  100% {
+    background-position: 550px 0;
+  }
+}
+
+.skeletItem {
+  animation-name: skeletShimmer;
+  animation-duration: 5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 18%,
+      var(--line_skeleton_2) 33%
+    );
+  animation-fill-mode: forwards;
+}
+
+.itemWrapper,
+.firstBlock {
+  width: 100%;
+  height: 100px;
+  margin-bottom: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+}
+
+@media (--desktop) {
+
+  .itemWrapper {
+    height: 66px;
+  }
+
+  .itemWrapper div {
+    margin: 0 var(--b-spacing-s) var(--b-spacing-s) 0;
+  }
+
+  .firstBlock {
+    width: 185px;
+    height: auto;
+  }
+
+  .secondBlock {
+    width: 210px;
+  }
+
+  .thirdBlock {
+    flex: 1;
+  }
+}

@@ -1,0 +1,17 @@
+.eventDate {
+  flex-shrink: 0;
+  color: var(--timer_txt_1);
+  white-space: nowrap;
+}
+
+.table {
+  padding: var(--b-spacing-xs) var(--b-spacing-xxs);
+  background: none;
+  color: var(--line_txt_1);
+}
+
+.table span {
+  max-height: 12px;
+  font-size: var(--b-font-size-xs);
+  font-weight: var(--b-font-weight-bold);
+}

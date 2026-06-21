@@ -1,0 +1,260 @@
+.link {
+  display: flex;
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+}
+
+.linkContainer {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.title {
+  color: var(--header_txt_1);
+  white-space: nowrap;
+}
+
+.titleIcon {
+  margin-inline-end: var(--b-spacing-s);
+  color: var(--header_txt_1);
+}
+
+.activeIcon {
+  display: none;
+}
+
+.active .activeIcon,
+.link:hover .activeIcon {
+  display: block;
+}
+
+.active .defaultIcon,
+.link:hover .defaultIcon {
+  display: none;
+}
+
+.link:hover .title,
+.link:hover .titleIcon {
+  color: var(--header_txt_4, var(--header_txt_2));
+}
+
+.active .title,
+.active .titleIcon,
+.active:hover .title,
+.active:hover .titleIcon,
+.activeNewButton .title,
+.activeNewButton .titleIcon,
+.activeNewButton:hover .title,
+.activeNewButton:hover .titleIcon,
+.link:hover .active .title,
+.link:hover .active .titleIcon {
+  color: var(--header_txt_2);
+}
+
+.active,
+.activeNewButton {
+  /*border-radius: var(--b-border-radius-m); - UNCOMMIT IN NEXT REDESIGN PHASE */
+  border-radius: 6px;
+  background-color: var(--header_accent_color_1);
+}
+
+:global(.headerColorSchemeSecondary) .active {
+  background-color: var(--header_accent_color_2);
+}
+
+.headerTag {
+  position: absolute;
+  z-index: 1;
+  top: -9px;
+  right: var(--b-spacing-xxs);
+  padding: var(--b-spacing-xxxs) var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xs);
+}
+
+.animatedTag {
+  overflow: hidden;
+}
+
+.animatedTag::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 50%;
+  height: 100%;
+  animation: shadeMove 2s linear infinite;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.5) 50%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  filter: blur(4px);
+}
+
+.animatedTag > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes shadeMove {
+
+  0% {
+    left: -40%;
+  }
+
+  100% {
+    left: 100%;
+  }
+}
+
+.imgWrapper {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.imgIcon {
+  height: 19px;
+}
+
+.animationButtonBorder {
+  position: relative;
+  overflow: hidden;
+}
+
+.topLine {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  animation: animate1 2s linear infinite;
+  background: linear-gradient(
+    to right,
+    var(--header_accent_color_1) 10%,
+    var(--header_accent_color_1) 90%
+  );
+}
+
+@keyframes animate1 {
+
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.rightLine {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 1px;
+  height: 100%;
+  animation: animate2 2s linear infinite;
+  animation-delay: 1s;
+  background: linear-gradient(
+    to bottom,
+    var(--header_accent_color_1) 10%,
+    var(--header_accent_color_1) 90%
+  );
+}
+
+@keyframes animate2 {
+
+  0% {
+    transform: translateY(-100%);
+  }
+
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+.bottomLine {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  animation: animate3 2s linear infinite;
+  background: linear-gradient(
+    to left,
+    var(--header_accent_color_1) 10%,
+    var(--header_accent_color_1) 90%
+  );
+}
+
+@keyframes animate3 {
+
+  0% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.leftLine {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 100%;
+  animation: animate4 2s linear infinite;
+  animation-delay: 1s;
+  background: linear-gradient(
+    to top,
+    var(--header_accent_color_1) 10%,
+    var(--header_accent_color_1) 90%
+  );
+}
+
+@keyframes animate4 {
+
+  0% {
+    transform: translateY(100%);
+  }
+
+  100% {
+    transform: translateY(-100%);
+  }
+}
+
+:global(.headerColorSchemeSecondary) .topLine {
+  background: linear-gradient(
+    to top,
+    var(--header_accent_color_2) 10%,
+    var(--header_accent_color_2) 90%
+  );
+}
+
+:global(.headerColorSchemeSecondary) .rightLine {
+  background: linear-gradient(
+    to top,
+    var(--header_accent_color_2) 10%,
+    var(--header_accent_color_2) 90%
+  );
+}
+
+:global(.headerColorSchemeSecondary) .bottomLine {
+  background: linear-gradient(
+    to top,
+    var(--header_accent_color_2) 10%,
+    var(--header_accent_color_2) 90%
+  );
+}
+
+:global(.headerColorSchemeSecondary) .leftLine {
+  background: linear-gradient(
+    to top,
+    var(--header_accent_color_2) 10%,
+    var(--header_accent_color_2) 90%
+  );
+}
+
+.decorationText {
+  text-transform: var(--nav_menu_text_transform, uppercase);
+}

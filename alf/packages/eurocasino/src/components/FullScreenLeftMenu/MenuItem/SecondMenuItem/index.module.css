@@ -1,0 +1,26 @@
+.itemContainer {
+  width: 90px;
+  height: 90px;
+  padding: var(--b-spacing-s) var(--b-spacing-xs);
+  background: var(--bg_color_6);
+  cursor: pointer;
+}
+
+.itemContainer .title {
+  font-style: italic;
+  text-align: center;
+}
+
+.itemContainer:hover .title {
+  color: var(--header_active_txt) !important;
+}
+
+.itemImg {
+  width: 32px;
+  height: 32px;
+}
+
+.bottomIcon {
+  width: auto;
+  height: auto;
+}

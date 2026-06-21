@@ -1,0 +1,29 @@
+.wrapper {
+  padding: var(--b-spacing-s);
+}
+
+.gamesSection:first-child {
+  margin-top: 0;
+}
+
+.gamesSectionHeader {
+  padding-bottom: var(--b-spacing-s);
+}
+
+@media (--tabletM) {
+
+  .wrapper {
+    padding: var(--b-spacing-m);
+  }
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-m) var(--b-spacing-s);
+  }
+
+  .gamesSectionHeader {
+    padding-bottom: var(--b-spacing-m);
+  }
+}

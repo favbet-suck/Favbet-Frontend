@@ -1,0 +1,56 @@
+.confirmLink {
+  margin: 0 3px;
+  color: var(--txt_color_3);
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.radioGroupLabel {
+  margin-bottom: var(--b-spacing-s);
+  color: var(--txt_color_7);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.radioWrapper {
+  margin-top: var(--b-spacing-m);
+  margin-inline-end: 0;
+}
+
+.politicallyExposedControlWrapper {
+  margin-top: var(--b-spacing-s);
+}
+
+.radioClassName {
+  width: 14px;
+  height: 14px;
+}
+
+.radioGroup {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.controlWrapper {
+  margin-top: var(--b-spacing-s);
+}
+
+.controlWrapper .radioLabelText {
+  font-size: var(--b-font-size-s);
+}
+
+.radioInputLabelText {
+  width: 300px;
+}
+
+.customInputClassName {
+  border-color: var(--input_border_color_1) !important;
+}
+
+.helpHint {
+  margin-top: var(--b-spacing-ms) !important;
+}
+
+.addressWrapper {
+  margin-top: var(--b-spacing-s) !important;
+}

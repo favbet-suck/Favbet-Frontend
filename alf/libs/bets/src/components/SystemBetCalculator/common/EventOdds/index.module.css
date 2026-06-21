@@ -1,0 +1,21 @@
+.btn + .btn {
+  margin-inline-start: var(--b-spacing-m);
+}
+
+.alert {
+  width: fit-content;
+  margin: var(--b-spacing-ms) 0;
+  box-shadow: none;
+}
+
+.cell {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.firstCell {
+  width: 20px;
+}
+
+.centralCell {
+  margin: 0 var(--b-spacing-ms);
+}

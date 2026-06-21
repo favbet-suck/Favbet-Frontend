@@ -1,0 +1,20 @@
+.clear {
+  position: absolute;
+  color: var(--input_txt_placeholder);
+  font-size: 1.5em;
+  line-height: 20px;
+  user-select: none;
+  cursor: pointer;
+  top: calc(50% - 10px);
+  right: var(--b-spacing-xs);
+}
+
+.s.right .clear {
+  left: var(--b-spacing-s);
+  right: unset;
+}
+
+.m.right .clear {
+  left: var(--b-spacing-m);
+  right: unset;
+}

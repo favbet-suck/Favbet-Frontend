@@ -1,0 +1,50 @@
+.wrapper {
+  width: 100%;
+  max-width: 448px;
+}
+
+.btn {
+  width: 100%;
+}
+
+.info {
+  margin: 0 var(--b-spacing-xxs);
+}
+
+.infoLink {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.infoLink:hover {
+  text-decoration: none;
+}
+
+.img {
+  width: 262px;
+  height: 262px;
+}
+
+.tooltip {
+  position: absolute;
+  z-index: 2;
+  right: 6px;
+  bottom: calc(
+    100% + 10px + 4px
+  ); /* button height + arrow height + margin from button */
+  border-radius: var(--b-border-radius-xs);
+  background: var(--po_bg_color_1);
+}
+
+.tooltip:before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 100%;
+  right: 8px;
+  width: 0;
+  height: 0;
+  border-top: 9px solid var(--po_bg_color_1);
+  border-right: 7px solid transparent;
+  border-left: 7px solid transparent;
+}

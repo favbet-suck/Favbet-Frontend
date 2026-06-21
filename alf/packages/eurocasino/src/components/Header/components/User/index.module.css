@@ -1,0 +1,18 @@
+.userIcon {
+  width: 40px;
+  border-radius: 50%;
+}
+
+.userIcon svg {
+  width: 40px !important;
+  height: 40px !important;
+}
+
+.popoverWrapper {
+  margin-inline-start: calc(0 - var(--b-spacing-s));
+  background-color: transparent;
+}
+
+.userWrapper {
+  height: 40px;
+}

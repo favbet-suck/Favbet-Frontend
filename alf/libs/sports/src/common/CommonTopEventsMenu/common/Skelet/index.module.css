@@ -1,0 +1,55 @@
+.skeletWrapper {
+  width: 100%;
+}
+
+.onlyMobile {
+  display: block;
+}
+
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.skelet {
+  animation: skeletShimmer 2s both infinite linear;
+  background: var(--sm_bg_color_2)
+    linear-gradient(
+      to right,
+      var(--sm_bg_color_2) 8%,
+      var(--sm_bg_color_1) 18%,
+      var(--sm_bg_color_2) 33%
+    );
+  background-size: 700px 284px;
+}
+
+.skeletBlock {
+  flex-basis: calc(25% - var(--b-spacing-xxs) * 2);
+  height: 70px;
+  margin: var(--b-spacing-xxs);
+  border-radius: var(--b-border-radius-xs);
+}
+
+@media (--desktop) {
+
+  .onlyMobile {
+    display: none;
+  }
+
+  .skeletBlock {
+    flex-basis: unset;
+    width: 100%;
+    height: 36px;
+    margin: 0;
+  }
+
+  .skeletBlock:not(:first-child) {
+    margin-top: var(--b-spacing-xs);
+  }
+}

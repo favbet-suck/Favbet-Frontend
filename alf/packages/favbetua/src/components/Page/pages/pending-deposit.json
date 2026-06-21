@@ -1,0 +1,93 @@
+{
+    "general": {
+        "pageConfig": {
+            "pageName": "pending-deposit",
+            "pageTitle": "pending-deposit",
+            "pageTitleTranslation": "page.title.pending-deposit",
+            "userSegments": [
+                "user"
+            ],
+            "metaDescription": null,
+            "canonicalTag": []
+        }
+    },
+    "desktop": {
+        "layout": {
+            "type": "twoColumn50_50_fixed",
+            "columns": [
+                [
+                    "5ee813d1-30e7-4972-915a-a45ea45beaca"
+                ],
+                [
+                    "pending-deposit"
+                ]
+            ]
+        },
+        "components": {
+            "pending-deposit": {
+                "type": "pending-deposit",
+                "config": {
+                    "isShowSupport": true
+                }
+            },
+            "5ee813d1-30e7-4972-915a-a45ea45beaca": {
+                "_id": "5ee813d1-30e7-4972-915a-a45ea45beaca",
+                "category": "General",
+                "title": "HTML Snippet",
+                "type": "html-snippet",
+                "target": [
+                    "page",
+                    "footer"
+                ],
+                "config": {
+                    "id": "Success_deposit_new",
+                    "title": ""
+                },
+                "id": "5ee813d1-30e7-4972-915a-a45ea45beaca"
+            }
+        },
+        "pageConfig": {
+            "isHeaderVisible": false,
+            "isFooterVisible": false
+        }
+    },
+    "mobile": {
+        "layout": {
+            "type": "oneColumn",
+            "columns": [
+                [
+                    "81790f99-8225-4180-a71b-72fd8440240b",
+                    "pending-deposit"
+                ]
+            ]
+        },
+        "components": {
+            "pending-deposit": {
+                "type": "pending-deposit",
+                "config": {
+                    "isShowSupport": true
+                }
+            },
+            "81790f99-8225-4180-a71b-72fd8440240b": {
+                "category": "General",
+                "title": "HTML Snippet",
+                "type": "html-snippet",
+                "target": [
+                    "page",
+                    "footer"
+                ],
+                "config": {
+                    "id": "Success_deposit_new",
+                    "title": ""
+                },
+                "id": "81790f99-8225-4180-a71b-72fd8440240b",
+                "_id": "81790f99-8225-4180-a71b-72fd8440240b"
+            }
+        },
+        "pageConfig": {
+            "isHeaderVisible": false,
+            "isFooterVisible": false,
+            "isNavMenuVisible": false
+        }
+    }
+}

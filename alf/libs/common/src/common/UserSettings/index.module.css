@@ -1,0 +1,64 @@
+.container {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  background: var(--sub_menu_bg);
+}
+
+.separator {
+  height: 24px;
+  border: var(--b-border-width-xs) solid var(--sub_menu_default);
+}
+
+.settingsTitle {
+  display: none;
+}
+
+.switcherContainer {
+  height: auto;
+}
+
+.customTriggerContainer {
+  height: auto;
+  padding: 0 var(--b-spacing-ms) 0 0;
+}
+
+.cursor,
+.liveCalendarIcon {
+  cursor: pointer;
+  user-select: none;
+}
+
+.textClassName {
+  color: var(--txt_color_2);
+}
+
+.dropdownClassName {
+  color: var(--txt_color_2);
+}
+
+.liveCalendarIcon {
+  margin-inline-end: var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .wrap {
+    flex-wrap: nowrap;
+  }
+}
+
+.switcherTriggerContainer {
+  height: auto;
+  padding: 0 var(--b-spacing-m) 0 0;
+}
+
+@media (--desktopL) {
+
+  .settingsTitle {
+    display: block;
+    margin: auto var(--b-spacing-s) auto auto;
+  }
+}

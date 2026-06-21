@@ -1,0 +1,4 @@
+.amountWrapper,
+.typeLabel {
+  flex-shrink: 0;
+}

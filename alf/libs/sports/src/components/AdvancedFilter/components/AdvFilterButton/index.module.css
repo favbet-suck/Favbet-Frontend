@@ -1,0 +1,10 @@
+.buttonContent {
+  gap: var(--b-spacing-xs);
+}
+
+.decorationText {
+  text-transform: var(
+    --sports_menu_adv_filter_button_text_transform,
+    uppercase
+  );
+}

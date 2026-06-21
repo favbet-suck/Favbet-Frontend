@@ -1,0 +1,220 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "bets-sport"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "bets"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "betsSport",
+              "link": "/personal-office/bets/sport"
+            },
+            {
+              "title": "casino",
+              "link": "/personal-office/bets/casino"
+            }
+          ]
+        }
+      },
+      "bets-sport": {
+        "type": "bets-sport-history",
+        "config": {
+          "amountFilter": [
+            {
+              "value": "<=10",
+              "label": "<10"
+            },
+            {
+              "value": ">=10",
+              "label": ">10"
+            },
+            {
+              "value": ">=50",
+              "label": ">50"
+            },
+            {
+              "value": ">=100",
+              "label": ">100"
+            },
+            {
+              "value": "<500",
+              "label": "<500"
+            },
+            {
+              "value": "<1000",
+              "label": "<1000"
+            }
+          ],
+          "payoutFilter": [
+            {
+              "value": "<=10",
+              "label": "<10"
+            },
+            {
+              "value": ">=10",
+              "label": ">10"
+            },
+            {
+              "value": ">=50",
+              "label": ">50"
+            },
+            {
+              "value": ">=100",
+              "label": ">100"
+            },
+            {
+              "value": "<500",
+              "label": "<500"
+            },
+            {
+              "value": "<1000",
+              "label": "<1000"
+            }
+          ],
+          "services": [
+            "preMatch",
+            "live",
+            "mixed"
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "bets-sport"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "bets"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "betsSport",
+              "link": "/personal-office/bets/sport"
+            },
+            {
+              "title": "casino",
+              "link": "/personal-office/bets/casino"
+            }
+          ]
+        }
+      },
+      "bets-sport": {
+        "type": "bets-sport-history",
+        "config": {
+          "amountFilter": [
+            {
+              "value": "<=10",
+              "label": "<10"
+            },
+            {
+              "value": ">=10",
+              "label": ">10"
+            },
+            {
+              "value": ">=50",
+              "label": ">50"
+            },
+            {
+              "value": ">=100",
+              "label": ">100"
+            },
+            {
+              "value": "<500",
+              "label": "<500"
+            },
+            {
+              "value": "<1000",
+              "label": "<1000"
+            }
+          ],
+          "payoutFilter": [
+            {
+              "value": "<=10",
+              "label": "<10"
+            },
+            {
+              "value": ">=10",
+              "label": ">10"
+            },
+            {
+              "value": ">=50",
+              "label": ">50"
+            },
+            {
+              "value": ">=100",
+              "label": ">100"
+            },
+            {
+              "value": "<500",
+              "label": "<500"
+            },
+            {
+              "value": "<1000",
+              "label": "<1000"
+            }
+          ],
+          "services": [
+            "preMatch",
+            "live",
+            "mixed"
+          ]
+        }
+      }
+    }
+  }
+}

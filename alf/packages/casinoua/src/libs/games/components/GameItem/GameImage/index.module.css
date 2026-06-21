@@ -1,0 +1,59 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-m);
+}
+
+.lazyLoadImg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.placeholder,
+.wideGamePlaceholder {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transition: opacity ease 0.2s;
+  opacity: 1;
+  object-fit: cover;
+}
+
+.loaded .placeholder,
+.loaded .wideGamePlaceholder {
+  opacity: 0;
+}
+
+.placeholderImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.casinoTitle {
+  bottom: 30px;
+  width: 100%;
+  background: none;
+}
+
+.show {
+  visibility: visible;
+}
+
+.hide {
+  visibility: hidden;
+}
+
+.placeholderGameName {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 10%;
+  left: 0;
+  margin: 0 auto;
+  padding: 0 var(--b-spacing-xs);
+}

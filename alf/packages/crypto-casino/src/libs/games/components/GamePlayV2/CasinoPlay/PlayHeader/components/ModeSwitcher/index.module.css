@@ -1,0 +1,25 @@
+.switcherBody {
+  position: relative;
+  width: 56px;
+  height: 24px;
+  margin: 0 var(--b-spacing-xs) 0 var(--b-spacing-xs);
+  border-radius: 12px;
+  background-color: var(--btn_primary_bg_color_4);
+  cursor: pointer;
+}
+
+.switcher {
+  position: absolute;
+  top: 0;
+  right: auto;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 12px;
+  background-color: var(--btn_primary_txt_color_4);
+}
+
+.demo {
+  right: 0;
+  left: auto;
+}

@@ -1,0 +1,171 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "category",
+      "pageTitle": "category",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "9884b919-2eb9-4f28-a2e9-37d7c61615ab",
+          "71563b31-bcba-4c57-8155-45e864e0fc44",
+          "5dec5dda-832e-401b-b422-ac5cc0985041"
+        ],
+        [
+          "fe8cce43-3eb3-490a-b9e4-c911589457a0",
+          "491f1dea-9625-47a7-94d7-5b9468a1f79b",
+          "prematch-breadcrumbs-microdata"
+        ],
+        [
+          "betslip-local-8"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-8"
+      ]
+    },
+    "components": {
+      "prematch-breadcrumbs-microdata": {
+        "type": "prematch-breadcrumbs-microdata"
+      },
+      "9884b919-2eb9-4f28-a2e9-37d7c61615ab": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "71563b31-bcba-4c57-8155-45e864e0fc44": {
+        "type": "sports-book-top-events-menu",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        }
+      },
+      "fe8cce43-3eb3-490a-b9e4-c911589457a0": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "5dec5dda-832e-401b-b422-ac5cc0985041": {
+        "type": "preMatch-filter-menu",
+        "config": {
+          "showCategories": true,
+          "sportIds": []
+        }
+      },
+      "491f1dea-9625-47a7-94d7-5b9468a1f79b": {
+        "type": "sports-book-preMatch-tournament-events",
+        "config": {
+          "paginationType": false,
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-local-8": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "cd299590-cae0-48c4-9b13-411386f84a36",
+          "a60ff110-d133-4d58-9313-8f86a28f882b",
+          "prematch-breadcrumbs-microdata"
+        ]
+      ]
+    },
+    "components": {
+      "prematch-breadcrumbs-microdata": {
+        "type": "prematch-breadcrumbs-microdata"
+      },
+      "cd299590-cae0-48c4-9b13-411386f84a36": {
+        "type": "sports-book-preMatch-category-events-extended",
+        "config": {
+          "paginationType": false,
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "a60ff110-d133-4d58-9313-8f86a28f882b": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+.wrapper {
+  width: 100%;
+  max-width: 458px;
+  padding: var(--b-spacing-m) 0 !important;
+}
+
+.alternative {
+  gap: 4px;
+  justify-content: center;
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    gap: var(--b-spacing-m) !important;
+  }
+
+  .alternative {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (--desktop) {
+
+  .stepperContainer {
+    width: 100% !important;
+    max-width: none;
+  }
+}

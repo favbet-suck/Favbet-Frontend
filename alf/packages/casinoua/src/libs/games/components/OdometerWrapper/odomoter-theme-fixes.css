@@ -1,0 +1,11 @@
+/* need this fixes, because odometer lib doesn't handle properly font gamily this is used in ua13 */
+
+.odometer-value {
+  width: 100%;
+}
+
+.odometer-digit {
+  min-width: 0.6em;
+  overflow: hidden;
+  text-align: left !important;
+}

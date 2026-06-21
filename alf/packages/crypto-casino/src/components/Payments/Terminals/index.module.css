@@ -1,0 +1,54 @@
+.btns {
+  width: 100%;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-spacing-xxs);
+  background: var(--Office-po_bg_menu_1, #1e2150);
+  box-shadow: var(--b-box-shadow-2);
+  gap: var(--b-spacing-s);
+}
+
+.serviceWrapper {
+  margin: 0 auto;
+  gap: var(--b-spacing-s);
+}
+
+.img {
+  width: 60px;
+  height: 35px;
+}
+
+.stepItem {
+  min-width: 206px;
+}
+
+.stepImg {
+  height: 42px;
+}
+
+.stepImg3 {
+  height: 32px;
+  margin: var(--b-spacing-xs);
+}
+
+@media (--desktop), (--tablet) {
+
+  .btns {
+    max-width: 350px;
+  }
+
+  .btn {
+    max-width: 180px;
+  }
+
+  .serviceWrapper {
+    max-width: 350px;
+  }
+}

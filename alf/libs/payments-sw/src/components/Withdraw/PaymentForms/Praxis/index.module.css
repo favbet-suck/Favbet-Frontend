@@ -1,0 +1,32 @@
+.wrapperForm {
+  width: 448px;
+}
+
+.submitButton {
+  margin-top: var(--b-spacing-m);
+}
+
+.inputWrapper {
+  margin-top: var(--b-spacing-m);
+}
+
+.autoAmountButton {
+  margin-top: var(--b-spacing-m);
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.hintClassName {
+  font-size: var(--b-font-size-s);
+}
+
+@media (--mobileTablet) {
+
+  .wrapperForm {
+    width: 100%;
+  }
+}
+
+.img {
+  max-width: 75px;
+  max-height: 30px;
+}

@@ -1,0 +1,143 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "guest",
+        "logged-out"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false,
+      "routes": [
+        {
+          "path": "/registracija/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "register"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "register-banner"
+        }
+      },
+      "register": {
+        "type": "register",
+        "config": {
+          "isShowStepsLine": true,
+          "afterSuccessAction": "autoLogin",
+          "isSubHeaderShown": false,
+          "hideNeedHelpLabel": true,
+          "isShowSupport": true,
+          "isShowCustomChat": true,
+          "isWithCloseButton": true,
+          "steps": [
+            {
+              "type": "welcome",
+              "config": {
+                "snippetId": "register-first-step-title",
+                "isShowNeedHelp": true,
+                "defaultCountryCode": "HR",
+                "phoneMaskAllowedCountries": [
+                  "hr"
+                ]
+              }
+            },
+            {
+              "type": "personal-info",
+              "config": {
+                "isShowNeedHelp": true,
+                "defaultCountryCode": "HR",
+                "minDateOffset": {
+                  "years": 90
+                },
+                "maxDateOffset": {
+                  "years": 18
+                },
+                "disableCountrySelect": true
+              }
+            },
+            {
+              "type": "secret-question",
+              "config": {
+                "isShowNeedHelp": true
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "register"
+        ]
+      ]
+    },
+    "components": {
+      "register": {
+        "type": "register",
+        "config": {
+          "isShowStepsLine": true,
+          "isSubHeaderShown": false,
+          "afterSuccessAction": "autoLogin",
+          "hideNeedHelpLabel": true,
+          "isShowSupport": true,
+          "isShowCustomChat": true,
+          "isWithCloseButton": true,
+          "steps": [
+            {
+              "type": "welcome",
+              "config": {
+                "snippetId": "register-first-step-title",
+                "isShowNeedHelp": true,
+                "defaultCountryCode": "HR",
+                "phoneMaskAllowedCountries": [
+                  "hr"
+                ]
+              }
+            },
+            {
+              "type": "personal-info",
+              "config": {
+                "isShowNeedHelp": true,
+                "minDateOffset": {
+                  "years": 90
+                },
+                "maxDateOffset": {
+                  "years": 18
+                },
+                "disableCountrySelect": true,
+                "defaultCountryCode": "HR"
+              }
+            },
+            {
+              "type": "secret-question",
+              "config": {
+                "isShowNeedHelp": true
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

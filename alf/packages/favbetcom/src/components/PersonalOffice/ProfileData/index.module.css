@@ -1,0 +1,49 @@
+.form {
+  width: 100%;
+  max-width: 456px;
+}
+
+.fieldWrap + .fieldWrap,
+.answerWrapper,
+.info,
+.select {
+  margin-top: var(--b-spacing-m);
+}
+
+.saveBtn {
+  margin-top: var(--b-spacing-m);
+}
+
+.phone::-webkit-outer-spin-button,
+.phone::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.radioGroup {
+  display: flex;
+  margin-top: var(--b-spacing-m);
+}
+
+.firstInfo,
+.secondInfo {
+  max-width: 100%;
+}
+
+.desktopInfo {
+  margin-inline-start: var(--b-spacing-l);
+  padding-inline-start: var(--b-spacing-s);
+}
+
+.secretQuestion {
+  padding-top: var(--b-spacing-m);
+  border-top: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+@media (--desktop) {
+
+  .profileData {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}

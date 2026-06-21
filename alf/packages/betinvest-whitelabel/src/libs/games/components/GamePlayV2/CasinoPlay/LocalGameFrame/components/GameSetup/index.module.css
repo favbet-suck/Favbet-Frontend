@@ -1,0 +1,24 @@
+.gameSetupWrapper {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.overlay {
+  position: absolute;
+  z-index: 11;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--popup_bg);
+}
+
+.contentWrapper {
+  z-index: 12;
+  margin-top: var(--b-spacing-xxl);
+}
+
+.title {
+  margin-bottom: var(--b-spacing-ms);
+}

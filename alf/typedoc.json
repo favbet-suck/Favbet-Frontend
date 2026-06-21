@@ -1,0 +1,6 @@
+{
+  "entryPoints": ["./libs/**/*.ts"],
+  "exclude": ["./libs/**/*.test.ts"],
+  "out": "docTypeCheck",
+  "skipErrorChecking": true
+}

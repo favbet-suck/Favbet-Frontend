@@ -1,0 +1,25 @@
+.wrapper {
+  width: 48px;
+  height: 48px;
+  overflow: hidden;
+}
+
+.spin {
+  position: absolute;
+  animation: rotate 2s linear infinite;
+}
+
+.spinS {
+  animation-direction: reverse;
+}
+
+@keyframes rotate {
+
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}

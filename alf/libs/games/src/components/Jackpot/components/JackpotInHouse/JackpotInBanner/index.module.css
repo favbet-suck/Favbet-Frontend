@@ -1,0 +1,16 @@
+.wrapper {
+  width: 350px;
+  height: 350px;
+  padding: calc(var(--b-spacing-ms) / 2) var(--b-spacing-l) var(--b-spacing-m);
+  background-color: var(--bg_color_1);
+}
+
+.jackpotsItemsWrapper {
+  width: 100%;
+  margin: calc(var(--b-spacing-s) * -1) 0;
+  padding-top: calc(var(--b-spacing-ms) / 2);
+}
+
+.jackpotItem {
+  margin: var(--b-spacing-s) 0;
+}

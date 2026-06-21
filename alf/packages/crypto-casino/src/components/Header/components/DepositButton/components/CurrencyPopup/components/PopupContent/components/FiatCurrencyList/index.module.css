@@ -1,0 +1,19 @@
+.list {
+  padding: var(--b-spacing-s);
+  overflow-y: auto;
+  gap: var(--b-spacing-xs);
+}
+
+.walletInfo {
+  align-items: center;
+  width: 100%;
+  padding: var(--b-spacing-s);
+  background-color: var(--po_bg_color_2);
+}
+
+@media (--mobile) {
+
+  .description {
+    white-space: pre-line;
+  }
+}

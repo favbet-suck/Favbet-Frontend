@@ -1,0 +1,141 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "short-register",
+      "pageTitle": "short-register",
+      "pageTitleTranslation": "seo.page.title.short-register",
+      "userSegments": ["guest", "logged-out"],
+      "metaDescription": null,
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        ["e4602f53-8a23-4656-a5eb-8699c75d90d1"],
+        ["8337c3dc-487e-4567-a111-7b21ba75c35d"]
+      ]
+    },
+    "components": {
+      "8337c3dc-487e-4567-a111-7b21ba75c35d": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {
+          "isShowStepLine": false,
+          "isSubHeaderShown": false,
+          "isShowSupport": true,
+          "isNewHeaderGuestSections": true,
+          "hideNeedHelpLabel": true,
+          "isWithCloseButton": true,
+          "steps": [
+            {
+              "type": "single",
+              "config": {
+                "privacyPolicyLink": "/privacy_policy/",
+                "termsAndConditionsLink": "/terms-and-conditions"
+              }
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "register",
+        "id": "8337c3dc-487e-4567-a111-7b21ba75c35d"
+      },
+      "e4602f53-8a23-4656-a5eb-8699c75d90d1": {
+        "target": ["page", "footer"],
+        "_id": "e4602f53-8a23-4656-a5eb-8699c75d90d1",
+        "category": "General",
+        "title": "HTML Snippet",
+        "type": "html-snippet",
+        "config": {
+          "id": "register-banner-modal",
+          "title": ""
+        },
+        "id": "e4602f53-8a23-4656-a5eb-8699c75d90d1"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "bd525d97-0f5f-4a7d-9b70-d2ac3991fb71",
+          "e4602f53-8a23-4656-a5eb-8699c75d90d1",
+          "c36c9435-2ca1-49c0-b22d-46b741f1e264"
+        ]
+      ]
+    },
+    "components": {
+      "c36c9435-2ca1-49c0-b22d-46b741f1e264": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {
+          "isShowStepLine": false,
+          "isSubHeaderShown": false,
+          "isShowSupport": true,
+          "isNewHeaderGuestSections": true,
+          "hideNeedHelpLabel": true,
+          "isWithCloseButton": true,
+          "steps": [
+            {
+              "type": "single",
+              "config": {
+                "privacyPolicyLink": "/privacy_policy/",
+                "termsAndConditionsLink": "/terms-and-conditions/"
+              }
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "register",
+        "id": "c36c9435-2ca1-49c0-b22d-46b741f1e264"
+      },
+      "bd525d97-0f5f-4a7d-9b70-d2ac3991fb71": {
+        "_id": "bd525d97-0f5f-4a7d-9b70-d2ac3991fb71",
+        "category": "General",
+        "config": {},
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "header-close",
+        "id": "bd525d97-0f5f-4a7d-9b70-d2ac3991fb71"
+      },
+      "e4602f53-8a23-4656-a5eb-8699c75d90d1": {
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "target": ["nativeScreen", "page"],
+        "config": {
+          "height": "2px",
+          "navigation": { "arrows": true, "dots": false },
+          "rotationInterval": 1,
+          "pauseRotationOnFocus": false,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "b639c5a1-2871-46a8-a63f-4d122294bafa",
+              "name": "Main banner 1",
+              "source": "Image",
+              "defaultImageLink": "/minio/banners/banner-mobile.png",
+              "defaultImageLinkDark": "/minio/banners/banner-mobile.png",
+              "tablet": {},
+              "action": "Link to page",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            }
+          ]
+        }
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  }
+}

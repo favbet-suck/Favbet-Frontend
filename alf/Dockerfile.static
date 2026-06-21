@@ -1,0 +1,25 @@
+ARG BASE_IMAGE=node:18.18-alpine3.18
+ARG PROJECT_NAME
+ARG TAG_VERSION
+
+### Build
+FROM ${BASE_IMAGE} as build
+
+ARG PROJECT_NAME
+ARG TAG_VERSION
+
+WORKDIR /app
+
+COPY . .
+
+RUN yarn config set checksumBehavior "ignore" && yarn workspaces focus --all && yarn cache clean
+RUN NODE_OPTIONS=--max_old_space_size=5000 yarn --cwd packages/${PROJECT_NAME} build
+
+### Nginx
+FROM nginx:1.24-alpine-slim
+
+ARG PROJECT_NAME
+
+WORKDIR /var/virtual/alf
+
+COPY --from=build /app/packages/${PROJECT_NAME}/build/. .

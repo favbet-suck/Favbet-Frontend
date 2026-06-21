@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`WalletColumn renders not render service name when serviceId does not match any description 1`] = `
+<div>
+  <div
+    class="box"
+  />
+</div>
+`;

@@ -1,0 +1,50 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`auth/src/common/Support with "hideNeedHelpLabel" equals false 1`] = `
+<div>
+  <div
+    class="box wrapper align_center"
+    data-role="-support-wrapper"
+  >
+    <span
+      class="needHelp base general f_m left l_normal"
+      data-role="-support-text"
+      to=""
+    >
+      header.submenu.needHelp
+    </span>
+    <div
+      class="box button"
+      data-role=""
+      style="padding: 8px;"
+    >
+      <div
+        color="btn_primary_txt_color_3"
+        data-testid="icon-test"
+        name="icons/user_menu/support"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`auth/src/common/Support with "hideNeedHelpLabel" equals true 1`] = `
+<div>
+  <div
+    class="box wrapper align_center"
+    data-role="-support-wrapper"
+  >
+    <div
+      class="box button"
+      data-role=""
+      style="padding: 8px;"
+    >
+      <div
+        color="btn_primary_txt_color_3"
+        data-testid="icon-test"
+        name="icons/user_menu/support"
+      />
+    </div>
+  </div>
+</div>
+`;

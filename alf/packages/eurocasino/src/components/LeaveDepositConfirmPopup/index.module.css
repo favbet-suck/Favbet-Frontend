@@ -1,0 +1,5 @@
+.overlay {
+  position: fixed;
+  z-index: 22;
+  background-color: var(--popup_bg);
+}

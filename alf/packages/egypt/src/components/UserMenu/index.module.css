@@ -1,0 +1,7 @@
+.expanded {
+  color: var(--po_menutxt_color_3);
+}
+
+.copyText {
+  color: var(--po_txt_color_1) !important;
+}

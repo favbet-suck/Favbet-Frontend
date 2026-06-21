@@ -1,0 +1,50 @@
+:root {
+  --instantGameBackground: rgba(20, 4, 116, 0.7);
+  --instantGamePadding: 10px;
+  --instantGamePlayBtnBackground: #da1a32;
+  --instantGamePlayBtnBackgroundHover: #b9162b;
+}
+
+.wrapper {
+  padding: var(--instantGamePadding);
+}
+
+.trigger {
+  background-color: var(--bg_color_7);
+  box-shadow: var(--b-box-shadow-2);
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 506px;
+  border-radius: var(--b-border-radius-xs);
+  box-shadow: var(--b-box-shadow-2);
+}
+
+.trigger + .container {
+  margin-top: var(--b-spacing-xs);
+}
+
+.game {
+  width: 100%;
+  height: 100%;
+}
+
+.overlay {
+  z-index: 500;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.button {
+  width: 90%;
+  background-color: var(--btn_primary_bg_color_2);
+  color: var(--btn_primary_txt_color_2);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.button:hover {
+  background-color: var(--btn_primary_bg_hover_2);
+  color: var(--btn_primary_txt_hover_2);
+}

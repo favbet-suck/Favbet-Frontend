@@ -1,0 +1,19 @@
+.time {
+  flex-shrink: 0;
+  background: var(--timer_bg_3);
+  color: var(--timer_txt_3);
+}
+
+.time > span {
+  display: inline-block;
+}
+
+.time.table {
+  padding: var(--b-spacing-xs) var(--b-spacing-xxs);
+  background: none;
+  color: var(--line_txt_4);
+}
+
+.time.table > span {
+  max-height: 12px;
+}

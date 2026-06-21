@@ -1,0 +1,33 @@
+.container {
+  text-align: center;
+}
+
+.animation {
+  animation: scaling 0.7s infinite alternate;
+}
+
+.spin {
+  animation: spin 3s linear infinite;
+}
+
+@keyframes scaling {
+
+  from {
+    transform: scale(0.8);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes spin {
+
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,57 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/UserCountry should render with name=test 1`] = `
+<div>
+  <div
+    class="wrapper "
+    direction="column"
+  >
+    <div
+      class="label "
+      data-role="user-country-lable"
+      for="test"
+    >
+      <div
+        color="input_label_txt"
+      >
+        label
+      </div>
+    </div>
+    <input
+      class="input"
+      data-role="user-country-input"
+      id="test"
+      label="label"
+      name="test"
+      value="Ukraine"
+    />
+    <mocked
+      class="icon"
+      iso="1"
+      originalcomponent="Flag"
+    />
+  </div>
+</div>
+`;
+
+exports[`forms/src/components/UserCountry should render without props 1`] = `
+<div>
+  <div
+    class="wrapper "
+    direction="column"
+  >
+    <input
+      class="input"
+      data-role="user-country-input"
+      id=""
+      name=""
+      value=""
+    />
+    <mocked
+      class="icon"
+      iso="0"
+      originalcomponent="Flag"
+    />
+  </div>
+</div>
+`;

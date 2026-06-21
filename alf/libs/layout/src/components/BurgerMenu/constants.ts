@@ -1,0 +1,11 @@
+export const SPORTS = 'sports';
+export const LIVE = 'live';
+export const CASINO = 'casino';
+export const CASINO_LIVE = 'casinoLive';
+export const VIRTUALS = 'virtuals';
+export const CYBERSPORT = 'cybersport';
+export const LOTTERIES = 'lotteries';
+export const PROMO = 'promo';
+export const TOURNAMENT = 'tournament';
+export const ANIMATION_DELAY = 150;
+export const INSTANT_GAMES = 'instantGames';

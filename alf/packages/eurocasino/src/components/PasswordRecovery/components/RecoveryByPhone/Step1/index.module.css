@@ -1,0 +1,38 @@
+.formBuilder {
+  display: flex;
+  flex-direction: column;
+}
+
+.step {
+  width: 100%;
+}
+
+.helperText {
+  margin: var(--b-spacing-xs) 0 var(--b-spacing-m) -6px;
+}
+
+.helperText span {
+  color: var(--input_label_txt);
+}
+
+.helperTextContent {
+  display: inline;
+}
+
+.helperTextContent > span {
+  margin-right: var(--b-spacing-xs);
+}
+
+.backButton {
+  box-sizing: content-box;
+  height: var(--b-spacing-m);
+  margin: 0;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+}
+
+@media (--mobileTablet) {
+
+  .backButton {
+    margin-bottom: var(--b-spacing-l);
+  }
+}

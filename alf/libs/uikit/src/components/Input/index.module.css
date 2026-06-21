@@ -1,0 +1,406 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.container {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  display: block;
+  padding: var(--input-spacing-partner, var(--b-spacing-s));
+  background-color: var(--input_bg_color_1);
+  border-radius: var(--b-border-radius-custom, var(--b-border-radius-m));
+  color: var(--input_txt);
+  border: var(--b-control-border-width, var(--b-border-width-xs)) solid
+    var(--input_border_color_1);
+  font-family: var(--b-font-family-base);
+  font-weight: var(--b-font-weight-regular);
+  line-height: var(--b-line-height-normal);
+  outline: none;
+  box-sizing: border-box;
+  opacity: 1;
+  caret-color: var(--input_txt);
+  -webkit-text-fill-color: var(--input_txt);
+}
+
+.input::placeholder {
+  -webkit-text-fill-color: var(--input_txt_placeholder);
+  color: var(--input_txt_placeholder);
+  letter-spacing: normal;
+  font-weight: normal;
+  opacity: 1;
+}
+
+.input::-webkit-input-placeholder {
+  color: var(--input_txt_placeholder);
+  letter-spacing: normal;
+  font-weight: normal;
+  opacity: 1;
+}
+
+.input::-moz-placeholder {
+  color: var(--input_txt_placeholder);
+  letter-spacing: normal;
+  font-weight: normal;
+  opacity: 1;
+}
+
+.input:-ms-input-placeholder {
+  color: var(--input_txt_placeholder);
+  letter-spacing: normal;
+  font-weight: normal;
+  opacity: 1;
+}
+
+.m input::-webkit-input-placeholder {
+  font-size: var(--input-m-font-size, var(--b-font-size-l));
+}
+
+.m input::-moz-placeholder {
+  font-size: var(--input-m-font-size, var(--b-font-size-l));
+}
+
+.xs .input {
+  height: 30px;
+  font-size: var(--b-font-size-m);
+}
+
+.s .input {
+  height: 40px;
+  font-size: var(--b-font-size-m);
+  padding-inline-start: var(--input-s-spasing, var(--b-spacing-s));
+}
+
+.m .input {
+  height: 48px;
+  font-size: var(--input-m-font-size, var(--b-font-size-l));
+}
+
+.error .input {
+  border-bottom: var(--input-active-border-width, var(--b-border-width-s)) solid
+    var(--input_border_error_1);
+}
+
+.success .input {
+  border-bottom: var(--input-active-border-width, var(--b-border-width-s)) solid
+    var(--input_border_success_1);
+}
+
+.error .input.fullBorder {
+  border: var(--input-active-border-width, var(--b-border-width-s)) solid
+    var(--input_border_error_1);
+}
+
+.success .input.fullBorder {
+  border: var(--input-active-border-width, var(--b-border-width-s)) solid
+    var(--input_border_success_1);
+}
+
+.compact {
+  color: var(--txt_color_3);
+}
+
+.input.compact {
+  caret-color: var(--input-carpet-color);
+}
+
+.wrapper.m .input.compact {
+  padding-left: var(--b-spacing-xl);
+}
+
+.input:focus .borderBottomCustom {
+  display: none;
+}
+
+.left .input {
+  text-align: start;
+}
+
+.right .input {
+  text-align: end;
+}
+
+.center .input {
+  text-align: center;
+}
+
+.input:focus {
+  border-bottom: var(--input-active-border-width, var(--b-border-width-s)) solid
+    var(--input_border_focus_1);
+}
+
+.input:focus.fullBorder {
+  border: var(--input-active-border-width, var(--b-border-width-s)) solid
+    var(--input_border_focus_1);
+}
+
+.input:disabled,
+.input:read-only {
+  cursor: default;
+  background-color: var(--input_bg_color_2);
+}
+
+.input:read-only {
+  pointer-events: none;
+}
+
+.ghost .input {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+.input:-webkit-autofill,
+.input:-webkit-autofill:hover,
+.input:-webkit-autofill:focus,
+.input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 50px var(--input_bg_color_1) inset !important;
+  -webkit-text-fill-color: var(--input_txt) !important;
+}
+
+.ghost .input:focus {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+.input:read-only:focus {
+  border-bottom: var(--b-border-width-xs) solid var(--input_border_color_1);
+  z-index: 2;
+}
+
+.input:read-only:focus.fullBorder {
+  border: var(--b-border-width-xs) solid var(--input_border_color_1);
+  z-index: 2;
+}
+
+.s.withIcon .input {
+  padding-inline-end: calc(
+    var(--input-s-spasing, var(--b-spacing-s)) +
+      var(--input-icon-spasing-s, var(--b-spacing-xs)) + 16px
+  );
+}
+
+.m.withIcon .input {
+  padding-inline-end: calc(var(--b-spacing-m) + 20px);
+}
+
+.s.iconLeft .input {
+  padding-inline-start: var(
+    --input-left-icon-spasing-s,
+    calc(
+      var(--input-s-spasing, var(--b-spacing-s)) +
+        var(--input-icon-spasing-s, var(--b-spacing-xs)) + 16px
+    )
+  );
+}
+
+.m.iconLeft .input {
+  padding-inline-start: var(
+    --input-left-icon-spasing-m,
+    calc(var(--b-spacing-m) + 20px + var(--b-spacing-s))
+  );
+}
+
+.s.left.isClearable .input,
+.s.left.password .input {
+  padding-inline-end: calc(
+    var(--input-s-spasing, var(--b-spacing-s)) +
+      var(--input-icon-spasing-s, var(--b-spacing-xs)) + 16px
+  );
+}
+
+.s.right.password .input,
+.s.right.isClearable .input {
+  padding-inline-start: calc(
+    var(--input-s-spasing, var(--b-spacing-s)) +
+      var(--input-icon-spasing-s, var(--b-spacing-xs)) + 16px
+  );
+}
+
+.m.left.isClearable .input,
+.m.left.password .input {
+  padding-inline-end: calc(var(--b-spacing-m) + 20px);
+}
+
+.m.right.password .input,
+.m.right.isClearable .input {
+  padding-inline-start: calc(var(--b-spacing-m) + 20px);
+}
+
+.input[type='password'] {
+  letter-spacing: 1.5px;
+}
+
+.input::-ms-clear {
+  display: none;
+}
+
+.clear {
+  position: absolute;
+  width: var(--input-clear-button-width);
+  height: var(--input-clear-button-height);
+  color: var(--input-clear-button-color, var(--input_txt_placeholder));
+  user-select: none;
+  cursor: pointer;
+  top: calc(50% - var(--input-clear-button-height, 20px) / 2);
+}
+
+.s .clear {
+  inset-inline-end: var(
+    --input-clear-button-margin-inline-end,
+    var(--input-s-spasing, var(--b-spacing-s))
+  );
+}
+
+.m .clear {
+  inset-inline-end: var(
+    --input-clear-button-margin-inline-end,
+    var(--b-spacing-m)
+  );
+}
+
+.s.right .clear {
+  inset-inline-start: var(
+    --input-clear-button-margin-inline-end,
+    var(--input-s-spasing, var(--b-spacing-s))
+  );
+  inset-inline-end: unset;
+}
+
+.m.right .clear {
+  inset-inline-start: var(
+    --input-clear-button-margin-inline-end,
+    var(--b-spacing-m)
+  );
+  inset-inline-end: unset;
+}
+
+.showPassIcon {
+  height: 100%;
+  position: absolute;
+  inset-inline-end: 0;
+  top: 0;
+  cursor: pointer;
+}
+
+.s .showPassIcon {
+  width: 16px;
+  margin-inline-end: var(--input-s-spasing, var(--b-spacing-s));
+}
+
+.m .showPassIcon {
+  width: 20px;
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.iconContainer,
+.iconLeftContainer {
+  color: var(--input_txt);
+  position: absolute;
+}
+
+.iconContainer,
+.iconLeftContainer.compact {
+  color: var(--input-icon-color);
+}
+
+.error .iconLeftContainer.compact {
+  color: var(--input_border_error_1);
+}
+
+.success .iconLeftContainer.compact {
+  color: var(--input_border_success_1);
+}
+
+.wrapper:focus-within .iconLeftContainer.compact {
+  color: var(--input_border_focus_1);
+}
+
+.s .iconContainer {
+  top: calc(50% - 8px);
+  inset-inline-end: var(--input-s-spasing, var(--b-spacing-s));
+}
+
+.m .iconContainer {
+  top: calc(50% - 10px);
+  inset-inline-end: var(--b-spacing-m);
+}
+
+.s .iconLeftContainer {
+  height: 100%;
+  top: 0;
+  inset-inline-start: var(--input-s-spasing, var(--b-spacing-s));
+}
+
+.m .iconLeftContainer {
+  height: 100%;
+  top: 0;
+  inset-inline-start: var(--b-spacing-m);
+}
+
+.passIcon path {
+  fill: var(--input_txt);
+}
+
+.passIcon.compact path {
+  fill: var(--input-icon-color);
+}
+
+.showPassIcon:hover .passIcon path {
+  fill: var(--input_txt);
+}
+
+.s input::placeholder {
+  font-size: var(--b-font-size-m);
+}
+
+.s input::-webkit-input-placeholder {
+  font-size: var(--b-font-size-m);
+}
+
+.s input::-moz-placeholder {
+  font-size: var(--b-font-size-m);
+}
+
+.s input:-ms-input-placeholder {
+  font-size: var(--b-font-size-m);
+}
+
+.m input::placeholder {
+  font-size: var(--input-m-font-size, var(--b-font-size-l));
+}
+
+.m input:-ms-input-placeholder {
+  font-size: var(--b-font-size-l);
+}
+
+.ghost .input::placeholder {
+  -webkit-text-fill-color: var(--input_txt_placeholder);
+  color: var(--input_txt_placeholder);
+  letter-spacing: normal;
+  font-weight: normal;
+  opacity: 1;
+}
+
+.ghost .input:focus::placeholder {
+  -webkit-text-fill-color: var(--input_txt_placeholder);
+  color: var(--input_txt_placeholder);
+}
+
+.label {
+  font-size: var(--b-font-size-m);
+  color: var(--input_txt_placeholder);
+}
+
+.inputLink {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  padding-right: var(--b-spacing-s);
+  cursor: pointer;
+}

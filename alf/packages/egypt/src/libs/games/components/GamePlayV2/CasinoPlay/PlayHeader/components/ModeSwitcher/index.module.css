@@ -1,0 +1,45 @@
+.switcherBody {
+  position: relative;
+  width: 48px;
+  height: 24px;
+  margin: 0 var(--b-spacing-xs) 0 var(--b-spacing-xs);
+  transition: background-color 0.2s ease-in-out;
+  border-radius: var(--b-border-radius-xl);
+  background-color: var(--bg_color_5);
+  cursor: pointer;
+}
+
+.switcher {
+  position: absolute;
+  top: 0;
+  right: initial;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  transition:
+    transform 0.2s ease-in-out,
+    background-color 0.2s ease-in-out;
+  border: var(--b-border-width-xs) solid var(--bg_color_5);
+  border-radius: var(--b-border-radius-xl);
+  background-color: var(--bg_color_6);
+}
+
+html[dir='rtl'] .switcher {
+  right: 0;
+  left: initial;
+}
+
+.activeSwitcher {
+  right: 0;
+  transform: translateX(24px);
+  border: var(--b-border-width-xs) solid var(--accent_color_1);
+  background-color: var(--bg_color_6);
+}
+
+html[dir='rtl'] .activeSwitcher {
+  transform: translateX(-24px);
+}
+
+.activeSwitcherBody {
+  background-color: var(--accent_color_1);
+}

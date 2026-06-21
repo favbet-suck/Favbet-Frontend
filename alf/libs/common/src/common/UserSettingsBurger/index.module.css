@@ -1,0 +1,32 @@
+.mobileViewContainer {
+  width: 100%;
+}
+
+.switcherContainer {
+  width: 100%;
+  height: auto;
+  border: var(--b-border-width-xs) solid var(--input_border_color_1);
+  border-radius: var(--b-border-width-s);
+}
+
+.customTriggerContainer {
+  width: auto;
+}
+
+.customTriggerContainer > span {
+  flex-grow: 1;
+  width: 140px;
+}
+
+.isNotActive {
+  opacity: 0.3;
+}
+
+.cursor {
+  cursor: pointer;
+  user-select: none;
+}
+
+.liveCalendarIcon {
+  margin-inline-end: var(--b-spacing-s);
+}

@@ -1,0 +1,14 @@
+.secondMenuItem {
+  color: var(--sub_menu_default);
+  cursor: pointer;
+}
+
+.secondMenuItem:hover {
+  color: var(--sub_menu_active);
+}
+
+.subItems {
+  display: flex;
+  align-items: center;
+  gap: var(--b-spacing-s);
+}

@@ -1,0 +1,139 @@
+.root {
+  --cell-width: 68px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-width: var(--cell-width);
+  background-color: var(--sm_bg_color_3);
+  border-radius: var(--sports-menu-border-radius, var(--b-border-radius-xs));
+  position: relative;
+  cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+  gap: var(--b-spacing-xs);
+  max-width: var(--cell-width);
+}
+
+.count {
+  position: absolute;
+}
+
+.pin {
+  color: var(--state_favorite);
+  position: absolute;
+}
+
+.icon,
+.count,
+.text {
+  color: var(--sm_txt_color_1);
+}
+
+.text {
+  font-size: inherit;
+  display: -webkit-box;
+  text-overflow: ellipsis;
+  line-clamp: 2;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.active {
+  & .icon,
+  & .count,
+  & .text {
+    color: var(--sm_txt_color_4);
+  }
+
+  & .pinActive {
+    color: var(--state_favorite_2);
+  }
+
+  &.color1 {
+    background-color: var(--sm_bg_color_4);
+  }
+
+  &.color2 {
+    background-color: var(--sm_accent_color_2);
+  }
+
+  &.color3 {
+    background-color: var(--accent_color_3);
+  }
+}
+
+.textWrap {
+  height: calc(1em * var(--b-line-height-normal) * 2);
+}
+
+.xs,
+.s {
+  padding: var(--b-spacing-xs);
+
+  & .count {
+    font-size: var(--b-font-size-xxs);
+    top: var(--b-spacing-xs);
+    left: var(--b-spacing-xs);
+  }
+
+  & .pin {
+    top: var(--b-spacing-xs);
+    right: var(--b-spacing-xs);
+  }
+
+  & .textWrap {
+    font-size: var(--b-font-size-xs);
+  }
+}
+
+.xs {
+  --cell-width: 68px;
+  height: 60px;
+}
+
+.s {
+  --cell-width: 90px;
+  height: 80px;
+}
+
+.m,
+.l {
+  padding: var(--b-spacing-s);
+
+  & .count {
+    font-size: var(--b-font-size-m);
+    top: var(--b-spacing-s);
+    left: var(--b-spacing-s);
+  }
+
+  & .pin {
+    top: var(--b-spacing-s);
+    right: var(--b-spacing-s);
+  }
+}
+
+.m {
+  --cell-width: 110px;
+  height: 104px;
+
+  & .container {
+    gap: var(--b-spacing-s);
+  }
+
+  & .textWrap {
+    font-size: var(--b-font-size-m);
+  }
+}
+
+.l {
+  --cell-width: 137px;
+  height: 120px;
+
+  & .textWrap {
+    font-size: var(--b-font-size-xl);
+  }
+}

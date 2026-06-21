@@ -1,0 +1,53 @@
+.scoreCell,
+.penaltyCell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 18px;
+  background: var(--line_bg_1);
+  white-space: nowrap;
+  cursor: default;
+}
+
+.fullVersionCell,
+.roundTypeCellEmpty {
+  width: 26px;
+  height: 24px;
+  border-left: var(--b-border-width-xs) solid var(--outcome_btn_border2);
+}
+
+.roundTypeCellEmpty {
+  height: 48px;
+  background: var(--line_bg_1);
+}
+
+@media (--desktopL) {
+
+  .fullVersionCell,
+  .roundTypeCellEmpty {
+    width: 38px;
+  }
+}
+
+.scoreCell.table,
+.penaltyCell.table {
+  /*opacity: 0.7; - fix in next redesign iterations */
+}
+
+.title {
+  min-width: 20px;
+  height: 24px;
+  border-bottom: var(--b-border-width-xs) solid var(--outcome_btn_border2);
+  background: var(--line_bg_1);
+  white-space: nowrap;
+}
+
+.separated {
+  border-right: var(--b-border-width-xs) solid var(--outcome_btn_border2);
+}
+
+.separated.fullVersionCell {
+  border-right: none;
+  font-weight: var(--b-font-weight-bold);
+}

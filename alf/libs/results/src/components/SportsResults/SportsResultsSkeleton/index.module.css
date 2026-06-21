@@ -1,0 +1,9 @@
+.skeletWrapper {
+  width: 100%;
+}
+
+.skeletItem {
+  margin-bottom: var(--b-spacing-s);
+  overflow: hidden;
+  box-shadow: var(--b-box-shadow-1);
+}

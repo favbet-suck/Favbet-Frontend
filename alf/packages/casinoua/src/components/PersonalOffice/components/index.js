@@ -1,0 +1,1 @@
+export { VerificationStatusContainer } from './VerificationStatusContainer';

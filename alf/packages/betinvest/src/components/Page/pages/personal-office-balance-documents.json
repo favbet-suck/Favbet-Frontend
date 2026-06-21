@@ -1,0 +1,182 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-back-1",
+          "verification-documents-1"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "verification-documents-1": {
+        "type": "verification-documents",
+        "config": {
+          "isJumio": true,
+          "isUploadDocuments": true,
+          "allowedJumioUserIds": [
+            4593343,
+            4593355,
+            4566212,
+            4340771,
+            4610961,
+            4610965,
+            4610968,
+            4610970,
+            4610971,
+            4610976,
+            4610979,
+            4610984,
+            4610987,
+            4610989
+          ],
+          "maxFilesCount": 5,
+          "maxFilesSize": 7000000,
+          "allowedFilesFormats": [
+            ".jpeg",
+            ".png",
+            ".webp",
+            ".jpg",
+            ".tiff",
+            ".heic",
+            ".heif",
+            ".zip",
+            ".arj",
+            ".lzh",
+            ".rar",
+            ".uc2",
+            ".tar",
+            ".gz",
+            ".cab",
+            ".ace",
+            ".7z",
+            ".pdf",
+            ".doc",
+            ".docx",
+            ".docm",
+            ".epub",
+            ".rtf",
+            ".pages",
+            ".odt"
+          ],
+          "minDateOffset": {
+            "years": 90
+          },
+          "maxDateOffset": 0,
+          "defaultCitizenshipCountry": "UA",
+          "noResetFormData": true
+        }
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "backLink": "/personal-office/balance/wallets",
+          "title": "verificationWizard.pageTitle"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-back-1",
+          "verification-documents-3"
+        ]
+      ]
+    },
+    "components": {
+      "verification-documents-3": {
+        "type": "verification-documents",
+        "config": {
+          "isJumio": true,
+          "isUploadDocuments": true,
+          "allowedJumioUserIds": [
+            4593343,
+            4593355,
+            4566212,
+            4340771,
+            4610961,
+            4610965,
+            4610968,
+            4610970,
+            4610971,
+            4610976,
+            4610979,
+            4610984,
+            4610987,
+            4610989
+          ],
+          "maxFilesCount": 5,
+          "maxFilesSize": 7000000,
+          "allowedFilesFormats": [
+            ".jpeg",
+            ".png",
+            ".webp",
+            ".jpg",
+            ".tiff",
+            ".heic",
+            ".heif",
+            ".zip",
+            ".arj",
+            ".lzh",
+            ".rar",
+            ".uc2",
+            ".tar",
+            ".gz",
+            ".cab",
+            ".ace",
+            ".7z",
+            ".pdf",
+            ".doc",
+            ".docx",
+            ".docm",
+            ".epub",
+            ".rtf",
+            ".pages",
+            ".odt"
+          ],
+          "minDateOffset": {
+            "years": 90
+          },
+          "maxDateOffset": 0,
+          "defaultCitizenshipCountry": "UA",
+          "noResetFormData": true
+        }
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "backLink": "/personal-office/balance/wallets",
+          "title": "verificationWizard.pageTitle"
+        }
+      }
+    }
+  }
+}

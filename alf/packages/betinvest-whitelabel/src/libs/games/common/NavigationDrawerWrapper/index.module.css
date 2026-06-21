@@ -1,0 +1,90 @@
+.dropdownItem {
+  background-color: var(--bg_color_7);
+}
+
+.providerDropDownItemLabelWrapper {
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  min-height: 40px;
+  padding-inline-start: var(--b-spacing-m);
+  padding-inline-end: var(--b-spacing-m);
+}
+
+.drawerWrapper {
+  z-index: 20;
+  top: var(--header-height);
+  left: 0;
+  height: calc(100vh - var(--header-height) - var(--navbar-height));
+  padding: var(--b-spacing-m) var(--b-spacing-m) 0 var(--b-spacing-m);
+  background-color: var(--body_color_1);
+}
+
+.drawerTitle {
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  height: auto;
+  padding: 0;
+  text-transform: unset;
+}
+
+.footerButton {
+  width: 100%;
+  background-color: var(--btn_primary_bg_color_2);
+}
+
+.icon {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.close {
+  margin-inline-end: 0;
+  cursor: pointer;
+}
+
+.overlay {
+  position: fixed;
+  z-index: 19;
+  top: var(--header-height);
+  left: 0;
+  width: 100%;
+  height: calc(100vh - var(--header-height) - var(--navbar-height));
+  background-color: var(--popup_bg);
+}
+
+@media (--desktop) {
+
+  .drawerWrapper {
+    top: max(
+      calc(50% - 320px),
+      calc(var(--header-height) + var(--b-spacing-m))
+    );
+    right: 0;
+    left: 0;
+    width: 80%;
+    max-width: 1600px;
+    height: fit-content;
+    max-height: min(
+      650px,
+      calc(100vh - var(--header-height) - var(--b-spacing-m))
+    );
+    margin: 0 auto;
+    padding: var(--b-spacing-ms);
+    border-radius: var(--b-border-radius-l);
+    box-shadow: 0px 24px 250px 0px rgba(226, 112, 14, 0.3);
+  }
+
+  .body {
+    height: auto;
+  }
+
+  .drawerTitle {
+    height: 40px;
+  }
+
+  .overlay {
+    top: 0;
+    height: 100%;
+  }
+}

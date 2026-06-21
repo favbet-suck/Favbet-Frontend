@@ -1,0 +1,51 @@
+.root {
+  height: calc(
+    100vh - var(--header-height) - 96px
+  ); /* header + search height + padding */
+  overflow: auto;
+}
+
+.sportItemSelector {
+  padding-top: var(--b-spacing-s);
+}
+
+.chips {
+  padding-top: var(--b-spacing-m);
+}
+
+.bottomButtons {
+  position: sticky;
+  bottom: 0;
+  padding-top: var(--b-spacing-l);
+  background: var(--body_color_1);
+}
+
+@media (--mobileTablet) {
+
+  .root {
+    position: fixed;
+    z-index: 21; /* should be higher than bottom navigation menu (20) */
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 100%;
+    max-height: calc(100% - var(--header-height));
+    background: var(--body_color_1);
+  }
+
+  .sportItemSelector {
+    padding-top: var(--b-spacing-ms);
+  }
+
+  .chips {
+    padding-top: var(--b-spacing-l);
+    padding-bottom: 56px; /* buttons height + top padding */
+  }
+
+  .bottomButtons {
+    position: fixed;
+    left: 0;
+    width: 100%;
+    padding: var(--b-spacing-m);
+  }
+}

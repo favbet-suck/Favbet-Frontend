@@ -1,0 +1,7 @@
+.container {
+  overflow-x: scroll;
+}
+
+.favoritesLink svg {
+  color: var(--state_favorite);
+}

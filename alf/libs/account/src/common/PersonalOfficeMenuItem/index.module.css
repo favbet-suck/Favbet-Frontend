@@ -1,0 +1,68 @@
+.wrapper {
+  width: 100%;
+  border-radius: var(--user-menu-item-radius, 0);
+  background-color: var(--po_bg_menu_1);
+}
+
+.general {
+  width: 100%;
+  height: 40px;
+  padding: var(--b-spacing-s);
+  border-radius: var(--user-menu-item-radius, var(--b-border-radius-xs));
+  color: var(--po_menutxt_color_1);
+  cursor: pointer;
+  gap: var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .general:not(.active):hover {
+    background-color: var(--po_bg_menu_2);
+    color: var(--po_menutxt_color_2);
+  }
+}
+
+.active {
+  background-color: var(--po_bg_menu_3);
+  color: var(--po_menutxt_color_3);
+}
+
+.count {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: var(--user-menu-item-count-radius, var(--b-border-radius-m));
+  background-color: var(--po_accent_color_1);
+}
+
+.title {
+  flex-grow: 1;
+}
+
+.icon {
+  flex-shrink: 0;
+}
+
+.mobile.general {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 90px;
+  height: 90px;
+}
+
+.mobile .title {
+  flex-grow: 0;
+  margin-top: var(--b-spacing-s);
+  text-align: center;
+  word-break: normal;
+}
+
+.mobile .count {
+  position: absolute;
+  top: var(--b-spacing-m);
+  right: var(--b-spacing-ms);
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}

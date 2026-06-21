@@ -1,0 +1,15 @@
+.wrapperClassName {
+  align-items: center;
+}
+
+@media (--mobile) {
+
+  .wrapperClassName {
+    align-items: normal;
+  }
+
+  .form {
+    width: 100%;
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,216 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`SwiperCarousel Component handles left arrow click 1`] = `
+<div>
+  <div
+    class="box sliderContainer"
+    data-role="slider-container"
+  >
+    <div
+      class="box sliderArrowLeft"
+      data-role="slider-arrow-container_left"
+    >
+      <div
+        class="box"
+        data-role="slider-arrow-background"
+      />
+      svg
+    </div>
+    <div
+      class="swiper swiper-initialized swiper-horizontal swiper-free-mode slider"
+      data-role="swiper-slides-wrapper"
+      dir="ltr"
+    >
+      <div
+        class="swiper-wrapper"
+        style="transition-duration: 750ms; transform: translate3d(NaNpx, 0px, 0px);"
+      >
+        <div
+          class="swiper-slide slide"
+          data-role="active_swiper-slide"
+        >
+          <img
+            alt="Slide 0"
+            src="function _default() {
+  return 'svg';
+}"
+          />
+        </div>
+        <div
+          class="swiper-slide slide"
+          data-role="swiper-slide"
+        >
+          <img
+            alt="Slide 1"
+            src="function _default() {
+  return 'svg';
+}"
+          />
+        </div>
+      </div>
+    </div>
+    <div
+      class="box"
+      data-role="slider-arrow-container_right"
+    >
+      <div
+        class="box"
+        data-role="slider-arrow-background"
+      />
+      svg
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SwiperCarousel Component handles right arrow click 1`] = `
+<div>
+  <div
+    class="box sliderContainer"
+    data-role="slider-container"
+  >
+    <div
+      class="box"
+      data-role="slider-arrow-container_left"
+    >
+      <div
+        class="box"
+        data-role="slider-arrow-background"
+      />
+      svg
+    </div>
+    <div
+      class="swiper swiper-initialized swiper-horizontal swiper-free-mode slider"
+      data-role="swiper-slides-wrapper"
+      dir="ltr"
+    >
+      <div
+        class="swiper-wrapper"
+        style="transition-duration: 750ms; transform: translate3d(NaNpx, 0px, 0px);"
+      >
+        <div
+          class="swiper-slide slide"
+          data-role="swiper-slide"
+        >
+          <img
+            alt="Slide 0"
+            src="function _default() {
+  return 'svg';
+}"
+          />
+        </div>
+        <div
+          class="swiper-slide slide"
+          data-role="active_swiper-slide"
+        >
+          <img
+            alt="Slide 1"
+            src="function _default() {
+  return 'svg';
+}"
+          />
+        </div>
+      </div>
+    </div>
+    <div
+      class="box sliderArrowRight"
+      data-role="slider-arrow-container_right"
+    >
+      <div
+        class="box"
+        data-role="slider-arrow-background"
+      />
+      svg
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SwiperCarousel Component renders SwiperCarousel with default parameters 1`] = `
+<div>
+  <div
+    class="box sliderContainer"
+    data-role="slider-container"
+  >
+    <div
+      class="box controllerItem controllerArrow arrowPrevious"
+      data-role="slider-arrow-container_left"
+    >
+      <div
+        class="box background"
+        data-role="slider-arrow-background"
+      />
+      <div
+        class="box icon s_l icon"
+        style="background-color: transparent;"
+      />
+    </div>
+    <div
+      class="swiper swiper-initialized swiper-horizontal swiper-free-mode slider"
+      data-role="swiper-slides-wrapper"
+      dir="ltr"
+    >
+      <div
+        class="swiper-wrapper"
+        style="transition-duration: 0ms; transition-delay: 0ms; transform: translate3d(NaNpx, 0px, 0px);"
+      >
+        <div
+          class="swiper-slide slide"
+          data-role="active_swiper-slide"
+        >
+          <img
+            alt="Slide 0"
+            src="function _default() {
+  return 'svg';
+}"
+          />
+        </div>
+        <div
+          class="swiper-slide slide"
+          data-role="swiper-slide"
+        >
+          <img
+            alt="Slide 1"
+            src="function _default() {
+  return 'svg';
+}"
+          />
+        </div>
+      </div>
+    </div>
+    <div
+      class="box dotsMenu dotsOutside"
+      data-role="undefined-dots"
+    >
+      <div
+        class="box small_wrapper dotWrapper"
+      >
+        <div
+          class="box small_dot small_dotActive"
+          data-role="undefined-dots-active"
+        />
+      </div>
+      <div
+        class="box small_wrapper dotWrapper"
+      >
+        <div
+          class="box small_dot"
+        />
+      </div>
+    </div>
+    <div
+      class="box controllerItem controllerArrow arrowNext"
+      data-role="slider-arrow-container_right"
+    >
+      <div
+        class="box background"
+        data-role="slider-arrow-background"
+      />
+      <div
+        class="box icon s_l icon"
+        style="background-color: transparent;"
+      />
+    </div>
+  </div>
+</div>
+`;

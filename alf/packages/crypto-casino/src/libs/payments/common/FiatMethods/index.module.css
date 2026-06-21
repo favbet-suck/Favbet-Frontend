@@ -1,0 +1,19 @@
+.methodsWrapper {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(150px, auto));
+  gap: var(--b-spacing-s);
+}
+
+.emptyStateWrapper {
+  height: 80px;
+  padding: var(--b-spacing-s) var(--b-spacing-xl);
+  border: var(--b-border-width-xs) solid var(--po_line_1);
+  border-radius: var(--b-border-radius-s);
+}
+
+@media (--desktop) {
+
+  .methodsWrapper {
+    grid-template-columns: repeat(3, minmax(150px, 180px));
+  }
+}

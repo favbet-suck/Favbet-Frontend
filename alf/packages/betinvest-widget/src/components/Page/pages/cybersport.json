@@ -1,0 +1,140 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "twoColumnFullHd",
+      "columns": [
+        [
+          "e92bcaf0-5e6a-4b6f-9a3c-d6700df120f3",
+          "aaaafa33-07e5-4f7b-a8ce-a3dfd9ecd213"
+        ],
+        [
+          "sports-book-submenu-1",
+          "75070ce4-73b3-4198-b94f-9992383aef37",
+          "ca504a6d-587f-40a7-8c26-bcdcb40ec713",
+          "05f31ba4-90b5-4d48-975a-9e29c723ac15",
+          "a521b024-8435-4211-a717-1dde3520a679"
+        ]
+      ]
+    },
+    "components": {
+      "75070ce4-73b3-4198-b94f-9992383aef37": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": [85]
+        }
+      },
+      "e92bcaf0-5e6a-4b6f-9a3c-d6700df120f3": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "containerDataRole": "cybersport-header-container",
+          "mainMenu": [
+            {
+              "id": "cybersport",
+              "title": "cybersport",
+              "link": "/e-sports/all"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "aaaafa33-07e5-4f7b-a8ce-a3dfd9ecd213": {
+        "type": "cybersport-menu",
+        "config": {
+          "showAll": true,
+          "showCategories": true
+        }
+      },
+      "ca504a6d-587f-40a7-8c26-bcdcb40ec713": {
+        "type": "sports-book-cybersport-live-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "a521b024-8435-4211-a717-1dde3520a679": {
+        "type": "sports-book-cybersport-preMatch-events",
+        "config": {
+          "isShowEventGroup": false,
+          "paginationType": "showMore",
+          "filters": {
+            "hours": [180, 360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "today"
+          },
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "05f31ba4-90b5-4d48-975a-9e29c723ac15": {
+        "type": "sports-book-cybersport-popular-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "teasers-2",
+          "sports-book-cybersport-live-events-3",
+          "sports-book-cybersport-popular-events-3",
+          "sports-book-cybersport-preMatch-events-3"
+        ]
+      ]
+    },
+    "components": {
+      "teasers-2": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": [85]
+        }
+      },
+      "sports-book-cybersport-live-events-3": {
+        "type": "sports-book-cybersport-live-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "sports-book-cybersport-preMatch-events-3": {
+        "type": "sports-book-cybersport-preMatch-events",
+        "config": {
+          "isShowEventGroup": false,
+          "paginationType": "showMore",
+          "filters": {
+            "hours": [180, 360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "startingSoon"
+          },
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "sports-book-cybersport-popular-events-3": {
+        "type": "sports-book-cybersport-popular-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      }
+    }
+  }
+}

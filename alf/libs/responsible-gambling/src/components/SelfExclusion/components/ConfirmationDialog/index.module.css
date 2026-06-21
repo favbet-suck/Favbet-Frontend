@@ -1,0 +1,17 @@
+.wrapper {
+  width: 100%;
+  max-width: 448px;
+}
+
+.title {
+  font-size: var(--rg-title-font-size, var(--b-font-size-l));
+}
+
+.text {
+  margin-top: var(--b-spacing-ms);
+}
+
+.acceptButton {
+  margin-top: var(--b-spacing-ms);
+  margin-bottom: var(--b-spacing-s);
+}

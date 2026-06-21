@@ -1,0 +1,12 @@
+.wrapper {
+  width: 100%;
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.bonusSelectorItemWrapper {
+  cursor: default;
+}
+
+.itemTitle {
+  font-weight: var(--b-font-weight-black);
+}

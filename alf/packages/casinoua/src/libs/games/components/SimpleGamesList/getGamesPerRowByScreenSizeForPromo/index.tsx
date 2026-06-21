@@ -1,0 +1,29 @@
+import { TWO_GAMES_PER_ROW_BREAKPOINT } from '../../../constants';
+
+export const getGamesPerRowByScreenSizeForPromo = (screenSize: number) => {
+  // values from breakpoints in css
+  if (screenSize > 1331) {
+    return 8;
+  }
+  if (screenSize <= 1330 && screenSize > 1110) {
+    return 7;
+  }
+  if (screenSize <= 1110 && screenSize > 882) {
+    return 6;
+  }
+  if (screenSize <= 882 && screenSize > 712) {
+    return 5;
+  }
+  if (screenSize <= 712 && screenSize > 542) {
+    return 4;
+  }
+  if (screenSize <= 542 && screenSize > 320) {
+    return 3;
+  }
+
+  if (screenSize <= TWO_GAMES_PER_ROW_BREAKPOINT) {
+    return 2;
+  }
+
+  return null;
+};

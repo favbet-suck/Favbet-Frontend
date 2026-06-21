@@ -1,0 +1,29 @@
+ARG BASE_IMAGE=node:18.18-alpine3.18
+ARG PROJECT_NAME
+ARG TAG_VERSION
+
+### Build
+FROM ${BASE_IMAGE} as build
+
+ARG PROJECT_NAME
+ARG TAG_VERSION
+
+WORKDIR /app
+
+COPY . .
+
+RUN yarn config set checksumBehavior "ignore" && yarn workspaces focus --all && yarn cache clean
+RUN NODE_OPTIONS=--max_old_space_size=5000 yarn --cwd packages/${PROJECT_NAME} build
+RUN NODE_OPTIONS=--max_old_space_size=5000 yarn --cwd packages/${PROJECT_NAME} ssr:prod-build
+
+FROM ${BASE_IMAGE}
+
+ARG PROJECT_NAME
+
+WORKDIR /app
+
+COPY --from=build /app/packages/${PROJECT_NAME}/package.json ./package.json
+COPY --from=build /app/packages/${PROJECT_NAME}/build ./build 
+COPY --from=build /app/packages/${PROJECT_NAME}/server-build ./server-build
+
+CMD ["yarn", "ssr:start"]

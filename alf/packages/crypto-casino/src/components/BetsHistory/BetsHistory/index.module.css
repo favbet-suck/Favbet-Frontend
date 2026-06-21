@@ -1,0 +1,20 @@
+.betsSportWrapper,
+.betsSportFilterContainer {
+  padding: 0 !important;
+}
+
+.betsSportHistory {
+  margin-top: var(--b-spacing-s) !important;
+  padding: 0;
+}
+
+.showMoreButtonClass {
+  font-size: var(--b-font-size-m) !important;
+}
+
+@media (--mobileTablet) {
+
+  .betsSportWrapper {
+    padding: var(--b-spacing-s) var(--b-spacing-m) !important;
+  }
+}

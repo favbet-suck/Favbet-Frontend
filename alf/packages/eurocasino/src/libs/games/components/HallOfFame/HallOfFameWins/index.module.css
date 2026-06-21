@@ -1,0 +1,18 @@
+.wrapper {
+  width: 100%;
+}
+
+.top3WinsWrapper {
+  flex-wrap: wrap;
+}
+
+@media (--desktopL) {
+
+  .top3WinsWrapper {
+    flex-wrap: nowrap;
+  }
+
+  .top3WinsWrapperUnder3 {
+    width: auto;
+  }
+}

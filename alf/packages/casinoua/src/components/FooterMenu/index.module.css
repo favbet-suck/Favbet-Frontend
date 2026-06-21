@@ -1,0 +1,31 @@
+.titleClass {
+  font-weight: 600;
+}
+
+.linkClassCustom {
+  font-size: var(--b-font-size-m);
+}
+
+@media (min-width: 1024px) and (max-width: 1180px) {
+
+  .containerCustom {
+    margin: 0 var(--b-spacing-l);
+  }
+}
+
+@media (--mobileTablet) {
+
+  .containerClassName {
+    width: calc(100% - var(--b-spacing-s) - var(--b-spacing-s));
+    margin: 0 var(--b-spacing-s);
+    padding: var(--b-spacing-m) var(--b-spacing-s);
+    border-bottom: 1px solid var(--footer_bg_color_2);
+  }
+}
+
+@media (--desktop) {
+
+  .linkClassCustom {
+    font-size: var(--b-font-size-s);
+  }
+}

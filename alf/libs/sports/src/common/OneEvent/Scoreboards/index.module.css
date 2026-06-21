@@ -1,0 +1,225 @@
+.default {
+  background: url('img/general.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.american-football {
+  background: url('img/american-football.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.aussie-rules {
+  background: url('img/aussie-rules.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.basketball {
+  background: url('img/basketball.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.field-hockey {
+  background: url('img/field-hockey.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.handball {
+  background: url('img/handball.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.ice-hockey {
+  background: url('img/ice-hockey.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.ping-pong {
+  background: url('img/ping-pong.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.soccer {
+  background: url('img/soccer.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.tennis {
+  background: url('img/tennis.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.padel {
+  background: url('img/padel.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.pickleball {
+  background: url('img/pickleball.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.volleyball {
+  background: url('img/volleyball.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.water-polo {
+  background: url('img/water-polo.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.kabaddi {
+  background: url('img/kabaddi.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+.short-football {
+  background: url('img/short-football.jpg') no-repeat top center;
+  background-size: 100% 100%;
+}
+
+@media (--tablet) {
+
+  .default {
+    background: url('img/general@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .american-football {
+    background: url('img/american-football@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .aussie-rules {
+    background: url('img/aussie-rules.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .basketball {
+    background: url('img/basketball@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .field-hockey {
+    background: url('img/field-hockey@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .handball {
+    background: url('img/handball@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .ice-hockey {
+    background: url('img/ice-hockey@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .ping-pong {
+    background: url('img/ping-pong@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .soccer {
+    background: url('img/soccer@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .tennis {
+    background: url('img/tennis@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .volleyball {
+    background: url('img/volleyball@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .water-polo {
+    background: url('img/water-polo@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .kabaddi {
+    background: url('img/kabaddi@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .short-football {
+    background: url('img/short-football@2x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+}
+
+@media (--desktop) {
+
+  .default {
+    background: url('img/general@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .american-football {
+    background: url('img/american-football@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .aussie-rules {
+    background: url('img/aussie-rules.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .basketball {
+    background: url('img/basketball@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .field-hockey {
+    background: url('img/field-hockey@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .ice-hockey {
+    background: url('img/ice-hockey@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .handball {
+    background: url('img/handball@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .ping-pong {
+    background: url('img/ping-pong@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .soccer {
+    background: url('img/soccer@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .tennis {
+    background: url('img/tennis@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .volleyball {
+    background: url('img/volleyball@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .water-polo {
+    background: url('img/water-polo@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .kabaddi {
+    background: url('img/kabaddi@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+
+  .short-football {
+    background: url('img/short-football@3x.jpg') no-repeat top center;
+    background-size: 100% 100%;
+  }
+}

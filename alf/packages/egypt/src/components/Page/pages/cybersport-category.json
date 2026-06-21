@@ -1,0 +1,219 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "category",
+      "pageTitle": "category",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/e-sports/"
+        },
+        {
+          "path": "/e-sports/:categoryId"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columns": [
+        ["sports-book-search-1", "presets-1", "cybersport-menu-1"],
+        [
+          "sports-book-submenu-1",
+          "sports-book-teasers-1",
+          "sports-book-cybersport-live-events-1",
+          "sports-book-cybersport-popular-events-1",
+          "sports-book-cybersport-preMatch-events-1",
+          "cybersport-breadcrumbs-microdata"
+        ],
+        ["betslip-local-3"]
+      ],
+      "stickyComponents": ["betslip-local-3"],
+      "columnsWithIndependentScroll": [true, false, true]
+    },
+    "components": {
+      "sports-book-search-1": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "presets-1": {
+        "type": "presets",
+        "config": {
+          "slides": [
+            {
+              "id": "3441da34-cf46-44ab-9ea8-929c62c7e45d",
+              "presetName": "CounterStrike",
+              "userSegments": []
+            }
+          ]
+        }
+      },
+      "sports-book-teasers-1": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": [85]
+        }
+      },
+      "cybersport-menu-1": {
+        "type": "cybersport-menu",
+        "config": {
+          "showCategories": true,
+          "sportIds": []
+        }
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "cybersport",
+              "title": "cybersport",
+              "link": "/e-sports/all"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "sports-book-cybersport-live-events-1": {
+        "type": "sports-book-cybersport-live-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "sports-book-cybersport-preMatch-events-1": {
+        "type": "sports-book-cybersport-preMatch-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true,
+          "paginationType": false,
+          "filters": {
+            "hours": [180, 360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "startingSoon"
+          }
+        }
+      },
+      "sports-book-cybersport-popular-events-1": {
+        "type": "sports-book-cybersport-popular-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "betslip-local-3": {
+        "type": "betslip-local"
+      },
+      "cybersport-breadcrumbs-microdata": {
+        "type": "cybersport-breadcrumbs-microdata"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "cybersport-back-header-1",
+          "cyber-sport-slider-1",
+          "sports-book-cybersport-live-events-2",
+          "sports-book-cards-cybersport-popular-bets-events-1",
+          "sports-book-cybersport-preMatch-events-2",
+          "sportsBook-cybersport-tournaments-menu-1",
+          "betslip-global-1",
+          "cybersport-breadcrumbs-microdata"
+        ]
+      ]
+    },
+    "components": {
+      "cyber-sport-slider-1": {
+        "type": "cyber-sport-slider",
+        "config": {
+          "isShowAll": true
+        }
+      },
+      "cybersport-back-header-1": {
+        "type": "cybersport-back-header",
+        "config": {
+          "forActiveSport": true,
+          "isShowCategoryName": true,
+          "showPinIcon": true
+        }
+      },
+      "sports-book-cybersport-live-events-2": {
+        "type": "sports-book-cybersport-live-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true,
+          "isShowCategoryName": true,
+          "showPinIcon": true
+        }
+      },
+      "sports-book-cybersport-preMatch-events-2": {
+        "type": "sports-book-cybersport-preMatch-events",
+        "config": {
+          "paginationType": false,
+          "filters": {
+            "hours": [180, 360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "startingSoon"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": ["decimal"]
+        }
+      },
+      "sports-book-cards-cybersport-popular-bets-events-1": {
+        "type": "sports-book-cards-cybersport-popular-bets-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "sportsBook-cybersport-tournaments-menu-1": {
+        "type": "sportsBook-cybersport-tournaments-menu",
+        "config": {}
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      },
+      "cybersport-breadcrumbs-microdata": {
+        "type": "cybersport-breadcrumbs-microdata"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

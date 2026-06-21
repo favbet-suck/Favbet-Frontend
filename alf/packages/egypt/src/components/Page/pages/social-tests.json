@@ -1,0 +1,30 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [["social-tests-1"]]
+    },
+    "components": {
+      "social-tests-1": {
+        "type": "social-tests"
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [["social-tests-1"]]
+    },
+    "components": {
+      "social-tests-1": {
+        "type": "social-tests"
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+.qualificationProgressLabelWrapper {
+  align-items: center;
+}
+
+.qualificationProgressStepsText {
+  white-space: nowrap;
+}
+
+@media (--desktop) {
+
+  .qualificationProgressWrapper {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+@media (--tabletM) {
+
+  .qualificationProgressWrapper {
+    width: 100%;
+    max-width: 230px;
+  }
+}
+
+@media (--tabletS), (--mobile) {
+
+  .qualificationProgressWrapper {
+    width: 100%;
+    margin: var(--b-spacing-s) 0 0;
+  }
+}
+
+@media (--tabletS) {
+
+  .qualificationProgressWrapper {
+    max-width: 342px;
+  }
+}
+
+@media (--mobile) {
+
+  .qualificationProgressWrapper {
+    max-width: 324px;
+  }
+}

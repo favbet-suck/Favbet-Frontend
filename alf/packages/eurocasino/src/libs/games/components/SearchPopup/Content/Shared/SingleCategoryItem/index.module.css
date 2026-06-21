@@ -1,0 +1,34 @@
+.categoryChip {
+  display: flex;
+  align-items: center;
+  height: 60px;
+  padding: 20px var(--b-spacing-m);
+  border: var(--b-border-width-xs) solid transparent;
+  background-color: var(--bg_color_8);
+  cursor: pointer;
+}
+
+.categoryImgWrapper {
+  width: 24px;
+  height: 24px;
+  min-height: 24px;
+}
+
+.categoryImg {
+  width: 100%;
+  height: auto;
+}
+
+.selectedCategory {
+  border: var(--b-border-width-xs) solid var(--accent_color_5);
+  opacity: 1;
+}
+
+.categoryDisabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.categoryName {
+  text-align: left;
+}

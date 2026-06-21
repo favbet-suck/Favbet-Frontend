@@ -1,0 +1,51 @@
+.uploadDocsLabel {
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.uploadDocsIcon {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.uploadInput {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.uploadDocsButton {
+  width: 100%;
+  margin: var(--b-spacing-ms) 0;
+}
+
+.filesList {
+  color: var(--po_txt_color_1);
+  list-style: none;
+  width: 100%;
+}
+
+.iconClose {
+  margin-inline-start: var(--b-spacing-xs);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.overSizeError {
+  margin-bottom: var(--b-spacing-ms);
+  width: 100%;
+}
+
+.filesListItem {
+  width: 100%;
+  padding: 0 0 var(--b-spacing-ms) 0;
+}
+
+.filesListItem:last-child {
+  padding: 0 0 var(--b-spacing-m) 0;
+}

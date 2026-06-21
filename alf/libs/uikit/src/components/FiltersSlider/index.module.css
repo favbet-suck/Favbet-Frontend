@@ -1,0 +1,36 @@
+.item {
+  cursor: pointer;
+  white-space: nowrap;
+  box-sizing: border-box;
+  position: relative;
+  color: var(--txt_color_2);
+  margin: 0 var(--b-spacing-s);
+  width: auto;
+}
+
+.active {
+  border: none;
+  color: var(--txt_color_1);
+  background-color: transparent;
+}
+
+.textActive {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.item:hover {
+  background-color: transparent;
+  color: var(--txt_color_1);
+}
+
+.itemText {
+  line-height: var(--b-font-size-l);
+  white-space: nowrap;
+  text-transform: uppercase;
+  color: var(--txt_color_7);
+}
+
+.sliderItem {
+  margin-inline-start: var(--b-spacing-xxs);
+  margin-inline-end: var(--b-spacing-xxs);
+}

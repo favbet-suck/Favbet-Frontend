@@ -1,0 +1,35 @@
+.wrapper {
+  align-items: center;
+  padding: 0;
+}
+
+.content {
+  width: 100%;
+  max-width: 456px;
+  padding: var(--b-spacing-m);
+}
+
+.currency {
+  position: absolute;
+  right: var(--b-spacing-m);
+  color: var(--input_txt_placeholder) !important;
+  font-weight: var(--b-font-weight-regular);
+}
+
+html[dir='rtl'] .currency {
+  right: unset;
+  left: var(--b-spacing-m);
+}
+
+.turnOffTitle {
+  padding-bottom: var(--b-spacing-m);
+  border-bottom: var(--b-border-width-s) solid var(--po_line_1);
+}
+
+.turnOffText {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.turnOffButtons {
+  gap: var(--b-spacing-m);
+}

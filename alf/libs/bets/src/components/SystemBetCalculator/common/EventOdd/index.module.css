@@ -1,0 +1,8 @@
+.input {
+  width: 55px;
+  margin: 0 var(--b-spacing-m);
+}
+
+.cell {
+  width: 20px;
+}

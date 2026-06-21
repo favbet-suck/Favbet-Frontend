@@ -1,0 +1,67 @@
+.jpCard {
+  width: 365px;
+  min-width: 289px;
+  height: 355px;
+  margin-right: var(--b-spacing-m);
+  border: var(--b-border-width-xs) solid var(--accent_color_5);
+  border-radius: var(--b-spacing-m);
+  background-image: url('../images/jpWidgetBgDesktop.svg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+.jpCard:last-child {
+  margin-right: 0;
+}
+
+.jpCardContent {
+  width: 100%;
+  height: 100%;
+  padding: var(--b-spacing-m);
+  color: var(--txt_color_4);
+}
+
+.buttonWrapper {
+  width: 100%;
+}
+
+.jpCardLogoSection {
+  height: 52px;
+}
+
+.image {
+  max-width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.jpCardJackpotNameText {
+  display: -webkit-box;
+  flex-grow: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.jpCardJackpotAmountText {
+  font-size: var(--b-font-size-xxxxl);
+  font-weight: var(--b-font-weight-bold);
+  line-height: 100%;
+}
+
+@media (--mobileTablet) {
+
+  .jpCard {
+    width: 289px;
+    height: 287px;
+    background-image: url('../images/jpWidgetBgMobile.svg');
+  }
+
+  .jpCardContent {
+    padding: var(--b-spacing-s);
+  }
+}

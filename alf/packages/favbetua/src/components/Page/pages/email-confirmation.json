@@ -1,0 +1,42 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "main-component"
+        ]
+      ]
+    },
+    "components": {
+      "main-component": {
+        "type": "email-verification"
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "main-component"
+        ]
+      ]
+    },
+    "components": {
+      "main-component": {
+        "type": "email-verification"
+      }
+    }
+  }
+}

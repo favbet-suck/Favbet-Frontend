@@ -1,0 +1,491 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "casino-gm",
+      "pageTitle": "Casino",
+      "pageTitleTranslation": "seo.casino.title",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": [],
+      "seoSnippetId": "",
+      "routes": [
+        {
+          "path": "/casino"
+        },
+        {
+          "path": "/casino/:categoryId/"
+        },
+        {
+          "path": "/casino/:providerId/all/"
+        },
+        {
+          "path": "/casino/collections/:collectionId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumnFullHd",
+      "columns": [
+        ["casino-categories-sidebar-1"],
+        ["banner-1", "casino-games-1", "casino-bread-crumbs-microdata-1"]
+      ],
+      "columnsWithIndependentScroll": [false, false]
+    },
+    "components": {
+      "casino-bread-crumbs-microdata-1": {
+        "target": ["page", "header", "footer"],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-bread-crumbs-microdata",
+        "id": "casino-bread-crumbs-microdata-1",
+        "_id": "casino-bread-crumbs-microdata-1"
+      },
+      "banner-1": {
+        "target": ["page"],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "1px",
+          "navigation": {
+            "arrows": false,
+            "dots": {
+              "background": false,
+              "position": "inside"
+            }
+          },
+          "rotationInterval": 7,
+          "pauseRotationOnFocus": true,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "ab75ffdf-c54b-4f7c-934d-acb7aead1c10",
+              "name": "Main_Welcome_pack",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/WELCOME.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/WELCOME.webp",
+              "images": [],
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/WELCOME.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/WELCOME.webp"
+              },
+              "action": "URL",
+              "url": "/welcome-bonus/",
+              "userSegments": [],
+              "from": "2024-12-11T06:06:00.000Z",
+              "to": null
+            },
+            {
+              "id": "a62d4516-f024-4e90-a99e-73fa107268b8",
+              "name": "Main banner_PragPlay",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/OLYMPUS.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/OLYMPUS.webp",
+              "images": [],
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/OLYMPUS.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/OLYMPUS.webp"
+              },
+              "action": "URL",
+              "url": "casino/pragmatic-play/all/",
+              "userSegments": [],
+              "from": "2021-12-22T16:35:00.000Z",
+              "to": null
+            },
+            {
+              "id": "6fe611b4-c93e-435b-8f89-827843de7ca7",
+              "name": "Main banner_Hacksaw",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/COWBOY.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/COWBOY.webp",
+              "images": [],
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/COWBOY.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/COWBOY.webp"
+              },
+              "action": "URL",
+              "url": "casino/show-game/hacksaw/wanted-dead-or-a-wild",
+              "userSegments": [],
+              "from": "2021-12-22T16:35:00.000Z",
+              "to": null
+            },
+            {
+              "id": "3c927de4-2b3b-4134-bc84-56f136bc5132",
+              "name": "Snoop_Dogg",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/DOGG.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/DOGG.webp",
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/DOGG.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/DOGG.webp"
+              },
+              "action": "URL",
+              "url": "casino/show-game/bgaming/snoop-dogg-dollars",
+              "userSegments": [],
+              "from": "2021-12-22T16:35:00.000Z",
+              "to": null
+            },
+            {
+              "id": "18078819-e44d-46fd-80e0-9ed2def09e76",
+              "name": "Giants_and_Sheep",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/SHEEP.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/SHEEP.webp",
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/SHEEP.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/SHEEP.webp"
+              },
+              "action": "URL",
+              "url": "casino/show-game/relaxgaming/giants-sheep",
+              "userSegments": [],
+              "from": "2021-12-22T16:35:00.000Z",
+              "to": null
+            },
+            {
+              "id": "5808cdd9-ad78-4772-ad3c-149a4d326325",
+              "name": "Legacy_of_Dead",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/LEGACY!.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/LEGACY!.webp",
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/LEGACY!.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/LEGACY!.webp"
+              },
+              "action": "URL",
+              "url": "casino/show-game/playngo-games/legacy-of-dead",
+              "userSegments": [],
+              "from": "2021-12-22T16:35:00.000Z",
+              "to": null
+            },
+            {
+              "id": "abb0bc05-d640-4300-a2d7-481d5c034cd6",
+              "name": "Live casino main",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/LIVE.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/LIVE.webp",
+              "images": [],
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/LIVE.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/LIVE.webp"
+              },
+              "action": "URL",
+              "url": "/casino/livecasino",
+              "userSegments": [],
+              "from": "2024-12-10T15:40:00.000Z",
+              "to": null
+            }
+          ]
+        },
+        "id": "banner-1",
+        "_id": "banner-1"
+      },
+      "casino-games-1": {
+        "target": ["nativeScreen", "page"],
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "casino",
+          "placeholderImage": "https://claps.bet/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "main_casino_feed",
+          "categoryLogos": {
+            "default": "https://claps.bet/minio/games/categories-icons/default.png",
+            "defaultActive": "https://claps.bet/minio/games/categories-icons/defaultActive.png",
+            "lobby": "https://claps.bet/minio/games/categories-icons/allGamesCasino.svg",
+            "lobbyActive": "https://claps.bet/minio/games/categories-icons/allGamesCasinoActive.svg",
+            "favorites": "https://claps.bet/minio/games/categories-icons/favourites.png",
+            "favoritesActive": "https://claps.bet/minio/games/categories-icons/favourites.png",
+            "recentlyPlayed": "-",
+            "recentlyPlayedActive": "-"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "https://claps.bet/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "showRecommendedCategory": false,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": false,
+          "showJackpotTickers": true,
+          "jackpots": [
+            {
+              "providerId": "27",
+              "jackpotImage": "/",
+              "jackpotAction": "casino/amusnet-interactive/all/"
+            },
+            {
+              "providerId": "27",
+              "jackpotCode": "EQ",
+              "jackpotImage": "https://claps.bet/minio/jackpot/egypt-quest-logo.png",
+              "jackpotAction": "/casino/egypt-quest-jackpot"
+            }
+          ],
+          "showAnimation": false,
+          "showTags": true,
+          "showProvidersTags": true,
+          "showGameNames": false,
+          "promotionsURL": "/promos",
+          "tournamentsURL": "",
+          "categoriesRows": [
+            {
+              "rows": 3,
+              "categoryName": "main"
+            }
+          ],
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "-"
+        },
+        "type": "casino-games",
+        "id": "casino-games-1"
+      },
+      "casino-categories-sidebar-1": {
+        "_id": "casino-categories-sidebar-1",
+        "category": "General",
+        "config": {
+          "casinoType": "casino",
+          "showProviders": true,
+          "showSearch": true,
+          "showProvidersTags": true
+        },
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "casino-categories-sidebar",
+        "id": "casino-categories-sidebar-1"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        ["banner-2", "casino-games-2", "casino-bread-crumbs-microdata-2"]
+      ],
+      "columnsWithIndependentScroll": [false]
+    },
+    "components": {
+      "casino-games-2": {
+        "target": ["nativeScreen", "page"],
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "casino",
+          "placeholderImage": "https://claps.bet/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "main_casino_feed",
+          "categoryLogos": {
+            "default": "https://claps.bet/minio/games/categories-icons/default.png",
+            "defaultActive": "https://claps.bet/minio/games/categories-icons/defaultActive.png",
+            "lobby": "https://claps.bet/minio/games/categories-icons/allGamesCasino.svg",
+            "lobbyActive": "https://claps.bet/minio/games/categories-icons/allGamesCasinoActive.svg",
+            "favorites": "https://claps.bet/minio/games/categories-icons/favourites.png",
+            "favoritesActive": "https://claps.bet/minio/games/categories-icons/favourites.png",
+            "recentlyPlayed": "-",
+            "recentlyPlayedActive": "-"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "https://claps.bet/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "showRecommendedCategory": false,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": false,
+          "showJackpotTickers": true,
+          "jackpots": [
+            {
+              "providerId": "27",
+              "jackpotImage": "/",
+              "jackpotAction": "casino/amusnet-interactive/all/"
+            },
+            {
+              "providerId": "27",
+              "jackpotCode": "EQ",
+              "jackpotImage": "https://claps.bet/minio/jackpot/egypt-quest-logo.png",
+              "jackpotAction": "/casino/egypt-quest-jackpot"
+            }
+          ],
+          "showAnimation": false,
+          "showTags": true,
+          "showProvidersTags": true,
+          "showGameNames": false,
+          "promotionsURL": "/promos",
+          "tournamentsURL": "",
+          "categoriesRows": [
+            {
+              "rows": 3,
+              "categoryName": "main"
+            }
+          ],
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "-"
+        },
+        "type": "casino-games",
+        "id": "casino-games-2",
+        "_id": "casino-games-2"
+      },
+      "casino-bread-crumbs-microdata-2": {
+        "target": ["page", "header", "footer"],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-bread-crumbs-microdata",
+        "id": "casino-bread-crumbs-microdata-2",
+        "_id": "casino-bread-crumbs-microdata-2"
+      },
+      "banner-2": {
+        "target": ["page"],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "1px",
+          "navigation": {
+            "arrows": false,
+            "dots": {
+              "background": false,
+              "position": "inside"
+            }
+          },
+          "rotationInterval": 7,
+          "pauseRotationOnFocus": true,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "ab75ffdf-c54b-4f7c-934d-acb7aead1c10",
+              "name": "Main_Welcome_pack",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/WELCOME.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/WELCOME.webp",
+              "images": [],
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/WELCOME.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/WELCOME.webp"
+              },
+              "action": "URL",
+              "url": "/welcome-bonus/",
+              "userSegments": [],
+              "from": "2024-12-11T06:06:00.000Z",
+              "to": null
+            },
+            {
+              "id": "a62d4516-f024-4e90-a99e-73fa107268b8",
+              "name": "Main banner_PragPlay",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/OLYMPUS.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/OLYMPUS.webp",
+              "images": [],
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/OLYMPUS.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/OLYMPUS.webp"
+              },
+              "action": "URL",
+              "url": "casino/pragmatic-play/all/",
+              "userSegments": [],
+              "from": "2021-12-22T16:35:00.000Z",
+              "to": null
+            },
+            {
+              "id": "6fe611b4-c93e-435b-8f89-827843de7ca7",
+              "name": "Main banner_Hacksaw",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/COWBOY.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/COWBOY.webp",
+              "images": [],
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/COWBOY.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/COWBOY.webp"
+              },
+              "action": "URL",
+              "url": "casino/show-game/hacksaw/wanted-dead-or-a-wild",
+              "userSegments": [],
+              "from": "2021-12-22T16:35:00.000Z",
+              "to": null
+            },
+            {
+              "id": "3c927de4-2b3b-4134-bc84-56f136bc5132",
+              "name": "Snoop_Dogg",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/DOGG.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/DOGG.webp",
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/DOGG.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/DOGG.webp"
+              },
+              "action": "URL",
+              "url": "casino/show-game/bgaming/snoop-dogg-dollars",
+              "userSegments": [],
+              "from": "2021-12-22T16:35:00.000Z",
+              "to": null
+            },
+            {
+              "id": "18078819-e44d-46fd-80e0-9ed2def09e76",
+              "name": "Giants_and_Sheep",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/SHEEP.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/SHEEP.webp",
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/SHEEP.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/SHEEP.webp"
+              },
+              "action": "URL",
+              "url": "casino/show-game/relaxgaming/giants-sheep",
+              "userSegments": [],
+              "from": "2021-12-22T16:35:00.000Z",
+              "to": null
+            },
+            {
+              "id": "5808cdd9-ad78-4772-ad3c-149a4d326325",
+              "name": "Legacy_of_Dead",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/LEGACY!.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/LEGACY!.webp",
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/LEGACY!.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/LEGACY!.webp"
+              },
+              "action": "URL",
+              "url": "casino/show-game/playngo-games/legacy-of-dead",
+              "userSegments": [],
+              "from": "2021-12-22T16:35:00.000Z",
+              "to": null
+            },
+            {
+              "id": "abb0bc05-d640-4300-a2d7-481d5c034cd6",
+              "name": "Live casino main",
+              "source": "Image",
+              "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/LIVE.webp",
+              "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/LIVE.webp",
+              "images": [],
+              "tablet": {
+                "defaultImageLink": "https://claps.bet/minio/claps/Banners/MainBanners/LIVE.webp",
+                "defaultImageLinkDark": "https://claps.bet/minio/claps/Banners/MainBanners/LIVE.webp"
+              },
+              "action": "URL",
+              "url": "/casino/livecasino",
+              "userSegments": [],
+              "from": "2024-12-10T15:40:00.000Z",
+              "to": null
+            }
+          ]
+        },
+        "id": "banner-2",
+        "_id": "banner-2"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  }
+}

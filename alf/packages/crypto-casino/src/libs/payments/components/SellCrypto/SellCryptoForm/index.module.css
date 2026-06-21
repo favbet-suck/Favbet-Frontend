@@ -1,0 +1,30 @@
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-spacing-ms);
+  padding-top: var(--b-spacing-s);
+}
+
+.formWrapper {
+  padding-top: var(--b-spacing-s);
+}
+
+.amountInput {
+  padding-inline-end: var(--b-spacing-xxl);
+}
+
+.amountContainer {
+  flex: 1;
+  gap: var(--b-spacing-s);
+}
+
+@media (--mobile) {
+
+  .formContainer {
+    padding-top: var(--b-spacing-m);
+  }
+
+  .formWrapper {
+    padding-top: var(--b-spacing-m);
+  }
+}

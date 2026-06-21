@@ -1,0 +1,14 @@
+.icon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.wrapper {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.wrapperBack {
+  margin-top: var(--b-spacing-ms);
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--state_error);
+}

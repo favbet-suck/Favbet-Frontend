@@ -1,0 +1,26 @@
+.tags {
+  position: absolute;
+  z-index: 1;
+  top: var(--b-spacing-s);
+  left: 0;
+}
+
+.tag {
+  position: relative;
+  min-width: 39px;
+  height: 20px;
+  padding: var(--b-spacing-xxs) var(--b-spacing-s);
+  overflow: hidden;
+  border-radius: 0px var(--b-border-radius-s) var(--b-border-radius-s) 0px;
+}
+
+.tag + .tag,
+.iconWrapper + .tag {
+  margin-top: var(--b-spacing-xs);
+}
+
+.iconWrapper {
+  width: 39px;
+  margin-top: var(--b-spacing-xs);
+  margin-bottom: var(--b-spacing-s);
+}

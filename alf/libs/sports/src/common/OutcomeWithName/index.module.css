@@ -1,0 +1,24 @@
+.outcome {
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+}
+
+.outcome.table {
+  padding: 0;
+  border-right: var(--b-border-width-xs) solid var(--outcome_btn_border2);
+  border-bottom: var(--b-border-width-xs) solid var(--outcome_btn_border2);
+}
+
+@media (--mobileTablet) {
+
+  .outcome {
+    padding: var(--b-spacing-xxs) var(--b-spacing-xs);
+  }
+
+  .outcome.table {
+    padding: 0;
+  }
+}
+
+.table {
+  border-radius: 0;
+}

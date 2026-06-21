@@ -1,0 +1,44 @@
+.wrapper {
+  width: 100%;
+  padding-top: var(--b-spacing-l);
+}
+
+.gamesHeader {
+  padding-bottom: var(--b-spacing-m);
+}
+
+.carouselContainer {
+  padding: 0 var(--b-spacing-m);
+}
+
+.carousel {
+  width: 100%;
+}
+
+.carouselArrow {
+  display: none;
+}
+
+.sliderArrow {
+  display: none;
+}
+
+.titleWrapper {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.titleText {
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    padding: var(--b-spacing-m);
+  }
+
+  .titleText {
+    font-size: var(--b-font-size-l);
+  }
+}

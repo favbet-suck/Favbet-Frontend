@@ -1,0 +1,74 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "instant-games-launch-redirect",
+      "pageTitle": "casino-gm-launch-redirect",
+      "pageTitleTranslation": "page.title.casino-gm-launch-redirect",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "339dc228-6fd7-4460-8488-7eee7b158fdf"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "339dc228-6fd7-4460-8488-7eee7b158fdf": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "339dc228-6fd7-4460-8488-7eee7b158fdf",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-launch-redirect",
+        "id": "339dc228-6fd7-4460-8488-7eee7b158fdf"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "5f47977a-4545-41c7-a161-708fff471e1e"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "5f47977a-4545-41c7-a161-708fff471e1e": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-launch-redirect",
+        "id": "5f47977a-4545-41c7-a161-708fff471e1e",
+        "_id": "5f47977a-4545-41c7-a161-708fff471e1e"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  }
+}

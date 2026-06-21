@@ -1,0 +1,50 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "all",
+      "pageTitleTranslation": "head.title",
+      "headerColorScheme": "secondary",
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "redirect-1"
+        ]
+      ]
+    },
+    "components": {
+      "redirect-1": {
+        "type": "redirect",
+        "config": {
+          "link": "/games/lobby",
+          "redirectLink": "/games/lobby"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "redirect-1"
+        ]
+      ]
+    },
+    "components": {
+      "redirect-1": {
+        "type": "redirect",
+        "config": {
+          "link": "/games/lobby",
+          "redirectLink": "/games/lobby"
+        }
+      }
+    }
+  }
+}

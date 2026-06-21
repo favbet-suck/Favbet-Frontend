@@ -1,0 +1,20 @@
+.sliderContainer {
+  padding: var(--b-spacing-m);
+}
+
+.sliderClassName {
+  margin-top: var(--b-spacing-s);
+}
+
+.titleCarousel {
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+@media (--desktop) {
+
+  .sliderContainer {
+    padding: var(--b-spacing-l) var(--b-spacing-l) var(--b-spacing-m)
+      var(--b-spacing-l);
+  }
+}

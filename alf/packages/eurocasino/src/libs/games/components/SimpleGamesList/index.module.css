@@ -1,0 +1,358 @@
+@keyframes spin {
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.gamesList {
+  display: grid;
+  grid-auto-rows: auto;
+  flex: 1 1 auto;
+  width: 100%;
+  margin: calc(-1 * var(--b-spacing-xs));
+}
+
+.showMoreBlock {
+  grid-column-end: -1;
+  height: auto;
+  margin: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--bg_color_2);
+}
+
+.showMoreBlock:hover {
+  cursor: pointer;
+}
+
+.gameItem {
+  margin: var(--b-spacing-xs);
+  overflow: hidden;
+  /* aspect-ratio: 1 / 1.48; */
+}
+/* aspect-ratio polyfill */
+
+.gameItem > div,
+.gameItem > img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gameItem::before {
+  content: '';
+  padding-top: 148%; /* formula -> ratio height / ratio width * 100 */
+  float: left;
+}
+
+.gameItem::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.wideCardItem:nth-child(even) {
+  grid-column-end: -1;
+}
+
+.game2x1 {
+  grid-column-start: span 2;
+  /* aspect-ratio: 1.417 / 1; */
+}
+/* aspect-ratio polyfill */
+
+.game2x1 > div,
+.game2x1 > img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.game2x1::before {
+  content: '';
+  padding-top: 70.571%; /* formula -> ratio height / ratio width * 100 */
+  float: left;
+}
+
+.game2x1::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.game2x2 {
+  grid-column-start: span 2;
+  grid-row-start: span 2;
+}
+
+.oneRow,
+.twoRows,
+.threeRows,
+.rows_1,
+.rows_2,
+.rows_3,
+.rows_4,
+.rows_5,
+.rows_6,
+.rows_7,
+.rows_8,
+.rows_9,
+.rows_10,
+.rows_11,
+.rows_12 {
+  grid-auto-rows: 0;
+}
+
+.oneRow,
+.rows_1 {
+  grid-template-rows: 1fr;
+}
+
+.twoRows,
+.rows_2 {
+  grid-template-rows: 1fr auto;
+}
+
+.threeRows,
+.rows_3 {
+  grid-template-rows: 1fr 1fr auto;
+}
+
+.rows_4 {
+  grid-template-rows: repeat(4, 1fr);
+}
+
+.rows_5 {
+  grid-template-rows: repeat(5, 1fr);
+}
+
+.rows_6 {
+  grid-template-rows: repeat(6, 1fr);
+}
+
+.rows_7 {
+  grid-template-rows: repeat(7, 1fr);
+}
+
+.rows_8 {
+  grid-template-rows: repeat(8, 1fr);
+}
+
+.rows_9 {
+  grid-template-rows: repeat(9, 1fr);
+}
+
+.rows_10 {
+  grid-template-rows: repeat(10, 1fr);
+}
+
+.rows_11 {
+  grid-template-rows: repeat(11, 1fr);
+}
+
+.rows_12 {
+  grid-template-rows: repeat(12, 1fr);
+}
+
+.processingIcon {
+  animation: spin 2s linear infinite;
+}
+
+.processingIconContainer {
+  position: absolute;
+}
+
+.s .processingIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.m .processingIcon,
+.l .processingIcon,
+.xl .processingIcon {
+  width: 24px;
+  height: 24px;
+}
+
+.processing {
+  pointer-events: none;
+}
+
+/* 162px - max game width, when reach 162px game width - add new column */
+
+@media screen and (min-width: 1881px) {
+
+  .gamesList {
+    grid-template-columns: repeat(9, 1fr);
+  }
+
+  .gamesListOneColumnLess {
+    grid-template-columns: repeat(7, 1fr);
+  }
+}
+@media screen and (max-width: 1880px) {
+
+  .gamesList {
+    grid-template-columns: repeat(9, 1fr);
+  }
+
+  .gamesListOneColumnLess {
+    grid-template-columns: repeat(7, 1fr);
+  }
+}
+@media screen and (max-width: 1700px) {
+
+  .gamesList {
+    grid-template-columns: repeat(9, 1fr);
+  }
+
+  .gamesListOneColumnLess {
+    grid-template-columns: repeat(7, 1fr);
+  }
+}
+@media screen and (max-width: 1508px) {
+
+  .gamesList {
+    grid-template-columns: repeat(9, 1fr);
+  }
+
+  .gamesListOneColumnLess {
+    grid-template-columns: repeat(7, 1fr);
+  }
+}
+@media screen and (max-width: 1330px) {
+
+  .gamesList {
+    grid-template-columns: repeat(7, 1fr);
+  }
+
+  .gamesListOneColumnLess {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+@media screen and (max-width: 1110px) {
+
+  .gamesList {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .gamesListOneColumnLess {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+@media screen and (max-width: 882px) {
+
+  .gamesList {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .gamesListOneColumnLess {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media screen and (max-width: 712px) {
+
+  .gamesList {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .gamesListOneColumnLess {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media screen and (max-width: 542px) {
+
+  .gamesList {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gamesListOneColumnLess {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width: 320px) {
+
+  .gamesList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gamesListOneColumnLess {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    overflow-x: hidden;
+  }
+
+  .showMoreBlock {
+    margin: var(--b-spacing-s);
+  }
+}
+
+/* 
+  min game size = 106x158
+  needed grid block size (inculding margins around the game 4px) = 114x166
+*/
+@media (--mobileTablet) {
+
+  .wrapperHorizontalScroll .gamesList {
+    grid-template-columns: repeat(12, 114px);
+    grid-template-rows: 166px auto;
+  }
+
+  .wrapperHorizontalScroll .rows_1,
+  .wrapperHorizontalScroll .oneRow {
+    grid-template-rows: 166px;
+  }
+
+  .wrapperHorizontalScroll .rows_2,
+  .wrapperHorizontalScroll .twoRows {
+    grid-template-rows: 166px auto;
+  }
+
+  .wrapperHorizontalScroll .rows_3,
+  .wrapperHorizontalScroll .threeRows {
+    grid-template-rows: 166px 166px auto;
+  }
+
+  .wrapperHorizontalScroll .rows_4 {
+    grid-template-rows: repeat(4, 166px);
+  }
+
+  .wrapperHorizontalScroll .rows_5 {
+    grid-template-rows: repeat(5, 166px);
+  }
+
+  .wrapperHorizontalScroll .rows_6 {
+    grid-template-rows: repeat(6, 166px);
+  }
+
+  .wrapperHorizontalScroll .rows_7 {
+    grid-template-rows: repeat(7, 166px);
+  }
+
+  .wrapperHorizontalScroll .rows_8 {
+    grid-template-rows: repeat(8, 166px);
+  }
+
+  .wrapperHorizontalScroll .rows_9 {
+    grid-template-rows: repeat(9, 166px);
+  }
+
+  .wrapperHorizontalScroll .rows_10 {
+    grid-template-rows: repeat(10, 166px);
+  }
+}

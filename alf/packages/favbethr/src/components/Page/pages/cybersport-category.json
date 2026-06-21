@@ -1,0 +1,188 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/e-sports/"
+        },
+        {
+          "path": "/e-sports/:categoryId"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "sports-book-search-23",
+          "sports-book-top-events-menu-13",
+          "sports-menu-63"
+        ],
+        [
+          "teasers-2",
+          "sports-book-cybersport-live-events-3",
+          "sports-book-cybersport-popular-events-3",
+          "sports-book-cybersport-preMatch-events-3"
+        ],
+        [
+          "betslip-local-1"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-1"
+      ]
+    },
+    "components": {
+      "sports-book-search-23": {
+        "type": "sports-book-search"
+      },
+      "sports-book-top-events-menu-13": {
+        "type": "sports-book-top-events-menu",
+        "config": {
+          "isShowImages": true,
+          "sportIds": [
+            85
+          ]
+        }
+      },
+      "teasers-2": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": [
+            85
+          ]
+        }
+      },
+      "sports-menu-63": {
+        "type": "cybersport-menu",
+        "config": {
+          "showCategories": true,
+          "sportIds": []
+        }
+      },
+      "sports-book-cybersport-live-events-3": {
+        "type": "sports-book-cybersport-live-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "sports-book-cybersport-preMatch-events-3": {
+        "type": "sports-book-cybersport-preMatch-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true,
+          "paginationType": false,
+          "filters": {
+            "hours": [
+              180,
+              "nextMorning",
+              360,
+              720
+            ],
+            "days": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "isShowNextMorning": true,
+            "default": "nextMorning"
+          }
+        }
+      },
+      "sports-book-cybersport-popular-events-3": {
+        "type": "sports-book-cybersport-popular-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "betslip-local-1": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "back-header-3",
+          "sports-book-cybersport-live-events-3",
+          "sports-book-cybersport-popular-events-3",
+          "sports-book-cybersport-preMatch-events-3",
+          "sportsBook-cybersport-tournaments-menu-3",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "back-header-3": {
+        "type": "cybersport-back-header",
+        "config": {
+          "forActiveSport": true
+        }
+      },
+      "sports-book-cybersport-live-events-3": {
+        "type": "sports-book-cybersport-live-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "sports-book-cybersport-preMatch-events-3": {
+        "type": "sports-book-cybersport-preMatch-events",
+        "config": {
+          "paginationType": false,
+          "filters": {
+            "hours": [
+              180,
+              "nextMorning",
+              360,
+              720
+            ],
+            "days": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "isShowNextMorning": true,
+            "default": "nextMorning"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "sports-book-cybersport-popular-events-3": {
+        "type": "sports-book-cards-cybersport-popular-bets-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "sportsBook-cybersport-tournaments-menu-3": {
+        "type": "sportsBook-cybersport-tournaments-menu",
+        "config": {}
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

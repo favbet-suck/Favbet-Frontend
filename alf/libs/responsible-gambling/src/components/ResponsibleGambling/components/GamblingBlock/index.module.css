@@ -1,0 +1,35 @@
+.gamblingBlock {
+  max-width: 448px;
+  margin-bottom: var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-m);
+}
+
+.gamblingBlock:not(:last-child) {
+  border-bottom: 1px solid var(--po_line_1);
+}
+
+.gamblingBlockTitle {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.gamblingBlockDescription {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.button {
+  margin-top: var(--b-spacing-m);
+}
+
+.withSupport {
+  margin-bottom: 0;
+}
+
+.supportText > p {
+  margin: 0;
+}
+
+.supportText {
+  max-width: 448px;
+  margin: var(--b-spacing-s) 0 var(--b-spacing-ms);
+  padding: 0 var(--b-spacing-s);
+}

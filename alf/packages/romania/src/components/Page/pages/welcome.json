@@ -1,0 +1,72 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "guest",
+        "logged-out"
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "scroller-1"
+        ]
+      ]
+    },
+    "components": {
+      "scroller-1": {
+        "type": "vertical-full-scroller",
+        "config": {
+          "snippets": [
+            {
+              "snippetId": "welcome-bonus-casino",
+              "url": "bonus-casino"
+            },
+            {
+              "snippetId": "welcome-bonus-live-casino",
+              "url": "bonus-live-casino"
+            },
+            {
+              "snippetId": "welcome-bonus-top-slots",
+              "url": "bonus-top-slots"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "scroller-1"
+        ]
+      ]
+    },
+    "components": {
+      "scroller-1": {
+        "type": "vertical-full-scroller",
+        "config": {
+          "snippets": [
+            {
+              "snippetId": "welcome-bonus-casino",
+              "url": "bonus-casino"
+            },
+            {
+              "snippetId": "welcome-bonus-live-casino",
+              "url": "bonus-live-casino"
+            },
+            {
+              "snippetId": "welcome-bonus-top-slots-mobile",
+              "url": "bonus-top-slots"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

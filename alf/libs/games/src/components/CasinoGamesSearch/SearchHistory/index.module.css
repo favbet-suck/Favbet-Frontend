@@ -1,0 +1,91 @@
+.searchHistorySection {
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--b-spacing-s) var(--b-spacing-s) var(--b-spacing-m);
+}
+
+.searchHistorySectionTitle {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.searchHistoryCarousel {
+  width: calc(100% - 48px);
+  height: auto;
+  margin-left: 0px;
+}
+
+.singleSearchItem {
+  margin-right: var(--b-spacing-s);
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  border: var(--b-border-width-xs) solid var(--btn_secondary_color_3);
+  border-radius: var(--b-border-radius-s);
+  cursor: pointer;
+}
+
+.selectedSearchItem {
+  border-color: var(--accent_color_3);
+  background-color: var(--accent_color_3);
+}
+
+.searchItemText {
+  white-space: nowrap;
+}
+
+.sliderArrow {
+  position: absolute;
+  z-index: 10;
+  top: 0;
+  bottom: 0;
+  align-items: center;
+  margin: auto;
+  padding: var(--b-spacing-mxs) var(--b-spacing-xs);
+  background-color: var(--body_color_1);
+  cursor: pointer;
+  user-select: none;
+}
+
+.sliderArrow path {
+  fill: var(--bg_color_4);
+}
+
+.sliderArrowRight {
+  right: 0;
+  transform: rotate(180deg);
+}
+
+.sliderArrowLeft {
+  right: 24px;
+}
+/* shadow/blurry effect for "left" icon-btn */
+
+.sliderArrowLeft::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -18px;
+  width: 24px;
+  height: 100%;
+  background: var(--body_color_1);
+  filter: blur(5px);
+  pointer-events: none;
+}
+
+@media (--mobileTablet) {
+
+  .searchHistorySection {
+    padding: var(--b-spacing-m) var(--b-spacing-s) 0 var(--b-spacing-s);
+  }
+
+  .searchHistoryContainer {
+    display: flex;
+    width: unset;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .searchHistoryContainer::-webkit-scrollbar {
+    display: none;
+  }
+}

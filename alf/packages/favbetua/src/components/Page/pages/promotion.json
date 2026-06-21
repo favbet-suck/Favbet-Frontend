@@ -1,0 +1,45 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/promos/promo/:promoId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "promotion"
+        ]
+      ]
+    },
+    "components": {
+      "promotion-details": {
+        "type": "promotion",
+        "config": {}
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "promotion"
+        ]
+      ]
+    },
+    "components": {
+      "promotion": {
+        "type": "promotion",
+        "config": {}
+      }
+    }
+  }
+}

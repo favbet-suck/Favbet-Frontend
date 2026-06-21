@@ -1,0 +1,110 @@
+.eurocasino {
+  --b-border-radius-custom: 0px !important; /* keep it for customize border radius element */
+  --data-picker-border-radius-custom: 0px !important;
+  --b-border-radius-phone-search: 4px;
+  --b-border-radius-custom-button: 100px !important;
+
+  --custom_bottom_gradient: radial-gradient(
+    50% 50% at 50% 50%,
+    #3ff 0%,
+    rgba(51, 255, 255, 0) 100%
+  ) !important;
+
+  --header_bg_color_navbar: var(--header_bg_color_2) !important;
+  --b-font-weight-super-bold: 900 !important;
+
+  --logo-desktop-tablet-max-height: 44px;
+  --logo-mobile-max-height: 48px;
+  --logo-mobile-s-max-height: 48px;
+
+  --no-data-img-text-font-weight: var(--b-font-weight-bold);
+  --no-data-img-text-color: var(--po_txt_color_1);
+
+  /* recheck */
+  --data-table-row-background-color: var(--po_bg_card);
+  --data-table-row-border-width: 1px 0 0 0;
+  --data-table-row-border: var(--po_txt_color_3);
+
+  --personal-office-wrapper-border-width: 0;
+  --personal-office-wrapper-padding-desktop: 0;
+  --personal-office-wrapper-padding-mobile: 0 var(--b-spacing-m);
+  --personal-office-columns-gap: var(--b-spacing-m);
+
+  --recently-promo-title-font-size: var(--b-font-size-m);
+  --recently-promo-title-text-transform: math-auto;
+  --recently-promo-wrapper-padding-mobile: 0 var(--b-spacing-s)
+    var(--b-spacing-l);
+  --recently-promo-wrapper-margin-desktop: 0 var(--b-spacing-ms)
+    var(--b-spacing-l);
+  --recently-promo-wrapper-margin-mobile: 0;
+  --recently-promo-slider-container-margin: var(--b-spacing-s) 0 0 0;
+
+  --payment-carousel-slider-container-width-mobile: calc(
+    100% - 2 * var(--b-spacing-m)
+  );
+  --payment-carousel-slider-container-margin-mobile: 0 auto;
+  --payment-carousel-slider-container-padding-mobile: 0;
+  --payment-carousel-slider-container-margin-desktop: 0 auto;
+  --payment-carousel-slider-container-padding-desktop: 0;
+
+  --payments-view-additional-message-background-color: transparent;
+  --payments-view-additional-message-padding: 0;
+
+  --info-message-padding: 0 0 var(--b-spacing-s) 0;
+  --info-message-color: var(--txt_color_1);
+  --info-message-payment-color: var(--po_txt_color_3);
+  --info-message-font-weight: var(--b-font-weight-regular);
+
+  --button-font-weight: var(--b-font-weight-bold);
+  --button-border-radius-partner: var(--b-border-radius-xs);
+
+  --no-data-img-width: auto;
+  --no-data-img-height: auto;
+
+  --input-active-border-width: var(--b-border-width-xs);
+  --input-s-spasing: var(--b-spacing-m);
+  --input-left-icon-spasing-s: calc(
+    var(--b-spacing-m) + 16px - var(--input-active-border-width) +
+      var(--b-spacing-s)
+  );
+  --input-left-icon-spasing-m: calc(
+    var(--b-spacing-m) + 20px - var(--input-active-border-width) +
+      var(--b-spacing-s)
+  );
+  --input-icon-spasing-s: var(--b-spacing-s);
+  --input-spacing-partner: var(--b-spacing-s) var(--b-spacing-m);
+
+  --select-input-option-padding: var(--b-spacing-m);
+  --select-input-option-height-s: 38px;
+  --select-input-option-font-weight: var(--b-font-weight-regular);
+
+  --select-trigger-border-radius: var(--b-border-radius-custom);
+
+  --phone-search-flag-padding-start: var(--b-spacing-m);
+
+  --alert-notification-border-radius: var(--b-border-radius-xs);
+  --alert-notification-wrapper-padding: var(--b-spacing-mxxs);
+
+  --password-recovery-button-cancel-margin-top: var(--b-spacing-m);
+
+  --radio-width-s: 16px;
+  --radio-height-s: 16px;
+
+  --checkbox-width-s: 16px;
+  --checkbox-height-s: 16px;
+
+  --partner_toggle_width: 50px;
+  --partner_toggle_checked_background: var(--bg_color_5);
+  --partner_toggle_unchecked_background: var(--bg_color_9);
+  --partner_toggle_item_checked_background: var(--bg_color_6);
+  --partner_toggle_item_unchecked_background: var(--bg_color_10);
+
+  --b-input-label-margin: var(--b-spacing-xs);
+
+  --date-picker-icon-padding-end: calc(
+    var(--b-spacing-m) + 2px
+  ); /* because of border */
+
+  --personal-office-sidebar-column-width: 210px;
+  --navbar-height: 64px; /* Added 4px more than in design because CU-5183 */
+}

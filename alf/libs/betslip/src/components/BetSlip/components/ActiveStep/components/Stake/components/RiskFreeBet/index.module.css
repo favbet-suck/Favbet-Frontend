@@ -1,0 +1,16 @@
+.riskFreeBetText {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.detailsLink {
+  color: var(--accent_color_4);
+  font-size: var(--b-font-size-s);
+  text-decoration: underline;
+}
+
+@media (--desktop) {
+
+  .container {
+    padding: 0 var(--b-spacing-s);
+  }
+}

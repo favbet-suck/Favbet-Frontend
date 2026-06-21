@@ -1,0 +1,36 @@
+.fullScreenPopup {
+  display: block;
+  position: fixed;
+  z-index: 22;
+  bottom: var(--bottom-padding);
+  left: 0;
+  width: 100%;
+  height: auto;
+  overflow: auto;
+  background-color: var(--popup_body_bg);
+}
+
+.content {
+  padding: var(--b-spacing-s);
+  padding-bottom: var(--b-spacing-mxxs);
+}
+
+.menuList {
+  display: grid;
+  grid-gap: var(--b-spacing-s);
+  grid-template-columns: repeat(2, 1fr);
+  justify-content: center;
+  min-width: 100%;
+  max-width: 100%;
+  border-radius: var(--b-border-radius-xs);
+}
+
+.overlay {
+  position: fixed;
+  z-index: 15;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--popup_bg);
+}

@@ -1,0 +1,52 @@
+.skeletNameItem {
+  height: 37px;
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.skeletWrapper {
+  margin-top: var(--b-spacing-l);
+}
+
+.controlWrapperClassName {
+  max-width: 210px;
+}
+
+.controlWrapperClassName:not(:last-child) {
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.applyFilterBtn {
+  font-size: var(--b-font-size-s);
+}
+
+.wrapper {
+  flex-grow: 1;
+}
+
+.copyTextWrapper {
+  justify-content: end;
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    padding: var(--b-spacing-m);
+  }
+
+  .skeletWrapper {
+    margin-top: 0;
+  }
+
+  .skeletNameItem {
+    height: 127px;
+  }
+
+  .controlWrapperClassName {
+    max-width: 100%;
+    margin-bottom: var(--b-spacing-m);
+  }
+
+  .controlWrapperClassName:not(:last-child) {
+    margin-inline-end: 0;
+  }
+}

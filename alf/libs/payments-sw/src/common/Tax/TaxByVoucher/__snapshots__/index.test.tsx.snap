@@ -1,0 +1,46 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TaxByVoucher should not render anything when withoutToken is false 1`] = `<div />`;
+
+exports[`TaxByVoucher should render correct layhout when withoutToken is true 1`] = `
+<div>
+  <div
+    class="box"
+    style="gap: 16px; flex-direction: column; padding: 16px 0px;"
+  >
+    <div
+      class="box infoMessage"
+    >
+      <span
+        class="infoMessageColor base general f_s left bold l_normal"
+      >
+        web.balance.deposit.tax.title
+      </span>
+    </div>
+    <div
+      class="box"
+      style="flex-direction: column;"
+    >
+      <span
+        class="base general f_m left l_normal"
+      >
+        web.balance.deposit.abon.coupon.value
+         
+        100
+         
+        RON
+      </span>
+      <span
+        class="base general f_m left l_normal"
+      >
+        web.personaloffice.balance.sw.deposit.taxratetype.oug
+      </span>
+      <span
+        class="base general f_m left l_normal"
+      >
+        web.personalOffice.balance.sw.deposit.tax.totalAmount
+      </span>
+    </div>
+  </div>
+</div>
+`;

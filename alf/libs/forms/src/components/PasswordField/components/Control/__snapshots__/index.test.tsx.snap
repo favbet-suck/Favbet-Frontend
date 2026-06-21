@@ -1,0 +1,43 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/PasswordField/Control should render with error 1`] = `
+<div>
+  <div
+    class="wrapper"
+  >
+    <div
+      class="controlContainer "
+      direction="column"
+    >
+      <div
+        class="inputHintError"
+        color="input_error_txt"
+        data-role="control-error-message"
+      >
+        error
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`forms/src/components/PasswordField/Control should render with hint 1`] = `
+<div>
+  <div
+    class="wrapper"
+  >
+    <div
+      class="controlContainer "
+      direction="column"
+    >
+      <div
+        class="inputHint "
+        color="input_label_txt"
+        data-role="control-hint-message"
+      >
+        hint
+      </div>
+    </div>
+  </div>
+</div>
+`;

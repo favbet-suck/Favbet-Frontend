@@ -1,0 +1,10 @@
+.bonusItemWrapper {
+  position: relative;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0;
+  overflow: visible;
+  border-radius: var(--b-border-radius-m);
+  background: var(--bg_color_6);
+  box-shadow: var(--b-box-shadow-1);
+}

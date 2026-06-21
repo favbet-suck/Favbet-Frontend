@@ -1,0 +1,3 @@
+@import '~@namespace/layout/src/components/App/css/index.css' layer(root);
+@import '~@namespace/themes/src/themes/gyzyl_light.css' layer(root);
+@import './custom_var.css' layer(root);

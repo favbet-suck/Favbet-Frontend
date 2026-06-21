@@ -1,0 +1,146 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "bets-other"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "bets"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "betsSport",
+              "link": "/personal-office/bets/sport"
+            },
+            {
+              "title": "betsCasino",
+              "link": "/personal-office/bets/casino"
+            },
+            {
+              "title": "betsVirtualSport",
+              "link": "/personal-office/bets/virtual-sport"
+            },
+            {
+              "title": "betsOther",
+              "link": "/personal-office/bets/other"
+            }
+          ]
+        }
+      },
+      "bets-other": {
+        "type": "bets-casino-history",
+        "config": {
+          "filter": {
+            "includeServices": [
+              62,
+              68,
+              12,
+              13,
+              132
+            ],
+            "limit": 10
+          },
+          "maxDaysSelectRange": 90,
+          "categoryId": "other"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "bets-other"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "bets"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "betsSport",
+              "link": "/personal-office/bets/sport"
+            },
+            {
+              "title": "betsCasino",
+              "link": "/personal-office/bets/casino"
+            },
+            {
+              "title": "betsVirtualSport",
+              "link": "/personal-office/bets/virtual-sport"
+            },
+            {
+              "title": "betsOther",
+              "link": "/personal-office/bets/other"
+            }
+          ]
+        }
+      },
+      "bets-other": {
+        "type": "bets-casino-history",
+        "config": {
+          "filter": {
+            "includeServices": [
+              62,
+              68,
+              12,
+              13,
+              132
+            ],
+            "limit": 10
+          },
+          "maxDaysSelectRange": 90,
+          "categoryId": "other"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/virtual-sports/sport/frame/:providerId/:gameId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "virtual-sports-sub-menu-1",
+          "virtual-sport-launcher"
+        ]
+      ]
+    },
+    "components": {
+      "virtual-sports-sub-menu-1": {
+        "type": "virtual-sports-sub-menu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "virtualSports",
+              "title": "virtual-lobby",
+              "link": "/virtual-sports"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "virtual-sport-launcher": {
+        "type": "virtual-sport-launcher"
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "virtual-sports-sub-menu-1",
+          "virtual-sport-launcher"
+        ]
+      ]
+    },
+    "components": {
+      "virtual-sports-sub-menu-1": {
+        "type": "virtual-sports-sub-menu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "virtualSports",
+              "title": "virtual-lobby",
+              "link": "/virtual-sports"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "virtual-sport-launcher": {
+        "type": "virtual-sport-launcher"
+      }
+    }
+  }
+}

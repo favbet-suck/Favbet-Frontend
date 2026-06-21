@@ -1,0 +1,50 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding-bottom: var(--b-spacing-xxl);
+}
+
+.gamePageBgImage,
+.gamePageBgColor {
+  position: absolute;
+  z-index: 0;
+  top: 52px;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.gamePageBgImage {
+  object-fit: cover;
+  object-position: center;
+}
+
+.description {
+  z-index: 1;
+  padding: var(--b-spacing-s) var(--b-spacing-m) 0 var(--b-spacing-ms);
+}
+
+.snippet {
+  z-index: 1;
+  padding: var(--b-spacing-s) var(--b-spacing-m) 0 var(--b-spacing-ms);
+}
+
+.pageWrapper {
+  height: 100%;
+  min-height: 100vh;
+}
+
+@media (--desktop) {
+
+  .gamePageBgImage,
+  .gamePageBgColor {
+    top: 56px;
+  }
+
+  .havePromoLinks {
+    top: 96px;
+  }
+}

@@ -1,0 +1,10 @@
+.hideInput {
+  position: absolute;
+  z-index: 0;
+  top: 25px;
+  left: 0;
+}
+
+.wrapperClassName {
+  position: relative;
+}

@@ -1,0 +1,48 @@
+{
+  "meta": [
+    {
+      "name": "google-site-verification",
+      "content": "l6p1PewWWYrQsSx4NfmDuLUONRRWOZGGGJwDa2LuXt0"
+    }
+  ],
+  "googleTag": {
+    "www.favbet.casino": {
+      "GTM": "GTM-55LLVJL",
+      "GA": "G-7KPE5K610K"
+    },
+    "default": {
+      "GTM": "GTM-N24LB7J",
+      "GA": "UA-179000426-1"
+    }
+  },
+  "hotjar": {
+    "hjid": 1999055,
+    "hjsv": 6
+  },
+  "newrelic": {
+    "accountID": "1233461",
+    "trustKey": "1233461",
+    "agentID": "1153524953",
+    "licenseKey": "1f1c4c8342",
+    "applicationID": "1153524953"
+  },
+  "fingerprintjs": {
+    "enabled": true
+  },
+  "loaderImage": "data:image/svg+xml;base64,PHN2Zw0KICAgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyINCiAgICB3aWR0aD0iNjQiDQogICAgaGVpZ2h0PSI0OSINCiAgICBmaWxsPSJub25lIg0KICAgIHZpZXdCb3g9IjAgMCA2NCA0OSINCj4NCiAgPHBhdGgNCiAgICAgIGZpbGw9IiNGRjAwNjgiDQogICAgICBkPSJNMzIgNDloMTcuOTgyTDY0IDI0LjQ3NUg0Ni4wMThMMzIgNDl6bS0xNy45ODIgMEgzMkwxNy45ODIgMjQuNDc1SDBMMTQuMDE4IDQ5em0zLjk2NC0yNC41MjVoMjguMDM2TDMyIDAgMTcuOTgyIDI0LjQ3NXoiDQogIC8+DQo8L3N2Zz4=",
+  "hasServiceWorker": false,
+  "colorSchemes": {
+    "light": "#ffffff",
+    "dark": "#090b18"
+  },
+  "enableCookieManagement": true,
+  "darkThemeBackground": "#090b18",
+  "defaultThemeScheme": "#090b18",
+  "fontLink": "/fonts/connectFont.css",
+  "isRobotoIncluded": true,
+  "preLoadAPIs": {
+    "enabled": true,
+    "defaultLanguage": "en",
+    "paths": ["/casino", "/sports", "/register"]
+  }
+}

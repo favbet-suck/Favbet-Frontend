@@ -1,0 +1,37 @@
+.formWrapper {
+  width: 100%;
+  max-width: 456px;
+}
+
+.profileBankDetails {
+  height: 100%;
+  padding: var(--b-font-size-xxl);
+  border-top: 1px solid var(--po_line_1);
+  background: var(--po_bg_body);
+}
+
+.list {
+  padding: 0;
+}
+
+.accountButton {
+  justify-content: flex-start;
+}
+
+.accountButton + .accountButton {
+  margin-top: var(--b-spacing-s);
+}
+
+@media (--tablet) {
+
+  .wrapper {
+    padding: var(--b-spacing-ms);
+  }
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-ms);
+  }
+}

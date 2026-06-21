@@ -1,0 +1,38 @@
+.wrapper {
+  --bonus-wheel-gradient: rgba(103, 80, 164, 0.2);
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-m);
+  background: linear-gradient(
+      90deg,
+      var(--bonus-wheel-gradient),
+      var(--bonus-wheel-gradient)
+    ),
+    var(--bg_color_9);
+}
+
+.wheelImg {
+  width: 60px;
+  height: 60px;
+}
+
+.spinButton {
+  width: 158px;
+  margin-right: var(--b-spacing-s);
+  padding: var(--b-spacing-s);
+}
+
+.rightBox {
+  flex-direction: column;
+}
+
+@media (--desktop) {
+
+  .rightBox {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .spinButton {
+    width: 127px;
+  }
+}

@@ -1,0 +1,15 @@
+.container {
+  position: relative;
+  height: 100%;
+}
+
+.fastBetContainer {
+  padding-top: 0;
+}
+
+@media (--desktop) {
+
+  .container {
+    height: auto;
+  }
+}

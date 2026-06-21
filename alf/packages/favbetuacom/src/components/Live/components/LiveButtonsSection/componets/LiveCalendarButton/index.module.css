@@ -1,0 +1,10 @@
+.wrapper {
+  padding-inline: var(--b-spacing-s);
+}
+
+.liveCalendarButton {
+  width: 100%;
+  border: var(--b-border-width-s) solid var(--btn_secondary_color_3) !important;
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--line_bg_1) !important;
+}

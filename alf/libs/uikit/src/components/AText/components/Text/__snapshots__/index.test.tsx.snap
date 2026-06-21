@@ -1,0 +1,43 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/Text should render Text with additional params 1`] = `
+<div>
+  <span
+    class="base general f_m left break-word semibold underline ellipsis"
+  />
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Text should render Text with danger 1`] = `
+<div>
+  <span
+    class="base general f_m left"
+  >
+    Dangerous Content
+  </span>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Text should render Text with default params 1`] = `
+<div>
+  <span
+    class="base general f_m left"
+  />
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Text should render Text with inject 1`] = `
+<div>
+  <div>
+    test
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Text should render Text with intent 1`] = `
+<div>
+  <span
+    class="base general f_m left"
+  />
+</div>
+`;

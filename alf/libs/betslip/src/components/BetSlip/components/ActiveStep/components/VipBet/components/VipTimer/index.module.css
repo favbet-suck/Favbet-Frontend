@@ -1,0 +1,77 @@
+.general {
+  margin: var(--b-spacing-m);
+  overflow-y: hidden;
+}
+
+@media (--desktop) {
+
+  .general {
+    margin: var(--b-spacing-ms) var(--b-spacing-s) 0;
+  }
+}
+
+.vipTimer {
+  width: 96px;
+  height: 96px;
+  margin-top: var(--b-spacing-m);
+}
+
+.topMessageContainer {
+  width: 100%;
+  padding: var(--b-spacing-s) var(--b-spacing-s) 0;
+}
+
+.spinner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.spinnerCircle {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  overflow: hidden;
+  animation: spin 1s infinite linear;
+  border-radius: 100%;
+  background-color: var(--betslip_bg_color_3);
+}
+
+.spinnerCircleInner,
+.spinnerCircleGradient {
+  position: absolute;
+  width: 86px;
+  height: 86px;
+  transform: translate(-50%, -50%);
+}
+
+.spinnerCircleInner {
+  top: 50%;
+  left: 50%;
+  border-radius: 100%;
+  background-color: var(--betslip_bg_color_1);
+}
+
+.spinnerCircleGradient {
+  top: -24px;
+  left: 6px;
+  transform: rotate(-45deg);
+  background-image: linear-gradient(
+    0deg,
+    var(--betslip_bg_color_1) 0%,
+    var(--betslip_bg_color_5) 50%
+  );
+}
+
+.timerText {
+  z-index: 2;
+  white-space: nowrap;
+}
+
+@keyframes spin {
+
+  100% {
+    transform: rotate(-360deg);
+  }
+}

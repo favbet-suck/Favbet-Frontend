@@ -1,0 +1,39 @@
+.container {
+  margin: 0 var(--b-spacing-m);
+  padding: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-m);
+  background: var(--sc_bg_container);
+}
+
+.button {
+  width: 50%;
+  height: 32px;
+  color: var(--sc_txt_item_default) !important;
+}
+
+.button.active,
+.button.active:hover {
+  border: transparent;
+  background: var(--sc_bg_item) !important;
+  box-shadow: var(--b-box-shadow-9);
+  color: var(--sc_txt_item_selected) !important;
+}
+
+.counterContainer {
+  width: 16px;
+  height: 16px;
+  margin-left: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-m);
+  background: var(--sc_counter_surface_default);
+}
+
+@media (--desktop) {
+
+  .container {
+    margin: 0;
+  }
+
+  .button {
+    min-width: 140px;
+  }
+}

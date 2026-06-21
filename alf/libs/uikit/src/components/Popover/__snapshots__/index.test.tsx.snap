@@ -1,0 +1,68 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@alf-uikit/src/components/Popover should render Popover with Trigger 1`] = `
+<div>
+  <div
+    class="container"
+  >
+    <div
+      class=""
+    >
+      <div>
+        Trigger
+      </div>
+    </div>
+    <div
+      class="content"
+    >
+      <div>
+        Content
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Popover should render Popover with Trigger v2 1`] = `
+<div>
+  <div
+    class="container"
+  >
+    <div
+      class=""
+    >
+      <div>
+        Trigger
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Popover should render Popover with additional params 1`] = `
+<div>
+  <div
+    class="container"
+  >
+    <div
+      class="triggerClass"
+    >
+      <div>
+        Test
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Popover should render Popover with default params 1`] = `
+<div>
+  <div
+    class="container"
+  >
+    <div
+      class=""
+    />
+  </div>
+</div>
+`;

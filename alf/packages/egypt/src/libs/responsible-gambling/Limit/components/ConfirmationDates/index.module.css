@@ -1,0 +1,6 @@
+.container {
+  margin-top: var(--b-spacing-m);
+  padding: var(--b-spacing-m) 0;
+  border-top: var(--b-border-width-s) solid var(--po_line_1);
+  border-bottom: var(--b-border-width-s) solid var(--po_line_1);
+}

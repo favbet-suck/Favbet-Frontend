@@ -1,0 +1,65 @@
+.container {
+  max-width: 800px;
+}
+
+.message {
+  margin-bottom: var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .button {
+    margin-inline-start: var(--b-spacing-m);
+  }
+
+  .general {
+    padding: var(--b-spacing-m);
+  }
+
+  .message {
+    margin-bottom: 0;
+  }
+}
+
+.fsBonus {
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--b-spacing-xs);
+}
+
+.iconFSBlock {
+  display: inline-flex;
+  align-items: baseline;
+  margin: 0 var(--b-spacing-xs);
+}
+
+.iconFS {
+  align-self: center;
+}
+
+.mobileNotification {
+  z-index: 20;
+  top: unset;
+  bottom: var(--b-spacing-s);
+  width: calc(100% - 16px);
+  padding: var(--b-spacing-ms) var(--b-spacing-m);
+  background-color: var(--notification_bg_color_1);
+  box-shadow: var(--b-box-shadow-5);
+}
+
+.mobileNotification.navMenuEnabled {
+  bottom: 62px;
+}
+
+.withBetslip {
+  bottom: 36px;
+}
+
+.withBetslip.navMenuEnabled {
+  bottom: 92px;
+}
+
+.general {
+  padding: var(--b-spacing-m) var(--b-spacing-ms);
+}

@@ -1,0 +1,18 @@
+.container {
+  min-width: auto;
+  height: auto;
+  padding: var(--b-spacing-ms) var(--b-spacing-m);
+}
+
+.text {
+  margin-top: var(--b-spacing-ms);
+}
+
+.subText {
+  margin: 0;
+}
+
+.text,
+.subText {
+  color: var(--po_txt_color_3);
+}

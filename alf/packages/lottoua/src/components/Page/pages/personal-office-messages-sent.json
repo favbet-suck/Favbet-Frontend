@@ -1,0 +1,158 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "messages-sent"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "messages"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "inbox",
+              "link": "/personal-office/messages/inbox"
+            },
+            {
+              "title": "sent",
+              "link": "/personal-office/messages/sent"
+            },
+            {
+              "title": "sendMessage",
+              "link": "/personal-office/messages/newMessage"
+            }
+          ]
+        }
+      },
+      "messages-sent": {
+        "type": "messages-sent",
+        "config": {
+          "filterConfig": [
+            {
+              "value": "all",
+              "label": "personalOffice.filter.options.date.allTime"
+            },
+            {
+              "value": "2",
+              "label": "personalOffice.filter.options.date.todayYesterday"
+            },
+            {
+              "value": "7",
+              "label": "personalOffice.filter.options.date.for7days"
+            },
+            {
+              "value": "30",
+              "label": "personalOffice.filter.options.date.for30days"
+            },
+            {
+              "value": "90",
+              "label": "personalOffice.filter.options.date.for90days"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "messages-sent"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "messages"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "inbox",
+              "link": "/personal-office/messages/inbox"
+            },
+            {
+              "title": "sent",
+              "link": "/personal-office/messages/sent"
+            },
+            {
+              "title": "sendMessage",
+              "link": "/personal-office/messages/newMessage"
+            }
+          ]
+        }
+      },
+      "messages-sent": {
+        "type": "messages-sent",
+        "config": {
+          "filterConfig": [
+            {
+              "value": "all",
+              "label": "personalOffice.filter.options.date.allTime"
+            },
+            {
+              "value": "2",
+              "label": "personalOffice.filter.options.date.todayYesterday"
+            },
+            {
+              "value": "7",
+              "label": "personalOffice.filter.options.date.for7days"
+            },
+            {
+              "value": "30",
+              "label": "personalOffice.filter.options.date.for30days"
+            },
+            {
+              "value": "90",
+              "label": "personalOffice.filter.options.date.for90days"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

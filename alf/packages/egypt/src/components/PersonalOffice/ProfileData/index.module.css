@@ -1,0 +1,98 @@
+.form {
+  width: 100%;
+  max-width: 456px;
+}
+
+.fieldWrap,
+.answerWrapper,
+.info,
+.saveBtn,
+.select {
+  margin-top: var(--b-spacing-ms);
+}
+
+.fieldWrap:first-child {
+  margin-top: var(--b-spacing-s);
+}
+
+.phone::-webkit-outer-spin-button,
+.phone::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.userInfo {
+  margin: var(--b-spacing-s) 0 var(--b-spacing-m);
+}
+
+.phoneIcon {
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.hr {
+  height: 2px;
+  margin: var(--b-spacing-m) 0;
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--po_line_1);
+}
+
+.verificationFields {
+  margin-top: var(--b-spacing-m);
+}
+
+.inputClassName {
+  padding-inline-start: var(--b-spacing-m);
+}
+
+.labelClassName {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.phoneEmailInputClassName {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.buttonClassName {
+  width: 95px !important;
+}
+
+.hintIconClassName {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.hintClassName {
+  margin-top: var(--b-spacing-xs) !important;
+  padding: 0 !important;
+}
+
+.helpTextClassName {
+  margin-top: var(--b-spacing-s) !important;
+  padding-inline-start: 0 !important;
+}
+
+.counterClassName {
+  font-weight: var(--b-font-weight-black);
+}
+
+@media (--desktop) {
+
+  .form {
+    margin: var(--b-spacing-m) auto;
+  }
+
+  .fieldWrap + .fieldWrap,
+  .answerWrapper,
+  .info,
+  .saveBtn,
+  .select {
+    margin-top: var(--b-spacing-m);
+  }
+
+  .userInfo {
+    margin: 0 0 var(--b-spacing-s);
+  }
+}

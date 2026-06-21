@@ -1,0 +1,43 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ConfirmEmailContent renders correct layout 1`] = `
+<div>
+  <div
+    class="box wrapper"
+    style="gap: 16px; flex-direction: column;"
+  >
+    <div
+      class="box justify_center"
+    >
+      <div
+        alt="email"
+        height="116px"
+        name="general/email_success"
+        width="101px"
+      >
+        Mocked Image
+      </div>
+    </div>
+    <span
+      class="base general f_2xl center bold uppercase l_normal"
+    >
+      web.login.successconfirmemail.1
+    </span>
+    <span
+      class="base general f_m left"
+    >
+      web.login.successconfirmemail.2
+    </span>
+    <button
+      class="button primary xl color1 fullWidth"
+      type="button"
+    >
+      <span
+        class="box content"
+      >
+        web.login.successconfirmemail.button
+      </span>
+    </button>
+  </div>
+</div>
+`;

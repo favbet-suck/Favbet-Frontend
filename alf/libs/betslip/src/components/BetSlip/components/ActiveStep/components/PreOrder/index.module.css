@@ -1,0 +1,12 @@
+.barcode svg rect,
+.barcode svg text {
+  fill: var(--betslip_txt_color_1);
+}
+
+.title {
+  margin: var(--b-spacing-s) 0 var(--b-spacing-m);
+}
+
+.preorderContainer {
+  z-index: 5;
+}

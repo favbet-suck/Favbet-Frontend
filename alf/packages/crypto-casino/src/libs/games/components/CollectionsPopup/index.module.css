@@ -1,0 +1,10 @@
+@media (--desktop) {
+
+  .wrapperClassName {
+    top: 50%;
+    left: 50%;
+    height: auto;
+    max-height: 650px;
+    transform: translate(-50%, -50%);
+  }
+}

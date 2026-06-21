@@ -1,0 +1,54 @@
+.checkboxContainer {
+  margin-top: var(--b-spacing-s);
+  border-top: var(--b-border-width-xs) dashed var(--betslip_line_1);
+}
+
+.labelTextClassName {
+  padding-inline-start: var(--b-spacing-s);
+  color: var(--betslip_txt_color_1) !important;
+}
+
+.textWrap {
+  flex: 1;
+}
+
+.checkboxWrapper .labelClassName {
+  opacity: 0.8;
+  color: var(--betslip_txt_color_1) !important;
+}
+
+.checkedClassName .labelClassName,
+.checkboxWrapper:hover .labelClassName {
+  color: var(--betslip_txt_color_1) !important;
+}
+
+.checkboxWrapper .checkboxClassName {
+  opacity: 0.8;
+  color: var(--accent_color_2);
+}
+
+.checkedClassName .checkboxClassName,
+.checkboxWrapper:hover .checkboxClassName {
+  color: var(--accent_color_6);
+}
+
+.radioClassName:before {
+  border: var(--b-border-width-xs) solid var(--txt_color_7);
+}
+
+.inputClassName:checked + .radioClassName:before {
+  border: var(--b-border-width-xs) solid var(--accent_color_2);
+}
+
+.inputClassName:checked + .radioClassName:after {
+  opacity: 1;
+  background-color: var(--accent_color_2);
+}
+
+@media (--desktop) {
+
+  .checkboxContainer {
+    margin: var(--b-spacing-s) var(--b-spacing-xs) 0;
+    padding: var(--b-spacing-s);
+  }
+}

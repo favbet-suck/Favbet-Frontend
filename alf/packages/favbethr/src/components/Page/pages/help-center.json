@@ -1,0 +1,51 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/help-center/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "content-block-1"
+        ]
+      ]
+    },
+    "components": {
+      "content-block-1": {
+        "type": "html-snippet",
+        "config": {
+          "id": "help-center",
+          "title": "contentPage.title.help-center"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "content-block-1"
+        ]
+      ]
+    },
+    "components": {
+      "content-block-1": {
+        "type": "html-snippet",
+        "config": {
+          "id": "help-center",
+          "title": "contentPage.title.help-center"
+        }
+      }
+    }
+  }
+}

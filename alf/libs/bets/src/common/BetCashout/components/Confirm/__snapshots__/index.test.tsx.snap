@@ -1,0 +1,18 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`libs/bets/common/BetCashout/Confirm should render Confirm 1`] = `
+<div>
+  <div>
+    <div>
+      bets.cashout.cancel
+    </div>
+    <div>
+      <div>
+        <div>
+          bets.cashout.confirm
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

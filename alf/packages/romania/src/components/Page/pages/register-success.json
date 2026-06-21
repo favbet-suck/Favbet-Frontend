@@ -1,0 +1,74 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false,
+      "routes": [
+        {
+          "path": "/register/success/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "register-success"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "register-banner"
+        }
+      },
+      "register-success": {
+        "type": "register-success",
+        "config": {
+          "snippetId": "register-success",
+          "isShowSupport": true,
+          "hideNeedHelpLabel": true,
+          "needHelpText": "web.success-register.needhelp.link",
+          "showTopUpButton": false,
+          "isShowNeedHelp": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "register-success"
+        ]
+      ]
+    },
+    "components": {
+      "register-success": {
+        "type": "register-success",
+        "config": {
+          "snippetId": "register-success",
+          "isShowSupport": true,
+          "hideNeedHelpLabel": true,
+          "needHelpText": "web.success-register.needhelp.link",
+          "showTopUpButton": false,
+          "isShowNeedHelp": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,128 @@
+.wrapper {
+  width: 100%;
+  height: 100%;
+  max-height: 60px;
+}
+
+.desktopItemWrapper {
+  height: 40px;
+}
+
+.desktopItem {
+  height: 36px;
+  padding: 0 var(--b-spacing-m);
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.desktopItemActive {
+  background-color: var(--accent_color_3);
+}
+
+.desktopItem:hover {
+  cursor: pointer;
+}
+
+.desktopItemText {
+  color: var(--txt_color_2);
+}
+
+.desktopItem:hover .desktopItemText {
+  color: var(--txt_color_1);
+}
+
+.desktopItemTextActive {
+  color: var(--txt_color_1);
+}
+
+.mobileItem {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  margin-inline-end: var(--b-spacing-xs);
+  padding: var(--b-spacing-s) var(--b-spacing-xxs);
+  /* TODO: text elips overflow ? */
+  overflow: hidden;
+  border-radius: var(--b-border-radius-xs);
+  background: var(--sm_bg_color_3);
+}
+
+.mobileItem:last-child {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.mobileItemActive {
+  background: var(--accent_color_3);
+}
+
+.categoryImgWrapper {
+  width: 20px;
+  height: 20px;
+  min-height: 20px;
+}
+
+.categoryImg {
+  width: 100%;
+  height: auto;
+}
+
+.mobileItemTextWrapper {
+  height: 100%;
+}
+
+.mobileItemText {
+  color: var(--sm_txt_color_1);
+}
+
+.mobileItemTextActive {
+  color: var(--sm_txt_color_4);
+}
+
+.carouselContainer {
+  flex-direction: row;
+  height: 100%;
+}
+
+.carouselWrapper {
+  width: 100%;
+  height: 100%;
+  padding-inline-end: var(--b-spacing-s);
+  overflow-x: hidden;
+}
+
+.sliderArrow {
+  z-index: 10;
+  align-items: center;
+  height: 100%;
+  padding: var(--b-spacing-xs);
+  background-color: var(--bg_color_8);
+  cursor: pointer;
+  user-select: none;
+}
+
+.sliderArrow path {
+  fill: var(--bg_color_4);
+}
+
+.sliderArrow:hover path {
+  fill: var(--txt_color_1);
+}
+
+.sliderArrowLeft {
+  transform: rotate(180deg);
+}
+
+.sliderArrowRight {
+  margin-inline-start: -28px;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    max-height: 40px;
+  }
+
+  .carouselWrapper {
+    padding-inline-end: var(--b-spacing-l);
+  }
+}

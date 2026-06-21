@@ -1,0 +1,12 @@
+.container {
+  height: auto;
+  min-height: 550px;
+}
+
+@media (--desktop) {
+
+  .container {
+    height: auto;
+    min-height: 800px;
+  }
+}

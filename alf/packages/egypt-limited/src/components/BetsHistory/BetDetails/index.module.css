@@ -1,0 +1,64 @@
+.betWrapper {
+  padding: 0 !important;
+}
+
+.infoState {
+  height: 75px !important;
+}
+
+.infoStatus {
+  font-size: var(--b-font-size-m) !important;
+}
+
+.infoDetails {
+  padding: 0 !important;
+  border: none !important;
+}
+
+.infoContainer {
+  margin-bottom: var(--b-spacing-m) !important;
+}
+
+.infoBlockWrapper {
+  overflow: hidden;
+  border-radius: var(--b-border-radius-xl);
+}
+
+.infoBlockTitle {
+  padding: var(--b-spacing-xs) var(--b-spacing-s) !important;
+}
+
+.infoItem {
+  padding: 0 !important;
+}
+
+.infoCashoutButton {
+  margin-bottom: 0 !important;
+}
+
+.infoBlockLiveTitle {
+  color: var(--line_txt_3) !important;
+}
+
+@media (--mobileTablet) {
+
+  .infoDetails {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 0 calc(-1 * var(--b-spacing-s));
+    padding-bottom: var(--b-spacing-s) !important;
+    border-bottom: var(--b-border-width-xs) solid var(--po_line_1) !important;
+    gap: var(--b-spacing-s);
+  }
+
+  .infoState {
+    height: auto !important;
+  }
+}
+
+@media (--mobile) {
+
+  .betWrapper {
+    padding: var(--b-spacing-m) !important;
+  }
+}

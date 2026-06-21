@@ -1,0 +1,28 @@
+.wrapper {
+  position: absolute;
+  z-index: 999;
+  top: 0;
+  left: 0;
+  transform: translateY(calc(-100% - 8px));
+}
+
+.content {
+  padding: var(--b-spacing-m);
+  background-color: var(--bg_color_9);
+
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: -25px;
+    box-sizing: border-box;
+    width: 30px;
+    height: 30px;
+    border: 15px solid transparent;
+    border-top-color: var(--bg_color_9);
+  }
+}
+
+.rulesListItem {
+  margin-top: var(--b-spacing-xs);
+  margin-bottom: var(--b-spacing-xs);
+}

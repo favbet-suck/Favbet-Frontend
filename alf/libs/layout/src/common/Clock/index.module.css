@@ -1,0 +1,14 @@
+.time {
+  margin-inline-start: 25px;
+  padding: 0.5em;
+  /* TODO: use variable from color scheme defined in root */
+  color: rgba(242, 241, 241, 0.7);
+  font-size: 12px;
+}
+
+@media (max-width: 1024px) {
+
+  .time {
+    display: none;
+  }
+}

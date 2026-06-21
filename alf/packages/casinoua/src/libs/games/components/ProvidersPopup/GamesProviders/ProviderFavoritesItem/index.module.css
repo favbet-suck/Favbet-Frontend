@@ -1,0 +1,30 @@
+.providerContainer {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 50px;
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--sm_bg_color_1);
+  cursor: pointer;
+}
+
+@media (--mobile) {
+
+  .providerName {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    word-break: keep-all;
+  }
+}
+
+@media (--mobileS) {
+
+  .providerContainer {
+    height: 42px;
+  }
+}

@@ -1,0 +1,19 @@
+.emptyBanner {
+  height: 16px;
+}
+
+.sectionButton {
+  padding-bottom: var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .emptyBanner {
+    height: 24px;
+  }
+
+  .sectionButton {
+    padding-top: var(--b-spacing-ms);
+    padding-bottom: var(--b-spacing-ms);
+  }
+}

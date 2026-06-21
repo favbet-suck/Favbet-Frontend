@@ -1,0 +1,63 @@
+.controls {
+  position: absolute;
+  top: 60%;
+  right: 0;
+  left: 0;
+  margin: 0 auto;
+  transform: translateY(-50%);
+}
+
+.control {
+  color: var(--btn_secondary_color_4);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.controlHidden {
+  visibility: hidden;
+}
+
+.controlDemo {
+  margin-top: var(--b-spacing-s);
+  padding-top: var(--b-spacing-s);
+}
+
+.startOn {
+  display: none;
+  position: relative;
+}
+
+.controlReal:hover .startOff {
+  display: none;
+  position: relative;
+}
+
+.controlReal:hover .startOn {
+  display: inline;
+  position: relative;
+}
+
+.controlReal {
+  position: relative;
+  height: 78px;
+}
+
+.controlReal::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  width: 78px;
+  height: 78px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  opacity: 0.6;
+  background: var(--accent_color_6);
+}
+
+.controlReal:hover::before {
+  opacity: 1;
+  background: var(--accent_color_2);
+  cursor: pointer;
+}

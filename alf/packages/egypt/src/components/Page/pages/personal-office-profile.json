@@ -1,0 +1,41 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["user"],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["redirect"]]
+    },
+    "components": {
+      "redirect": {
+        "type": "redirect",
+        "config": {
+          "link": "/personal-office/profile",
+          "redirectLink": "/personal-office/profile/data"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["redirect"]]
+    },
+    "components": {
+      "redirect": {
+        "type": "redirect",
+        "config": {
+          "link": "/personal-office/profile",
+          "redirectLink": "/personal-office/profile/data"
+        }
+      }
+    }
+  }
+}

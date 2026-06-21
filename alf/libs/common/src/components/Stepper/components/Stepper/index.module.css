@@ -1,0 +1,30 @@
+.stepLineWrapper {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.header {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.stepperWrapper {
+  width: 100%;
+}
+
+.stepLineFirst {
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.headerFirst {
+  flex-direction: column-reverse;
+  align-items: center;
+  width: 100%;
+}
+
+@media (--tablet), (--desktop) {
+
+  .stepperWrapper {
+    width: 426px;
+  }
+}

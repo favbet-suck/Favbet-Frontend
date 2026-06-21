@@ -1,0 +1,54 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["user"],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true,
+      "routes": [
+        {
+          "path": "/personal-office/messages/view/:messageId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [["personal-office-menu-1"], ["message-preview"]]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-back-1": {
+        "type": "page-back"
+      },
+      "message-preview": {
+        "type": "notification-message-details"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [["message-preview"]]
+    },
+    "components": {
+      "page-back-1": {
+        "type": "page-back"
+      },
+      "message-preview": {
+        "type": "notification-message-details"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+.userIcon {
+  width: 36px;
+  border-radius: 50%;
+}
+
+.popoverWrapper {
+  margin-inline-start: calc(0 - var(--b-spacing-s));
+  background-color: transparent;
+}
+
+.userWrapper {
+  height: 33px;
+}

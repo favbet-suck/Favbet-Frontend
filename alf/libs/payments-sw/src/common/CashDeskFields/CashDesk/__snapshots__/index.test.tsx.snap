@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@payments-sw/src/components/Deposit/PaymentForms/Poslovnica/CashDesk should render CashDesk 1`] = `
+<div>
+  <mocked
+    amount=""
+    cityid=""
+    label=""
+    maxcashdesk="100"
+    name=""
+    originalcomponent="CashDeskField"
+    placeholder=""
+    rules=""
+    wallethash=""
+  />
+</div>
+`;

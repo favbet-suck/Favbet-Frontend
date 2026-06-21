@@ -1,0 +1,7 @@
+.label {
+  color: var(--input_label_txt);
+}
+
+.label.secondary {
+  color: var(--input_02_label_txt);
+}

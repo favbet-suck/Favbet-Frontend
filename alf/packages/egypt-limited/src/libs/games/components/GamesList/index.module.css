@@ -1,0 +1,243 @@
+.wrapper {
+  padding-top: var(--b-spacing-s);
+  overflow: hidden;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.wrapperHorizontalScroll {
+  overflow-x: scroll;
+}
+
+.wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.gamesList {
+  display: grid;
+  grid-auto-rows: auto;
+  grid-template-columns: repeat(5, 1fr);
+  flex: 1 1 auto;
+  width: 100%;
+  margin: 0 calc(-1 * var(--b-spacing-xs));
+}
+
+.gameItem {
+  margin: var(--b-spacing-xs);
+}
+/* aspect-ratio polyfill */
+
+.gameItem > div,
+.gameItem > img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gameItem::before {
+  content: '';
+  padding-top: 148%; /* formula -> ratio height / ratio width * 100 */
+  float: left;
+}
+
+.gameItem::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.wideCardItem:nth-child(even) {
+  grid-column-end: -1;
+}
+
+.game2x1 {
+  grid-column-start: span 2;
+  /* aspect-ratio: 1.417 / 1; */
+}
+/* aspect-ratio polyfill */
+
+.game2x1 > div,
+.game2x1 > img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.game2x1::before {
+  content: '';
+  padding-top: 70.571%; /* formula -> ratio height / ratio width * 100 */
+  float: left;
+}
+
+.game2x1::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.game2x2 {
+  grid-column-start: span 2;
+  grid-row-start: span 2;
+}
+
+.oneRow,
+.twoRows,
+.threeRows,
+.rows_1,
+.rows_2,
+.rows_3,
+.rows_4,
+.rows_5,
+.rows_6,
+.rows_7,
+.rows_8,
+.rows_9,
+.rows_10 {
+  grid-auto-rows: 0;
+}
+
+.oneRow,
+.rows_1 {
+  grid-template-rows: 1fr;
+}
+
+.twoRows,
+.rows_2 {
+  grid-template-rows: 1fr auto;
+}
+
+.threeRows,
+.rows_3 {
+  grid-template-rows: 1fr 1fr auto;
+}
+
+.rows_4 {
+  grid-template-rows: repeat(4, 1fr);
+}
+
+.rows_5 {
+  grid-template-rows: repeat(5, 1fr);
+}
+
+.rows_6 {
+  grid-template-rows: repeat(6, 1fr);
+}
+
+.rows_7 {
+  grid-template-rows: repeat(7, 1fr);
+}
+
+.rows_8 {
+  grid-template-rows: repeat(8, 1fr);
+}
+
+.rows_9 {
+  grid-template-rows: repeat(9, 1fr);
+}
+
+.rows_10 {
+  grid-template-rows: repeat(10, 1fr);
+}
+
+.gamesListOneColumnLess {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.playGamesSectionView {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+@media screen and (max-width: 712px) {
+
+  .gamesList,
+  .playGamesSectionView {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .gamesListOneColumnLess {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media screen and (max-width: 542px) {
+
+  .gamesList,
+  .playGamesSectionView {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gamesListOneColumnLess {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* 
+  min game size = 106x158
+  needed grid block size (inculding margins around the game 4px) = 114x166
+*/
+@media (--mobileTablet) {
+
+  .wrapperHorizontalScroll .gamesList {
+    grid-template-columns: repeat(12, 114px);
+    grid-template-rows: 166px auto;
+  }
+
+  .wrapperHorizontalScroll .rows_1,
+  .wrapperHorizontalScroll .oneRow {
+    grid-template-rows: 166px;
+  }
+
+  .wrapperHorizontalScroll .rows_2,
+  .wrapperHorizontalScroll .twoRows {
+    grid-template-rows: 166px auto;
+  }
+
+  .wrapperHorizontalScroll .rows_3,
+  .wrapperHorizontalScroll .threeRows {
+    grid-template-rows: 166px 166px auto;
+  }
+
+  .wrapperHorizontalScroll .rows_4 {
+    grid-template-rows: repeat(4, 166px);
+  }
+
+  .wrapperHorizontalScroll .rows_5 {
+    grid-template-rows: repeat(5, 166px);
+  }
+
+  .wrapperHorizontalScroll .rows_6 {
+    grid-template-rows: repeat(6, 166px);
+  }
+
+  .wrapperHorizontalScroll .rows_7 {
+    grid-template-rows: repeat(7, 166px);
+  }
+
+  .wrapperHorizontalScroll .rows_8 {
+    grid-template-rows: repeat(8, 166px);
+  }
+
+  .wrapperHorizontalScroll .rows_9 {
+    grid-template-rows: repeat(9, 166px);
+  }
+
+  .wrapperHorizontalScroll .rows_10 {
+    grid-template-rows: repeat(10, 166px);
+  }
+}
+
+@media (--desktop) {
+
+  .gameItem {
+    margin: var(--b-spacing-ms);
+  }
+}

@@ -1,0 +1,30 @@
+.buttonWrapper {
+  position: static;
+}
+
+.depositButton {
+  min-width: var(
+    --personalOfficeMenuHeaderDepositButtonMinWidthDropdownModeMobile
+  );
+  margin: var(--personalOfficeMenuHeaderDepositButtonMarginDropdownMode);
+}
+
+:global(.sidebar) .depositButton {
+  min-width: var(--personalOfficeMenuHeaderDepositButtonMinWidthSidebarMode);
+  margin: var(--personalOfficeMenuHeaderDepositButtonMarginSidebarMode);
+}
+
+:global(.dropdown) .depositButton {
+  min-width: var(--personalOfficeMenuHeaderDepositButtonMinWidthDropdownMode);
+  margin: var(--personalOfficeMenuHeaderDepositButtonMarginDropdownMode);
+}
+
+/* wrap menu header for mobile sidebar mode */
+@media (--mobileTablet) {
+
+  :global(.dropdown) .depositButton {
+    min-width: var(
+      --personalOfficeMenuHeaderDepositButtonMinWidthDropdownModeMobile
+    );
+  }
+}

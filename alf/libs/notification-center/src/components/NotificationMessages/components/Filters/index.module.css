@@ -1,0 +1,18 @@
+@media (--mobileTablet) {
+
+  .filters {
+    padding: var(--b-spacing-m) var(--b-spacing-m) 0;
+  }
+
+  .filterButton {
+    margin-top: var(--b-spacing-m);
+    margin-inline-start: var(--b-spacing-s);
+  }
+}
+
+@media (--mobile) {
+
+  .filterButton {
+    margin-inline-start: 0;
+  }
+}

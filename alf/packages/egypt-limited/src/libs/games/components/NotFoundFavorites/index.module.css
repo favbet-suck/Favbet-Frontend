@@ -1,0 +1,12 @@
+.general {
+  min-height: calc(100vh - var(--header-height) - var(--b-spacing-l));
+  padding: 0 var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .general {
+    min-height: auto;
+    padding: 0 var(--b-spacing-l);
+  }
+}

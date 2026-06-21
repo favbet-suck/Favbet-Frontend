@@ -1,0 +1,62 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "search",
+      "pageTitle": "search",
+      "pageTitleTranslation": "seo.search.title",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["casino-games-search-1"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "casino-games-search-1": {
+        "category": "General",
+        "config": {
+          "casinoType": "casino"
+        },
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "casino-games-search",
+        "id": "casino-games-search-1",
+        "_id": "casino-games-search-1"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "isNavMenuVisible": true
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["casino-games-search-2"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "casino-games-search-2": {
+        "_id": "casino-games-search-2",
+        "category": "General",
+        "config": {
+          "casinoType": "casino"
+        },
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "casino-games-search",
+        "id": "casino-games-search-2"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "isNavMenuVisible": true
+    }
+  }
+}

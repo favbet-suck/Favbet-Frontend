@@ -1,0 +1,65 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "sharelive",
+      "pageTitle": "sharelive",
+      "pageTitleTranslation": "seo.sharelive.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["redirect-b3b2ef43-22b6-45fe-95f7-b9f539322bb0"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "redirect-b3b2ef43-22b6-45fe-95f7-b9f539322bb0": {
+        "_id": "redirect-b3b2ef43-22b6-45fe-95f7-b9f539322bb0",
+        "category": "General",
+        "config": {
+          "redirectLink": "/live/all",
+          "logRedirectType": "Bets.OpenSharedBet.LiveLink",
+          "preserveSearch": true
+        },
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "redirect",
+        "id": "redirect-b3b2ef43-22b6-45fe-95f7-b9f539322bb0"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "isNavMenuVisible": true
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["redirect-1c79771e-684b-45f0-bcfb-48f3fc5599ee"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "redirect-1c79771e-684b-45f0-bcfb-48f3fc5599ee": {
+        "category": "General",
+        "config": {
+          "redirectLink": "/live/all",
+          "logRedirectType": "Bets.OpenSharedBet.LiveLink",
+          "preserveSearch": true
+        },
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "redirect",
+        "id": "redirect-1c79771e-684b-45f0-bcfb-48f3fc5599ee",
+        "_id": "redirect-1c79771e-684b-45f0-bcfb-48f3fc5599ee"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "isNavMenuVisible": true
+    }
+  }
+}

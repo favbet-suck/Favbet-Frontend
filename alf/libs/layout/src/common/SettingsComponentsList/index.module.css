@@ -1,0 +1,109 @@
+.container {
+  flex-direction: column;
+  width: 100%;
+  padding: var(--settings-padding, var(--b-spacing-m));
+}
+
+.switcherContainer {
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  border: var(--b-control-border-width, var(--b-border-width-xs)) solid
+    var(--input_border_color_1);
+  border-radius: var(--select-trigger-border-radius, var(--b-border-radius-m));
+}
+
+.timeZoneSwitcher {
+  z-index: 2;
+}
+
+.title {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.sectionWrapper {
+  margin-bottom: var(--settings-wrapper-margin, var(--b-spacing-m));
+}
+
+.languageSelect {
+  width: 100%;
+  height: 40px;
+  padding-inline-start: var(--b-spacing-s);
+  border: var(--b-control-border-width, var(--b-border-width-xs)) solid
+    var(--input_border_color_1);
+  border-radius: var(--select-trigger-border-radius, var(--b-border-radius-xs));
+  background-color: var(--input_bg_color_1);
+}
+
+.languageDesktopSelect {
+  padding-inline-start: 0;
+}
+
+.languageTriggerContent {
+  gap: var(--b-spacing-s);
+}
+
+.languageSelect svg {
+  color: var(--input_02_txt);
+}
+
+.languageFlagIcon {
+  margin-inline-end: 0;
+}
+
+.additionalLanguageSelect {
+  color: var(--input_02_txt) !important;
+  font-size: var(--b-font-size-m) !important;
+  font-weight: var(--b-font-weight-regular) !important;
+}
+
+.additionalSelectContentStyleClass {
+  margin-top: var(--b-spacing-xxs);
+  border: none;
+  background: var(--input_dropdown_bg);
+  box-shadow: var(--b-box-shadow-3);
+}
+
+.additionalSelectContentStyleClassDesktop {
+  margin-top: 0;
+  border: var(--b-border-width-xs) solid var(--line_color_1);
+}
+
+.additionSelectOptionStyleActiveClass {
+  background: var(--input_dropdown_bg);
+}
+
+.additionSelectTitleStyleClass {
+  color: var(--txt_color_1) !important;
+  font-weight: var(--b-font-weight-regular);
+}
+
+.additionSelectOptionStyleClass:hover,
+.additionSelectTitleStyleClass:hover {
+  background: var(--input_dropdown_bg);
+  color: var(--txt_color_1) !important;
+}
+
+.additionSelectOptionStyleActiveClass .additionSelectTitleStyleClass {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.additionalPopoverStyles {
+  width: 100% !important;
+}
+
+@media (--desktop) {
+
+  .languageSelect {
+    height: auto;
+    padding: 0;
+  }
+
+  .languageFlagIcon {
+    margin-inline-end: var(--b-spacing-s);
+  }
+
+  .sectionWrapper:last-child {
+    margin-bottom: 0;
+  }
+}

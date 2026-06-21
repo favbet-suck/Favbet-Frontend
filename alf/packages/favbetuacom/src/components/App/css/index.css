@@ -1,0 +1,16 @@
+@import '~@namespace/layout/src/components/App/css/index.css' layer(root);
+@import '~@namespace/themes/src/themes/allwin_dark.css' layer(root);
+@import '~@namespace/themes/src/lmt/LMTWidget.css' layer(root);
+@import './custom_var.css' layer(root);
+
+@layer root {
+
+  * {
+    font-family: 'Exo 2', sans-serif;
+  }
+
+  :root {
+    --fontFamily: 'Exo 2', sans-serif;
+    --b-font-family-base: 'Exo 2', sans-serif;
+  }
+}

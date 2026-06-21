@@ -1,0 +1,162 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "all",
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "banner",
+          "games"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "banner",
+        "config": {
+          "height": "300px",
+          "navigation": {
+            "dots": {
+              "background": false,
+              "position": "inside"
+            },
+            "arrows": false
+          },
+          "rotationInterval": 10,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/live/banner/1/1920x300_desktop_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/live/banner/1/1920x300_desktop_eng.png"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/images/casino/live/banner/1/1920x300_desktop_ukr.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/live/banner/1/1920x300_desktop_rus.png"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/live/banner/2/1920x300_desktop.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/live/banner/2/1920x300_desktop.png"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/images/casino/live/banner/2/1920x300_desktop.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/live/banner/2/1920x300_desktop.png"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "games": {
+        "type": "casino-live",
+        "config": {
+          "showProviders": false
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "banner",
+          "games"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "banner",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "dots": {
+              "background": false,
+              "position": "inside"
+            },
+            "arrows": false
+          },
+          "rotationInterval": 10,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/live/banner/1/812x150_mobile_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/live/banner/1/812x150_mobile_eng.png"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/images/casino/live/banner/1/812x150_mobile_ukr.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/live/banner/1/812x150_mobile_rus.png"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/live/banner/2/812x150_mobile.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/live/banner/2/812x150_mobile.png"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/images/casino/live/banner/1/812x150_mobile_ukr.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/live/banner/1/812x150_mobile_rus.png"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "games": {
+        "type": "casino-live",
+        "config": {
+          "showProviders": false
+        }
+      }
+    }
+  }
+}

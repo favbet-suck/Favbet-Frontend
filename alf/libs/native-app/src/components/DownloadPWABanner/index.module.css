@@ -1,0 +1,29 @@
+.instructionsContainer {
+  position: fixed;
+  z-index: 10;
+  right: 0;
+  bottom: var(--navbar-height);
+  left: 0;
+  width: 100%;
+  padding-block: var(--b-spacing-s);
+  padding-inline: var(--b-spacing-m);
+  background-color: var(--po_bg_color_4);
+}
+
+.newCloseBtn {
+  position: static;
+  padding: 0 !important;
+}
+
+.logoContainer {
+  max-width: 32px;
+  max-height: 32px;
+}
+
+.instructionsContent {
+  justify-content: space-between;
+}
+
+.instructionsButtonContainer {
+  margin-inline-start: auto;
+}

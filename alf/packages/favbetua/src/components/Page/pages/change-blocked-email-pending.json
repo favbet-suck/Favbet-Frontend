@@ -1,0 +1,63 @@
+{
+    "general": {
+        "pageConfig": {
+            "userSegments": [],
+            "pageTitleTranslation": "head.title",
+            "isHeaderVisible": false,
+            "isFooterVisible": false,
+            "isNavMenuVisible": false
+        }
+    },
+    "desktop": {
+        "layout": {
+            "type": "twoColumn50_50_fixed",
+            "columns": [
+                [
+                    "banner"
+                ],
+                [
+                    "change-blocked-email-pending"
+                ]
+            ]
+        },
+        "components": {
+            "banner": {
+                "type": "html-snippet",
+                "config": {
+                    "id": "banner-default"
+                }
+            },
+            "change-blocked-email-pending": {
+                "type": "change-blocked-email-pending",
+                "config": {
+                    "snippetId": "change-blocked-email-pending"
+                }
+            }
+        }
+    },
+    "mobile": {
+        "layout": {
+            "type": "oneColumnFullHd",
+            "columns": [
+                [
+                    "banner",
+                    "change-blocked-email-pending"
+                ]
+            ]
+        },
+        "components": {
+            "banner": {
+                "type": "html-snippet",
+                "config": {
+                    "id": "mob-banner-default"
+                }
+            },
+            "change-blocked-email-pending": {
+                "type": "change-blocked-email-pending",
+                "config": {
+                    "snippetId": "change-blocked-email-pending"
+                }
+            }
+        }
+    }
+}

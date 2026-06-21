@@ -1,0 +1,38 @@
+.wrapper {
+  justify-content: center;
+  width: 100%;
+  max-width: 400px;
+  height: 100%;
+  margin: 0 auto;
+}
+
+.stopLogo {
+  z-index: 1;
+  width: 120px;
+  height: 120px;
+  background-image: url('./images/exclamation.svg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    gap: var(--b-spacing-ms);
+  }
+}
+
+@media (--tablet) {
+
+  .infoTextContainer {
+    max-width: 400px;
+  }
+}
+
+@media (--mobile) {
+
+  .infoTextContainer {
+    max-width: 345px;
+  }
+}

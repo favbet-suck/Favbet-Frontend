@@ -1,0 +1,6 @@
+.historyButton {
+  align-self: center;
+  width: 100%;
+  max-width: 326px;
+  margin: var(--b-spacing-m) 0;
+}

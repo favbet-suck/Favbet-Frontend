@@ -1,0 +1,33 @@
+import { AText, Box } from '@alf/uikit';
+import { useStepperCtxStore } from '@namespace/common';
+import { useI18n } from '@namespace/i18n';
+import { Image } from '@namespace/icons2';
+
+import styles from './index.module.css';
+
+export const CheckChangePasswordLink = () => {
+  const { t } = useI18n();
+  const formData = useStepperCtxStore('formData');
+
+  return (
+    <Box direction="column" align="center" padding="0">
+      <Box bottom="ms" justify="center">
+        <Image name="general/success" className={styles.icon} alt="" />
+      </Box>
+
+      <AText breed="R" size="m" color="txt_color_3" className={styles.text}>
+        {t('web.recovery.email_message1')}
+
+        <AText color="txt_color_3" size="m" breed="B">
+          {t('web.recovery.email_message2', [formData.email])}
+        </AText>
+
+        {` ${t('web.recovery.email_message3')}`}
+      </AText>
+
+      <AText breed="R" size="m" color="txt_color_3" className={styles.text}>
+        {t('web.recovery.email_message4')}
+      </AText>
+    </Box>
+  );
+};

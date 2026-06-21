@@ -1,0 +1,26 @@
+.paymentMethodsWrapper {
+  align-items: center;
+  margin-top: var(--b-spacing-l);
+}
+
+.payments {
+  margin-top: var(--b-spacing-m);
+  padding: 0 var(--b-spacing-m);
+  column-gap: var(--b-spacing-s);
+}
+
+@media (min-width: 1180px) {
+
+  .payments {
+    flex-wrap: wrap;
+    max-width: 190px;
+    padding: 0;
+    column-gap: var(--b-spacing-m);
+    row-gap: var(--b-spacing-m);
+  }
+
+  .paymentMethodsWrapper {
+    align-items: flex-start;
+    margin-top: 0;
+  }
+}

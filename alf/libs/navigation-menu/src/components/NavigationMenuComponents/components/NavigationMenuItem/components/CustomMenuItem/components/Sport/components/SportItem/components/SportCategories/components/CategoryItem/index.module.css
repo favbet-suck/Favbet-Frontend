@@ -1,0 +1,43 @@
+.categoryItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 36px;
+  padding: 0 var(--b-spacing-s);
+
+  &.active {
+    color: var(--txt_color_1);
+  }
+}
+
+.iconContainer {
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.flagIcon {
+
+  & svg {
+    height: 24px;
+  }
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.chevron {
+  transform: rotate(-90deg);
+  transition: transform 0.3s ease-in-out;
+
+  &.expanded {
+    transform: rotate(0deg);
+  }
+}

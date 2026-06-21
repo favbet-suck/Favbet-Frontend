@@ -1,0 +1,26 @@
+.tabsClassName {
+  padding: var(--b-spacing-xs);
+  gap: var(--b-spacing-s);
+  background-color: var(--betslip_bg_color_4);
+}
+
+.tabClassName {
+  height: 32px;
+  padding: var(--b-spacing-xs) var(--b-spacing-mxxs);
+  border-radius: var(--b-border-radius-xl);
+  background-color: var(--betslip_accent_color_2);
+}
+
+.tabClassName:hover {
+  background-color: var(--betslip_bg_color_5) !important;
+}
+
+.tabActiveClassName {
+  background-color: var(--betslip_bg_color_5) !important;
+}
+
+.betSlipCounterClassName {
+  width: 12px !important;
+  height: 12px !important;
+  font-size: var(--b-font-size-xs);
+}

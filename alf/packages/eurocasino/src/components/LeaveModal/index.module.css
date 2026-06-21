@@ -1,0 +1,50 @@
+.formPopup {
+  position: fixed;
+  z-index: 22;
+  bottom: 0;
+  width: 100%;
+  background: var(--po_bg_body);
+}
+
+.generalBlock {
+  width: 100%;
+  height: 100%;
+}
+
+.overlay {
+  position: fixed;
+  z-index: 21;
+  background: rgba(191, 191, 203, 0.5);
+}
+
+.buttonsWrapper {
+  width: 100%;
+}
+
+.bonusImage {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+}
+
+.bonusInfo {
+  padding: var(--b-spacing-s);
+  border: var(--b-border-width-xs) solid var(--line_color_3);
+}
+
+.haveAnAccountClassName {
+  margin-inline-start: 0;
+  font-weight: var(--b-font-weight-semibold);
+  text-transform: none;
+}
+
+@media (--tablet), (--desktop) {
+
+  .formPopup {
+    top: 50%;
+    bottom: unset;
+    left: 50%;
+    max-width: 400px;
+    transform: translate(-50%, -50%);
+  }
+}

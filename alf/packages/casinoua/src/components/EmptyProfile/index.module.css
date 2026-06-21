@@ -1,0 +1,15 @@
+.image {
+  margin: calc(var(--b-spacing-xs) * -1);
+}
+
+.infoBlock {
+  gap: var(--b-spacing-s);
+}
+
+@media (--tablet), (--desktop) {
+
+  .contentWrapper {
+    width: 340px;
+    margin: 0 auto;
+  }
+}

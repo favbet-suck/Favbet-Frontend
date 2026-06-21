@@ -1,0 +1,20 @@
+.wrapper {
+  padding: 0 var(--b-spacing-m);
+  background-color: var(--header_bg_color_1) !important;
+}
+
+.rightMenuClassName {
+  gap: 0 !important;
+}
+
+@media (--desktop), (--tablet) {
+
+  .leftMenuClassName {
+    width: 214px;
+    margin-inline-end: 0;
+  }
+
+  .wrapper {
+    padding: 0 var(--b-spacing-l);
+  }
+}

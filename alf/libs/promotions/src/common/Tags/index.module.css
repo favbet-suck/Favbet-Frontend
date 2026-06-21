@@ -1,0 +1,5 @@
+.promotionsItemTag {
+  margin-inline-end: var(--b-spacing-xs);
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  border-radius: var(--b-border-radius-m);
+}

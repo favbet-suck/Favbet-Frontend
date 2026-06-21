@@ -1,0 +1,103 @@
+.popupContainer {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  margin: 0 auto;
+  padding-top: var(--b-spacing-ms);
+}
+
+.closeIcon {
+  position: absolute;
+  z-index: 10;
+  top: var(--b-spacing-m);
+  right: var(--b-spacing-m);
+  cursor: pointer;
+}
+
+.titleContainer {
+  margin-top: var(--b-spacing-ms);
+}
+
+.slidesContainer {
+  width: 100%;
+  max-width: 370px;
+  margin: 0 auto;
+}
+
+.slide {
+  position: relative;
+  width: 100%;
+  min-height: 65px;
+  padding: var(--b-spacing-s) var(--b-spacing-m) var(--b-spacing-s)
+    var(--b-spacing-xxl);
+  border-radius: var(--b-border-radius-l);
+  background-color: var(--bg_color_1);
+  cursor: pointer;
+  gap: var(--b-spacing-m);
+}
+
+.slide::before,
+.slide::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: var(
+    --Input-input_radial_1,
+    radial-gradient(50% 50% at 50% 50%, #3ff 0%, rgba(51, 255, 255, 0) 100%)
+  );
+}
+
+.slide::before {
+  top: 0;
+}
+
+.slide::after {
+  bottom: 0;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imageContainer {
+  position: absolute;
+  top: 0;
+  bottom: -12px;
+  left: 0;
+  width: 93px;
+  transform: translateX(-20%);
+}
+
+.formClassName {
+  width: 100%;
+  max-width: 300px;
+}
+
+.promoCodeInput {
+  width: 100%;
+  max-width: 300px;
+}
+
+.strikethroughText {
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+}
+
+.timerContainer {
+  justify-content: center;
+  margin: var(--b-spacing-m) 0;
+}
+
+@media (--tabletS), (--mobile) {
+
+  .popupContainer {
+    max-height: 630px;
+    padding-top: var(--b-spacing-l);
+    border-radius: 0;
+  }
+}

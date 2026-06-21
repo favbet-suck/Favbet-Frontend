@@ -1,0 +1,58 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "user",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [
+        "user"
+      ],
+      "hasCreateWallet": true,
+      "routes": [
+        {
+          "path": "/personal-office/responsible-gambling/limits/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "redirect"
+        ]
+      ]
+    },
+    "components": {
+      "redirect": {
+        "type": "redirect",
+        "config": {
+          "link": "/personal-office/responsible-gambling/limits",
+          "redirectLink": "/personal-office/responsible-gambling/limits/loss"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "redirect"
+        ]
+      ]
+    },
+    "components": {
+      "redirect": {
+        "type": "redirect",
+        "config": {
+          "link": "/personal-office/responsible-gambling/limits",
+          "redirectLink": "/personal-office/responsible-gambling/limits/loss"
+        }
+      }
+    }
+  }
+}

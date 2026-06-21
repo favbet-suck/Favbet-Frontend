@@ -1,0 +1,53 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`VerificationSuccessUpload should render correct layout 1`] = `
+<div>
+  <div
+    justify="center"
+  >
+    <div
+      align="center"
+      direction="column"
+    >
+      <div>
+        <p
+          align="center"
+          breed="B"
+          color="po_txt_color_1"
+          component="p"
+        >
+          personaloffice.documents.verification.successinfo
+        </p>
+        <p
+          align="center"
+          breed="B"
+          color="po_txt_color_1"
+          component="p"
+        >
+          verificationWizard.step.success.info_2
+        </p>
+        <p
+          align="center"
+          color="po_txt_color_1"
+          component="p"
+        >
+          verificationWizard.step.success.info_3
+          <a
+            breed="B"
+            class="profile"
+            color="btn_quaternary_color_1"
+            to="/documents"
+          >
+            verificationWizard.step.success.info_4
+          </a>
+        </p>
+      </div>
+      <button
+        class="button"
+      >
+        verificationWizard.step.success.okButton
+      </button>
+    </div>
+  </div>
+</div>
+`;

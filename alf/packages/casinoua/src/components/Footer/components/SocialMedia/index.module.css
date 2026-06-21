@@ -1,0 +1,24 @@
+.socialMediaWrapper {
+  align-items: center;
+  margin-top: var(--b-spacing-l);
+}
+
+.socialMedia {
+  margin-top: var(--b-spacing-m);
+  padding: 0 var(--b-spacing-m);
+  column-gap: var(--b-spacing-m);
+}
+
+@media (min-width: 1180px) {
+
+  .socialMedia {
+    flex-wrap: wrap;
+    max-width: 250px;
+    padding: 0;
+  }
+
+  .socialMediaWrapper {
+    align-items: flex-start;
+    margin-top: var(--b-spacing-m);
+  }
+}

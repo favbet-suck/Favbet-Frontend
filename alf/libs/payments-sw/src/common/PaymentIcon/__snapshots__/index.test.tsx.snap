@@ -1,0 +1,12 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PaymentIcon if icon id is valid, should render Image component with correct props  1`] = `
+<div>
+  <div
+    alt="icon description"
+    class="img test-className"
+    data-testid="image"
+    name="payments/icons/btc_logo"
+  />
+</div>
+`;

@@ -1,0 +1,20 @@
+.modalWrapper {
+  display: flex;
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: var(--100dvh);
+}
+
+.content {
+  z-index: 1000;
+}
+
+.modalWrapper .depositModalContent {
+  background-color: var(--deposit_modal_bg_color, transparent);
+}

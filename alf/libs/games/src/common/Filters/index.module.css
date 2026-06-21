@@ -1,0 +1,167 @@
+.filters {
+  height: 40px;
+  background-color: var(--bg_color_6);
+}
+
+.items {
+  width: 100%;
+  overflow: hidden;
+}
+
+.categoriesSliderWrapper {
+  background-color: var(--body_color_1);
+}
+
+.button {
+  position: relative;
+  height: 40px;
+  margin-top: 0;
+  margin-inline-start: var(--b-spacing-s);
+  padding-inline-start: 0;
+}
+
+.desktopButton {
+  position: relative;
+  height: 40px;
+  margin-top: 0;
+}
+
+/* start of gradiented button-border feature */
+
+.desktopButtonBorderAnimated {
+  position: relative;
+  z-index: 1;
+  border-radius: 4px;
+}
+@property --r {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.desktopButtonBorderAnimated::before {
+  content: '';
+  position: absolute;
+  padding: 2px;
+  animation: rotating 3s linear infinite;
+  border-radius: 4px;
+  background: conic-gradient(from var(--r), #ff267e 0%, #000066 50%);
+  inset: 0;
+  -webkit-mask:
+    linear-gradient(white 0 0) content-box,
+    linear-gradient(white 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.desktopButtonBorderAnimatedDark::before {
+  background: conic-gradient(from var(--r), #ff267e 0%, #b5b5c3 50%);
+}
+@keyframes rotating {
+
+  0% {
+    --r: 0deg;
+  }
+
+  99.99% {
+    --r: 359.99deg;
+  }
+
+  100% {
+    --r: 360deg;
+  }
+}
+/* end of gradiented button-border feature */
+
+.filters .desktopButton {
+  color: var(--search_txt_placeholder);
+}
+
+.desktopIcon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.filters .desktopButton:not(:disabled):hover {
+  color: var(--txt_color_1);
+}
+
+.mobileButton {
+  width: 50px;
+  height: 40px;
+  margin-inline-end: 0;
+}
+
+.mobileButtonWrapper {
+  background-color: var(--accent_color_3);
+}
+
+.mobileButtonWrapper:not(:last-child) {
+  margin-right: 2px;
+}
+
+.mobileSticky,
+.desktopSticky {
+  position: fixed;
+  z-index: 11;
+  top: var(--header-height);
+  left: 0;
+  width: 100%;
+  /* same transition speed as in MobileAppBanner .container for smoother transition */
+  transition: top 1s;
+}
+
+.desktopSticky {
+  background-color: var(--body_color_1);
+}
+
+.stickyDoubleHeader {
+  top: calc(var(--header-height) + 60px);
+}
+
+.filterWrapper {
+  /* search (40px) + categoires(60px) + padding (8px) */
+  min-height: 108px;
+}
+
+.filterWrapperPadding {
+  padding: 0 42px;
+}
+
+.filterDummySpaceFiller {
+  height: 40px;
+}
+
+.filtersLeftSectionWrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.filtersLeftSectionWrapper::after,
+.desktopButtonWrapper:not(:last-child)::after {
+  content: '';
+  display: flex;
+  position: absolute;
+  right: 0;
+  width: 2px;
+  height: 100%;
+  background-color: var(--body_color_1);
+}
+
+.filtersLeftSectionWrapper::after {
+  width: 4px;
+}
+
+@media (--desktop) {
+
+  .filterWrapper {
+    /* search bar 40px */
+    min-height: 40px;
+  }
+}
+
+@media screen and (max-width: 1125px) {
+
+  .filterWrapperPadding {
+    padding: 0 var(--b-spacing-m);
+  }
+}

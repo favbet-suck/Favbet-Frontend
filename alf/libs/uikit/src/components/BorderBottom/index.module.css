@@ -1,0 +1,10 @@
+.general {
+  position: absolute;
+  bottom: 0;
+  height: 1px;
+  left: 1px;
+  width: calc(100% - 2px);
+  background: var(--custom_bottom_gradient, transparent);
+  z-index: 1;
+  border-radius: 2px;
+}

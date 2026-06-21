@@ -1,0 +1,39 @@
+.container {
+  height: 40px;
+  min-height: 40px;
+  background: var(--line_bg_1);
+}
+
+.backIcon path {
+  fill: var(--accent_color_1);
+}
+
+.sportIcon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.sportIcon svg path {
+  fill: var(--line_header_txt);
+}
+
+.back {
+  margin-inline-start: var(--b-spacing-s);
+  margin-inline-end: var(--b-spacing-m);
+  cursor: pointer;
+}
+
+.back svg path {
+  fill: var(--line_header_txt);
+}
+
+.sportContainer {
+  border-bottom: var(--b-border-width-s) solid var(--line_border);
+}
+
+.liveSportTitle {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+[dir='rtl'] .backIconWrapper {
+  rotate: 180deg;
+}

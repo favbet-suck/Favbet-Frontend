@@ -1,0 +1,29 @@
+.button,
+.buttonWrapper {
+  height: 40px;
+  background-color: var(--line_bg_1);
+}
+
+.buttonWrapper {
+  margin-bottom: var(--b-spacing-l);
+}
+
+.buttonText {
+  margin-inline-end: var(--b-spacing-xs);
+  color: var(--btn_quaternary_color_3);
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-bold);
+  text-transform: uppercase;
+}
+
+.marked {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+.icon path {
+  fill: var(--btn_quaternary_color_3);
+}
+
+html[dir='rtl'] .icon {
+  transform: rotate(180deg);
+}

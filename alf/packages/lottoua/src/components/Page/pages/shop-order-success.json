@@ -1,0 +1,40 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "shop-order-success"
+        ]
+      ]
+    },
+    "components": {
+      "shop-order-success": {
+        "type": "shop-order-success"
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "shop-order-success"
+        ]
+      ]
+    },
+    "components": {
+      "shop-order-success": {
+        "type": "shop-order-success"
+      }
+    }
+  }
+}

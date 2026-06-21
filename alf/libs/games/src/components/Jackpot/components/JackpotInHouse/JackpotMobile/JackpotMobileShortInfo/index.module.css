@@ -1,0 +1,38 @@
+@import '../../constants.css';
+
+.itemWrapper {
+  width: 100%;
+}
+
+.jackpotTypeImage {
+  min-width: 40px;
+  height: 40px;
+}
+
+.amountWrapper {
+  padding: 0 var(--b-spacing-ms) 0 var(--b-spacing-s);
+}
+
+.currencySign {
+  padding-inline-start: var(--b-spacing-xs);
+}
+
+.typeLabel {
+  padding-inline-end: 14px;
+}
+
+.typeLabel-mini {
+  color: var(--label-color-mini-jackpot);
+}
+
+.typeLabel-minor {
+  color: var(--label-color-minor-jackpot);
+}
+
+.typeLabel-major {
+  color: var(--label-color-major-jackpot);
+}
+
+.typeLabel-mega {
+  color: var(--label-color-mega-jackpot);
+}

@@ -1,0 +1,19 @@
+.timerDivider {
+  margin: 0 var(--b-spacing-xs);
+}
+
+.timerTitle {
+  align-self: center;
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.timerContainer {
+  align-items: center;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+  white-space: nowrap;
+}
+
+.timerContainer.bonuses span {
+  width: 100%;
+}

@@ -1,0 +1,5 @@
+.wrapper {
+  padding: var(--b-spacing-mxxs);
+  border-radius: var(--b-border-radius-xl);
+  background: var(--input_bg_color_1);
+}

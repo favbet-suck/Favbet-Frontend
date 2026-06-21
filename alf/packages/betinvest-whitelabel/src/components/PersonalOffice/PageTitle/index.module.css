@@ -1,0 +1,11 @@
+.pageTitle {
+  color: var(--po_subheader_txt_color_1) !important;
+  font-size: var(--b-font-size-xl) !important;
+  font-weight: var(--b-font-weight-bold) !important;
+  text-transform: none !important;
+}
+
+.headerClassNames {
+  padding: var(--b-spacing-xxs) var(--b-spacing-m) var(--b-spacing-s) !important;
+  background-color: var(--header_bg_color_1) !important;
+}

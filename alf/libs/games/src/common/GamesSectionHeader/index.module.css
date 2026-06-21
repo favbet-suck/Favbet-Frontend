@@ -1,0 +1,47 @@
+.wrapper {
+  padding-bottom: var(--b-spacing-m);
+}
+
+.wrapperGamesCardsScrollable {
+  padding-bottom: var(--b-spacing-s);
+}
+
+.link {
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0px 1px 15px 0px #0000551a;
+}
+
+@media (--tablet) {
+
+  .title {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .link {
+    font-size: var(--b-font-size-m);
+  }
+}
+
+@media (--mobileTablet) {
+
+  .title {
+    font-size: var(--b-font-size-l);
+  }
+
+  .link {
+    font-size: var(--b-font-size-s);
+  }
+}
+
+.icon {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+@media (--desktop) {
+
+  .link {
+    height: 36px;
+  }
+}

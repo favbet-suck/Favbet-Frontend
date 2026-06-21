@@ -1,0 +1,14 @@
+.supportContainer {
+  width: 100%;
+  margin-top: auto;
+  cursor: pointer;
+}
+
+.button {
+  border-radius: 50%;
+  background-color: var(--accent_color_2);
+}
+
+.button.hidden {
+  opacity: 0.3;
+}

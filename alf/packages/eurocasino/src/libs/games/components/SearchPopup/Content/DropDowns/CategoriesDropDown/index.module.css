@@ -1,0 +1,12 @@
+.categoriesWrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-self: start;
+  width: 100%;
+  padding-top: 0;
+  gap: var(--b-spacing-m);
+}
+
+.categoriesExpandedContentWrapper {
+  width: 464px;
+}

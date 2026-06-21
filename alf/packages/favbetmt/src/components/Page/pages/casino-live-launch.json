@@ -1,0 +1,41 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isFixedContentVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "game-launcher"
+        ]
+      ]
+    },
+    "components": {
+      "game-launcher": {
+        "type": "game-launcher"
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "game-launcher"
+        ]
+      ]
+    },
+    "components": {
+      "game-launcher": {
+        "type": "game-launcher"
+      }
+    }
+  }
+}

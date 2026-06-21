@@ -1,0 +1,70 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/promos/promotions/"
+        },
+        {
+          "path": "/promos/tournaments/"
+        },
+        {
+          "path": "/promos/bonuses/"
+        },
+        {
+          "path": "/promos/promotions/all/"
+        },
+        {
+          "path": "/promos/bonuses/all/"
+        },
+        {
+          "path": "/promos/tournaments/all/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "promotions",
+          "recently-completed-promotions"
+        ]
+      ]
+    },
+    "components": {
+      "promotions": {
+        "type": "promotions",
+        "config": {}
+      },
+      "recently-completed-promotions": {
+        "type": "recently-completed-promotions",
+        "config": {}
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "promotions",
+          "recently-completed-promotions"
+        ]
+      ]
+    },
+    "components": {
+      "promotions": {
+        "type": "promotions",
+        "config": {}
+      },
+      "recently-completed-promotions": {
+        "type": "recently-completed-promotions",
+        "config": {}
+      }
+    }
+  }
+}

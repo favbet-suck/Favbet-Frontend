@@ -1,0 +1,9 @@
+.button {
+  width: 36px;
+  height: 36px;
+  border-radius: 0;
+}
+
+.label {
+  margin-inline-start: var(--b-spacing-s);
+}

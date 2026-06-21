@@ -1,0 +1,401 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "instant-games",
+      "pageTitle": "Instant Games",
+      "pageTitleTranslation": "page.name.casino",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/instant-games/",
+          "end": true
+        },
+        {
+          "path": "/instant-games/:categoryId/",
+          "end": true
+        },
+        {
+          "path": "/instant-games/:providerId/all/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn70_30OneColumnFullHd",
+      "columns": [
+        [
+          "ff306a3b-7e72-41ea-b6d3-6a01533fee58"
+        ],
+        [
+          "c352ddd4-147e-4f81-a58b-e3bcb502bdb5"
+        ],
+        [
+          "3d6584ec-8b92-4c33-a897-38cf56b172c6",
+          "f9c41102-fa49-481d-9a2d-67ba255e4aac"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "f9c41102-fa49-481d-9a2d-67ba255e4aac": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "f9c41102-fa49-481d-9a2d-67ba255e4aac",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-bread-crumbs-microdata",
+        "id": "f9c41102-fa49-481d-9a2d-67ba255e4aac"
+      },
+      "ff306a3b-7e72-41ea-b6d3-6a01533fee58": {
+        "target": [
+          "page"
+        ],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "350px",
+          "navigation": {
+            "arrows": true,
+            "dots": {
+              "background": false,
+              "position": "outside"
+            }
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": true,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "11a3590f-ff35-40c3-90c2-63939367bf3c",
+              "name": "Spaceman",
+              "source": "Image",
+              "defaultImageLink": "/minio/lobby-banner/instant-games/Instant-Games_Spaceman_1852x350.jpg",
+              "action": "URL",
+              "userSegments": [],
+              "from": null,
+              "to": null,
+              "url": "https://www.favbet.ro/ro/instant-games/show-game/pragmatic-play/spaceman/?playMode=real"
+            },
+            {
+              "id": "82b47348-c8db-45f3-8212-861a481589ee",
+              "name": "Aviator",
+              "source": "Image",
+              "defaultImageLink": "/minio/lobby-banner/instant-games/Instant Games_Aviator_1852X350.jpg",
+              "action": "URL",
+              "userSegments": [],
+              "from": null,
+              "to": null,
+              "url": "https://www.favbet.ro/ro/instant-games/show-game/spribe/aviator/?playMode=real"
+            },
+            {
+              "id": "49b1f2df-b96b-4441-a2e5-498fbc228b71",
+              "name": "Bun venit",
+              "source": "Image",
+              "defaultImageLink": "/minio/lobby-banner/bonus-depunere/new/1852.jpeg",
+              "action": "URL",
+              "url": "https://www.favbet.ro/ro/promos/promo/new_welcome/",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            },
+            {
+              "id": "c0e65ab1-be21-4f93-872a-d397728d21f3",
+              "name": "30 rotiri",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-banners/casino/30-rotiri/new-banners/30-rotiri-gratuite_Desktop_1852x350_v04.jpg",
+              "action": "URL",
+              "url": "https://www.favbet.ro/ro/promos/promo/30-rotiri-gratuite-la-validarea-contului/",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            },
+            {
+              "id": "1c77a32b-e663-4001-8532-f28017dde838",
+              "name": "mobile app",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-banners/casino/aplicatia-mobila/new-banners/Aplicatia-mobila_Desktop_1852x350_v03.jpg",
+              "action": "URL",
+              "url": "https://apps.apple.com/ro/app/favbet-ro/id1114477310",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            },
+            {
+              "id": "415f0539-21b2-444d-b417-82faa4f1c65d",
+              "name": "golden",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-banners/casino/goldenrace/new-banners/Golden-Race_1852x350_v02.jpg",
+              "action": "URL",
+              "url": "https://www.favbet.ro/ro/goldenrace/",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            }
+          ]
+        },
+        "id": "ff306a3b-7e72-41ea-b6d3-6a01533fee58",
+        "_id": "ff306a3b-7e72-41ea-b6d3-6a01533fee58"
+      },
+      "3d6584ec-8b92-4c33-a897-38cf56b172c6": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "_id": "3d6584ec-8b92-4c33-a897-38cf56b172c6",
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "instantGames",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "instant_casino_feed",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/instant.png",
+            "lobbyActive": "/minio/games/categories-icons/instantActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favorites.png",
+            "recentlyPlayed": "/",
+            "recentlyPlayedActive": "/",
+            "recommended": "/minio/games/categories-icons/recommended.png",
+            "recommendedActive": "/minio/games/categories-icons/recommendedActive.png"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "/",
+          "showRecommendedCategory": true,
+          "positionRecommendedCategory": 2,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": true,
+          "inhouseJackpotImage": "/",
+          "showJackpotTickers": false,
+          "showAnimation": false,
+          "showTags": false,
+          "showProvidersTags": false,
+          "showGameNames": false,
+          "showInstaGamesView": true,
+          "categoriesRows": [
+            {
+              "rows": 1,
+              "categoryName": "instantgames"
+            },
+            {
+              "rows": 3,
+              "categoryName": "toatejocurile"
+            }
+          ]
+        },
+        "type": "casino-games",
+        "id": "3d6584ec-8b92-4c33-a897-38cf56b172c6"
+      },
+      "c352ddd4-147e-4f81-a58b-e3bcb502bdb5": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "c352ddd4-147e-4f81-a58b-e3bcb502bdb5",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-in-house-jackpot-in-banner",
+        "id": "c352ddd4-147e-4f81-a58b-e3bcb502bdb5"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "7d8f7012-1074-47af-8947-82414c3b9821",
+          "35249491-64f2-430b-b31b-eb19987392f7",
+          "fd16b625-c2e7-4493-82f4-fee3c4fa8dd9"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "35249491-64f2-430b-b31b-eb19987392f7": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "instantGames",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "instant_casino_feed",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/instant.png",
+            "lobbyActive": "/minio/games/categories-icons/instantActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favorites.png",
+            "recentlyPlayed": "/",
+            "recentlyPlayedActive": "/",
+            "recommended": "/minio/games/categories-icons/recommended.png",
+            "recommendedActive": "/minio/games/categories-icons/recommendedActive.png"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "/",
+          "showRecommendedCategory": true,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": true,
+          "inhouseJackpotImage": "/minio/jackpot/jackpot-in-house-mobile.png",
+          "showJackpotTickers": false,
+          "showAnimation": false,
+          "showTags": false,
+          "showProvidersTags": false,
+          "showGameNames": false,
+          "showInstaGamesView": true,
+          "positionRecommendedCategory": 2
+        },
+        "type": "casino-games",
+        "id": "35249491-64f2-430b-b31b-eb19987392f7",
+        "_id": "35249491-64f2-430b-b31b-eb19987392f7"
+      },
+      "fd16b625-c2e7-4493-82f4-fee3c4fa8dd9": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-bread-crumbs-microdata",
+        "id": "fd16b625-c2e7-4493-82f4-fee3c4fa8dd9",
+        "_id": "fd16b625-c2e7-4493-82f4-fee3c4fa8dd9"
+      },
+      "7d8f7012-1074-47af-8947-82414c3b9821": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "category": "General",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "arrows": false,
+            "dots": false
+          },
+          "rotationInterval": 7,
+          "pauseRotationOnFocus": true,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "bca30c05-87c8-42d0-83f3-d3840eb4582e",
+              "name": "Spaceman",
+              "source": "Image",
+              "defaultImageLink": "/minio/lobby-banner/instant-games/Spaceman_480x150.jpg",
+              "action": "URL",
+              "userSegments": [],
+              "from": null,
+              "to": null,
+              "url": "https://www.favbet.ro/ro/instant-games/show-game/pragmatic-play/spaceman/?playMode=real"
+            },
+            {
+              "id": "9ed5db86-6782-4ba1-b042-da8f4e90dbcb",
+              "name": "Aviator",
+              "source": "Image",
+              "defaultImageLink": "/minio/lobby-banner/instant-games/Instant-Games_Aviator_480X150.jpg",
+              "action": "URL",
+              "userSegments": [],
+              "from": null,
+              "to": null,
+              "url": "https://www.favbet.ro/ro/instant-games/show-game/spribe/aviator/?playMode=real"
+            },
+            {
+              "id": "24e3f064-5ea5-4a22-a1a1-c4f3b2839a4b",
+              "name": "Bun venit",
+              "source": "Image",
+              "defaultImageLink": "/minio/lobby-banner/bonus-depunere/new/480.jpeg",
+              "action": "URL",
+              "url": "https://www.favbet.ro/ro/promos/promo/new_welcome/",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            },
+            {
+              "id": "f3655ad4-9467-47b0-a8a8-81c101328187",
+              "name": "30 rotiri",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-banners/casino/30-rotiri/new-banners/30-rotiri-gratuite_Mobil_480x150_v04.jpg",
+              "action": "URL",
+              "url": "https://www.favbet.ro/ro/promos/promo/30-rotiri-gratuite-la-validarea-contului/",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            },
+            {
+              "id": "dc667a32-8887-4791-82be-b8cbeade3558",
+              "name": "mobile app",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-banners/casino/aplicatia-mobila/new-banners/Aplicatia-mobila_Mobil_480x150_v03.jpg",
+              "action": "URL",
+              "url": "https://apps.apple.com/ro/app/favbet-ro/id1114477310",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            },
+            {
+              "id": "84938e89-09bf-46a6-9ee7-cc53e902a252",
+              "name": "golden",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-banners/casino/goldenrace/new-banners/Golden-Race_480x150_v02.jpg",
+              "action": "URL",
+              "url": "https://www.favbet.ro/ro/goldenrace/",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "banner",
+        "id": "7d8f7012-1074-47af-8947-82414c3b9821",
+        "_id": "7d8f7012-1074-47af-8947-82414c3b9821"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  }
+}

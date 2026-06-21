@@ -1,0 +1,11 @@
+.amountChip {
+  align-items: center;
+  justify-content: end;
+  min-width: 41px;
+  height: 20px;
+  padding: var(--b-spacing-xxs) var(--b-spacing-xs) var(--b-spacing-xxs)
+    var(--b-spacing-s);
+  border-radius: var(--b-spacing-s);
+  background-color: var(--tag_bg_1);
+  gap: var(--b-spacing-xxs);
+}

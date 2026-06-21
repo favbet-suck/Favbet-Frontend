@@ -1,0 +1,6 @@
+.coupon {
+  width: 376px;
+  margin-bottom: -1px;
+  padding: 6px 4px 12px 4px;
+  background-color: var(--header_bg_color_1);
+}

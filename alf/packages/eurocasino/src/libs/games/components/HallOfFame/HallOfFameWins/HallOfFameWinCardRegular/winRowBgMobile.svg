@@ -1,0 +1,27 @@
+<svg width="768" height="84" viewBox="0 0 768 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_26267_8053)">
+<path d="M144.738 -32.8294L174.914 -63.21L399.271 162.668L383.14 178.92" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+<path d="M48.5782 261.362L-49.4434 162.676L78.2046 34.1738" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+<path d="M189.802 353.462L174.916 368.438L-29.4512 162.674L141.599 -9.53497" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+<path d="M217.967 0.254883L379.291 162.672L237.082 305.845" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+<path d="M128.424 44.3669L174.911 -2.44635L338.927 162.67L174.911 327.798L10.9062 162.67L23.5039 149.987" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+<path d="M47.9256 179.455L31.2559 162.673L174.912 18.0432L215.756 59.1529" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+<path d="M164.293 49.7867L174.916 39.0801L297.684 162.669L272.175 188.351" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+<path d="M225.865 213.973L174.913 265.27L73.0215 162.676L174.913 60.0938L246.09 131.742" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+<ellipse opacity="0.5" cx="377.5" cy="56.7988" rx="236.5" ry="91.5" fill="url(#paint0_radial_26267_8053)"/>
+<path d="M530.217 33.3962L557.998 5.42682L764.549 213.378L749.698 228.34" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+<path d="M571.703 389.031L557.999 402.818L369.852 213.385L527.326 54.8428" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+<path d="M597.635 63.8495L746.155 213.377L615.233 345.186" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+<path d="M515.205 104.465L558.002 61.3672L709.001 213.38L558.002 365.402L407.014 213.38L418.612 201.703" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+<path d="M441.089 228.83L425.742 213.38L557.997 80.2285L595.599 118.076" stroke="#03FDFF" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="10"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_26267_8053" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(377.5 56.7988) rotate(90) scale(91.5 236.5)">
+<stop stop-color="#33FFFF" stop-opacity="0.39"/>
+<stop offset="1" stop-color="#1F9999" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="clip0_26267_8053">
+<path d="M0 4C0 1.79086 1.79086 0 4 0H764C766.209 0 768 1.79086 768 4V80C768 82.2091 766.209 84 764 84H3.99998C1.79085 84 0 82.2091 0 80V4Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>

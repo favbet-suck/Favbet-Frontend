@@ -1,0 +1,51 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "routes": [
+        {
+          "path": "/casino/launch/:providerId/:gameId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "game-launcher"
+        ]
+      ]
+    },
+    "components": {
+      "game-launcher": {
+        "type": "game-launcher",
+        "config": {
+          "casinoType": "casino"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "game-launcher"
+        ]
+      ]
+    },
+    "components": {
+      "game-launcher": {
+        "type": "game-launcher",
+        "config": {
+          "casinoType": "casino"
+        }
+      }
+    }
+  }
+}

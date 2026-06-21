@@ -1,0 +1,17 @@
+.viewContainer {
+  align-self: center;
+  width: 100%;
+  max-width: 448px;
+  gap: var(--b-spacing-m);
+}
+
+.wrapperContent {
+  gap: var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .viewContainer {
+    padding-top: var(--b-spacing-m);
+  }
+}

@@ -1,0 +1,8 @@
+.toggleIcon {
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.isMenuCollapsed {
+  transform: rotateY(180deg);
+}

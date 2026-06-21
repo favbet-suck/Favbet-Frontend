@@ -1,0 +1,10 @@
+.wrapper {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: var(--b-spacing-m) var(--b-spacing-m);
+}
+
+.text {
+  padding-bottom: var(--b-spacing-m);
+}

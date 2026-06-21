@@ -1,0 +1,25 @@
+<svg width="30" height="41" viewBox="0 0 30 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_7037_50529)">
+<path d="M0.5 31.8555C0.223858 31.8555 0 31.6316 0 31.3555V12.3555C0 12.0793 0.223858 11.8555 0.5 11.8555C0.776142 11.8555 1 12.0793 1 12.3555V31.3555C1 31.6316 0.776142 31.8555 0.5 31.8555Z" fill="#33FFFF"/>
+</g>
+<g filter="url(#filter1_f_7037_50529)">
+<ellipse cx="3" cy="22.8652" rx="7" ry="4" fill="#33FFFF"/>
+</g>
+<defs>
+<filter id="filter0_d_7037_50529" x="-20" y="-8.14453" width="41" height="60" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="10"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.2 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_7037_50529"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_7037_50529" result="shape"/>
+</filter>
+<filter id="filter1_f_7037_50529" x="-24" y="-1.13477" width="54" height="48" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="10" result="effect1_foregroundBlur_7037_50529"/>
+</filter>
+</defs>
+</svg>

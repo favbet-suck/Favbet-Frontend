@@ -1,0 +1,29 @@
+.wrapper {
+  height: 100%;
+}
+
+.currencySign {
+  padding-inline-start: var(--b-spacing-xs);
+}
+
+.infoRow {
+  padding: var(--b-spacing-s) 0;
+}
+
+.infoRow:last-child {
+  padding-bottom: 0;
+}
+
+.gameLink {
+  cursor: pointer;
+}
+
+.hr {
+  height: 1px;
+  border-bottom: var(--b-border-width-xs) dashed var(--line_color_1);
+  opacity: 0.3;
+}
+
+.amount {
+  white-space: nowrap;
+}

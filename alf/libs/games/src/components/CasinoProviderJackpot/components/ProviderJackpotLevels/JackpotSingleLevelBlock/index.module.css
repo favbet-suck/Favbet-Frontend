@@ -1,0 +1,58 @@
+.jackpotLevelBlockWrapper {
+  position: relative;
+}
+
+.jackpotLevelBlockWrapper img {
+  width: 100%;
+  height: auto;
+}
+
+.jackpotLevelCounterWrapper {
+  display: flex;
+  position: absolute;
+  align-items: baseline;
+  justify-content: center;
+  color: var(--txt_color_4);
+}
+
+/* pragmatic, pateplay, amusnet */
+
+.jackpot_147 .jackpotLevelCounterWrapper,
+.jackpot_10231 .jackpotLevelCounterWrapper,
+.jackpot_27 .jackpotLevelCounterWrapper {
+  top: 50%;
+  right: var(--b-spacing-s);
+  transform: translateY(-50%);
+}
+
+/* egt clover chance */
+
+.jackpot_10219_CloverChance .jackpotLevelCounterWrapper {
+  bottom: 2px;
+  left: 0;
+  width: 100%;
+}
+/* egt bell link */
+
+.jackpot_10219_BellLink .jackpotLevelCounterWrapper {
+  top: 50%;
+  left: var(--b-spacing-mxxs);
+  transform: translateY(-50%);
+}
+
+/* amusnet egypt-quest */
+
+.jackpot_27_EQ .jackpotLevelCounterWrapper {
+  top: 35%;
+  width: 100%;
+  transform: translateY(-35%);
+}
+
+/* amusnet golden coins */
+
+.jackpot_27_GCL .jackpotLevelCounterWrapper {
+  top: 60%;
+  left: 0;
+  width: 100%;
+  transform: translateY(-60%);
+}

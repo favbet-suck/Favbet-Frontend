@@ -1,0 +1,60 @@
+.container {
+  margin-top: var(--b-spacing-s);
+  padding: 0 var(--b-spacing-s);
+}
+
+.form {
+  display: flex;
+  justify-content: space-between;
+}
+
+.button,
+.inputWrapper {
+  flex: 1;
+  margin: 0;
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.editableDisabled:last-child {
+  margin-inline-end: 0;
+}
+
+.buttonText {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.input {
+  border: var(--b-border-width-xs) solid var(--betslip_line_1);
+  border-radius: var(--b-border-radius-custom, var(--b-border-radius-xs));
+}
+
+.submit {
+  width: 20px;
+  height: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.submitIcon {
+  width: 20px;
+  height: 20px;
+}
+
+@media (--desktop) {
+
+  .container {
+    margin-top: 0;
+    padding: 0;
+  }
+
+  .submit {
+    width: 24px;
+  }
+
+  .submitIcon {
+    width: 24px;
+    height: 24px;
+  }
+}

@@ -1,0 +1,23 @@
+.wrapper {
+  min-height: 200px;
+  padding: var(--b-spacing-l);
+}
+
+.image {
+  width: 64px;
+  height: 64px;
+}
+
+.image + * {
+  margin-top: var(--b-spacing-m);
+}
+
+.text {
+  color: var(--search_txt_result_2);
+  font-size: var(--b-font-size-m);
+}
+
+.infoText {
+  color: var(--po_txt_color_3);
+  padding: var(--b-spacing-s);
+}

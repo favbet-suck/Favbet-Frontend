@@ -1,0 +1,51 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/Radio should render Radio with additional params 1`] = `
+<div>
+  <label
+    class="label wrapper s disabled base general f_m left l_normal"
+  >
+    <div
+      class="box"
+    >
+      <input
+        class="input "
+        disabled=""
+        name=""
+        type="radio"
+        value=""
+      />
+      <div
+        class="box radio  justify_center align_center"
+      />
+    </div>
+    <span
+      class="label base general f_s left"
+    >
+      test
+    </span>
+  </label>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Radio should render Radio with default params 1`] = `
+<div>
+  <label
+    class="label wrapper s base general f_m left l_normal"
+  >
+    <div
+      class="box"
+    >
+      <input
+        class="input "
+        name=""
+        type="radio"
+        value=""
+      />
+      <div
+        class="box radio  justify_center align_center"
+      />
+    </div>
+  </label>
+</div>
+`;

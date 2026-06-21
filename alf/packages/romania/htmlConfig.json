@@ -1,0 +1,32 @@
+{
+  "meta": [
+    {
+      "name": "google-site-verification",
+      "content": "EY6HOy5sj3iiXK6UX0lU6LpnDEM9c-7tHQbpSXmNiWU"
+    }
+  ],
+  "googleTag": {
+    "default": {
+      "GTM": "GTM-KKDN2GD",
+      "GA": "G-GXC0G710GZ"
+    }
+  },
+  "newrelic": {
+    "accountID": "1233461",
+    "trustKey": "1233461",
+    "agentID": "1153516911",
+    "licenseKey": "1f1c4c8342",
+    "applicationID": "1153516911"
+  },
+  "loaderImage": "data:image/svg+xml;base64,PHN2Zw0KICAgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyINCiAgICB3aWR0aD0iNjQiDQogICAgaGVpZ2h0PSI0OSINCiAgICBmaWxsPSJub25lIg0KICAgIHZpZXdCb3g9IjAgMCA2NCA0OSINCj4NCiAgPHBhdGgNCiAgICAgIGZpbGw9IiNGRjAwNjgiDQogICAgICBkPSJNMzIgNDloMTcuOTgyTDY0IDI0LjQ3NUg0Ni4wMThMMzIgNDl6bS0xNy45ODIgMEgzMkwxNy45ODIgMjQuNDc1SDBMMTQuMDE4IDQ5em0zLjk2NC0yNC41MjVoMjguMDM2TDMyIDAgMTcuOTgyIDI0LjQ3NXoiDQogIC8+DQo8L3N2Zz4=",
+  "headHtmlSnippet": "<!-- Meta Pixel Code -->\n<script>\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function()\n\n{n.callMethod? n.callMethod.apply(n,arguments):n.queue.push(arguments)}\n;\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window, document,'script',\n'https://connect.facebook.net/en_US/fbevents.js');\nfbq('init', '642916303678678');\nfbq('track', 'PageView');\n</script>\n<noscript><img height=\"1\" width=\"1\" style=\"display:none\"\nsrc=\"https://www.facebook.com/tr?id=642916303678678&ev=PageView&noscript=1\"\n/></noscript>\n<!-- End Meta Pixel Code -->\n\n<script>\nfbq('track', 'ViewContent');\n</script>\n\n<script>\nfbq('track', 'Lead');\n</script>",
+  "colorSchemes": {
+    "light": "#ffffff",
+    "dark": "#090b18"
+  },
+  "enableCookieManagement": true,
+  "darkThemeBackground": "#090b18",
+  "defaultThemeScheme": "#090b18",
+  "fontLink": "/fonts/connectFont.css",
+  "isRobotoIncluded": true
+}

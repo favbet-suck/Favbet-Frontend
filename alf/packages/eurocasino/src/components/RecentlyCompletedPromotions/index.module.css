@@ -1,0 +1,21 @@
+.wrapper {
+  padding: var(--b-spacing-m);
+}
+
+.wrapperTournament,
+.wrapperPromotion {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.sliderContainer {
+  height: 100%;
+}
+
+@media (--desktop), (--tablet) {
+
+  .wrapper {
+    padding: var(--b-spacing-l);
+  }
+}

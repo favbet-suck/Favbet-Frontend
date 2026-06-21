@@ -1,0 +1,45 @@
+.descriptionWrapper {
+  height: 100%;
+  margin-top: var(--b-spacing-xs);
+}
+
+.leftDescriptionWrapper {
+  width: 100%;
+  max-width: 60px;
+}
+
+.rightDescriptionWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 100px;
+  height: 100%;
+}
+
+.rightDescriptionContent {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.amountWrapperComponent {
+  line-height: 0.8;
+  text-align: end;
+  white-space: nowrap;
+}
+
+.title,
+.amount {
+  white-space: nowrap;
+}
+
+.amountWrapper {
+  position: relative;
+}
+
+.amountComponent {
+  position: absolute;
+  left: 0;
+  white-space: nowrap;
+}

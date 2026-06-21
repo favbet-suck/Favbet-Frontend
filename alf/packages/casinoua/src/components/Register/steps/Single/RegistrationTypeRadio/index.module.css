@@ -1,0 +1,34 @@
+.tabsClassName {
+  border: var(--b-border-width-xs) solid var(--line_color_5);
+  border-radius: var(--b-border-radius-m);
+  background: var(--bg_color_1);
+}
+
+.tab {
+  flex-basis: 50%;
+  height: 35px;
+}
+
+.tabContent {
+  width: 100%;
+  margin-top: var(--b-spacing-ms);
+}
+
+.activeTab {
+  background-color: var(--betslip_bg_color_2);
+}
+
+.activeTab span {
+  color: var(--betslip_txt_color_2);
+  text-shadow: 0px 0px 20px var(--betslip_txt_color_2);
+}
+
+.tab span {
+  font-size: var(--b-font-size-l);
+  font-weight: var(--b-font-weight-bold);
+  text-align: center;
+}
+
+.activeTab:after {
+  display: none;
+}

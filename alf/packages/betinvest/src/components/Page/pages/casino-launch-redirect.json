@@ -1,0 +1,40 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "all",
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "casino-launch-redirect"
+        ]
+      ]
+    },
+    "components": {
+      "casino-launch-redirect": {
+        "type": "casino-launch-redirect"
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "casino-launch-redirect"
+        ]
+      ]
+    },
+    "components": {
+      "casino-launch-redirect": {
+        "type": "casino-launch-redirect"
+      }
+    }
+  }
+}

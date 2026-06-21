@@ -1,0 +1,20 @@
+.row {
+  max-width: 100% !important;
+}
+
+.row:first-child {
+  justify-content: center !important;
+  padding-top: var(--b-spacing-s);
+}
+
+.row:last-child {
+  align-items: center;
+}
+
+@media (--desktop) {
+
+  .row {
+    min-width: 376px;
+    max-width: max-content !important;
+  }
+}

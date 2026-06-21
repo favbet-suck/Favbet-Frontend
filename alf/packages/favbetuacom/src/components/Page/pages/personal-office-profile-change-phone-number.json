@@ -1,0 +1,70 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "user",
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-back-1",
+          "change-phone-number-1"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "change-phone-number-1": {
+        "type": "change-phone-number"
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "personalOffice.profile.changePhoneNumber.container.title",
+          "backLink": "/personal-office/profile/data"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-back-1",
+          "change-phone-number-1"
+        ]
+      ]
+    },
+    "components": {
+      "change-phone-number-1": {
+        "type": "change-phone-number"
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "personalOffice.profile.changePhoneNumber.container.title",
+          "backLink": "/personal-office/profile/data"
+        }
+      }
+    }
+  }
+}

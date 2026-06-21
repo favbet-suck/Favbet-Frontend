@@ -1,0 +1,6 @@
+.inputTooltip {
+  position: absolute;
+  right: 0;
+  bottom: 38px;
+  z-index: 1;
+}

@@ -1,0 +1,10 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 426px;
+}
+
+.form > :nth-child(n + 3) {
+  margin-top: var(--b-spacing-m);
+}

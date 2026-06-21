@@ -1,0 +1,35 @@
+.filterIcon {
+  cursor: pointer;
+}
+
+.icon {
+  color: var(--line_infotxt_5);
+}
+
+.expanded {
+  color: var(--line_header_txt);
+}
+
+.icon.videoOn.videoFree {
+  color: var(--accent_color_5);
+}
+
+.icon.videoOn.video {
+  color: var(--accent_color_3);
+}
+
+@media (--desktop) {
+
+  .icon:hover {
+    color: var(--line_header_txt);
+    cursor: pointer;
+  }
+
+  .icon.video:hover {
+    color: var(--accent_color_3);
+  }
+
+  .icon.videoFree:hover {
+    color: var(--accent_color_5);
+  }
+}

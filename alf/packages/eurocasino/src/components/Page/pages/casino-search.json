@@ -1,0 +1,80 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "search",
+      "pageTitle": "search",
+      "pageTitleTranslation": "seo.search.title",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": " ",
+      "columns": [
+        [
+          "d47d3f17-f19c-4f68-ad83-28122214e576"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "d47d3f17-f19c-4f68-ad83-28122214e576": {
+        "category": "General",
+        "config": {
+          "casinoType": "casino"
+        },
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "title": "Custom",
+        "type": "casino-games-search",
+        "id": "d47d3f17-f19c-4f68-ad83-28122214e576",
+        "_id": "d47d3f17-f19c-4f68-ad83-28122214e576"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "isNavMenuVisible": true
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "cd637d2d-8a7a-49b3-9901-19d94a6b9b93"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "cd637d2d-8a7a-49b3-9901-19d94a6b9b93": {
+        "_id": "cd637d2d-8a7a-49b3-9901-19d94a6b9b93",
+        "category": "General",
+        "config": {
+          "casinoType": "casino"
+        },
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "title": "Custom",
+        "type": "casino-games-search",
+        "id": "cd637d2d-8a7a-49b3-9901-19d94a6b9b93"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": true
+    }
+  }
+}

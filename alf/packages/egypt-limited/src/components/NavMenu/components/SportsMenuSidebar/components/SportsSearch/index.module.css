@@ -1,0 +1,6 @@
+.wrapper {
+  height: 40px;
+  padding: 0 var(--b-spacing-m);
+  border-bottom: var(--b-border-width-xs) solid var(--sm_search_stroke_default);
+  background: var(--sm_search_bg_default);
+}

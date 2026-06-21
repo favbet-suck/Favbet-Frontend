@@ -1,0 +1,10 @@
+.hr {
+  height: 1px;
+  margin-inline-start: var(--b-spacing-m);
+  margin-inline-end: var(--b-spacing-m);
+  border-bottom: var(--b-border-width-xs) solid var(--casino_menu_line);
+}
+
+.sportBottom {
+  border-bottom-color: var(--sm_bg_color_5);
+}

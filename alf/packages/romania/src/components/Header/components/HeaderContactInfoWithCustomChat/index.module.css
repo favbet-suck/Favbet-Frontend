@@ -1,0 +1,14 @@
+.chatButton {
+  margin: var(--b-spacing-ms) 0;
+}
+
+.wrapper {
+  color: var(--footer_txt_2);
+}
+
+@media (--mobileTablet) {
+
+  .chatButton {
+    margin: var(--b-spacing-m) 30px var(--b-spacing-l);
+  }
+}

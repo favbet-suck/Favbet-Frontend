@@ -1,0 +1,13 @@
+.widget {
+  position: unset;
+}
+
+.eventResultTextContainer {
+  border-top: var(--b-border-width-xs) solid var(--outcome_btn_border);
+  background: #e5e5e5;
+}
+
+.additionalStats {
+  border-bottom: var(--b-border-width-xs) solid var(--outcome_btn_border2);
+  background: var(--line_bg_6);
+}

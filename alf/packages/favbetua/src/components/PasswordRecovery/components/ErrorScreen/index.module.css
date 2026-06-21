@@ -1,0 +1,32 @@
+.errorScreenHeader {
+  margin: 0;
+  font-size: var(--b-font-size-xxl);
+}
+
+.errorScreen {
+  gap: var(--b-spacing-m);
+}
+
+.contentContainer {
+  margin: 0;
+  gap: var(--b-spacing-m);
+}
+
+.errorScreenTitle {
+  margin-top: 0;
+}
+
+.errorScreenErrorMessage {
+  margin-top: 0;
+}
+
+.errorScreenSubmit {
+  width: 100%;
+}
+
+@media (--desktop) {
+
+  .errorScreenHeader {
+    font-size: var(--b-font-size-xxxxl);
+  }
+}

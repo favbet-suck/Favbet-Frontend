@@ -1,0 +1,16 @@
+.changeMethodWrapper {
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--bg_color_9, #272833);
+}
+
+.changeMethodButton {
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  border-radius: 6px;
+  background-color: var(--btn_quaternary_color_2);
+}
+
+.icon {
+  min-width: 32px;
+  height: 32px;
+}

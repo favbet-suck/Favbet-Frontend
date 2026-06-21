@@ -1,0 +1,88 @@
+.games-info-table {
+  border-collapse: collapse;
+  width: 50%;
+  margin: 0 auto 40px auto;
+}
+
+.games-info-table tr {
+  line-height: 50px;
+}
+
+.games-info-table tr td {
+  border-bottom: 1px solid #d1d7e5;
+}
+
+.games-info-table tr:last-child td {
+  border-bottom: none;
+}
+
+.mobile .games-info-table,
+.tablet .games-info-table {
+  width: 100%;
+}
+
+.name-cell {
+  padding-inline-start: 20px;
+}
+
+.download-link::before {
+  content: url('./icons/download-ic.svg');
+  padding-inline-end: 5px;
+}
+
+.download-link:hover {
+  color: var(--accent_color_5);
+  font-weight: bold;
+}
+
+.download-cell {
+  text-align: right;
+  padding-inline-end: 20px;
+}
+
+.games-title {
+  color: #0d59b4;
+  text-align: left;
+  margin: 0;
+  line-height: 1.17em;
+  font-size: 14px;
+}
+
+.provider-title {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.auth-sign {
+  text-align: right;
+}
+
+.auth-sign img {
+  width: 150px;
+}
+
+.deposit-img {
+  width: 100%;
+  height: auto;
+}
+
+.payments-img {
+  width: 150px;
+  height: 150px;
+}
+
+@media screen and (max-width: 360px) {
+  .name-cell {
+    padding-inline-start: 10px;
+  }
+
+  .download-cell {
+    padding-inline-end: 10px;
+  }
+
+  .payments-img {
+    width: 120px;
+    height: 120px;
+  }
+}

@@ -1,0 +1,14 @@
+.wrapperForm {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 448px;
+  row-gap: var(--b-spacing-m);
+}
+
+@media (--mobileTablet) {
+
+  .wrapperForm {
+    width: 100%;
+  }
+}

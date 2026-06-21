@@ -1,0 +1,28 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/ModalDialog should render ModalDialog with default params 1`] = `
+<div>
+  <div
+    class="box overlay "
+  >
+    <div
+      class="box content  justify_center align_center"
+    >
+      <div
+        class="box modalDialog"
+        style="flex-direction: column;"
+      >
+        <div
+          class="box"
+          style="flex-direction: column;"
+        >
+          <div
+            class="box align_center"
+            style="flex-direction: column;"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

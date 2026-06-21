@@ -1,0 +1,12 @@
+.radioWrapper {
+  align-items: flex-start;
+  margin: var(--b-spacing-xs) 0;
+}
+
+.labelTitle {
+  color: var(--betslip_txt_color_4);
+}
+
+.activeLabel {
+  color: var(--betslip_txt_color_1);
+}

@@ -1,0 +1,6 @@
+.contact {
+  padding: var(--b-spacing-s) var(--b-spacing-mxxs);
+  border-radius: var(--b-border-radius-xxxl);
+  background: var(--footer_btn_bg_default);
+  cursor: pointer;
+}

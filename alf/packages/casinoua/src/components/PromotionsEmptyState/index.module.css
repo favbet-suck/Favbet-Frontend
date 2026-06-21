@@ -1,0 +1,81 @@
+.wrapper {
+  /* we need this so that when there are no tournaments, “emptyImageBG” will be all over the place */
+  position: static;
+  flex-grow: 1;
+  width: 100%;
+  padding: 0 var(--b-spacing-s) var(--b-spacing-l);
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.emptyImageBG {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  min-width: 100vw;
+  min-height: 100vh;
+  transform: translate(-50%, 0px);
+  background-image: url('./images/emptyImageBGDesktop.png');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+.button {
+  width: 300px;
+  margin-top: var(--b-spacing-ms);
+}
+
+.buttonText {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.placeholderImage {
+  width: 140px;
+  height: 140px;
+  margin: var(--b-spacing-xxl) 0 var(--b-spacing-m);
+}
+
+.placeholderText {
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+@media (--mobileTablet) {
+
+  .placeholderImage {
+    width: 120px;
+    height: 120px;
+  }
+
+  .emptyImageBG {
+    background-image: url('./images/emptyImageBGMobile.png');
+  }
+}
+
+@media (--tablet) {
+
+  .placeholderText {
+    width: 550px;
+  }
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-xl);
+  }
+
+  .placeholderText {
+    width: 815px;
+    font-size: var(--b-font-size-xxxxl);
+  }
+
+  .placeholderImage {
+    width: 145px;
+    height: 145px;
+  }
+}

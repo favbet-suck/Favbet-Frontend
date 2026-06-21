@@ -1,0 +1,12 @@
+node_modules/**/*.*
+packages/**/node_modules
+mock-backend
+packages/**/build
+packages/**/public
+libs/**/node_modules
+libs/**/build
+libs/uikit/storybook-static
+coverage
+.jestcache
+config
+storybook-static

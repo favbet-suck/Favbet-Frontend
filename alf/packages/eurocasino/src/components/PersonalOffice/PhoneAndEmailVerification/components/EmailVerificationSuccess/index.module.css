@@ -1,0 +1,18 @@
+.wrapper {
+  justify-content: center;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 80px;
+  padding: 0 var(--b-spacing-xs);
+}
+
+.contentWrapper {
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: var(--b-spacing-lg);
+}
+
+.icon {
+  width: 100px;
+}

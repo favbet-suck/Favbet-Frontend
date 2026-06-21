@@ -1,0 +1,30 @@
+.itemContent {
+  align-items: center;
+  margin: 0 var(--b-spacing-s);
+  padding: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-m);
+  cursor: pointer;
+  gap: var(--b-spacing-mxxs);
+}
+
+.radioWrapper {
+  padding: var(--b-spacing-mxxs);
+
+  .radio::before {
+    border-color: var(--accent_color_2);
+  }
+}
+
+.active {
+
+  &.itemContent {
+    background-color: var(--sm_bg_color_4);
+  }
+}
+
+@media (--mobileS) {
+
+  .itemContent {
+    gap: var(--b-spacing-s);
+  }
+}

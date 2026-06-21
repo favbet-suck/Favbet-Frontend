@@ -1,0 +1,88 @@
+.inputWrapper {
+  flex: 1;
+}
+
+.formWrapper {
+  width: 100%;
+  padding-top: var(--b-spacing-s);
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: var(--b-spacing-ms);
+}
+
+.rowContainer {
+  gap: var(--b-spacing-m);
+}
+
+.currencyWrapper {
+  position: absolute;
+  top: 36px;
+  right: var(--b-spacing-mxxs);
+}
+
+.amountHint {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin-top: 0;
+}
+
+.amountInput {
+  padding-inline-end: var(--b-spacing-xxl);
+}
+
+.amountContainer {
+  flex: 1;
+  gap: var(--b-spacing-s);
+}
+
+.taxWrapper {
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--po_bg_color_2);
+}
+
+.infoMsgWrapper {
+  width: 100%;
+  max-width: 100%;
+  padding: var(--b-spacing-s);
+  border: var(--b-border-width-xs) solid var(--po_line_1);
+  border-radius: var(--b-border-radius-s);
+}
+
+.iconWrap {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.currencySelect {
+  padding: 0 var(--b-spacing-ms) 0 var(--b-spacing-s);
+  border: var(--b-border-width-xs) solid var(--input_border_color_1);
+  border-radius: var(--b-border-radius-custom, var(--b-border-radius-xs));
+  background-color: var(--input_bg_color_1);
+}
+
+.currencySelect > div > * {
+  border: none;
+  border-radius: unset;
+}
+
+@media (--tablet), (--desktop) {
+
+  .currencySelect {
+    padding: 0;
+  }
+}
+
+@media (--mobile) {
+
+  .iconWrap {
+    display: block;
+  }
+
+  .formWrapper {
+    padding-top: var(--b-spacing-m);
+  }
+}

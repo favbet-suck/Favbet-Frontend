@@ -1,0 +1,90 @@
+.card {
+  position: relative;
+  border-bottom: var(--b-border-width-xs) solid var(--betslip_line_1);
+  border-radius: var(--b-border-radius-betslip-item, 0);
+  background-color: var(--betslip_bg_color_2);
+}
+
+.content {
+  position: relative;
+  min-height: 82px;
+}
+
+.info {
+  position: relative;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.marketName {
+  display: -webkit-box;
+  overflow: hidden;
+  line-height: 14px;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.outcomeName {
+  display: -webkit-box;
+  overflow: hidden;
+  line-height: 14px;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+.controls {
+  flex-shrink: 0;
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.tournament {
+  overflow: hidden;
+  line-height: 16px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.header {
+  height: 22px;
+  border-radius: var(
+    --b-border-radius-betslip-item-multiple-of-the-day-name,
+    0
+  );
+  background-color: var(--betslip_bg_color_4);
+}
+
+.participants {
+  max-width: 100%;
+}
+
+.general {
+  position: relative;
+  height: 22px;
+  background-color: var(--betslip_accent_color_2);
+}
+
+.nameContainer {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.infoBonusContent {
+  min-height: 60px;
+}
+
+.infoContent {
+  margin: 0 0 var(--b-spacing-s) var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .infoContent {
+    margin: 0 0 var(--b-spacing-s) var(--b-spacing-s);
+  }
+
+  .controls {
+    margin-inline-end: var(--b-spacing-s);
+  }
+}

@@ -1,0 +1,6 @@
+.wrapper {
+  height: 29px;
+  padding: 0 var(--b-spacing-s);
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--po_bg_color_2);
+}

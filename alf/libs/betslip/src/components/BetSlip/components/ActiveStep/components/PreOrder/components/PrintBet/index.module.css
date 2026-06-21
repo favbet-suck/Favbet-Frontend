@@ -1,0 +1,80 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #000;
+}
+
+.title {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.table {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+  color: #000;
+}
+
+.headerCell,
+.dataCell {
+  font-size: 14px;
+  vertical-align: top;
+}
+
+.headerCell {
+  padding: 5px 10px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.eventInfo,
+.odds,
+.marketName {
+  font-weight: 700;
+}
+
+.odds,
+.betInfo {
+  margin-top: 15px;
+}
+
+.eventName {
+  white-space: nowrap;
+}
+
+.dataCell {
+  padding: 15px;
+  border: 1px solid black;
+}
+
+.date,
+.totalOdds {
+  font-weight: 500;
+}
+
+.spacer {
+  height: 15px;
+  border: none;
+}
+
+.barcode {
+  margin-top: 30px;
+}
+
+@media print {
+
+  :global(#root) {
+    display: none;
+  }
+
+  body {
+    min-width: unset !important;
+    background: white !important;
+  }
+
+  @page {
+    margin: 1cm;
+  }
+}

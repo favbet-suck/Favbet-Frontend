@@ -1,0 +1,10 @@
+.icon {
+  width: 80px;
+  height: 80px;
+  margin: 24px auto 0 auto;
+  fill: var(--bg_color_4);
+}
+
+.subtitle {
+  font-weight: bold;
+}

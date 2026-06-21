@@ -1,0 +1,121 @@
+.buttonWrapper {
+  position: static;
+}
+
+.depositButton {
+  z-index: 1;
+  width: 36px;
+  height: 36px;
+  padding-top: var(--b-spacing-xs) * -1;
+  padding-bottom: var(--b-spacing-xs) * -1;
+  text-transform: unset;
+}
+
+.depositButtonText {
+  display: none;
+}
+
+.amountSection {
+  position: relative;
+  align-items: center;
+  height: 36px;
+  border-top-left-radius: var(--b-border-radius-m);
+  background: var(--header_balance_bg);
+}
+
+.amountSectionWagerBonusesPopupClosed {
+  border-bottom-left-radius: var(--b-border-radius-m);
+}
+
+.amount {
+  white-space: nowrap;
+}
+
+.changeBlurIcon {
+  padding: var(--b-spacing-s);
+  cursor: pointer;
+}
+
+.blurAmount {
+  filter: blur(4px);
+}
+
+.backBg {
+  content: '';
+  position: absolute;
+  right: -20px;
+  width: 20px;
+  height: 100%;
+  background: var(--header_balance_bg);
+}
+
+.animationBtn {
+  --offset: 1px;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.animationBtn::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  transform: translate(-50%, -50%);
+  animation: rotate 2s linear infinite;
+  background: conic-gradient(
+    transparent 135deg,
+    var(--btn_primary_border_color_1),
+    transparent
+  );
+  aspect-ratio: 1;
+}
+
+.animationBtn::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: calc(100% - 2 * var(--offset));
+  height: calc(100% - 2 * var(--offset));
+  border-radius: inherit;
+  background: inherit;
+  inset: var(--offset);
+}
+
+.wrapper:hover .animationBtn::before,
+.wrapper:hover .animationBtn::after {
+  display: none;
+}
+
+@keyframes rotate {
+
+  from {
+    transform: translate(-50%, -50%) scale(1.4) rotate(0deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) scale(1.4) rotate(360deg);
+  }
+}
+
+@media (--desktop), (--tablet) {
+
+  .depositButtonText {
+    display: block;
+  }
+
+  .walletIcon {
+    margin-inline-end: var(--b-spacing-xs);
+  }
+
+  .walletIconNoMargin {
+    margin: 0;
+  }
+
+  .depositButton {
+    width: auto;
+    height: auto;
+  }
+}

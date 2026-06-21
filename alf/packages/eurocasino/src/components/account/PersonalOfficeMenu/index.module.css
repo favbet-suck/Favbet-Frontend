@@ -1,0 +1,65 @@
+.general {
+  min-height: calc(100vh - var(--header-height) - var(--b-spacing-ms));
+  overflow: hidden;
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--po_bg_color_2);
+}
+
+.userMenuTopContentWrapper {
+  background-color: var(--po_bg_color_1);
+}
+
+.menuItemClassName {
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  color: var(--po_txt_color_1);
+  gap: 0;
+}
+
+.wrapperClassNameItem {
+  background-color: transparent;
+}
+
+.menuItemActiveClassName,
+.menuItemClassName:hover {
+  position: relative;
+  background-color: transparent;
+  color: var(--po_menutxt_color_3);
+}
+
+@media (--desktop) {
+
+  .menuItemClassName:not(.active):hover {
+    background-color: transparent;
+  }
+}
+
+.itemMenuCount {
+  width: 20px;
+  height: 20px;
+  border-radius: var(--b-border-radius-xxs);
+  background-color: var(--po_accent_color_1);
+  color: var(--po_counter_txt_1);
+}
+
+.logoutButton {
+  height: 40px;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  color: var(--po_txt_color_1) !important;
+  font-size: var(--b-font-size-m);
+  font-style: normal;
+  font-weight: var(--b-font-weight-bold);
+  text-transform: unset;
+}
+
+.logoutButton:hover {
+  color: var(--po_menutxt_color_3) !important;
+}
+
+.menuTitleClassName {
+  margin-inline-start: var(--b-spacing-m) !important;
+  font-weight: var(--b-font-weight-bold);
+}
+
+.logoutIcon {
+  margin-inline-end: var(--b-spacing-s) !important;
+}

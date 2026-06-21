@@ -1,0 +1,32 @@
+.sliderContainer {
+  position: relative;
+  width: 100%;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.sliderContainer:has(.dotsWrapper) {
+  padding-bottom: var(--b-spacing-l);
+}
+
+.allButton {
+  padding: var(--b-spacing-xs) var(--b-spacing-m);
+}
+
+.swiper {
+  width: 100%;
+  height: auto;
+}
+
+.titleWrapper {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.titleText {
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.dotsWrapper {
+  bottom: calc(-1 * var(--b-spacing-l)) !important;
+}

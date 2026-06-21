@@ -1,0 +1,58 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "redirect-bet",
+      "pageTitle": "redirect-bet",
+      "pageNameTranslation": "page.name.redirect-bet",
+      "pageTitleTranslation": "page.title.redirect-bet",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "fa97c32d-e254-40d8-a67d-ee329995e95d"
+        ]
+      ]
+    },
+    "components": {
+      "fa97c32d-e254-40d8-a67d-ee329995e95d": {
+        "type": "bets-from-external",
+        "config": {}
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "a203b286-576d-4063-a327-6a217f9f637b"
+        ]
+      ]
+    },
+    "components": {
+      "a203b286-576d-4063-a327-6a217f9f637b": {
+        "type": "bets-from-external",
+        "config": {}
+      }
+    }
+  }
+}

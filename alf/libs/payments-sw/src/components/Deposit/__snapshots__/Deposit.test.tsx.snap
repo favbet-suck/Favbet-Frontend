@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`payments-sw/src/components/Deposit should renders without props 1`] = `
+<div>
+  <div
+    additionalpaymentkey=""
+  >
+    <div
+      data-testid="epay"
+    />
+  </div>
+</div>
+`;

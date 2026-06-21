@@ -1,0 +1,15 @@
+.drawerWrapper {
+  left: 0;
+  background-color: var(--bg_color_6);
+}
+
+.drawerTitle {
+  height: 45px;
+  padding-inline-start: var(--b-spacing-ms);
+  padding-inline-end: calc(var(--b-spacing-s) + var(--b-spacing-xs));
+  background-color: var(--accent_color_3);
+}
+
+.icon {
+  margin-inline-end: var(--b-spacing-xs);
+}

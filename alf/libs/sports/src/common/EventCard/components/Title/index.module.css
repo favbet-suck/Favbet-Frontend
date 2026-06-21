@@ -1,0 +1,16 @@
+.eventTitleContainer {
+  height: 25px;
+  background-color: var(--line_bg_2);
+}
+
+.eventTitle {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sportIcon {
+  width: 12px;
+  height: 12px;
+  margin-inline-end: var(--b-spacing-s);
+}

@@ -1,0 +1,26 @@
+.overlay {
+  position: fixed;
+  z-index: 1001;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--popup_bg);
+  touch-action: none;
+}
+
+.popup {
+  max-width: 800px;
+  margin: var(--b-spacing-s);
+  background: var(--po_bg_body);
+}
+
+@media (--mobileTablet) {
+
+  .popup {
+    max-height: calc(100vh - var(--b-spacing-m) - var(--b-spacing-m));
+  }
+}

@@ -1,0 +1,13 @@
+.historyButton {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--b-spacing-m);
+  font-size: var(--b-font-size-m);
+}
+
+@media (--desktopBonuses) {
+
+  .historyButton {
+    margin-top: var(--b-spacing-ms);
+  }
+}

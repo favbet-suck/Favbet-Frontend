@@ -1,0 +1,74 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "page-back-1",
+          "bets-details2"
+        ]
+      ]
+    },
+    "components": {
+      "bets-details2": {
+        "type": "bets-details2",
+        "config": {
+          "isTaxesEnabled": false,
+          "enableCashout": true,
+          "shouldCalculateCoef": true,
+          "isShowDetailsInfoBlock": true,
+          "isShowGoToEventButton": false
+        }
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "personalOffice.bets.betsSport.betDetails.betDetail",
+          "backLink": "/bets-history"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "page-back-1",
+          "bets-details2"
+        ]
+      ]
+    },
+    "components": {
+      "bets-details2": {
+        "type": "bets-details2",
+        "config": {
+          "isTaxesEnabled": false,
+          "enableCashout": true,
+          "shouldCalculateCoef": true,
+          "isShowDetailsInfoBlock": true,
+          "isShowGoToEventButton": false
+        }
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "personalOffice.bets.betsSport.betDetails.betDetail",
+          "backLink": "/bets-history"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+interface ImportMetaEnv {
+  readonly REACT_APP_MAX_SOCKET_RECONNECTION_ATTEMPTS: string;
+  readonly REACT_APP_SOCKET_PING_DELAY: string;
+  readonly REACT_APP_IS_CMS_DISABLED: string;
+  readonly REACT_APP_STRICT_ROUTING: string;
+  readonly REACT_APP_TWO_COLUMN_CUSTOM_FOOTER: string;
+  readonly PRERENDER_STATUS_CODE_HANDLING_ENABLED: string;
+  readonly THEMES: string;
+  readonly PROXY_TARGET: string;
+  readonly PROXY_TARGET_SOCKET: string;
+  readonly PROXY_DOMAIN: string;
+  readonly IS_SMALL_CSS_HASH_ENABLED: string;
+  readonly BET_SLIP_SIGN_SECRET_KEY: string;
+  readonly IS_USE_CASINO_PLEX_CMS_API: string;
+  readonly IS_USE_PLEX_API_GENERAL: string;
+  readonly IS_SKIP_FALLBACK_TRANSLATIONS: string;
+  readonly USE_OLD_LOGIN_API_ENDPOINT: string;
+  readonly REACT_APP_WIDGET: string;
+  readonly SSR_PROXY_TARGET: string;
+  readonly BONUSES_COUNT_TO_LOAD: number;
+  readonly TIMEOUT_FOR_REJECT_REQUEST: number;
+  readonly IS_SSR_PROXY_ENABLED: string;
+  readonly PWD: string;
+  readonly TURN_ON_LOCAL_REDIS: string;
+  readonly SSR_REDIS_PORT: number;
+  readonly REDIS_USER: string;
+  readonly REDIS_PASS: string;
+  readonly SSR_REDIS_HOST: string;
+  readonly REDIS_USE_SSL: string;
+  readonly SSR_PORT: number;
+  readonly METRICS_PORT: number;
+  readonly MAX_CACHE_DIFF_MINUTES: number;
+  readonly VALID_CACHE_DIFF_MINUTES: number;
+  readonly VALID_CACHE_DIFF_MINUTES_ON_ERROR: number;
+  readonly SSR_REDIS_KEY_PREFIX: string;
+  readonly LOG_LEVEL: string;
+  readonly DISABLE_SSR_URL: string;
+  readonly INVALIDATE_CACHE_URL: string;
+  readonly INVALIDATE_CACHE_BY_KEY_URL: string;
+  readonly TURN_ANALYTIC_LIBS_ON: string;
+  readonly ANONYMOUS_MODE_ENABLED: string;
+}
+
+interface ImportMeta {
+  readonly env: ImportMetaEnv;
+}

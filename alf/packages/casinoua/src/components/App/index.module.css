@@ -1,0 +1,5 @@
+.headerWrapper {
+  border-bottom: 1px solid var(--line_color_2);
+  background-color: var(--header_bg_color_1) !important;
+  box-shadow: unset !important;
+}

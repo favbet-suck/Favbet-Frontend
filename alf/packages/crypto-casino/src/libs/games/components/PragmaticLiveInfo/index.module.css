@@ -1,0 +1,15 @@
+.pragmaticContainer {
+  position: absolute;
+  top: var(--b-spacing-xs);
+  left: var(--b-spacing-xs);
+  padding: var(--b-spacing-xxs) var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-l);
+  background-color: rgba(0, 0, 0, 0.4);
+  pointer-events: none;
+}
+
+.pragmaticContainer span {
+  position: relative;
+  top: 1px;
+  line-height: 1;
+}

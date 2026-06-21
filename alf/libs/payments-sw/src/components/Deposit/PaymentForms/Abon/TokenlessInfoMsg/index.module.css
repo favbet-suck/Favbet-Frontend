@@ -1,0 +1,16 @@
+.infoWrapper {
+  max-width: 448px;
+  padding-top: var(--b-spacing-s);
+}
+
+.link {
+  color: var(--txt_link);
+}
+
+@media (--desktop) {
+
+  .infoWrapper {
+    max-width: 448px;
+    margin-bottom: var(--b-spacing-m);
+  }
+}

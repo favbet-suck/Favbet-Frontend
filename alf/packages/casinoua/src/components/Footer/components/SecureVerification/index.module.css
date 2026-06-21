@@ -1,0 +1,35 @@
+.secureVerificationWrapper {
+  align-items: center;
+  margin-top: var(--b-spacing-l);
+  row-gap: var(--b-spacing-m);
+}
+
+.secureVerification {
+  column-gap: var(--b-spacing-ms);
+}
+
+.description {
+  max-width: 208px;
+  text-align: center;
+}
+
+@media (min-width: 1180px) {
+
+  .description {
+    max-width: unset;
+    margin-inline-end: var(--b-spacing-s);
+    text-align: unset;
+  }
+
+  .secureVerification {
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 124px;
+    padding: 0;
+  }
+
+  .secureVerificationWrapper {
+    align-items: flex-start;
+    margin-top: 0;
+  }
+}

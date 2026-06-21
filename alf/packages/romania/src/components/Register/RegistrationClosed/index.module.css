@@ -1,0 +1,13 @@
+.container {
+  width: 100%;
+  max-width: 240px;
+}
+
+.image {
+  width: 80px;
+  height: auto;
+}
+
+.text {
+  margin-top: var(--b-spacing-ms);
+}

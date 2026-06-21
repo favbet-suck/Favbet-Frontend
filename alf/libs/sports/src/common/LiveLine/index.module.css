@@ -1,0 +1,26 @@
+.lineWrapper {
+  margin-top: var(--b-spacing-xs);
+  box-shadow: var(--b-box-shadow-3);
+}
+
+.headGroups {
+  padding: 0 var(--b-spacing-m);
+}
+
+.buttonsWrapper {
+  background-color: var(--line_bg_1);
+}
+
+@media (max-width: 1140px) {
+
+  .headGroups {
+    padding: 0;
+  }
+}
+
+@media (min-width: 1141px) {
+
+  .headGroups {
+    margin-inline-end: 0;
+  }
+}

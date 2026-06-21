@@ -1,0 +1,110 @@
+.scrollWrapper {
+  width: 100%;
+}
+
+.eventResult {
+  width: 100%;
+  border-bottom: var(--b-border-width-xs) solid var(--outcome_btn_border);
+  background: var(--line_bg_1);
+  color: var(--line_txt_1);
+}
+
+.eventResultDateText {
+  font-size: var(--b-font-size-m);
+}
+
+.column {
+  padding: var(--b-spacing-ms) var(--b-spacing-s);
+  border-right: var(--b-border-width-xs) solid var(--outcome_btn_border);
+}
+
+.column1 {
+  min-width: 190px;
+}
+
+.column2 {
+  min-width: 216px;
+}
+
+.sportName {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.eventDetails {
+  width: 100%;
+}
+
+.eventName {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.resultDetailsItem {
+  margin: 0 var(--b-spacing-s) var(--b-spacing-xs) 0;
+  color: var(--line_infotxt_5);
+  font-size: var(--b-font-size-s);
+}
+
+.totalPoints {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.additionalResults {
+  margin-inline-start: var(--b-spacing-xs);
+  white-space: nowrap;
+}
+
+.sportIcon {
+  color: var(--line_txt_1);
+}
+
+.positionNumber {
+  margin-inline-end: var(--b-spacing-xs);
+  font-weight: var(--b-font-weight-bold);
+}
+
+@media (--tabletS), (--mobile) {
+
+  .eventResult {
+    flex-direction: column;
+    margin-bottom: var(--b-spacing-s);
+    border: var(--b-border-width-xs) solid var(--outcome_btn_border);
+    border-radius: var(--b-border-radius-xs);
+  }
+
+  .eventResult:last-child {
+    margin-bottom: 0;
+  }
+
+  .eventInfo {
+    justify-content: space-between;
+    border-bottom: var(--b-border-width-xs) solid var(--outcome_btn_border);
+  }
+
+  .eventResultDateText {
+    font-size: var(--b-font-size-s);
+  }
+
+  .column {
+    min-width: unset;
+    padding: var(--b-spacing-s);
+    border-right: none;
+  }
+
+  .column2 {
+    min-width: 179px;
+  }
+
+  .sport {
+    justify-content: flex-end;
+    width: 100%;
+  }
+
+  .eventName {
+    margin-bottom: var(--b-spacing-xs);
+  }
+
+  .column1 {
+    min-width: 110px;
+    padding: var(--b-spacing-s);
+  }
+}

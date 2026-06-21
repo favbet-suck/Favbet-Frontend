@@ -1,0 +1,24 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/common/FormFieldError should render tooltip comp 1`] = `
+<div>
+  <div
+    class=""
+    data-testid="tooltip-test"
+  >
+    error
+  </div>
+</div>
+`;
+
+exports[`forms/src/common/FormFieldError should render without props 1`] = `
+<div>
+  <mocked
+    class=""
+    color="input_error_txt"
+    originalcomponent="AText"
+  >
+    error
+  </mocked>
+</div>
+`;

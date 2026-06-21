@@ -1,0 +1,56 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@pankeeper/src/components/PanKeeperForm PanKeeperForm render 1`] = `
+<div>
+  <div
+    class="panKeeper "
+  >
+    <div>
+      <mocked
+        actiontype="color3"
+        iconleft="[object Object]"
+        intent="secondary"
+        originalcomponent="Button"
+        role="button"
+      >
+        panKeeper.button.addCard
+      </mocked>
+    </div>
+    <div
+      activecard="[object Object]"
+      localerror=""
+      type=""
+    />
+  </div>
+</div>
+`;
+
+exports[`@pankeeper/src/components/PanKeeperForm PanKeeperForm: should render CommonLoader 1`] = `
+<div>
+  <div
+    class="panKeeper "
+  >
+    <div>
+      <mocked
+        class="commonLoader"
+        originalcomponent="CommonLoader"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@pankeeper/src/components/PanKeeperForm PanKeeperForm: should render Error notification component 1`] = `
+<div>
+  <div
+    margin="m 0"
+  >
+    <mocked
+      class="errorNotification"
+      message="globalErrorMsg"
+      originalcomponent="AlertNotification"
+      type="error"
+    />
+  </div>
+</div>
+`;

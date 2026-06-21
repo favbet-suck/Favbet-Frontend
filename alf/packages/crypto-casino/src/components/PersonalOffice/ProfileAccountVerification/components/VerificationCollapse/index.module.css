@@ -1,0 +1,24 @@
+.wrapper {
+  width: 100%;
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--bg_color_2);
+  gap: 10px;
+}
+
+.titleText {
+  width: 100%;
+}
+
+.titleWrapper {
+  height: 50px;
+  cursor: pointer;
+}
+
+.transformIcon {
+  transform: rotateZ(180deg);
+}
+
+.image {
+  margin-inline-start: var(--b-spacing-m);
+}

@@ -1,0 +1,11 @@
+.formContainer {
+  width: 100%;
+  max-width: 550px;
+}
+
+@media (--mobile) {
+
+  .formContainer {
+    padding: 0 var(--b-spacing-m);
+  }
+}

@@ -1,0 +1,28 @@
+.slide {
+  width: 73px;
+  height: 36px;
+  margin-inline-end: var(--b-spacing-xxs);
+  padding: 0 var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+  background: var(--sm_bg_color_1);
+  gap: var(--b-spacing-xs);
+}
+
+.slide:hover {
+  cursor: pointer;
+}
+
+.selected {
+  background: var(--sm_bg_color_3);
+}
+
+.img {
+  display: block;
+  width: 24px;
+  height: 24px;
+  user-select: none;
+}
+
+.name {
+  text-wrap: nowrap;
+}

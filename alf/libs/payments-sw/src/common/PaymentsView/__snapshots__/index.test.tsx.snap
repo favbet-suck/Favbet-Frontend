@@ -1,0 +1,42 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`payments-sw/src/common/PaymentsView should render without props 1`] = `
+<div>
+  <div
+    class=""
+    direction="column"
+    wrapperclassname=""
+  >
+    <div
+      bottom="m"
+      direction="column"
+    >
+      <div
+        direction="column"
+        gap="m"
+        padding=""
+      >
+        <div
+          breed=""
+          class="infoMessage"
+          color=""
+          icon="info"
+          iconcolor=""
+          iconsize="s"
+          iconwrapclassname="iconWrap"
+        >
+          personalOffice.balance.sw.deposit.forms.attentionMessage
+        </div>
+      </div>
+    </div>
+    <div
+      carouselwrapper="[object Object]"
+      data-testid="carousel"
+      extraconfig="[object Object]"
+    />
+    <div>
+      children
+    </div>
+  </div>
+</div>
+`;

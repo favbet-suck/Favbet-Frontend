@@ -1,0 +1,118 @@
+.id {
+  min-width: 149px;
+}
+
+.status {
+  min-width: 131px;
+}
+
+.wallet {
+  min-width: 161px;
+}
+
+.amount {
+  min-width: 113px;
+}
+
+.date {
+  min-width: 143px;
+}
+
+.secretCode {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.serviceName {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.showMoreButtonWrapper {
+  min-height: 36px;
+}
+
+.showMoreButton {
+  margin: 0 auto;
+}
+
+.table {
+  margin-top: 20px;
+  margin-bottom: 40px;
+  border-spacing: 0;
+  border-collapse: unset;
+}
+
+.table tr,
+.table td {
+  padding: 0 !important;
+}
+
+.tHeadRow {
+  height: 28px;
+}
+
+.tHeadCell {
+  background-color: transparent;
+}
+
+.tHeadCell::after,
+.cell::after {
+  display: none !important;
+}
+
+.tHeadCell:not(:last-child):after {
+  display: none;
+}
+
+.row {
+  position: relative;
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.row > td > div {
+  background-color: var(--po_bg_body);
+}
+
+.primary > td > div {
+  background-color: var(--po_bg_color_5);
+}
+
+.cell {
+  padding-inline-start: 0 !important;
+  padding-inline-end: 0 !important;
+  background-color: inherit;
+}
+
+.cell:not(:last-child):after {
+  display: none;
+}
+
+.receiptOrCancelTransaction {
+  min-width: 70px;
+}
+
+.receiptOrCancelTransaction > div {
+  min-width: 70px;
+  padding: 0 !important;
+}
+@media (--tablet) {
+
+  .id {
+    min-width: auto;
+  }
+
+  .status {
+    min-width: auto;
+  }
+
+  .wallet {
+    min-width: auto;
+  }
+
+  .amount {
+    min-width: auto;
+  }
+
+  .date {
+    min-width: auto;
+  }
+}

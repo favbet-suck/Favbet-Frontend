@@ -1,0 +1,119 @@
+.wrapper {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  max-width: 550px;
+  height: calc(100dvh - env(safe-area-inset-bottom));
+  margin-inline: auto;
+  padding: 0 var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-ms);
+  overflow-y: auto;
+}
+
+.wrapperVisibleMobile {
+  overflow-y: visible;
+}
+
+.globalWrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: var(--b-spacing-m) 0 0;
+  background-color: var(--bg_color_1);
+}
+
+.shadowTop::before {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  height: 64px;
+  background: linear-gradient(
+    to bottom,
+    rgba(20, 20, 26, 1) 0%,
+    rgba(20, 20, 26, 0) 100%
+  );
+  pointer-events: none;
+  inset: var(--b-spacing-m) 0 auto 0;
+}
+
+.shadowBottom::after {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  height: 64px;
+  background: linear-gradient(
+    to top,
+    rgba(20, 20, 26, 1) 0%,
+    rgba(20, 20, 26, 0) 100%
+  );
+  pointer-events: none;
+  inset: auto 0 var(--b-spacing-ms) 0;
+}
+
+.modal {
+  padding: 0 var(--b-spacing-m);
+  transition:
+    filter 0.2s ease-in-out,
+    opacity 0.2s ease-in-out;
+  opacity: 0.6;
+  pointer-events: none;
+  filter: blur(4px);
+}
+
+.currencySelectWrapper {
+  position: sticky;
+  z-index: 1;
+  top: calc(-1 * var(--b-spacing-xxs));
+  padding-bottom: var(--b-spacing-m);
+  background-color: var(--bg_color_1);
+}
+
+.currencySelectTitle {
+  line-height: 17px;
+}
+
+.closeButton {
+  display: grid;
+  position: absolute;
+  right: calc(-1 * var(--b-spacing-m));
+  width: 44px;
+  height: 44px;
+  place-items: center;
+}
+
+.switcherWrapper {
+  position: static;
+  align-items: center;
+  width: 90%;
+}
+
+@media (--desktop) {
+
+  .currencySelectWrapper {
+    padding-bottom: var(--b-spacing-ms);
+    background-color: var(--body_color_1);
+  }
+
+  .globalWrapper {
+    width: 470px;
+    height: unset;
+    padding: var(--b-spacing-ms) 0;
+    background-color: var(--body_color_1);
+  }
+
+  .wrapper {
+    padding: 0 var(--b-spacing-ms);
+  }
+
+  .closeButton {
+    display: none;
+  }
+
+  .shadowBottom::after {
+    inset: auto 0 calc(var(--b-spacing-ms) - 1px) 0;
+  }
+
+  .switcherWrapper {
+    width: 100%;
+  }
+}

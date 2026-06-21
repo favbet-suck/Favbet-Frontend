@@ -1,0 +1,31 @@
+.wrapperRow {
+  flex-direction: column;
+  align-items: center;
+  padding: var(--b-spacing-ms) 0 var(--b-spacing-m);
+  gap: var(--b-spacing-s);
+}
+
+.timerTitle {
+  opacity: 0.8;
+}
+
+.timerWrapper {
+  gap: var(--b-spacing-xs);
+  margin-bottom: var(--b-spacing-s);
+}
+
+.timerBackground {
+  width: 40px;
+  padding: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-l);
+  background-color: var(--po_txt_color_1);
+  text-align: center;
+  white-space: nowrap;
+}
+
+@media (--tabletS), (--mobile) {
+
+  .wrapperRow {
+    padding: 0;
+  }
+}

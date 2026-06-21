@@ -1,0 +1,834 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "instant-games",
+      "pageTitle": "Instant Games",
+      "pageTitleTranslation": "page.name.casino",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/instant-games/",
+          "end": true
+        },
+        {
+          "path": "/instant-games/:categoryId/",
+          "end": true
+        },
+        {
+          "path": "/instant-games/:providerId/all/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn70_30OneColumnFullHd",
+      "columns": [
+        [
+          "ff306a3b-7e72-41ea-b6d3-6a01533fee58"
+        ],
+        [
+          "c352ddd4-147e-4f81-a58b-e3bcb502bdb5"
+        ],
+        [
+          "3d6584ec-8b92-4c33-a897-38cf56b172c6",
+          "f9c41102-fa49-481d-9a2d-67ba255e4aac"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "f9c41102-fa49-481d-9a2d-67ba255e4aac": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "f9c41102-fa49-481d-9a2d-67ba255e4aac",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-bread-crumbs-microdata",
+        "id": "f9c41102-fa49-481d-9a2d-67ba255e4aac"
+      },
+      "ff306a3b-7e72-41ea-b6d3-6a01533fee58": {
+        "target": [
+          "page"
+        ],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "350px",
+          "navigation": {
+            "arrows": true,
+            "dots": {
+              "background": false,
+              "position": "outside"
+            }
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": true,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "c7bc9f89-a030-465d-aa15-22e2d4f21137",
+              "name": "Player, are you ready?providers",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/player.are.you.ready/4week/provider.banner/1852x350_desktop_en.jpg",
+              "defaultImageLinkDark": "/minio/casino.banners/promo/favbet/player.are.you.ready/4week/provider.banner/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/player.are.you.ready/4week/provider.banner/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/promo/favbet/player.are.you.ready/4week/provider.banner/1852x350_desktop_ua.jpg"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/ready_player_tour/",
+              "userSegments": [],
+              "from": "2024-04-08T00:00:00.000Z",
+              "to": "2024-04-14T23:59:00.000Z"
+            },
+            {
+              "id": "047321d5-c436-4e95-9a56-f8e98032d7cc",
+              "name": "Player, are you ready?",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/1banner/1852x350_desktop_en.jpg",
+              "defaultImageLinkDark": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/1banner/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/1banner/1852x350_desktop_ua1.jpg",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/1banner/1852x350_desktop_ua1.jpg"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/ready_player_tour/",
+              "userSegments": [],
+              "from": "2024-03-19T00:00:00.000Z",
+              "to": "2024-04-14T23:59:00.000Z"
+            },
+            {
+              "id": "3ef38942-d299-4abc-9c15-a7c1f0c4a5ac",
+              "name": "Player, are you ready?2",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/2banner/1852x350_desktop_en.jpg",
+              "defaultImageLinkDark": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/2banner/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/2banner/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/2banner/1852x350_desktop_ua.jpg"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/ready_player_tour/",
+              "userSegments": [],
+              "from": "2024-03-19T00:00:00.000Z",
+              "to": "2024-04-14T23:59:00.000Z"
+            },
+            {
+              "id": "1f19e3d4-c893-4917-b48e-0241d0f42a11",
+              "name": "Aviator",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/aviator/1852x350_desktop_en.png",
+              "defaultImageLinkDark": "/minio/casino.banners/instant.games/aviator/1852x350_desktop_en.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/aviator/1852x350_desktop_ua.png",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/instant.games/aviator/1852x350_desktop_ua.png"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/spribe/aviator/?playMode=real",
+              "userSegments": [],
+              "from": "2024-01-16T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "7fae2e35-6270-407a-ade0-c20da9b2a583",
+              "name": "Big Bass Crash",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/big.bass.crash/1852x350_desktop_en.png",
+              "defaultImageLinkDark": "/minio/casino.banners/instant.games/big.bass.crash/1852x350_desktop_en.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/big.bass.crash/1852x350_desktop_ua.png",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/instant.games/big.bass.crash/1852x350_desktop_ua.png"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/pragmatic-play/big-bass-crash/?playMode=real",
+              "userSegments": [],
+              "from": "2024-01-16T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "d3d71578-d776-42eb-9146-5411f8c23547",
+              "name": "Jackpot",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/jackpot/favbet.jackpot.2024/1852x350_desktop_en.png",
+              "defaultImageLinkDark": "/minio/casino.banners/promo/favbet/jackpot/favbet.jackpot.2024/1852x350_desktop_en.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/jackpot/favbet.jackpot.2024/1852x350_desktop_ua.png",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/promo/favbet/jackpot/favbet.jackpot.2024/1852x350_desktop_ua.png"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/favbet_jackpot/",
+              "userSegments": [],
+              "from": "2024-01-17T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "015bec1a-01a4-4046-b0ef-5cffa676453b",
+              "name": "Aviatrix",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/aviatrix/aviatrix.game/new2024.update.march/1852x350_desktop_en.jpg",
+              "defaultImageLinkDark": "/minio/casino.banners/instant.games/aviatrix/aviatrix.game/new2024.update.march/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/aviatrix/aviatrix.game/new2024.update.march/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/instant.games/aviatrix/aviatrix.game/new2024.update.march/1852x350_desktop_ua.jpg"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/aviatrix/aviatrix/?playMode=real",
+              "userSegments": [],
+              "from": "2024-01-16T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "928a226b-5fb3-4158-bf50-ad4d5b794ccb",
+              "name": "LIMBO RIDER",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/turbogames/limbo.rider/1852x350_desktop_en.png",
+              "defaultImageLinkDark": "/minio/casino.banners/instant.games/turbogames/limbo.rider/1852x350_desktop_en.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/turbogames/limbo.rider/1852x350_desktop_ua.png",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/instant.games/turbogames/limbo.rider/1852x350_desktop_ua.png"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/turbo-games/limbo-rider/?playMode=real",
+              "userSegments": [],
+              "from": "2024-01-17T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "0d332912-550f-4acf-98d4-e7c8f5405b83",
+              "name": "DOODLE CRASH",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/barbarabang/doodle.crash/1852x350_desktop_en.jpg",
+              "defaultImageLinkDark": "/minio/casino.banners/instant.games/barbarabang/doodle.crash/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/barbarabang/doodle.crash/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/instant.games/barbarabang/doodle.crash/1852x350_desktop_ua.jpg"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/barbara-bang/doodle-crash/?playMode=real",
+              "userSegments": [],
+              "from": "2024-01-17T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "db4d6db2-fa0c-461d-a407-ac0861dd4816",
+              "name": "Need For X",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/need.for.x/1852x350_desktop_en.jpg",
+              "defaultImageLinkDark": "/minio/casino.banners/instant.games/need.for.x/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/need.for.x/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/instant.games/need.for.x/1852x350_desktop_ua.jpg"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/onlyplay/need-for-x/?playMode=real",
+              "userSegments": [],
+              "from": "2024-01-19T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "e101110d-3611-4557-8917-f0a95b6fca05",
+              "name": "AERO",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/turbo.games/aero/1852x350_desktop_eng@2x.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/game.promo/turbo.games/aero/1852x350_desktop_ukr@2x.png",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/turbo-games/aero/?playMode=real",
+              "userSegments": [],
+              "from": "2023-08-07T00:00:00.000Z",
+              "to": "2024-01-16T23:59:00.000Z"
+            },
+            {
+              "id": "1e5e1961-8962-41da-9579-1414a12e45b9",
+              "name": "Bayraktar",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/bayraktar/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/bayraktar/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/turbo-games/bayraktar/?playMode=real",
+              "userSegments": [],
+              "from": "2023-07-25T00:00:00.000Z",
+              "to": "2024-01-16T23:59:00.000Z"
+            },
+            {
+              "id": "9d3e126f-99ea-441b-bc38-79a45eb9cde3",
+              "name": "Xride",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/xride/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/xride/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/egt-digital/xride/?playMode=real",
+              "userSegments": [],
+              "from": "2023-07-25T00:00:00.000Z",
+              "to": "2024-01-16T23:59:00.000Z"
+            },
+            {
+              "id": "1957080f-fd16-4cd5-b24c-0ddc2c286782",
+              "name": "Rocket bang",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/rocket.bang/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/rocket.bang/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/barbara-bang/rocket-bang/?playMode=real",
+              "userSegments": [],
+              "from": "2023-07-25T00:00:00.000Z",
+              "to": "2024-01-16T23:59:00.000Z"
+            }
+          ]
+        },
+        "id": "ff306a3b-7e72-41ea-b6d3-6a01533fee58",
+        "_id": "ff306a3b-7e72-41ea-b6d3-6a01533fee58"
+      },
+      "3d6584ec-8b92-4c33-a897-38cf56b172c6": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "_id": "3d6584ec-8b92-4c33-a897-38cf56b172c6",
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "instantGames",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "instant_casino_feed",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/lobbyinstant.png",
+            "lobbyActive": "/minio/games/categories-icons/lobbyinstantActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favorites.png",
+            "recentlyPlayed": "/",
+            "recentlyPlayedActive": "/",
+            "recommended": "/minio/games/categories-icons/recommended.png",
+            "recommendedActive": "/minio/games/categories-icons/recommendedActive.png"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "/",
+          "showRecommendedCategory": true,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": true,
+          "inhouseJackpotImage": "/",
+          "showJackpotTickers": false,
+          "showAnimation": false,
+          "showTags": false,
+          "showProvidersTags": false,
+          "showGameNames": false,
+          "showInstaGamesView": true,
+          "categoriesRows": [
+            {
+              "rows": 3,
+              "categoryName": "hot"
+            }
+          ],
+          "positionRecommendedCategory": 2
+        },
+        "type": "casino-games",
+        "id": "3d6584ec-8b92-4c33-a897-38cf56b172c6"
+      },
+      "c352ddd4-147e-4f81-a58b-e3bcb502bdb5": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "c352ddd4-147e-4f81-a58b-e3bcb502bdb5",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-in-house-jackpot-in-banner",
+        "id": "c352ddd4-147e-4f81-a58b-e3bcb502bdb5"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "d0566bb2-28e7-4b06-809d-1e0acc908673",
+          "35249491-64f2-430b-b31b-eb19987392f7",
+          "fd16b625-c2e7-4493-82f4-fee3c4fa8dd9"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "35249491-64f2-430b-b31b-eb19987392f7": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "instantGames",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "instant_casino_feed",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/instant.png",
+            "lobbyActive": "/minio/games/categories-icons/instantActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favorites.png",
+            "recentlyPlayed": "/",
+            "recentlyPlayedActive": "/",
+            "recommended": "/minio/games/categories-icons/recommended.png",
+            "recommendedActive": "/minio/games/categories-icons/recommendedActive.png"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "/",
+          "showRecommendedCategory": true,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": true,
+          "inhouseJackpotImage": "/minio/jackpot/jackpot-in-house-mobile.png",
+          "showJackpotTickers": false,
+          "showAnimation": false,
+          "showTags": false,
+          "showProvidersTags": false,
+          "showGameNames": false,
+          "showInstaGamesView": true,
+          "positionRecommendedCategory": 2
+        },
+        "type": "casino-games",
+        "id": "35249491-64f2-430b-b31b-eb19987392f7",
+        "_id": "35249491-64f2-430b-b31b-eb19987392f7"
+      },
+      "fd16b625-c2e7-4493-82f4-fee3c4fa8dd9": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-bread-crumbs-microdata",
+        "id": "fd16b625-c2e7-4493-82f4-fee3c4fa8dd9",
+        "_id": "fd16b625-c2e7-4493-82f4-fee3c4fa8dd9"
+      },
+      "d0566bb2-28e7-4b06-809d-1e0acc908673": {
+        "target": [
+          "page"
+        ],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "arrows": false,
+            "dots": false
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": true,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "c7bc9f89-a030-465d-aa15-22e2d4f21137",
+              "name": "Player, are you ready?providers",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/player.are.you.ready/4week/provider.banner/1852x350_desktop_en.jpg",
+              "defaultImageLinkDark": "/minio/casino.banners/promo/favbet/player.are.you.ready/4week/provider.banner/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/player.are.you.ready/4week/provider.banner/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/promo/favbet/player.are.you.ready/4week/provider.banner/1852x350_desktop_ua.jpg"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/ready_player_tour/",
+              "userSegments": [],
+              "from": "2024-04-08T00:00:00.000Z",
+              "to": "2024-04-14T23:59:00.000Z"
+            },
+            {
+              "id": "047321d5-c436-4e95-9a56-f8e98032d7cc",
+              "name": "Player, are you ready?",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/1banner/1852x350_desktop_en.jpg",
+              "defaultImageLinkDark": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/1banner/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/1banner/1852x350_desktop_ua1.jpg",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/1banner/1852x350_desktop_ua1.jpg"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/ready_player_tour/",
+              "userSegments": [],
+              "from": "2024-03-19T00:00:00.000Z",
+              "to": "2024-04-14T23:59:00.000Z"
+            },
+            {
+              "id": "3ef38942-d299-4abc-9c15-a7c1f0c4a5ac",
+              "name": "Player, are you ready?2",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/2banner/1852x350_desktop_en.jpg",
+              "defaultImageLinkDark": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/2banner/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/2banner/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/promo/favbet/player.are.you.ready/3week/2banner/1852x350_desktop_ua.jpg"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/ready_player_tour/",
+              "userSegments": [],
+              "from": "2024-03-19T00:00:00.000Z",
+              "to": "2024-04-14T23:59:00.000Z"
+            },
+            {
+              "id": "1f19e3d4-c893-4917-b48e-0241d0f42a11",
+              "name": "Aviator",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/aviator/1852x350_desktop_en.png",
+              "defaultImageLinkDark": "/minio/casino.banners/instant.games/aviator/1852x350_desktop_en.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/aviator/1852x350_desktop_ua.png",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/instant.games/aviator/1852x350_desktop_ua.png"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/spribe/aviator/?playMode=real",
+              "userSegments": [],
+              "from": "2024-01-16T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "7fae2e35-6270-407a-ade0-c20da9b2a583",
+              "name": "Big Bass Crash",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/big.bass.crash/1852x350_desktop_en.png",
+              "defaultImageLinkDark": "/minio/casino.banners/instant.games/big.bass.crash/1852x350_desktop_en.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/big.bass.crash/1852x350_desktop_ua.png",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/instant.games/big.bass.crash/1852x350_desktop_ua.png"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/pragmatic-play/big-bass-crash/?playMode=real",
+              "userSegments": [],
+              "from": "2024-01-16T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "d3d71578-d776-42eb-9146-5411f8c23547",
+              "name": "Jackpot",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/jackpot/favbet.jackpot.2024/1852x350_desktop_en.png",
+              "defaultImageLinkDark": "/minio/casino.banners/promo/favbet/jackpot/favbet.jackpot.2024/1852x350_desktop_en.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/promo/favbet/jackpot/favbet.jackpot.2024/1852x350_desktop_ua.png",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/promo/favbet/jackpot/favbet.jackpot.2024/1852x350_desktop_ua.png"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/favbet_jackpot/",
+              "userSegments": [],
+              "from": "2024-01-17T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "015bec1a-01a4-4046-b0ef-5cffa676453b",
+              "name": "Aviatrix",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/aviatrix/aviatrix.game/new2024.update.march/1852x350_desktop_en.jpg",
+              "defaultImageLinkDark": "/minio/casino.banners/instant.games/aviatrix/aviatrix.game/new2024.update.march/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/aviatrix/aviatrix.game/new2024.update.march/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/instant.games/aviatrix/aviatrix.game/new2024.update.march/1852x350_desktop_ua.jpg"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/aviatrix/aviatrix/?playMode=real",
+              "userSegments": [],
+              "from": "2024-01-16T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "928a226b-5fb3-4158-bf50-ad4d5b794ccb",
+              "name": "LIMBO RIDER",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/turbogames/limbo.rider/1852x350_desktop_en.png",
+              "defaultImageLinkDark": "/minio/casino.banners/instant.games/turbogames/limbo.rider/1852x350_desktop_en.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/turbogames/limbo.rider/1852x350_desktop_ua.png",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/instant.games/turbogames/limbo.rider/1852x350_desktop_ua.png"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/turbo-games/limbo-rider/?playMode=real",
+              "userSegments": [],
+              "from": "2024-01-17T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "0d332912-550f-4acf-98d4-e7c8f5405b83",
+              "name": "DOODLE CRASH",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/barbarabang/doodle.crash/1852x350_desktop_en.jpg",
+              "defaultImageLinkDark": "/minio/casino.banners/instant.games/barbarabang/doodle.crash/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/barbarabang/doodle.crash/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/instant.games/barbarabang/doodle.crash/1852x350_desktop_ua.jpg"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/barbara-bang/doodle-crash/?playMode=real",
+              "userSegments": [],
+              "from": "2024-01-17T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "db4d6db2-fa0c-461d-a407-ac0861dd4816",
+              "name": "Need For X",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/need.for.x/1852x350_desktop_en.jpg",
+              "defaultImageLinkDark": "/minio/casino.banners/instant.games/need.for.x/1852x350_desktop_en.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/need.for.x/1852x350_desktop_ua.jpg",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino.banners/instant.games/need.for.x/1852x350_desktop_ua.jpg"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/onlyplay/need-for-x/?playMode=real",
+              "userSegments": [],
+              "from": "2024-01-19T00:00:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "e101110d-3611-4557-8917-f0a95b6fca05",
+              "name": "AERO",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/turbo.games/aero/1852x350_desktop_eng@2x.png",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/game.promo/turbo.games/aero/1852x350_desktop_ukr@2x.png",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/turbo-games/aero/?playMode=real",
+              "userSegments": [],
+              "from": "2023-08-07T00:00:00.000Z",
+              "to": "2024-01-16T23:59:00.000Z"
+            },
+            {
+              "id": "1e5e1961-8962-41da-9579-1414a12e45b9",
+              "name": "Bayraktar",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/bayraktar/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/bayraktar/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/turbo-games/bayraktar/?playMode=real",
+              "userSegments": [],
+              "from": "2023-07-25T00:00:00.000Z",
+              "to": "2024-01-16T23:59:00.000Z"
+            },
+            {
+              "id": "9d3e126f-99ea-441b-bc38-79a45eb9cde3",
+              "name": "Xride",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/xride/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/xride/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/egt-digital/xride/?playMode=real",
+              "userSegments": [],
+              "from": "2023-07-25T00:00:00.000Z",
+              "to": "2024-01-16T23:59:00.000Z"
+            },
+            {
+              "id": "1957080f-fd16-4cd5-b24c-0ddc2c286782",
+              "name": "Rocket bang",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/instant.games/rocket.bang/1852x350_desktop_eng@2x.jpg",
+              "images": [
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino.banners/instant.games/rocket.bang/1852x350_desktop_ukr@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/instant-games/show-game/barbara-bang/rocket-bang/?playMode=real",
+              "userSegments": [],
+              "from": "2023-07-25T00:00:00.000Z",
+              "to": "2024-01-16T23:59:00.000Z"
+            }
+          ]
+        },
+        "id": "d0566bb2-28e7-4b06-809d-1e0acc908673",
+        "_id": "d0566bb2-28e7-4b06-809d-1e0acc908673"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  }
+}

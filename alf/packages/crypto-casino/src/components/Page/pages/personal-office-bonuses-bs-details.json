@@ -1,0 +1,49 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["user"],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [["personal-office-menu-1"], ["bs-bonus-details-2"]]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "bs-bonus-details-2": {
+        "type": "bs-bonus-details",
+        "config": {
+          "isHeaderBackShow": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [["bs-bonus-details-2"]]
+    },
+    "components": {
+      "bs-bonus-details-2": {
+        "type": "bs-bonus-details",
+        "config": {
+          "isHeaderBackShow": true
+        }
+      }
+    }
+  }
+}

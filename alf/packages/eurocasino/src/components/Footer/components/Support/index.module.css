@@ -1,0 +1,16 @@
+.supportColumn {
+  flex-basis: 30%;
+}
+
+.supportItem {
+  display: flex;
+  gap: var(--b-spacing-s);
+  cursor: pointer;
+}
+
+@media (min-width: 1180px) {
+
+  .supportColumn {
+    flex-basis: auto;
+  }
+}

@@ -1,0 +1,28 @@
+.wrapper {
+  z-index: 4;
+  padding: var(--b-spacing-xs) var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-xs) var(--b-spacing-s);
+  }
+}
+
+.error {
+  background-color: var(--state_error);
+}
+
+.success {
+  background-color: var(--state_success);
+}
+
+.info {
+  background-color: var(--state_info);
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-inline-end: var(--b-spacing-xs);
+}

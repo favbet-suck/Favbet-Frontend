@@ -1,0 +1,5 @@
+.wrapper {
+  align-items: center;
+  margin-right: var(--b-spacing-s);
+  gap: var(--b-spacing-s);
+}

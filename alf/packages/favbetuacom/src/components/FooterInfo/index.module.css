@@ -1,0 +1,11 @@
+.image {
+  display: none;
+}
+
+:global(.dark) .imageDark {
+  display: block;
+}
+
+:global(.light) .imageLight {
+  display: block;
+}

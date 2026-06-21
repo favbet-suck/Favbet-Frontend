@@ -1,0 +1,25 @@
+.wrapper {
+  width: 100%;
+}
+
+.accordionHeader {
+  padding-right: var(--b-spacing-m);
+  padding-left: var(--b-spacing-m);
+  box-shadow: none;
+}
+
+.accordionContainer {
+  background-color: var(--line_bg_6);
+}
+
+.sliderContainer {
+
+  * > *:only-child {
+    flex: 1;
+  }
+}
+
+.tipsCarousel {
+  height: auto;
+  padding: var(--b-spacing-s);
+}

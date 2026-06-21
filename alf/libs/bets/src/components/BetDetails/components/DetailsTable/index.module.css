@@ -1,0 +1,34 @@
+.table tbody td {
+  height: 60px;
+}
+
+.undefined {
+  color: var(--state_info);
+}
+
+.lose {
+  color: var(--state_error);
+}
+
+.win {
+  color: var(--state_success);
+}
+
+.return {
+  color: var(--state_warning);
+}
+
+.eventDetails {
+  align-items: flex-start;
+}
+
+@media (--tablet) {
+
+  .number,
+  .event,
+  .result,
+  .bet,
+  .coef {
+    min-width: auto;
+  }
+}

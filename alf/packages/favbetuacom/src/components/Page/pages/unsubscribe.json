@@ -1,0 +1,44 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": true,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "unsubscribe-1"
+        ]
+      ]
+    },
+    "components": {
+      "unsubscribe-1": {
+        "type": "email-unsubscribe",
+        "config": {}
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "unsubscribe-1"
+        ]
+      ]
+    },
+    "components": {
+      "unsubscribe-1": {
+        "type": "email-unsubscribe",
+        "config": {}
+      }
+    }
+  }
+}

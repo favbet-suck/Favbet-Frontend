@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PaymentSystemResultForm should render the form with hidden inputs 1`] = `
+<div>
+  <form
+    accept-charset="utf-8"
+    action="/test-action"
+    method="POST"
+    target=""
+  >
+    <input
+      name="name"
+      type="hidden"
+      value="John"
+    />
+    <input
+      name="lastName"
+      type="hidden"
+      value="O'Brien"
+    />
+  </form>
+</div>
+`;

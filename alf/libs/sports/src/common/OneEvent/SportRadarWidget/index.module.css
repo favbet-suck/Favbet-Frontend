@@ -1,0 +1,8 @@
+.widgetContainer {
+  z-index: 0;
+  border-bottom: var(--b-border-width-s) solid var(--line_border);
+}
+
+.widgetContainer button {
+  margin: 0;
+}

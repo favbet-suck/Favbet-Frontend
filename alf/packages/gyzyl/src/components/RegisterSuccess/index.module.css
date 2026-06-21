@@ -1,0 +1,20 @@
+.wrapper {
+  width: 100%;
+  max-width: 426px;
+}
+
+.continueButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 54px;
+  padding: 0 var(--b-spacing-m);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--btn_primary_bg_color_1);
+  color: var(--btn_primary_txt_color_1);
+  font-size: var(--b-font-size-xl);
+}
+
+.stepperWrapperClassName {
+  height: 100%;
+}

@@ -1,0 +1,100 @@
+.mobileAppsWrapper {
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mobileApps {
+  align-items: center;
+}
+
+.mobileAppsTitle {
+  color: #33ff33;
+}
+
+.mobileAppsTitleWrapper {
+  text-align: center;
+}
+
+.appsWrapper {
+  position: relative;
+}
+
+.mark {
+  display: none;
+  position: absolute;
+  top: -20px;
+  right: -22px;
+  padding: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--bg_color_4);
+  white-space: nowrap;
+}
+
+.showMark {
+  display: block;
+}
+
+.appInPhone {
+  margin-top: var(--b-spacing-ms);
+}
+
+.infoIconWrapper {
+  position: absolute;
+  top: -8px;
+  right: -40px;
+  padding: var(--b-spacing-s);
+  cursor: pointer;
+}
+
+.infoIconWrapper:hover + .mark {
+  display: block;
+}
+
+.socialMediaWrapper {
+  display: none;
+}
+
+.fsBonus {
+  align-items: center;
+  margin-top: var(--b-spacing-m);
+  padding: var(--b-spacing-xs);
+  gap: var(--b-spacing-s);
+}
+
+@media (min-width: 1180px) {
+
+  .appInPhone {
+    position: absolute;
+    right: -320px;
+    bottom: -32px;
+    margin-top: 0;
+  }
+
+  .mobileAppsWrapper {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .mobileAppsTitleWrapper {
+    text-align: start;
+  }
+
+  .br {
+    display: none;
+  }
+
+  .mark {
+    right: unset;
+    left: 294px;
+  }
+
+  .socialMediaWrapper {
+    display: block;
+  }
+
+  .mobileApps {
+    align-items: flex-start;
+  }
+}

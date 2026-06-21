@@ -1,0 +1,28 @@
+.jackpotsCarousel {
+  width: 100%;
+  height: 100%;
+}
+
+.sliderArrow {
+  position: absolute;
+  z-index: 10;
+  top: 0;
+  bottom: 0;
+  align-items: center;
+  width: 32px;
+  height: 44px;
+  margin: auto;
+  padding: var(--b-spacing-m) var(--b-spacing-s);
+  border-radius: 2px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.sliderArrow path {
+  fill: var(--txt_color_4);
+}
+
+.sliderArrowRight {
+  right: 0;
+  transform: rotate(180deg);
+}

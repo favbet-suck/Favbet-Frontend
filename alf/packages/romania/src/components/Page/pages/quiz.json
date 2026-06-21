@@ -1,0 +1,51 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": []
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "quiz-1"
+        ]
+      ]
+    },
+    "components": {
+      "quiz-1": {
+        "type": "casino-game-container",
+        "config": {
+          "launchGameId": 973,
+          "gameCode": "virtual-iksariquiz",
+          "provider": "virtual-games-iksariquiz",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "quiz-1"
+        ]
+      ]
+    },
+    "components": {
+      "quiz-1": {
+        "type": "casino-game-container",
+        "config": {
+          "launchGameId": 973,
+          "gameCode": "virtual-iksariquiz",
+          "provider": "virtual-games-iksariquiz",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  }
+}

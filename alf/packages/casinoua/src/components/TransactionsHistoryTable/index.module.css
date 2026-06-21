@@ -1,0 +1,90 @@
+.id {
+  min-width: 149px;
+}
+
+.status {
+  min-width: 131px;
+}
+
+.wallet {
+  min-width: 161px;
+}
+
+.amount {
+  min-width: 113px;
+}
+
+.date {
+  min-width: 143px;
+}
+
+.secretCode {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.serviceName {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.showMoreButtonWrapper {
+  min-height: 36px;
+}
+
+.showMoreButton {
+  margin: 0 auto;
+}
+
+.table {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  border-collapse: separate;
+}
+
+.tHeadCell {
+  background-color: transparent;
+}
+
+.tHeadCell:not(:last-child):after {
+  display: none;
+}
+
+.row {
+  position: relative;
+  background-color: var(--po_bg_body);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.primary {
+  background-color: var(--po_bg_color_5);
+}
+
+.cell {
+  border-top: var(--b-border-width-xs) solid var(--po_txt_color_3);
+}
+
+.cell:not(:last-child):after {
+  display: none;
+}
+
+@media (--tablet) {
+
+  .id {
+    min-width: auto;
+  }
+
+  .status {
+    min-width: auto;
+  }
+
+  .wallet {
+    min-width: auto;
+  }
+
+  .amount {
+    min-width: auto;
+  }
+
+  .date {
+    min-width: auto;
+  }
+}

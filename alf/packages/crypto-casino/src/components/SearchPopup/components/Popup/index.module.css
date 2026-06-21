@@ -1,0 +1,50 @@
+.drawerWrapper {
+  padding: var(--b-spacing-m) 0 0;
+}
+
+.drawerHeader {
+  padding: 0 var(--b-spacing-m);
+}
+
+.drawerBody {
+  min-height: 300px;
+  overflow-y: unset;
+}
+
+.popupContent {
+  gap: var(--b-spacing-m);
+  margin-top: var(--b-spacing-m);
+}
+
+.resultContent {
+  flex-direction: column;
+  padding: 0 var(--b-spacing-m);
+  overflow-y: auto;
+}
+
+@media (--desktop) {
+
+  .drawerWrapper {
+    width: 90%;
+    max-width: 1200px;
+    height: auto;
+    padding: var(--b-spacing-l) 0;
+  }
+
+  .drawerHeader {
+    padding: 0 var(--b-spacing-l);
+  }
+
+  .drawerTitle {
+    font-size: var(--b-font-size-xxl);
+  }
+
+  .resultContent {
+    padding: 0 var(--b-spacing-l);
+  }
+
+  .popupContent {
+    gap: var(--b-spacing-ms);
+    margin-top: var(--b-spacing-ms);
+  }
+}

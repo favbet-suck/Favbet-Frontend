@@ -1,0 +1,20 @@
+.categoriesWrapper {
+  width: 100%;
+  max-width: 1366px;
+  margin: 0 auto;
+}
+
+@media (--mobileTablet) {
+
+  .categoriesWrapper {
+    width: 100vw;
+    border-radius: unset;
+  }
+}
+
+@media (--desktop) {
+
+  .categoriesWrapper {
+    padding: var(--b-spacing-ms) var(--b-spacing-xl);
+  }
+}

@@ -1,0 +1,5 @@
+.iframe {
+  min-height: var(--transaction-result-iframe-min-height, 120vh);
+  margin-top: var(--transaction-result-iframe-margin-top, var(--b-spacing-m));
+  color-scheme: var(--transaction-result-iframe-color-scheme, normal);
+}

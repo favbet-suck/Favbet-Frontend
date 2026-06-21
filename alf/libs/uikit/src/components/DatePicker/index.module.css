@@ -1,0 +1,112 @@
+.disabled {
+  cursor: default;
+}
+
+.datePickerWrapper {
+  position: relative;
+}
+
+.label {
+  color: var(--input_label_txt);
+}
+
+.label.secondary {
+  color: var(--input_02_label_txt);
+}
+
+.icon {
+  position: absolute;
+  margin: auto;
+  inset-inline-end: var(--date-picker-icon-padding-end, var(--b-font-size-xxs));
+  cursor: pointer;
+}
+
+.xs .icon {
+  top: var(--b-font-size-xxs);
+}
+
+.s .icon {
+  top: var(--b-font-size-s);
+}
+
+.m .icon {
+  top: var(--b-font-size-m);
+}
+
+.icon.s_xs {
+  top: calc(50% - 6px);
+}
+
+.icon.s_s {
+  top: calc(50% - 8px);
+}
+
+.icon.s_m {
+  top: calc(50% - 10px);
+}
+
+.icon.s_l {
+  top: calc(50% - 12px);
+}
+
+.icon.s_xl {
+  top: calc(50% - 16px);
+}
+
+.icon.s_2xl {
+  top: calc(50% - 18px);
+}
+
+.icon.s_3xl {
+  top: calc(50% - 21px);
+}
+
+.focus,
+.error,
+.success {
+  position: absolute;
+  content: '';
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: var(--b-border-width-s);
+  z-index: 1;
+  border-bottom-left-radius: var(--b-border-radius-xs);
+  border-bottom-right-radius: var(--b-border-radius-xs);
+}
+
+.focus {
+  background: var(--input_border_focus_1);
+}
+
+.error {
+  background: var(--input_border_error_1);
+}
+
+.success {
+  background: var(--input_border_success_1);
+}
+
+.default {
+  background: var(--input_border_focus_1);
+}
+
+.focus.secondary {
+  background: var(--input_02_border_focus_1);
+}
+
+.error.secondary {
+  background: var(--input_02_border_error_1);
+}
+
+.success.secondary {
+  background: var(--input_02_border_success_1);
+}
+
+.default.secondary {
+  background: var(--input_02_border_focus_1);
+}
+
+.datePickerWrapper .MuiPickersMonth-monthDisabled {
+  color: red !important;
+}

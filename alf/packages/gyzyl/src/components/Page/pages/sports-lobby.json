@@ -1,0 +1,90 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "sports",
+      "pageTitle": "sports",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "metaDescription": "head.descr",
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "e4df7cd4-6546-4f44-8503-49e774bcac4c"
+        ]
+      ]
+    },
+    "components": {
+      "e4df7cd4-6546-4f44-8503-49e774bcac4c": {
+        "type": "redirect",
+        "config": {
+          "link": "/sports",
+          "redirectLink": "/sports/sport"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "sports-book-teasers-3",
+          "presets-3",
+          "2578a96f-bbba-4835-b9f5-c30c51de2cc5",
+          "646dd434-3079-4b6b-beae-b25a409895ed",
+          "0d1d5ac2-85ff-43bc-928a-4ba47e88ea83",
+          "d2e6c520-99ed-4d88-8180-c09a51b556fe"
+        ]
+      ]
+    },
+    "components": {
+      "presets-3": {
+        "type": "sports-book-top-events-menu",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        }
+      },
+      "sports-book-teasers-3": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": []
+        }
+      },
+      "0d1d5ac2-85ff-43bc-928a-4ba47e88ea83": {
+        "type": "express-day-link",
+        "config": {}
+      },
+      "2578a96f-bbba-4835-b9f5-c30c51de2cc5": {
+        "type": "live-events-button",
+        "config": {
+          "isShowAll": true
+        }
+      },
+      "646dd434-3079-4b6b-beae-b25a409895ed": {
+        "type": "preMatch-sports-menu-slider",
+        "config": {
+          "showCategories": true,
+          "sportIds": []
+        }
+      },
+      "d2e6c520-99ed-4d88-8180-c09a51b556fe": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

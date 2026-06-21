@@ -1,0 +1,35 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`RegSecretQuestionSelect should render with empty options when secretQuestions is empty 1`] = `
+<div>
+  <select
+    data-testid="select"
+    name=""
+  />
+</div>
+`;
+
+exports[`RegSecretQuestionSelect should render with secret questions 1`] = `
+<div>
+  <select
+    data-testid="select"
+    name=""
+  >
+    <option
+      value="Your Name?"
+    >
+      register.secretQuestions.yourname
+    </option>
+    <option
+      value="Your Surname?"
+    >
+      register.secretQuestions.yoursurname
+    </option>
+    <option
+      value="Your Pet?"
+    >
+      register.secretQuestions.yourpet
+    </option>
+  </select>
+</div>
+`;

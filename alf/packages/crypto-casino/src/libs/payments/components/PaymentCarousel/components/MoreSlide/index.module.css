@@ -1,0 +1,45 @@
+.container {
+  height: 36px;
+  padding: 0 var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+  background: var(--sm_bg_color_1);
+  cursor: pointer;
+  gap: var(--b-spacing-xs);
+}
+
+.selected {
+  background: var(--sm_bg_color_3);
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  user-select: none;
+}
+
+.icon-1 {
+  z-index: 3;
+  margin-left: 0;
+}
+
+.icon-2 {
+  z-index: 2;
+  margin-left: -12px;
+}
+
+.icon-3 {
+  z-index: 1;
+  margin-left: -12px;
+}
+
+.moreText {
+  color: var(--sm_txt_color_2);
+  white-space: nowrap;
+}
+
+@media (--desktop) {
+
+  .container {
+    flex: 1;
+  }
+}

@@ -1,0 +1,52 @@
+.contactsWrapper {
+  justify-content: space-between;
+}
+
+.contactsTitle {
+  text-align: center;
+}
+
+.contactsItem {
+  display: flex;
+  gap: var(--b-spacing-s);
+  cursor: pointer;
+}
+
+.contactsItem:hover {
+  opacity: 0.8;
+}
+
+@media (min-width: 481px) {
+
+  .contactsWrapper {
+    flex-direction: column;
+    justify-content: start;
+    gap: var(--b-spacing-ms);
+  }
+
+  .contactsTitle {
+    text-align: left;
+  }
+}
+
+@media (min-width: 1180px) {
+
+  .contactsWrapper {
+    flex-basis: 20%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-top: 0;
+  }
+
+  .contactsItem {
+    margin: 0;
+  }
+
+  .contactsBlock {
+    flex-direction: column;
+    margin-top: var(--b-spacing-ms);
+    gap: var(--b-spacing-s);
+  }
+}

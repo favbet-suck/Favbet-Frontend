@@ -1,0 +1,15 @@
+.mobileCategoriesBlock {
+  flex-grow: 1;
+  overflow-y: hidden;
+}
+
+.categoriesOverflow {
+  flex-direction: column;
+  padding-top: var(--b-spacing-xs);
+  overflow-y: auto;
+  scrollbar-width: none; /* hide scroll bar for Firefox */
+}
+
+.categoriesOverflow::-webkit-scrollbar {
+  display: none;
+}

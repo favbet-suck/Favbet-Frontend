@@ -1,0 +1,41 @@
+{
+  "general": {
+    "pageConfig": {
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "kwizbot"
+        ]
+      ]
+    },
+    "components": {
+      "kwizbot": {
+        "type": "kwizbot",
+        "config": {}
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "kwizbot"
+        ]
+      ]
+    },
+    "components": {
+      "kwizbot": {
+        "type": "kwizbot",
+        "config": {}
+      }
+    }
+  }
+}

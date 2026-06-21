@@ -1,0 +1,67 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/DocumentDatePicker should render with date 1`] = `
+<div>
+  <input
+    cancellabel="datePicker.cancel"
+    class="input"
+    date="Invalid Date"
+    dropdownmode="select"
+    error=""
+    format="yyyy/MM/DD"
+    label="_undefined"
+    maxdate="Invalid Date"
+    maxdatemessage="datePicker.error.dateAfterMaximalDate"
+    mindate="Invalid Date"
+    mindatemessage="datePicker.error.dateBeforeMinimalDate"
+    name="1980/05/23"
+    oklabel="datePicker.ok"
+    placeholder="_undefined"
+    rules="[object Object]"
+    value="_undefined"
+  />
+</div>
+`;
+
+exports[`forms/src/components/DocumentDatePicker should render with label 1`] = `
+<div>
+  <input
+    cancellabel="datePicker.cancel"
+    class="input"
+    dropdownmode="select"
+    error=""
+    format="yyyy/MM/DD"
+    label="test_undefined"
+    maxdate="Invalid Date"
+    maxdatemessage="datePicker.error.dateAfterMaximalDate"
+    mindate="Invalid Date"
+    mindatemessage="datePicker.error.dateBeforeMinimalDate"
+    name=""
+    oklabel="datePicker.ok"
+    placeholder="_undefined"
+    rules="[object Object]"
+    value="test_undefined"
+  />
+</div>
+`;
+
+exports[`forms/src/components/DocumentDatePicker should render without props 1`] = `
+<div>
+  <input
+    cancellabel="datePicker.cancel"
+    dropdownmode="select"
+    error=""
+    format="yyyy/MM/DD"
+    label="_undefined"
+    maxdate="Invalid Date"
+    maxdatemessage="datePicker.error.dateAfterMaximalDate"
+    mindate="Invalid Date"
+    mindatemessage="datePicker.error.dateBeforeMinimalDate"
+    name=""
+    oklabel="datePicker.ok"
+    placeholder="_undefined"
+    rules="[object Object]"
+    value="_undefined"
+  />
+</div>
+`;

@@ -1,0 +1,16 @@
+.wrap {
+  width: 100%;
+  margin: var(--b-spacing-xxl) 0;
+}
+
+.icon {
+  display: block;
+  width: 60px;
+  height: 60px;
+  margin-bottom: var(--b-spacing-l);
+}
+
+.text {
+  max-width: 248px;
+  text-align: center;
+}

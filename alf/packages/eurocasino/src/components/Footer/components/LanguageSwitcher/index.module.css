@@ -1,0 +1,28 @@
+.switcherWrapper {
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  width: 224px;
+  height: 40px;
+  border-radius: var(--b-border-radius-m);
+  background: var(--bg_color_3);
+}
+
+.languageButton {
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 36px;
+  padding: var(--b-spacing-m);
+  border-radius: var(--b-border-radius-s);
+  cursor: pointer;
+  gap: var(--b-spacing-s);
+}
+
+.active {
+  background: var(--footer_bg_color_2);
+}
+
+.popoverStyle {
+  z-index: 22;
+}

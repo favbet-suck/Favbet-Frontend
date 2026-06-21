@@ -1,0 +1,34 @@
+.wrapper {
+  width: 100%;
+  margin-bottom: var(--b-spacing-l);
+}
+
+.header {
+  height: 34px;
+  background-color: var(--po_bg_body);
+}
+
+.backIconWrapper {
+  padding: var(--b-spacing-s) var(--b-spacing-s) var(--b-spacing-s) 0;
+}
+
+.backIcon {
+  cursor: pointer;
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    margin-bottom: var(--b-spacing-m);
+  }
+
+  .header {
+    padding: var(--b-spacing-xxs) var(--b-spacing-m) var(--b-spacing-s)
+      var(--b-spacing-m);
+    background-color: var(--header_bg_color_1);
+  }
+
+  .backIconWrapper {
+    margin-right: var(--b-spacing-s);
+  }
+}

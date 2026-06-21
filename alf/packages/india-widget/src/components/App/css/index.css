@@ -1,0 +1,2 @@
+@import '~@namespace/layout/src/components/App/css/index.css' layer(root);
+@import '~@namespace/themes/src/themes/india_widget.css' layer(root);

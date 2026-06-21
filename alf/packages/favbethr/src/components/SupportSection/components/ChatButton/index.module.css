@@ -1,0 +1,12 @@
+.supportContainer {
+  width: 100%;
+  margin-top: auto;
+  padding-top: var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-l);
+  cursor: pointer;
+}
+
+.button {
+  border-radius: 50%;
+  background-color: var(--accent_color_2);
+}

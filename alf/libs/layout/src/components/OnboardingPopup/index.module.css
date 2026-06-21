@@ -1,0 +1,70 @@
+.container {
+  position: fixed;
+  z-index: 22; /* should be bigger than bottom menu and header z-index */
+  align-items: flex-end;
+  width: 100%;
+  height: 100%;
+}
+
+.header {
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  background: var(--po_bg_color_1);
+}
+
+.image {
+  max-width: 100%;
+}
+
+.content {
+  z-index: 2;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-xs);
+}
+
+.popupContent {
+  padding: var(--b-spacing-l) var(--b-spacing-ms);
+  background: var(--bg_color_7);
+}
+
+.overlay {
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--popup_bg);
+}
+
+.closeIcon {
+  cursor: pointer;
+}
+
+.buttonContainer {
+  width: 100%;
+}
+
+.title {
+  margin-bottom: var(--b-spacing-ms);
+  text-align: center;
+}
+
+.info {
+  margin: var(--b-spacing-ms) 0;
+}
+
+.imageContainer {
+  overflow: hidden;
+  border-radius: var(--b-border-radius-m);
+}
+
+@media (--desktop) {
+
+  .content {
+    max-width: 750px;
+  }
+
+  .container {
+    align-items: center;
+  }
+}

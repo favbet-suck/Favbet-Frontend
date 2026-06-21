@@ -1,0 +1,49 @@
+.general {
+  position: absolute;
+  z-index: 1000;
+  top: 36px;
+  left: 0;
+  width: calc(100% + 20px);
+  padding: var(--b-spacing-xs) var(--b-spacing-s) var(--b-spacing-s)
+    var(--b-spacing-s);
+  border-bottom-right-radius: var(--b-border-radius-l);
+  border-bottom-left-radius: var(--b-border-radius-l);
+  background-color: var(--header_balance_bg);
+  box-shadow: 0px 1px 4px -1px rgba(30, 33, 80, 0.6);
+}
+
+.icon {
+  padding: var(--b-spacing-s) var(--b-spacing-xs) var(--b-spacing-s)
+    var(--b-spacing-xs);
+  cursor: pointer;
+}
+
+.containerClassName {
+  padding-top: 0 !important;
+}
+
+.bonusName {
+  color: var(--header_balance_txt) !important;
+  font-size: var(--b-font-size-s) !important;
+  font-weight: var(--b-font-weight-regular) !important;
+}
+
+.wagerPercentage {
+  color: var(--header_balance_txt) !important;
+  font-size: var(--b-font-size-s) !important;
+  font-weight: var(--b-font-weight-regular) !important;
+}
+
+.wagerOptions {
+  color: var(--header_txt_1) !important;
+  font-size: var(--b-font-size-s) !important;
+  font-weight: var(--b-font-weight-regular) !important;
+}
+
+.progressBarContainerClassName {
+  height: 6px;
+}
+
+.wagerDescriptionWrapper {
+  margin-top: 0 !important;
+}

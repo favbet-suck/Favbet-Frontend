@@ -1,0 +1,22 @@
+.wrapper {
+  width: 100%;
+  max-width: 456px;
+}
+
+.title {
+  font-weight: var(--b-font-weight-semibold);
+}
+
+.bankidLogo {
+  width: 60px;
+  height: 45px;
+  background-image: url('../../images/bankid-logo.png');
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: contain;
+}
+
+.verificationContainer {
+  gap: var(--b-spacing-m);
+  margin-top: var(--b-spacing-m);
+}

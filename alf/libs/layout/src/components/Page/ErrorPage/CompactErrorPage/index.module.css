@@ -1,0 +1,15 @@
+.page404 {
+  position: relative;
+  width: 100%;
+  min-height: calc(100vh - var(--header-height));
+}
+
+.block {
+  width: 100%;
+  max-width: calc(400px + (var(--b-spacing-m) * 2));
+  padding: 0 var(--b-spacing-m);
+}
+
+.buttonWrapper {
+  width: 100%;
+}

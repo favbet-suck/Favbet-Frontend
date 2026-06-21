@@ -1,0 +1,4 @@
+.scoreTable {
+  overflow: hidden;
+  background: var(--line_bg_1);
+}

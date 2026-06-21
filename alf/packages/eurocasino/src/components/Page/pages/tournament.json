@@ -1,0 +1,110 @@
+{
+  "general": {
+      "pageConfig": {
+          "pageName": "tournament",
+          "pageTitle": "promotion",
+          "pageTitleTranslation": "seo.page.title.promotion",
+          "userSegments": [],
+          "metaDescription": null,
+          "canonicalTag": [],
+          "routes": [
+            {
+              "path": "/promos/tournament/:tournamentId/"
+            }
+          ]
+      }
+  },
+  "desktop": {
+      "layout": {
+          "type": "oneColumn",
+          "columns": [
+              [
+                  "4bcd6ec6-9f18-4f2c-b9fc-ae5fbed9d79c",
+                  "88ff8f83-0dbd-4c96-8ef9-fab969e895e5"
+              ]
+          ],
+          "columnsWithIndependentScroll": []
+      },
+      "components": {
+          "4bcd6ec6-9f18-4f2c-b9fc-ae5fbed9d79c": {
+              "target": [
+                  "nativeScreen",
+                  "page"
+              ],
+              "_id": "4bcd6ec6-9f18-4f2c-b9fc-ae5fbed9d79c",
+              "category": "Promotions",
+              "title": "Promotion",
+              "config": {
+                  "showYouMayBeInterestedIn": true
+              },
+              "type": "promotion",
+              "id": "4bcd6ec6-9f18-4f2c-b9fc-ae5fbed9d79c"
+          },
+          "88ff8f83-0dbd-4c96-8ef9-fab969e895e5": {
+              "_id": "88ff8f83-0dbd-4c96-8ef9-fab969e895e5",
+              "category": "General",
+              "config": {},
+              "target": [
+                  "nativeScreen",
+                  "page",
+                  "header",
+                  "footer"
+              ],
+              "title": "Custom",
+              "type": "footer-breadcrumbs-microdata",
+              "id": "88ff8f83-0dbd-4c96-8ef9-fab969e895e5"
+          }
+      },
+      "pageConfig": {
+          "isHeaderVisible": true,
+          "isFooterVisible": true,
+          "backgroundColor": ""
+      }
+  },
+  "mobile": {
+      "layout": {
+          "type": "oneColumn",
+          "columns": [
+              [
+                  "6170e8a0-6b5b-4e6a-bf06-f1f1c615799c",
+                  "5b325e0c-292e-45a5-a1f5-9532a42f7fbe"
+              ]
+          ],
+          "columnsWithIndependentScroll": []
+      },
+      "components": {
+          "6170e8a0-6b5b-4e6a-bf06-f1f1c615799c": {
+              "target": [
+                  "nativeScreen",
+                  "page"
+              ],
+              "_id": "6170e8a0-6b5b-4e6a-bf06-f1f1c615799c",
+              "category": "Promotions",
+              "title": "Promotion",
+              "config": {
+                  "showYouMayBeInterestedIn": true
+              },
+              "type": "promotion",
+              "id": "6170e8a0-6b5b-4e6a-bf06-f1f1c615799c"
+          },
+          "5b325e0c-292e-45a5-a1f5-9532a42f7fbe": {
+              "_id": "5b325e0c-292e-45a5-a1f5-9532a42f7fbe",
+              "category": "General",
+              "config": {},
+              "target": [
+                  "nativeScreen",
+                  "page",
+                  "header",
+                  "footer"
+              ],
+              "title": "Custom",
+              "type": "footer-breadcrumbs-microdata",
+              "id": "5b325e0c-292e-45a5-a1f5-9532a42f7fbe"
+          }
+      },
+      "pageConfig": {
+          "isHeaderVisible": true,
+          "isFooterVisible": true
+      }
+  }
+}

@@ -1,0 +1,77 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-bottom: 100%;
+}
+
+.lazyLoadWrapper {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 10px;
+}
+
+.lazyLoadImg {
+  visibility: hidden;
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+}
+
+.imgLoaded {
+  visibility: visible;
+  width: 100%;
+  height: auto;
+}
+
+.imgLoadedError {
+  visibility: hidden;
+}
+
+.placeholder,
+.wideGamePlaceholder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.placeholder {
+  height: 100%;
+}
+
+.wideGamePlaceholder {
+  height: auto;
+}
+
+.gameNamePlaceholder {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  margin-bottom: var(--b-spacing-s);
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+}
+
+.gameNamePlaceholderMinimised {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.placeholderImg {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: auto;
+}
+
+.casinoTitle {
+  bottom: 30px;
+  width: 100%;
+  background: none;
+}

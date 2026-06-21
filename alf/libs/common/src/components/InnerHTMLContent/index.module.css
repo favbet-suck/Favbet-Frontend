@@ -1,0 +1,14 @@
+.overlay {
+  display: flex;
+  z-index: 10;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: calc(100vh - var(--header-height));
+  max-height: 100%;
+}
+
+.hidden {
+  visibility: hidden;
+  height: 0;
+}

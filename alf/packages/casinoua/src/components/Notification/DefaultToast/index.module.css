@@ -1,0 +1,27 @@
+.floatingRight {
+  position: fixed;
+  z-index: 100;
+  top: var(--header-height);
+  right: 0;
+  max-width: 400px;
+  border-radius: 0;
+  font-size: 20px;
+}
+
+.content {
+  padding-inline-end: var(--b-spacing-ms);
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-inline-end: var(--b-spacing-s);
+}
+
+@media (--mobile) {
+
+  .floatingRight {
+    max-width: initial;
+  }
+}

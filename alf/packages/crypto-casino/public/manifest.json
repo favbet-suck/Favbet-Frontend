@@ -1,0 +1,27 @@
+{
+    "name": "Claps",
+    "short_name": "Claps",
+    "description": "Claps crypto casino",
+    "start_url": "./?mode=standalone",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#14141a",
+    "theme_color": "#14141a",
+    "icons": [
+      {
+        "src": "/144.png",
+        "sizes": "144x144",
+        "type": "image/png"
+      },
+      {
+        "src": "/192.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "/512.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  }

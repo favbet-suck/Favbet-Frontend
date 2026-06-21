@@ -1,0 +1,35 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.nextButton {
+  position: absolute;
+  z-index: 2000;
+  bottom: 40px;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  transform: translateX(-50%);
+  border-radius: 40px;
+  background-color: var(--bg_color_1);
+  box-shadow: 0 4px 8px 0 rgba(6, 6, 6, 0.4);
+  cursor: pointer;
+}
+
+.nextButton:before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 10px;
+  left: 13px;
+  width: 11px;
+  height: 11px;
+  transform: rotate(135deg);
+  border-top: 3px solid var(--txt_color_4);
+  border-right: 3px solid var(--txt_color_4);
+}
+
+.overflow {
+  overflow: hidden !important;
+}

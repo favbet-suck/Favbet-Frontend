@@ -1,0 +1,32 @@
+.overlay {
+  position: fixed;
+  z-index: 99;
+  background: var(--popup_bg);
+}
+
+.modal {
+  width: 100%;
+  max-width: 390px;
+  background: var(--po_bg_body);
+}
+
+.header {
+  height: 40px;
+  background-color: var(--po_bg_color_1);
+}
+
+.closeIcon {
+  color: var(--personal_office_popup_close, var(--po_txt_color_2));
+  cursor: pointer;
+}
+
+@media (--mobile) {
+
+  .overlayContent {
+    align-items: flex-end;
+  }
+
+  .modal {
+    max-width: none;
+  }
+}

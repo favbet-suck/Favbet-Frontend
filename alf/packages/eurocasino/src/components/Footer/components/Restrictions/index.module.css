@@ -1,0 +1,39 @@
+.restrictionsWrapper {
+  flex-direction: column;
+  padding: var(--b-spacing-ms) var(--b-spacing-m) 0 var(--b-spacing-m);
+  gap: var(--b-spacing-ms);
+}
+
+.copyrightWrapper {
+  text-align: center;
+}
+
+.text {
+  text-align: center;
+}
+
+.icons {
+  gap: var(--b-spacing-m);
+}
+
+.recaptcha {
+  position: relative;
+  top: 0;
+  right: 0;
+  width: 164px;
+  height: 40px;
+}
+
+@media (min-width: 1180px) {
+
+  .text {
+    text-align: start;
+  }
+
+  .restrictionsWrapper {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: var(--b-spacing-m) 0 0 0;
+    gap: var(--b-spacing-l);
+  }
+}

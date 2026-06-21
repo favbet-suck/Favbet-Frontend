@@ -1,0 +1,31 @@
+.container {
+  width: 100%;
+  min-width: 450px;
+  max-width: 450px;
+  height: 100%;
+  color: var(--po_txt_color_1);
+}
+
+.container p {
+  margin: 0;
+}
+
+.date {
+  color: var(--po_txt_color_3);
+}
+
+.infoLabel {
+  margin-right: var(--b-spacing-xxs);
+}
+
+.textContainer {
+  margin-bottom: var(--b-spacing-m);
+}
+
+@media (--mobile) {
+
+  .container {
+    min-width: auto;
+    max-width: 100%;
+  }
+}

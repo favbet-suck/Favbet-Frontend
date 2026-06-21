@@ -1,0 +1,8 @@
+.arrow {
+  position: absolute;
+  z-index: 1;
+  top: 20px;
+  width: var(--b-spacing-m);
+  height: var(--b-spacing-s);
+  color: var(--po_bg_card);
+}

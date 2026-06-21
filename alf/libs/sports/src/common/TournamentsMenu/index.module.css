@@ -1,0 +1,18 @@
+.wrapper {
+  height: 44px;
+  border-bottom: var(--b-border-width-xs) solid var(--outcome_btn_border);
+  background: var(--bg_color_7);
+}
+
+.item {
+  padding: var(--b-spacing-m) 0 var(--b-spacing-s);
+  border-bottom: var(--b-border-width-m) solid transparent;
+}
+
+.active {
+  border-bottom: var(--b-border-width-m) solid var(--accent_color_3);
+}
+
+.activeItemText {
+  color: var(--accent_color_3);
+}

@@ -1,0 +1,14 @@
+.participantMain {
+  display: grid;
+  line-height: var(--b-line-height-normal);
+}
+
+.participantName {
+  height: 18px;
+  padding-inline-end: var(--b-spacing-s);
+  font-weight: var(--b-font-weight-line-item, var(--b-font-weight-bold));
+}
+
+.participantName.table {
+  font-weight: var(--b-font-weight-regular);
+}

@@ -1,0 +1,18 @@
+.wrapper {
+  margin-right: var(--b-spacing-s);
+  padding: var(--b-spacing-s);
+  border: 1px solid var(--line_color_5);
+  border-radius: var(--b-border-radius-xxxxl);
+  cursor: pointer;
+}
+
+.bonusTimerImage {
+  width: 20px;
+  height: 20px;
+}
+
+.timerText {
+  font-variant-numeric: tabular-nums;
+  /* min-width: 40px; */
+  text-align: center;
+}

@@ -1,0 +1,53 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "routes": [
+        {
+          "path": "/unsuccessful-deposit/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "unsuccessful-deposit"
+        ]
+      ]
+    },
+    "components": {
+      "unsuccessful-deposit": {
+        "type": "unsuccessful-deposit",
+        "config": {
+          "snippetId": "unsuccessful-deposit"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "unsuccessful-deposit"
+        ]
+      ]
+    },
+    "components": {
+      "unsuccessful-deposit": {
+        "type": "unsuccessful-deposit",
+        "config": {
+          "snippetId": "unsuccessful-deposit"
+        }
+      }
+    }
+  }
+}

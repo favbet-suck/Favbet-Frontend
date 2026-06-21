@@ -1,0 +1,19 @@
+.wrapper {
+  margin: var(--b-spacing-xxxl) var(--b-spacing-l) 0 var(--b-spacing-l);
+}
+
+.image {
+  width: 315px;
+  margin-bottom: var(--b-spacing-xxl);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    margin: var(--b-spacing-xxl) 0 0 0;
+  }
+
+  .image {
+    width: auto;
+  }
+}

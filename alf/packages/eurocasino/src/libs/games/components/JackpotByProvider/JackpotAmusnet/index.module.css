@@ -1,0 +1,113 @@
+.amusnetJpWrapper {
+  width: 100%;
+}
+
+.amusnetJpDesktop,
+.amusnetJpMobileLobby,
+.amusnetJpMobileProvider {
+  border: var(--b-border-width-xs) solid var(--accent_color_1);
+}
+
+.amusnetJpDesktop {
+  width: auto;
+  height: 120px;
+  padding: 0 var(--b-spacing-m) 0 20%;
+  background-image: url('./images/amusnetBgDesktop.png');
+  background-repeat: no-repeat;
+  background-position: left;
+  background-size: cover;
+  gap: var(--b-spacing-ms);
+}
+
+.amusnetJpMobileLobby {
+  flex-direction: column;
+  height: auto;
+  padding: var(--b-spacing-m) var(--b-spacing-ms) var(--b-spacing-m)
+    var(--b-spacing-ms);
+  background-image: url('./images/amusnetBgMobile.png');
+  background-repeat: no-repeat;
+  background-position: center left;
+  background-size: cover;
+}
+
+.amusnetJpMobileProvider {
+  flex-direction: column;
+  height: auto;
+  padding: var(--b-spacing-m) var(--b-spacing-s) var(--b-spacing-m)
+    var(--b-spacing-xxxl);
+  background-image: url('./images/amusnetBgMobile.png');
+  background-repeat: no-repeat;
+  background-position: center left;
+  background-size: cover;
+}
+
+.mainJpWrapper {
+  white-space: nowrap;
+}
+
+.amusnetMainJpTitle {
+  font-size: var(--b-font-size-xxl);
+}
+
+.jackpotProviderImage {
+  width: 140px;
+}
+
+.jpItemsWrapper {
+  gap: var(--b-spacing-ms);
+  flex-wrap: wrap;
+}
+
+@media screen and (max-width: 1400px) {
+  /* custom padding in this case to prevent overlapping spades on bg image */
+
+  .amusnetJpDesktop {
+    padding-inline-start: 200px;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+
+  .amusnetJpDesktop {
+    gap: var(--b-spacing-m);
+  }
+}
+
+@media screen and (max-width: 850px) {
+
+  .amusnetJpDesktop {
+    gap: var(--b-spacing-s);
+    padding-inline-end: var(--b-spacing-s);
+  }
+
+  .jpItemsWrapper {
+    gap: var(--b-spacing-m);
+    justify-content: center;
+  }
+
+  .providerJackpotItemsWrapper {
+    align-items: center;
+  }
+}
+
+@media (--tabletS) {
+
+  .amusnetJpMobileLobby {
+    padding-inline-end: var(--b-spacing-xxl);
+  }
+}
+
+@media (--tabletS), (--mobile) {
+
+  .amusnetMainJpTitle {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .jpItemsWrapper {
+    gap: var(--b-spacing-xs);
+  }
+
+  .jackpotProviderImage {
+    width: 114px;
+  }
+}

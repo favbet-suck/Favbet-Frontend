@@ -1,0 +1,41 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["user"],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [[]]
+    },
+    "components": {
+      "redirect-1": {
+        "type": "redirect",
+        "config": {
+          "link": "/personal-office/deposit",
+          "redirectLink": "/personal-office/deposit/crypto"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [[]]
+    },
+    "components": {
+      "redirect-3": {
+        "type": "redirect",
+        "config": {
+          "link": "/personal-office/deposit",
+          "redirectLink": "/personal-office/deposit/crypto"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+.container {
+  height: 16px;
+  padding: 0 var(--b-spacing-s);
+  border-radius: 0 var(--b-border-radius-xs) var(--b-border-radius-xs) 0;
+}
+
+.allRounded {
+  border-radius: var(--b-border-radius-xs);
+}
+
+.text {
+  color: var(--tag_txt_3);
+  font-style: italic;
+}
+
+.offer {
+  background: var(--tag_bg_2);
+}
+
+.inProgress {
+  background: var(--tag_bg_6);
+}
+
+.available,
+.spinning {
+  background: var(--tag_bg_3);
+}
+
+.new {
+  background: var(--tag_bg_1);
+}
+
+.completed,
+.expired,
+.canceled,
+.wasNotActivated,
+.wagering,
+.completedBS {
+  background: var(--tag_bg_5);
+}
+
+.available .text,
+.spinning .text {
+  color: var(--tag_txt_6);
+}
+
+.expired .text,
+.completed .text,
+.completedBS .text,
+.canceled .text {
+  color: var(--tag_txt_5);
+}
+
+.accepted {
+  background: var(--tag_bg_3);
+}

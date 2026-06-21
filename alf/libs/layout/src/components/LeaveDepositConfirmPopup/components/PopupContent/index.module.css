@@ -1,0 +1,39 @@
+.wrapper {
+  width: 100%;
+}
+
+.container {
+  justify-content: space-between;
+  margin-bottom: var(--b-spacing-m);
+  padding: var(--b-spacing-s) var(--b-spacing-s) var(--b-spacing-s)
+    var(--b-spacing-m);
+  overflow: hidden;
+  border-radius: 12px;
+  background-color: var(--po_bg_card);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.container:first-child {
+  margin: var(--b-spacing-m) 0;
+}
+
+.image {
+  width: 128px;
+  height: 128px;
+}
+
+.title {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.contentItem {
+  max-width: 90%;
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.headLine {
+  position: absolute;
+  left: 0;
+  width: 4px;
+  height: 100%;
+}

@@ -1,0 +1,31 @@
+.wrapper {
+  padding-top: var(--b-spacing-m);
+  background: var(--sm_bg_color_1);
+}
+
+.page {
+  width: 100%;
+  color: var(--po_txt_color_1);
+  font-size: var(--b-font-size-l);
+}
+
+.header {
+  padding: var(--b-spacing-s);
+  background-color: var(--po_bg_color_8);
+  text-align: center;
+  text-shadow: var(--b-box-shadow-1);
+}
+
+.content {
+  display: block;
+  padding: var(--b-spacing-m);
+  background-color: var(--sm_bg_color_1);
+}
+
+.footerSnippet {
+  position: relative;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  color: var(--footer_txt_2);
+}

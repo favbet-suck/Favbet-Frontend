@@ -1,0 +1,98 @@
+.wrapperForm {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 340px;
+  row-gap: var(--b-spacing-m);
+  margin: 0 auto;
+}
+
+.wrapper {
+  align-items: center;
+  margin-top: 0 !important;
+}
+
+.fieldsWrapper {
+  margin-top: var(--b-spacing-m);
+}
+
+.labelClass {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.arrow {
+  right: var(--b-spacing-m) !important;
+}
+
+.inputClass {
+  padding-inline-start: var(--b-spacing-m);
+  padding-inline-end: var(--b-spacing-l);
+}
+
+.autoAmountButton {
+  margin-top: var(--b-spacing-m);
+  margin-inline-end: var(--b-spacing-xs);
+  padding: 0;
+}
+
+.hintClassName {
+  padding: 0 var(--b-spacing-s);
+  color: var(--po_txt_color_3) !important;
+  font-size: var(--b-font-size-xs) !important;
+}
+
+.hintErrorClassName {
+  padding: 0 var(--b-spacing-s);
+  font-size: var(--b-font-size-xs) !important;
+}
+
+.rowContainer {
+  gap: var(--b-spacing-s);
+  align-items: start;
+}
+
+.item {
+  padding: 0 var(--b-spacing-m);
+}
+
+.activeCheck {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.fieldWrapper {
+  width: 100%;
+  max-width: 100%;
+}
+
+.paymentsLogo {
+  max-height: 16px;
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.dropDownIcon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.wrapperContainer {
+  border-bottom: none;
+}
+
+@media (--mobile), (--tablet) {
+
+  .rowContainer {
+    flex-wrap: wrap;
+    gap: var(--b-spacing-m);
+  }
+
+  .rowContainer > div:nth-child(2) {
+    width: 100%;
+  }
+}
+
+@media (--mobile) {
+
+  .wrapperForm {
+    width: 100%;
+    max-width: 100%;
+  }
+}

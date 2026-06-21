@@ -1,0 +1,10 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@alf-uikit/src/components/Iframe should render Iframe with default params 1`] = `
+<div>
+  <iframe
+    class="iframe"
+    title=""
+  />
+</div>
+`;

@@ -1,0 +1,1344 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "casino-gm-live",
+      "pageTitle": "casino-live",
+      "pageTitleTranslation": "seo.casino-live.title",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/live-casino/:categoryId/"
+        },
+        {
+          "path": "/live-casino/:providerId/all/"
+        },
+        {
+          "path": "/live-casino/collections/:collectionId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumnFullHd",
+      "columns": [
+        ["e985dd44-19db-4e47-b621-4ed60e587b67"],
+        [
+          "cfffeb16-c6ab-4f17-a1fd-84469b53607q",
+          "1099c167-567f-40a8-9e11-4dfd7b64db7d",
+          "8bfec794-7188-463d-a728-a0af2ae04b65"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "1099c167-567f-40a8-9e11-4dfd7b64db7d": {
+        "target": ["nativeScreen", "page"],
+        "_id": "1099c167-567f-40a8-9e11-4dfd7b64db7d",
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "casinoLive",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "main_casino_live_feed",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/allgamesLive.png",
+            "lobbyActive": "/minio/games/categories-icons/allgamesLiveActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favoritesActive.png",
+            "recentlyPlayed": "/minio/games/categories-icons/Recently.png",
+            "recentlyPlayedActive": "/minio/games/categories-icons/RecentlyActive.png",
+            "recommended": "/minio/games/categories-icons/Foru_B@2x_n.png",
+            "recommendedActive": "/minio/games/categories-icons/Foru_G@2x_n.png"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/casino-live-no-favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "/",
+          "showRecommendedCategory": true,
+          "positionRecommendedCategory": 4,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": false,
+          "inhouseJackpotImage": "/",
+          "showJackpotTickers": false,
+          "showAnimation": false,
+          "showTags": true,
+          "showProvidersTags": true,
+          "showGameNames": true,
+          "widgetsList": [
+            {
+              "numberOfCategoriesBefore": 1,
+              "type": "realTimeWins",
+              "casinoType": "casinoLive",
+              "delay": 3
+            }
+          ]
+        },
+        "type": "casino-games",
+        "id": "1099c167-567f-40a8-9e11-4dfd7b64db7d"
+      },
+      "e985dd44-19db-4e47-b621-4ed60e587b67": {
+        "_id": "e985dd44-19db-4e47-b621-4ed60e587b67",
+        "category": "General",
+        "config": {},
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "casino-categories-sidebar",
+        "id": "e985dd44-19db-4e47-b621-4ed60e587b67"
+      },
+      "cfffeb16-c6ab-4f17-a1fd-84469b53607q": {
+        "target": ["page"],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "300px",
+          "navigation": {
+            "arrows": false,
+            "dots": {
+              "background": false,
+              "position": "outside"
+            }
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": true,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "5165fc1f-9341-4b92-8a2e-ff5ae065b252",
+              "name": "Welcome Bonus",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/1750x878_desktop_ua (3).webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/1750x878_desktop_ua (3).webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/1750x878_desktop_en (3).webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/1750x878_desktop_en (3).webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/1750x878_desktop_ua (3).webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/1750x878_desktop_ua (3).webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/welcome_bonus/",
+              "userSegments": ["No_deposits", "Not_verified"],
+              "from": "2023-12-29T00:00:00.000Z",
+              "to": "2025-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "b7060cfe-417c-44ce-99da-0e5c99f10271",
+              "name": "pre-party-set-bonus",
+              "source": "Image",
+              "defaultImageLink": "/minio/list-promotions/promo/pre-party-set/banners/1750x878_desktop_ua.webp",
+              "defaultImageLinkDark": "/minio/list-promotions/promo/pre-party-set/banners/1750x878_desktop_ua.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/list-promotions/promo/pre-party-set/banners/1750x878_desktop_en.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/list-promotions/promo/pre-party-set/banners/1750x878_desktop_en.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/list-promotions/promo/pre-party-set/banners/1750x878_desktop_ua.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/list-promotions/promo/pre-party-set/banners/1750x878_desktop_ua.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/pre-party-set-bonus/",
+              "userSegments": [],
+              "from": "2025-03-31T20:39:00.000Z",
+              "to": "2025-12-31T20:59:00.000Z"
+            },
+            {
+              "id": "f8651799-f5fa-44c8-8997-b200151f47e6",
+              "name": "CasinoBlackjack1",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/1750x878_desktop_ua5.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/1750x878_desktop_ua5.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/1750x878_desktop_en5.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/1750x878_desktop_en5.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/1750x878_desktop_ua5.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/1750x878_desktop_ua5.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/live-casino/show-game/spinner/blackjack-1-spinner/?playMode=real",
+              "userSegments": [],
+              "from": "2024-12-03T05:05:00.000Z",
+              "to": "2025-12-31T21:59:00.000Z"
+            },
+            {
+              "id": "4f58c583-1d5f-4bcd-9829-33e771525a68",
+              "name": "CasinoBlackjack2",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/1750x878_desktop_ua5.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/1750x878_desktop_ua5.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/1750x878_desktop_en5.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/1750x878_desktop_en5.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/1750x878_desktop_ua5.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/1750x878_desktop_ua5.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/live-casino/show-game/spinner/blackjack-2-spinner/?playMode=real",
+              "userSegments": [],
+              "from": "2024-12-22T08:05:00.000Z",
+              "to": "2025-12-31T21:59:00.000Z"
+            },
+            {
+              "id": "a41d77dd-ceea-457c-951a-bb8bc3621281",
+              "name": "CasinoRoulette",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/1750x878_desktop_ua5.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/1750x878_desktop_ua5.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/1750x878_desktop_en5.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/1750x878_desktop_en5.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/1750x878_desktop_ua5.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/1750x878_desktop_ua5.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/live-casino/show-game/spinner/roulette-spinner/?playMode=real",
+              "userSegments": [],
+              "from": "2024-12-03T05:05:00.000Z",
+              "to": "2025-12-31T21:59:00.000Z"
+            },
+            {
+              "id": "6c3c1ef3-0c16-4441-b36c-d8447cd3051d",
+              "name": "FirstPersonBlackjack",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/1750x878_desktop_ua3.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/1750x878_desktop_ua3.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/1750x878_desktop_en3.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/1750x878_desktop_en3.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/1750x878_desktop_ua3.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/1750x878_desktop_ua3.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/live-casino/show-game/evolution/first-person-blackjack/?playMode=real",
+              "userSegments": [],
+              "from": "2025-02-25T08:41:00.000Z",
+              "to": "2025-12-31T20:59:00.000Z"
+            },
+            {
+              "id": "85bed5f0-dd9d-4ee8-8a95-4c23c147288b",
+              "name": "FortuneRoulette",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/1750x878_desktop_ua3.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/1750x878_desktop_ua3.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/1750x878_desktop_en3.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/1750x878_desktop_en3.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/1750x878_desktop_ua3.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/1750x878_desktop_ua3.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/live-casino/show-game/pragmaticplaylive/pr-fortune-roulette/?playMode=real",
+              "userSegments": [],
+              "from": "2025-02-25T08:02:00.000Z",
+              "to": "2025-12-31T20:59:00.000Z"
+            },
+            {
+              "id": "1ed42139-3580-4abe-a3c8-c11c6bbb1ae1",
+              "name": "x320everyspin",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/1750x878_desktop_ua3.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/1750x878_desktop_ua3.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/1750x878_desktop_en3.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/1750x878_desktop_en3.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/1750x878_desktop_ua3.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/1750x878_desktop_ua3.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/live-casino/show-game/enjoygaming/x320-everyspin/?playMode=real",
+              "userSegments": [],
+              "from": "2025-02-25T08:36:00.000Z",
+              "to": "2025-12-31T20:59:00.000Z"
+            },
+            {
+              "id": "fb2bac6b-93c9-4523-bb98-876fdea05d2c",
+              "name": "joker-s-wheel",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/game.banners/skywind/jokerswheel/1750x878_desktop_ua_jw.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/game.banners/skywind/jokerswheel/1750x878_desktop_ua_jw.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/game.banners/skywind/jokerswheel/1750x878_desktop_en_jw.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/skywind/jokerswheel/1750x878_desktop_en_jw.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/game.banners/skywind/jokerswheel/1750x878_desktop_ua_jw.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/skywind/jokerswheel/1750x878_desktop_ua_jw.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/live-casino/show-game/skywind-livecasino/joker-s-wheel/?playMode=real",
+              "userSegments": [],
+              "from": "2025-01-16T08:07:00.000Z",
+              "to": "2025-02-10T05:59:00.000Z"
+            },
+            {
+              "id": "7bcd68b5-c853-4a8c-a932-632f3df95414",
+              "name": "install",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/bonus-for-install/1750x878_desktop_ua_1_n.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/bonus-for-install/1750x878_desktop_ua_1_n.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/bonus-for-install/1750x878_desktop_en_1_n.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/bonus-for-install/1750x878_desktop_en_1_n.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/bonus_for_install/",
+              "userSegments": [],
+              "from": "2024-07-29T05:47:00.000Z",
+              "to": "2025-03-31T20:59:00.000Z"
+            },
+            {
+              "id": "1eda1eb0-07b7-49c8-b10f-b45fb06ecdc1",
+              "name": "verification",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/varification/1750x878_desktop_ua_1_n.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/varification/1750x878_desktop_ua_1_n.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/varification/1750x878_desktop_en_1_n.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/varification/1750x878_desktop_en_1_n.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/bonus_for_verification/",
+              "userSegments": ["Not_verified"],
+              "from": "2024-07-29T02:32:00.000Z",
+              "to": "2025-03-31T20:59:00.000Z"
+            },
+            {
+              "id": "6ab9b5f8-bbb8-473e-8904-29993b3b473f",
+              "name": "cashback",
+              "source": "Image",
+              "defaultImageLink": "/minio/list-promotions/promo/your-lucky-monday-new/banners/1750x878_desktop_ua.webp",
+              "defaultImageLinkDark": "/minio/list-promotions/promo/your-lucky-monday-new/banners/1750x878_desktop_ua.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/list-promotions/promo/your-lucky-monday-new/banners/1750x878_desktop_en.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/list-promotions/promo/your-lucky-monday-new/banners/1750x878_desktop_en.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/list-promotions/promo/your-lucky-monday-new/banners/1750x878_desktop_ua.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/list-promotions/promo/your-lucky-monday-new/banners/1750x878_desktop_ua.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/your_lucky_monday/",
+              "userSegments": ["user"],
+              "from": "2024-04-23T01:16:00.000Z",
+              "to": "2025-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "afaca64b-3889-4e4e-8314-930cfc73bb41",
+              "name": "weekly",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/weekly/new/1750_878_desktop_UA1.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/weekly/new/1750_878_desktop_UA1.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/weekly/new/1750_878_desktop_ENG1.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/weekly/new/1750_878_desktop_ENG1.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/weekly_bonus/",
+              "userSegments": [],
+              "from": "2024-05-21T22:23:00.000Z",
+              "to": "2025-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "2c63f741-df7e-4254-891c-407ad24d9789",
+              "name": "weekend",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/weekend/new/1750_858_desktop_ua1.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/weekend/new/1750_858_desktop_ua1.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/weekend/new/1750_858_desktop_en1.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/weekend/new/1750_858_desktop_en1.webp"
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/weekend_bonus/",
+              "userSegments": [],
+              "from": "2024-05-20T22:26:00.000Z",
+              "to": "2025-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "1cc9b37e-15a6-4a34-828d-c3885096ba4e",
+              "name": "hb",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/hb/1750x878_desktop_ua.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/hb/1750x878_desktop_en.png",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/birthday_bonus/",
+              "userSegments": [],
+              "from": "2024-05-28T03:41:00.000Z",
+              "to": "2025-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "f2103168-384c-446c-a4e4-3367af6b9c13",
+              "name": "smm",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/tech/smm/1750x878_desktop_ua.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/tech/smm/1750x878_desktop_en.png",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/promos/promo/social_networks/",
+              "userSegments": [],
+              "from": "2024-03-01T16:01:00.000Z",
+              "to": "2024-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "c3781394-8f1f-4577-a257-2be9ef33eef6",
+              "name": "app",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/tech/app3/1750 х878_desktop_ua.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/tech/app3/1750 х878_desktop_eng.png",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {},
+              "action": "URL",
+              "url": "/mobile-apps/",
+              "userSegments": [],
+              "from": "2023-12-28T16:32:00.000Z",
+              "to": "2025-12-31T23:59:00.000Z"
+            }
+          ]
+        },
+        "id": "cfffeb16-c6ab-4f17-a1fd-84469b53607q",
+        "_id": "cfffeb16-c6ab-4f17-a1fd-84469b53607q"
+      },
+      "8bfec794-7188-463d-a728-a0af2ae04b65": {
+        "_id": "8bfec794-7188-463d-a728-a0af2ae04b65",
+        "category": "General",
+        "config": {},
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "footer-breadcrumbs-microdata",
+        "id": "8bfec794-7188-463d-a728-a0af2ae04b65"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "0605d137-8ba5-49d5-a1f7-9e822cdf1bf3",
+          "01832002-2a5a-4381-8bdd-183be0592f0k",
+          "d923eb8e-66b7-4895-8d80-8ba50f47b31a"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "01832002-2a5a-4381-8bdd-183be0592f0k": {
+        "target": ["nativeScreen", "page"],
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "casinoLive",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "main_casino_live_feed",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/allgamesLive.png",
+            "lobbyActive": "/minio/games/categories-icons/allgamesLiveActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favoritesActive.png",
+            "recentlyPlayed": "/minio/games/categories-icons/Recently.png",
+            "recentlyPlayedActive": "/minio/games/categories-icons/RecentlyActive.png",
+            "recommended": "/minio/games/categories-icons/Foru_B@2x_n.png",
+            "recommendedActive": "/minio/games/categories-icons/Foru_G@2x_n.png"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/casino-live-no-favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "/",
+          "showRecommendedCategory": true,
+          "positionRecommendedCategory": 4,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": false,
+          "inhouseJackpotImage": "/minio/jackpot/jackpot-in-house-mobile.png",
+          "showJackpotTickers": false,
+          "showAnimation": false,
+          "showTags": true,
+          "showProvidersTags": true,
+          "showGameNames": true,
+          "widgetsList": [
+            {
+              "numberOfCategoriesBefore": 1,
+              "type": "realTimeWins",
+              "casinoType": "casinoLive",
+              "delay": 3
+            }
+          ]
+        },
+        "type": "casino-games",
+        "id": "01832002-2a5a-4381-8bdd-183be0592f0k",
+        "_id": "01832002-2a5a-4381-8bdd-183be0592f0k"
+      },
+      "0605d137-8ba5-49d5-a1f7-9e822cdf1bf3": {
+        "target": ["page"],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "160px",
+          "navigation": {
+            "arrows": false,
+            "dots": {
+              "background": false,
+              "position": "outside"
+            }
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": true,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "6c0b1768-984e-4ae1-a814-629eb7557805",
+              "name": "Welcome Bonus",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/730x320_mobile_ua (3).webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/730x320_mobile_ua (3).webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/730x320_mobile_en (3).webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/730x320_mobile_en (3).webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/730x320_mobile_ua (3).webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/730x320_mobile_ua (3).webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/730x320_mobile_ua (3).webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/730x320_mobile_ua (3).webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/730x320_mobile_en (3).webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/730x320_mobile_en (3).webp"
+                  },
+                  {
+                    "lang": "uk",
+                    "imagePath": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/730x320_mobile_ua (3).webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/banners-new-button/welcome/730x320_mobile_ua (3).webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/promos/promo/welcome_bonus/",
+              "userSegments": ["No_deposits", "Not_verified"],
+              "from": "2023-12-29T00:00:00.000Z",
+              "to": "2025-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "c947d9b9-d5cf-4a76-8637-b24edd90fb5d",
+              "name": "pre-party-set-bonus",
+              "source": "Image",
+              "defaultImageLink": "/minio/list-promotions/promo/pre-party-set/banners/730x320_mobile_ua.webp",
+              "defaultImageLinkDark": "/minio/list-promotions/promo/pre-party-set/banners/730x320_mobile_ua.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/list-promotions/promo/pre-party-set/banners/730x320_mobile_en.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/list-promotions/promo/pre-party-set/banners/730x320_mobile_en.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/list-promotions/promo/pre-party-set/banners/730x320_mobile_ua.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/list-promotions/promo/pre-party-set/banners/730x320_mobile_ua.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/list-promotions/promo/pre-party-set/banners/730x320_mobile_ua.webp",
+                "defaultImageLinkDark": "/minio/list-promotions/promo/pre-party-set/banners/730x320_mobile_ua.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/list-promotions/promo/pre-party-set/banners/730x320_mobile_en.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/list-promotions/promo/pre-party-set/banners/730x320_mobile_en.webp"
+                  },
+                  {
+                    "lang": "uk",
+                    "imagePath": "/minio/list-promotions/promo/pre-party-set/banners/730x320_mobile_ua.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/list-promotions/promo/pre-party-set/banners/730x320_mobile_ua.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/promos/promo/pre-party-set-bonus/",
+              "userSegments": [],
+              "from": "2025-03-31T20:39:00.000Z",
+              "to": "2025-12-31T20:59:00.000Z"
+            },
+            {
+              "id": "6aeb0e76-67ad-422c-87b7-e1d481cd5197",
+              "name": "CasinoBlackjack1",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/730x320_mobile_ua5.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/730x320_mobile_ua5.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/730x320_mobile_en5.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/730x320_mobile_en5.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/730x320_mobile_ua5.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/730x320_mobile_ua5.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/730x320_mobile_ua5.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/730x320_mobile_ua5.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/730x320_mobile_en5.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/730x320_mobile_en5.webp"
+                  },
+                  {
+                    "lang": "uk",
+                    "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/730x320_mobile_ua5.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack1/730x320_mobile_ua5.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/live-casino/show-game/spinner/blackjack-1-spinner/?playMode=real",
+              "userSegments": [],
+              "from": "2024-12-03T05:20:00.000Z",
+              "to": "2025-12-31T21:59:00.000Z"
+            },
+            {
+              "id": "ba6d8d51-0d03-46c7-adba-6e75bb557459",
+              "name": "CasinoBlackjack2",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/730x320_mobile_ua5.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/730x320_mobile_ua5.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/730x320_mobile_en5.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/730x320_mobile_en5.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/730x320_mobile_ua5.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/730x320_mobile_ua5.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/730x320_mobile_ua5.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/730x320_mobile_ua5.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/730x320_mobile_en5.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/730x320_mobile_en5.webp"
+                  },
+                  {
+                    "lang": "uk",
+                    "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/730x320_mobile_ua5.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/blackjack2/730x320_mobile_ua5.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/live-casino/show-game/spinner/blackjack-2-spinner/?playMode=real",
+              "userSegments": [],
+              "from": "2025-01-22T08:20:00.000Z",
+              "to": "2025-12-31T21:59:00.000Z"
+            },
+            {
+              "id": "a8f7fcd8-cd6f-4a92-ba30-56a985934a46",
+              "name": "CasinoRoulette",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/730x320_mobile_ua5.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/730x320_mobile_ua5.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/730x320_mobile_en5.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/730x320_mobile_en5.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/730x320_mobile_ua5.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/730x320_mobile_ua5.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/730x320_mobile_ua5.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/730x320_mobile_ua5.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/730x320_mobile_en5.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/730x320_mobile_en5.webp"
+                  },
+                  {
+                    "lang": "uk",
+                    "imagePath": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/730x320_mobile_ua5.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/CasinoLive/--new/roulette/730x320_mobile_ua5.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/live-casino/show-game/spinner/roulette-spinner/?playMode=real",
+              "userSegments": [],
+              "from": "2024-12-03T05:20:00.000Z",
+              "to": "2025-12-31T21:59:00.000Z"
+            },
+            {
+              "id": "02155055-59fc-4e58-a73c-52f30de388d6",
+              "name": "Fortune Roulette",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/730x320_mobile_ua3.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/730x320_mobile_ua3.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/730x320_mobile_en3.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/730x320_mobile_en3.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/730x320_mobile_ua3.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/730x320_mobile_ua3.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/730x320_mobile_ua3.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/730x320_mobile_ua3.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/730x320_mobile_en3.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/730x320_mobile_en3.webp"
+                  },
+                  {
+                    "lang": "uk",
+                    "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/730x320_mobile_ua3.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/FortuneRoulette/730x320_mobile_ua3.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/live-casino/show-game/pragmaticplaylive/pr-fortune-roulette/?playMode=real",
+              "userSegments": [],
+              "from": "2025-02-25T08:01:00.000Z",
+              "to": "2025-12-31T20:59:00.000Z"
+            },
+            {
+              "id": "58b89d63-9e65-4939-a61b-5d2e54a798e7",
+              "name": "x320everyspin",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/730x320_mobile_ua3.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/730x320_mobile_ua3.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/730x320_mobile_en3.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/730x320_mobile_en3.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/730x320_mobile_ua3.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/730x320_mobile_ua3.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/730x320_mobile_ua3.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/730x320_mobile_ua3.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/730x320_mobile_en3.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/730x320_mobile_en3.webp"
+                  },
+                  {
+                    "lang": "uk",
+                    "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/730x320_mobile_ua3.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/x320everyspin/730x320_mobile_ua3.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/live-casino/show-game/enjoygaming/x320-everyspin/?playMode=real",
+              "userSegments": [],
+              "from": "2025-02-25T08:31:00.000Z",
+              "to": "2025-12-31T20:59:00.000Z"
+            },
+            {
+              "id": "8c1fb8ba-e0d4-4e86-88c2-26195dd58e6c",
+              "name": "FirstPersonBlackjack",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/730x320_mobile_ua3.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/730x320_mobile_ua3.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/730x320_mobile_en3.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/730x320_mobile_en3.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/730x320_mobile_ua3.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/730x320_mobile_ua3.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/730x320_mobile_ua3.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/730x320_mobile_ua3.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/730x320_mobile_en3.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/730x320_mobile_en3.webp"
+                  },
+                  {
+                    "lang": "uk",
+                    "imagePath": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/730x320_mobile_ua3.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/game.banners/live-gm/new/FirstPersonBlackjack/730x320_mobile_ua3.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/live-casino/show-game/evolution/first-person-blackjack/?playMode=real",
+              "userSegments": [],
+              "from": "2025-02-25T08:42:00.000Z",
+              "to": "2025-12-31T20:59:00.000Z"
+            },
+            {
+              "id": "e0b7e9bf-4370-4240-b4ad-f868c20f0aa1",
+              "name": "joker-s-wheel",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/game.banners/skywind/jokerswheel/730x320_mobile_ua_jw.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/game.banners/skywind/jokerswheel/730x320_mobile_ua_jw.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/game.banners/skywind/jokerswheel/730x320_mobile_en_jw.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/skywind/jokerswheel/730x320_mobile_en_jw.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/casino-team-files/game.banners/skywind/jokerswheel/730x320_mobile_ua_jw.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/skywind/jokerswheel/730x320_mobile_ua_jw.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/game.banners/skywind/jokerswheel/730x320_mobile_ua_jw.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/game.banners/skywind/jokerswheel/730x320_mobile_ua_jw.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/game.banners/skywind/jokerswheel/730x320_mobile_en_jw.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/game.banners/skywind/jokerswheel/730x320_mobile_en_jw.webp"
+                  },
+                  {
+                    "lang": "uk",
+                    "imagePath": "/minio/casino-team-files/game.banners/skywind/jokerswheel/730x320_mobile_ua_jw.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/game.banners/skywind/jokerswheel/730x320_mobile_ua_jw.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/live-casino/show-game/skywind-livecasino/joker-s-wheel/?playMode=real",
+              "userSegments": [],
+              "from": "2025-01-16T08:22:00.000Z",
+              "to": "2025-02-10T05:59:00.000Z"
+            },
+            {
+              "id": "82e0540e-15c2-45cc-86ad-4ae0821eab56",
+              "name": "install",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/bonus-for-install/730x320_mobile_ua_1_n.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/bonus-for-install/730x320_mobile_ua_1_n.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/bonus-for-install/730x320_mobile_en_1_n.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/bonus-for-install/730x320_mobile_en_1_n.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/promo-banners/bonus-for-install/730x320_mobile_ua_1_n.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/bonus-for-install/730x320_mobile_ua_1_n.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/promo-banners/bonus-for-install/730x320_mobile_en_1_n.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/bonus-for-install/730x320_mobile_en_1_n.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/promos/promo/bonus_for_install/",
+              "userSegments": [],
+              "from": "2024-07-29T06:24:00.000Z",
+              "to": "2025-03-31T20:59:00.000Z"
+            },
+            {
+              "id": "92c9d481-6a77-4082-8641-a3e822e3a08b",
+              "name": "Mega-Baccarat ",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/game.banners/Pragmatic/MegaBaccarat/730x320_mobile_ua.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/game.banners/Pragmatic/MegaBaccarat/730x320_mobile_ua.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/game.banners/Pragmatic/MegaBaccarat/730x320_mobile_en.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/Pragmatic/MegaBaccarat/730x320_mobile_en.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/game.banners/Pragmatic/MegaBaccarat/730x320_mobile_ua.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/game.banners/Pragmatic/MegaBaccarat/730x320_mobile_ua.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/game.banners/Pragmatic/MegaBaccarat/730x320_mobile_en.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/game.banners/Pragmatic/MegaBaccarat/730x320_mobile_en.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/live-casino/show-game/pragmaticplaylive/mega-baccarat/?playMode=real",
+              "userSegments": [],
+              "from": "2024-03-01T16:25:00.000Z",
+              "to": "2025-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "5681636c-56dd-4c86-862d-156a72139889",
+              "name": "Dynamic-Roulette",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/game.banners/amusnet/DymanicRoulette120x/730x320_mobile_ua.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/game.banners/amusnet/DymanicRoulette120x/730x320_mobile_ua.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/game.banners/amusnet/DymanicRoulette120x/730x320_mobile_en.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/game.banners/amusnet/DymanicRoulette120x/730x320_mobile_en.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/game.banners/amusnet/DymanicRoulette120x/730x320_mobile_ua.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/game.banners/amusnet/DymanicRoulette120x/730x320_mobile_ua.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/game.banners/amusnet/DymanicRoulette120x/730x320_mobile_en.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/game.banners/amusnet/DymanicRoulette120x/730x320_mobile_en.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/live-casino/show-game/amusnet-live/dynamic-roulette-120x/?playMode=real",
+              "userSegments": [],
+              "from": "2023-12-28T16:34:00.000Z",
+              "to": "2025-12-31T23:59:00.000Z"
+            },
+            {
+              "id": "b840f570-aeea-4854-b447-4a1b03ac8783",
+              "name": "verification",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/varification/730x320_mobile_ua_1_n.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/varification/730x320_mobile_ua_1_n.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/varification/730x320_mobile_en_1_n.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/varification/730x320_mobile_en_1_n.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/promo-banners/varification/730x320_mobile_ua_1_n.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/varification/730x320_mobile_ua_1_n.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/promo-banners/varification/730x320_mobile_en_1_n.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/varification/730x320_mobile_en_1_n.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/promos/promo/bonus_for_verification/",
+              "userSegments": ["Not_verified"],
+              "from": "2024-07-29T02:52:00.000Z",
+              "to": "2025-03-31T20:59:00.000Z"
+            },
+            {
+              "id": "0b214aec-2289-4a0f-8624-fdd76b7393d6",
+              "name": "cashback",
+              "source": "Image",
+              "defaultImageLink": "/minio/list-promotions/promo/your-lucky-monday-new/banners/730x320_mobile_ua.webp",
+              "defaultImageLinkDark": "/minio/list-promotions/promo/your-lucky-monday-new/banners/730x320_mobile_ua.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/your-lucky-monday/730x320_mobile_en1.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/your-lucky-monday/730x320_mobile_en1.webp"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/minio/list-promotions/promo/your-lucky-monday-new/banners/730x320_mobile_ua.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/list-promotions/promo/your-lucky-monday-new/banners/730x320_mobile_ua.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/list-promotions/promo/your-lucky-monday-new/banners/730x320_mobile_ua.webp",
+                "defaultImageLinkDark": "/minio/list-promotions/promo/your-lucky-monday-new/banners/730x320_mobile_ua.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/list-promotions/promo/your-lucky-monday-new/banners/730x320_mobile_en.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/list-promotions/promo/your-lucky-monday-new/banners/730x320_mobile_en.webp"
+                  },
+                  {
+                    "lang": "uk",
+                    "imagePath": "/minio/list-promotions/promo/your-lucky-monday-new/banners/730x320_mobile_ua.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/list-promotions/promo/your-lucky-monday-new/banners/730x320_mobile_ua.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/promos/promo/your_lucky_monday/",
+              "userSegments": ["user"],
+              "from": "2024-04-23T02:28:00.000Z",
+              "to": "2025-12-31T20:59:00.000Z"
+            },
+            {
+              "id": "e7554882-4b96-46fe-bcfe-6b9786397720",
+              "name": "weekly",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/weekly/new/730_320_mobile_UA1.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/weekly/new/730_320_mobile_UA1.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/weekly/new/730_320_mobile_ENG1.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/weekly/new/730_320_mobile_ENG1.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/promo-banners/weekly/new/730_320_mobile_UA1.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/weekly/new/730_320_mobile_UA1.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/promo-banners/weekly/new/730_320_mobile_ENG1.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/weekly/new/730_320_mobile_ENG1.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/promos/promo/weekly_bonus/",
+              "userSegments": [],
+              "from": "2024-05-20T22:29:00.000Z",
+              "to": "2025-12-31T12:29:00.000Z"
+            },
+            {
+              "id": "f4fe9063-236a-48ae-858b-ada46fa94b66",
+              "name": "weekend",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/weekend/new/730_320_mobile_ua1.webp",
+              "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/weekend/new/730_320_mobile_ua1.webp",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/weekend/new/730_320_mobile_en1.webp",
+                  "imagesPerCurrency": [],
+                  "imagePathDark": "/minio/casino-team-files/promo-banners/weekend/new/730_320_mobile_en1.webp"
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/promo-banners/weekend/new/730_320_mobile_ua1.webp",
+                "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/weekend/new/730_320_mobile_ua1.webp",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/promo-banners/weekend/new/730_320_mobile_en1.webp",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/weekend/new/730_320_mobile_en1.webp"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/promos/promo/weekend_bonus/",
+              "userSegments": [],
+              "from": "2024-05-20T22:32:00.000Z",
+              "to": "2025-12-31T12:27:00.000Z"
+            },
+            {
+              "id": "a0dd13fa-6b88-4169-b53a-c9237823408a",
+              "name": "hb",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/promo-banners/hb/730x320_mobile_ua.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/promo-banners/hb/730x320_mobile_en.png",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/promo-banners/hb/730x320_mobile_ua.png",
+                "defaultImageLinkDark": "/minio/casino-team-files/promo-banners/hb/730x320_mobile_ua.png",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/promo-banners/hb/730x320_mobile_en.png",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/promo-banners/hb/730x320_mobile_en.png"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/promos/promo/birthday_bonus/",
+              "userSegments": [],
+              "from": "2024-05-28T01:42:00.000Z",
+              "to": "2025-12-31T12:46:00.000Z"
+            },
+            {
+              "id": "5d41602e-d3d1-400d-92b6-58838517bc6e",
+              "name": "smm",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino-team-files/tech/smm/730x320_mobile_ua.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino-team-files/tech/smm/730x320_mobile_en.png",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "tablet": {
+                "defaultImageLink": "/minio/casino-team-files/tech/smm/730x320_mobile_ua.png",
+                "defaultImageLinkDark": "/minio/casino-team-files/tech/smm/730x320_mobile_ua.png",
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/minio/casino-team-files/tech/smm/730x320_mobile_en.png",
+                    "imagesPerCurrency": [],
+                    "imagePathDark": "/minio/casino-team-files/tech/smm/730x320_mobile_en.png"
+                  }
+                ]
+              },
+              "action": "URL",
+              "url": "/promos/promo/social_networks/",
+              "userSegments": [],
+              "from": "2024-03-01T16:24:00.000Z",
+              "to": "2024-12-31T12:47:00.000Z"
+            }
+          ]
+        },
+        "id": "0605d137-8ba5-49d5-a1f7-9e822cdf1bf3",
+        "_id": "0605d137-8ba5-49d5-a1f7-9e822cdf1bf3"
+      },
+      "d923eb8e-66b7-4895-8d80-8ba50f47b31a": {
+        "_id": "d923eb8e-66b7-4895-8d80-8ba50f47b31a",
+        "category": "General",
+        "config": {},
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "footer-breadcrumbs-microdata",
+        "id": "d923eb8e-66b7-4895-8d80-8ba50f47b31a"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  }
+}

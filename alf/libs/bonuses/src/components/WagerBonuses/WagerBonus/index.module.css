@@ -1,0 +1,19 @@
+.container + .container {
+  margin-top: var(--b-spacing-m);
+}
+
+.wagerPercentage {
+  display: inline-flex;
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+html[dir='rtl'] .percent {
+  order: 1;
+}
+
+.bonusName {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

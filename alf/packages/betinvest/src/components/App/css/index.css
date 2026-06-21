@@ -1,0 +1,10 @@
+@import '~@namespace/layout/src/components/App/css/index.css' layer(root);
+@import '~@namespace/themes/src/themes/betinvest_light.css' layer(root);
+
+@layer root {
+
+  .betinvest_light {
+    --widget-tournament-bg-desktop: url('/public/images/widgets-tournament-background/bg-desktop.svg');
+    --widget-tournament-bg-mobile: url('/public/images/widgets-tournament-background/bg-mobile.svg');
+  }
+}

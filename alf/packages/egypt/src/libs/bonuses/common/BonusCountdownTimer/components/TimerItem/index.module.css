@@ -1,0 +1,10 @@
+.dataItemTime {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  margin-bottom: var(--b-spacing-xxs);
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--po_bg_color_2);
+  line-height: 32px;
+  place-items: center;
+}

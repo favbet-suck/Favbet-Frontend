@@ -1,0 +1,97 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "instant-games-show-game",
+      "pageTitle": "show-game",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/instant-games/show-game/:providerId/:gameId/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "09b86713-28d2-4cc5-b7ac-d56ee03fedea"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "09b86713-28d2-4cc5-b7ac-d56ee03fedea": {
+        "target": [
+          "page"
+        ],
+        "_id": "09b86713-28d2-4cc5-b7ac-d56ee03fedea",
+        "category": "Casino",
+        "title": "Game Play",
+        "config": {
+          "showBackgroundImage": false,
+          "showBackgroundColor": false,
+          "showDescriptionTranslation": false,
+          "showDescriptionSnippet": false,
+          "showInhouseJackpot": true,
+          "casinoType": "instantGames",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "instant_casino_feed",
+          "segmentedFeeds": []
+        },
+        "type": "game-play",
+        "id": "09b86713-28d2-4cc5-b7ac-d56ee03fedea"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "51b64a9e-5bb8-41c4-9dc3-a8cc02f0d656"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "51b64a9e-5bb8-41c4-9dc3-a8cc02f0d656": {
+        "target": [
+          "page"
+        ],
+        "category": "Casino",
+        "title": "Game Play",
+        "config": {
+          "showBackgroundImage": false,
+          "showBackgroundColor": false,
+          "showDescriptionTranslation": false,
+          "showDescriptionSnippet": false,
+          "showInhouseJackpot": true,
+          "casinoType": "instantGames",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "promotionsURL": "",
+          "defaultFeed": "instant_casino_feed",
+          "segmentedFeeds": []
+        },
+        "type": "game-play",
+        "id": "51b64a9e-5bb8-41c4-9dc3-a8cc02f0d656",
+        "_id": "51b64a9e-5bb8-41c4-9dc3-a8cc02f0d656"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  }
+}

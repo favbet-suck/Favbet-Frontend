@@ -1,0 +1,11 @@
+.container {
+  width: 100%;
+  padding: 0 var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .container {
+    padding: 0 var(--b-spacing-l);
+  }
+}

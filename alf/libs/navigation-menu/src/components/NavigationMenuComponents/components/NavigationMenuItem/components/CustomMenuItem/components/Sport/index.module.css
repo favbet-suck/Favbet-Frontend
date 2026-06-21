@@ -1,0 +1,10 @@
+.sportIcon {
+
+  svg {
+    scale: 0.85;
+  }
+
+  .favoriteIcon {
+    scale: 1;
+  }
+}

@@ -1,0 +1,24 @@
+<svg width="141" height="141" viewBox="0 0 141 141" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g style="mix-blend-mode:multiply" filter="url(#filter0_f_11084_61833)">
+<path d="M70.7009 105.33C90.0812 105.33 105.792 89.6081 105.792 70.2146C105.792 50.8212 90.0812 35.0997 70.7009 35.0997C51.3207 35.0997 35.6099 50.8212 35.6099 70.2146C35.6099 89.6081 51.3207 105.33 70.7009 105.33Z" fill="url(#paint0_radial_11084_61833)" fill-opacity="0.9" style="mix-blend-mode:multiply"/>
+</g>
+<defs>
+<filter id="filter0_f_11084_61833" x="0.741955" y="0.231823" width="139.918" height="139.966" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="17.434" result="effect1_foregroundBlur_11084_61833"/>
+</filter>
+<radialGradient id="paint0_radial_11084_61833" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(70.7009 70.2146) scale(35.091 35.1149)">
+<stop/>
+<stop offset="0.47"/>
+<stop offset="0.53" stop-color="#040404"/>
+<stop offset="0.6" stop-color="#111111"/>
+<stop offset="0.66" stop-color="#262626"/>
+<stop offset="0.73" stop-color="#444444"/>
+<stop offset="0.8" stop-color="#6B6B6B"/>
+<stop offset="0.88" stop-color="#9A9A9A"/>
+<stop offset="0.95" stop-color="#D0D0D0"/>
+<stop offset="1" stop-color="white"/>
+</radialGradient>
+</defs>
+</svg>

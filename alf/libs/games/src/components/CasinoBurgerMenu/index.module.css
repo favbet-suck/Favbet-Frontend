@@ -1,0 +1,15 @@
+.itemsWrapper {
+  width: 100%;
+  padding: var(--b-spacing-s);
+}
+
+@media (--tablet) {
+
+  .itemsWrapper {
+    padding: var(--b-spacing-m);
+  }
+}
+
+.listItemClass {
+  color: var(--sm_txt_color_1);
+}

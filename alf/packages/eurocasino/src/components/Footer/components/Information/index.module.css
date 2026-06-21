@@ -1,0 +1,28 @@
+.information {
+  flex-basis: 70%;
+}
+
+.linksList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin-block: var(--b-spacing-s);
+  }
+}
+
+.sectionsList {
+  flex-grow: 1;
+}
+
+@media (min-width: 1180px) {
+
+  .information {
+    flex-basis: 15%;
+  }
+
+  .sectionsList {
+    flex-grow: auto;
+  }
+}

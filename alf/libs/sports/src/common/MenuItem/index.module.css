@@ -1,0 +1,91 @@
+.root {
+  display: flex;
+  position: relative;
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  height: 44px;
+  padding: var(--b-spacing-s);
+  border-bottom: var(--b-border-width-xs) solid var(--sm_line);
+  background-color: var(--sm_bg_color_1);
+  cursor: pointer;
+}
+
+.decorationText {
+  text-transform: var(--sports_menu_text_transform, uppercase);
+}
+
+@media (--desktop) {
+
+  .root {
+    height: 36px;
+  }
+}
+
+.root:hover,
+.active {
+  background-color: var(--sm_bg_color_5);
+}
+
+.active:before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 0;
+  width: 3px;
+  height: 100%;
+  background-color: var(--sm_accent_color_2);
+  inset-inline-start: 0;
+}
+
+.isNoIcon {
+  padding-inline-start: var(--b-spacing-l);
+}
+
+.expanded:before {
+  content: none;
+}
+
+.iconWrap {
+  width: 20px;
+  min-width: 20px;
+  height: 20px;
+}
+
+.nameWrap {
+  overflow: hidden;
+}
+
+.iconWrap + .nameWrap {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.flag {
+  font-size: 20px;
+}
+
+.nameWrap + * {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.count {
+  width: 24px;
+  height: 16px;
+  border-radius: var(--b-border-radius-xs);
+}
+
+.checkboxInput {
+  z-index: 9;
+}
+
+.checkboxWrapper .labelClassName,
+.checkboxWrapper .checkboxClassName {
+  color: var(--sm_txt_color_5);
+}
+
+.checkedClassName .checkboxClassName,
+.checkedClassName .labelClassName,
+.checkboxWrapper:hover .labelClassName,
+.checkboxWrapper:hover .checkboxClassName {
+  color: var(--sm_txt_color_3);
+}

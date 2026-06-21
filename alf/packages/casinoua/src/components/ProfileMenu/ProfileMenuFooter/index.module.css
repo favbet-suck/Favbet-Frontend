@@ -1,0 +1,17 @@
+.footerWrapper {
+  width: 100%;
+  padding: var(--b-spacing-ms);
+  padding-top: var(--b-spacing-m);
+}
+
+.supportUnLoginedButtonImage {
+  width: 24px;
+  height: 24px;
+}
+
+@media (--tablet) {
+
+  .footerWrapper.guest {
+    width: 480px;
+  }
+}

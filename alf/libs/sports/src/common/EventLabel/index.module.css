@@ -1,0 +1,6 @@
+.label {
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  background: var(--timer_bg_1);
+  color: var(--timer_txt_2);
+  font-weight: var(--b-font-weight-regular);
+}

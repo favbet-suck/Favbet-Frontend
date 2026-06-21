@@ -1,0 +1,12 @@
+.wrapper {
+  width: 100%;
+  max-width: 459px;
+}
+
+.text {
+  margin-top: var(--b-spacing-ms);
+}
+
+.buttonsWrapper {
+  width: 100%;
+}

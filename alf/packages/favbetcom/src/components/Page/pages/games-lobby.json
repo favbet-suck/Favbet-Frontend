@@ -1,0 +1,102 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "all",
+      "pageTitleTranslation": "head.title",
+      "headerColorScheme": "secondary",
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "redirect-1"
+        ]
+      ]
+    },
+    "components": {
+      "redirect-1": {
+        "type": "redirect",
+        "config": {
+          "link": "/casino",
+          "redirectLink": "/casino"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "lobby-menu"
+        ]
+      ]
+    },
+    "components": {
+      "lobby-menu": {
+        "type": "lobby-menu",
+        "config": {
+          "menuItems": [
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/casino.svg",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/casino_dark.svg",
+              "title": "content.gameslobby.casino",
+              "action": "/casino",
+              "tagId": "",
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/casino-live.svg",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/casino-live_dark.svg",
+              "title": "content.gameslobby.casino-live",
+              "action": "/live-casino",
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/instant-games.svg",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/instant-games_dark.svg",
+              "title": "content.gameslobby.instant-games",
+              "action": "/instant-games",
+              "tagId": null,
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/tv-games.svg",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/tv-games_dark.svg",
+              "title": "content.gameslobby.tv-games",
+              "action": "/games/lobby/tv-games",
+              "tagId": null,
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/virtuals.svg",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/virtuals_dark.svg",
+              "title": "content.gameslobby.virtuals",
+              "action": "/virtual-sports",
+              "tagId": null,
+              "userSegments": []
+            },
+            {
+              "image": "/minio/navigationmenu/gameslobbymenu/lotteries.svg",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/lotteries_dark.svg",
+              "title": "content.gameslobby.lotteries",
+              "action": "/games/lobby/lotteries",
+              "tagId": null,
+              "userSegments": []
+            },
+            {
+              "title": "content.gameslobby.pinnacle",
+              "image": "/minio/navigationmenu/gameslobbymenu/pinnacle.svg",
+              "imageDark": "/minio/navigationmenu/gameslobbymenu/pinnacle_dark.svg",
+              "action": "/pinnacle"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "casino-gm-show-game",
+      "userSegments": [],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/casino/show-game/:providerId/:gameId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "twoColumnFullHd",
+      "columns": [["casino-categories-sidebar-1"], ["game-play-1"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "game-play-1": {
+        "target": ["page"],
+        "_id": "game-play-1",
+        "category": "Casino",
+        "title": "Game Play",
+        "config": {
+          "showBackgroundImage": false,
+          "showBackgroundColor": false,
+          "showDescriptionTranslation": false,
+          "showDescriptionSnippet": false,
+          "showInhouseJackpot": false,
+          "casinoType": "casino",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "casino",
+          "segmentedFeeds": []
+        },
+        "type": "game-play",
+        "id": "game-play-1"
+      },
+      "casino-categories-sidebar-1": {
+        "_id": "casino-categories-sidebar-1",
+        "category": "General",
+        "config": {
+          "casinoType": "casino",
+          "showProviders": true,
+          "showSearch": true,
+          "showProvidersTags": true
+        },
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "casino-categories-sidebar",
+        "id": "casino-categories-sidebar-1"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["game-play-2"]]
+    },
+    "components": {
+      "game-play-2": {
+        "type": "game-play",
+        "config": {
+          "casinoType": "casino",
+          "defaultFeed": "main_casino_feed",
+          "showBackgroundImage": false,
+          "showBackgroundColor": false,
+          "showDescriptionTranslation": false,
+          "showDescriptionSnippet": true,
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "promotionsURL": "/promos1",
+          "tournamentsURL": "",
+          "segmentedFeeds": []
+        }
+      }
+    }
+  }
+}

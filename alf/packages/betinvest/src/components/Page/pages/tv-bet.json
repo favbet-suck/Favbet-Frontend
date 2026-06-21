@@ -1,0 +1,52 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "all",
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "live-casino-1"
+        ]
+      ]
+    },
+    "components": {
+      "live-casino-1": {
+        "type": "casino-game-container",
+        "config": {
+          "gameCode": "wheelbet",
+          "id": 11373,
+          "provider": "tvbet",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "live-casino-1"
+        ]
+      ]
+    },
+    "components": {
+      "live-casino-1": {
+        "type": "casino-game-container",
+        "config": {
+          "gameCode": "wheelbet",
+          "id": 11373,
+          "provider": "tvbet",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+.formHeader {
+  width: 100%;
+  margin-bottom: var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-s);
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+}

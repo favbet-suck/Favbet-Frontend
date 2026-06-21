@@ -1,0 +1,15 @@
+.timerOrPeriod {
+  width: 100%;
+  min-height: 124px;
+  padding: var(--b-spacing-m);
+  background: linear-gradient(0deg, #030304 9.16%, rgba(0, 0, 0, 0) 72.59%);
+}
+
+.dateTimeWrapper {
+  height: auto;
+  margin: 0;
+}
+
+.dateTimeWrapperColumn {
+  padding-inline-end: 0;
+}

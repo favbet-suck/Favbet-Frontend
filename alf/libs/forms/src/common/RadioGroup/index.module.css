@@ -1,0 +1,31 @@
+.row .radio + .radio.gap_xs {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+.column .radio + .radio.gap_xs {
+  margin-top: var(--b-spacing-xs);
+}
+
+.row .radio + .radio.gap_s {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.column .radio + .radio.gap_s {
+  margin-top: var(--b-spacing-s);
+}
+
+.row .radio + .radio.gap_m {
+  margin-inline-start: var(--b-spacing-m);
+}
+
+.column .radio + .radio.gap_m {
+  margin-top: var(--b-spacing-m);
+}
+
+.row .radio + .radio.gap_ms {
+  margin-inline-start: var(--b-spacing-ms);
+}
+
+.column .radio + .radio.gap_ms {
+  margin-top: var(--b-spacing-ms);
+}

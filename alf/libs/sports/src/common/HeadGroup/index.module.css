@@ -1,0 +1,68 @@
+.marketParamHead {
+  width: 152px;
+  min-width: 152px;
+  opacity: 0.6;
+}
+
+.marketParamHead + .marketParamHead {
+  margin-inline-start: 0;
+}
+
+@media (--desktop) {
+
+  .marketParamHead {
+    width: 184px;
+    min-width: 184px;
+    opacity: 0.6;
+  }
+
+  .marketParamHead + .marketParamHead {
+    margin-inline-start: var(--b-spacing-s);
+  }
+}
+
+.typeName {
+  flex: 1;
+}
+
+.typeName + .typeName {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+@media (min-width: 320px) and (max-width: 579px) {
+
+  .marketParamHead:nth-child(2),
+  .marketParamHead:nth-child(3) {
+    display: none;
+  }
+}
+
+@media (min-width: 580px) and (max-width: 759px) {
+
+  .marketParamHead:nth-child(3) {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1365.9px) {
+
+  .marketParamHead:nth-child(2),
+  .marketParamHead:nth-child(3) {
+    display: none;
+  }
+}
+
+@media (min-width: 1366px) and (max-width: 1590px) {
+
+  .marketParamHead:nth-child(3) {
+    display: none;
+  }
+}
+
+@media (--mobileS) {
+
+  .marketParamHead:nth-child(2),
+  .marketParamHead:nth-child(3) {
+    display: none;
+  }
+}

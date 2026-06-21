@@ -1,0 +1,239 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "sports-book-search-23",
+          "sports-book-top-events-menu-13",
+          "preMatch-filter-menu-63"
+        ],
+        [
+          "sports-book-submenu-1",
+          "sports-book-teasers-2",
+          "sports-book-popular-bets-events-2",
+          "live-events-button-2",
+          "sports-book-preMatch-events-3"
+        ],
+        [
+          "betslip-local-1"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-1"
+      ]
+    },
+    "components": {
+      "sports-book-search-23": {
+        "type": "sports-book-search"
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "live",
+              "title": "live",
+              "link": "/live/all"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ]
+        }
+      },
+      "sports-book-top-events-menu-13": {
+        "type": "sports-book-top-events-menu",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        }
+      },
+      "preMatch-filter-menu-63": {
+        "type": "preMatch-filter-menu",
+        "config": {
+          "showCategories": true
+        }
+      },
+      "sports-book-teasers-2": {
+        "type": "sports-book-teasers",
+        "config": {
+          "rotationDelay": 5,
+          "pauseRotationOnFocus": false,
+          "isArrowsEnabled": true,
+          "height": "202px",
+          "slides": [
+            {
+              "id": "f8ccefa4-de32-4368-8ae7-59427a2b0b76",
+              "source": "Teaser",
+              "teaserName": "Barnsley - Derby"
+            },
+            {
+              "id": "b25d78ae-4029-4cba-8471-1e422997b390",
+              "source": "Teaser",
+              "teaserName": "Benfica - Arsenal"
+            },
+            {
+              "id": "4b457eee-4af4-4613-8403-daf45132b42a",
+              "source": "HTML snippet",
+              "snippetId": "TEASER_SLIDE",
+              "from": null,
+              "to": null
+            },
+            {
+              "id": "5aa07d9a-8efc-4258-ae46-c2df3411f753",
+              "source": "Teaser",
+              "teaserName": "Barnsley - derby 2 live also"
+            },
+            {
+              "id": "8ca938d8-6499-488f-90c8-bc62e255cbc8",
+              "source": "HTML snippet",
+              "snippetId": "banner-slide5",
+              "from": null,
+              "to": null
+            },
+            {
+              "id": "c3e2d72a-b00e-4b67-8780-03ef44be6ce2",
+              "source": "Teaser",
+              "teaserName": "Test Teaser 1"
+            }
+          ]
+        }
+      },
+      "sports-book-popular-bets-events-2": {
+        "type": "sports-book-popular-bets-events",
+        "config": {
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "sports-book-preMatch-events-3": {
+        "type": "sports-book-preMatch-events",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              180,
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "today"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "live-events-button-2": {
+        "type": "live-events-button"
+      },
+      "betslip-local-1": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "back-header-2",
+          "sports-book-popular-bets-events-2",
+          "live-events-button-2",
+          "sports-book-preMatch-events-3",
+          "preMatch-sports-categories-menu-4",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "back-header-2": {
+        "type": "back-header",
+        "config": {
+          "forActiveSport": true
+        }
+      },
+      "preMatch-sports-categories-menu-4": {
+        "type": "preMatch-sports-categories-menu"
+      },
+      "sports-book-popular-bets-events-2": {
+        "type": "sports-book-cards-popular-bets-events",
+        "config": {}
+      },
+      "sports-book-preMatch-events-3": {
+        "type": "sports-book-preMatch-events",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              180,
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "today"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "live-events-button-2": {
+        "type": "live-events-button"
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

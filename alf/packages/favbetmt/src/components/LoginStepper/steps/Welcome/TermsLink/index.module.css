@@ -1,0 +1,12 @@
+.snippetWrapper {
+  width: 100%;
+  max-width: 480px;
+  margin-top: var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .snippetWrapper {
+    max-width: unset;
+  }
+}

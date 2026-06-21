@@ -1,0 +1,19 @@
+.titleTop {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.countdownTimerWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.timerWrapper {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+html[dir='rtl'] .timerWrapper {
+  right: unset;
+  left: 0;
+}

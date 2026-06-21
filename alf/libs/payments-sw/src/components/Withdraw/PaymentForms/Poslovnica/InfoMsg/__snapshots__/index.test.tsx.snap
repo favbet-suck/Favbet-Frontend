@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@payments-sw/src/components/InfoMsg should renders InfoMsg 1`] = `
+<div>
+  <div
+    direction="column"
+  >
+    <mocked
+      icon="info"
+      originalcomponent="InfoMessage"
+    >
+      web.balance.withdraw.poslovnica.guide.step1
+      <div
+        class="infoLink"
+        originalcomponent="AText"
+      >
+        web.balance.withdraw.poslovnica.guide.step2
+      </div>
+      <div
+        class="infoLink link"
+        originalcomponent="a"
+        rel="noopener noreferrer"
+      >
+        web.balance.withdraw.poslovnica.guide.step3
+      </div>
+    </mocked>
+  </div>
+</div>
+`;

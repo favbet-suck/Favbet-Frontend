@@ -1,0 +1,89 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "promotion",
+      "pageTitle": "promotion",
+      "pageTitleTranslation": "seo.promotion.title",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/promos/promo/:promoId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["promotion-1"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "promotion-1": {
+        "target": ["nativeScreen", "page"],
+        "_id": "promotion-1",
+        "category": "Promotions",
+        "title": "Promotion",
+        "config": {
+          "showYouMayBeInterestedIn": true
+        },
+        "type": "promotion",
+        "id": "promotion-1"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  },
+  "tablet": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["promotion-2"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "promotion-2": {
+        "target": ["nativeScreen", "page"],
+        "_id": "promotion-2",
+        "category": "Promotions",
+        "title": "Promotion",
+        "config": {
+          "showYouMayBeInterestedIn": false
+        },
+        "type": "promotion",
+        "id": "promotion-2"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["promotion-3"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "promotion-3": {
+        "target": ["nativeScreen", "page"],
+        "_id": "promotion-3",
+        "category": "Promotions",
+        "title": "Promotion",
+        "config": {
+          "showYouMayBeInterestedIn": true
+        },
+        "type": "promotion",
+        "id": "promotion-3"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  }
+}

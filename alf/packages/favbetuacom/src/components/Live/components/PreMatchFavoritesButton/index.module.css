@@ -1,0 +1,12 @@
+.buttonWrapper {
+  background-color: var(--bg_color_7);
+}
+
+.marked {
+  color: var(--sm_accent_color_2);
+}
+
+.button {
+  gap: var(--b-spacing-s);
+  background-color: var(--bg_color_7);
+}

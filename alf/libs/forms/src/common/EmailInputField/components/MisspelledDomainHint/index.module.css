@@ -1,0 +1,8 @@
+.wrapper {
+  margin-top: var(--b-spacing-xs);
+  margin-left: var(--b-spacing-s);
+}
+
+.text {
+  margin-left: var(--b-spacing-s);
+}

@@ -1,0 +1,48 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  color: var(--txt_color_4);
+  gap: var(--b-spacing-xs);
+}
+
+.leaderboardItem {
+  display: grid;
+  grid-template-columns: 30px 1fr auto;
+  width: 100%;
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  column-gap: var(--b-spacing-l);
+}
+
+.leaderboardPlaceYou {
+  justify-content: flex-start;
+  border: 1px solid var(--accent_color_3);
+  border-radius: 8px;
+  background: var(--accent_color_3);
+}
+
+.you {
+  justify-content: flex-start;
+}
+
+.prize {
+  justify-content: flex-end;
+  max-width: 80px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (--tabletS), (--mobile) {
+
+  .prize {
+    max-width: 200px;
+  }
+}
+
+@media (--tabletM) {
+
+  .prize {
+    max-width: 60px;
+  }
+}

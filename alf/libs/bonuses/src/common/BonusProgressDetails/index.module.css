@@ -1,0 +1,44 @@
+.detailsDescription {
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+.detailsDescriptionItem {
+  display: flex;
+  align-items: center;
+}
+
+.card_expired,
+.card_completed,
+.card_canceled,
+.card_completedBS {
+  opacity: 0.3;
+}
+
+.noOpacity {
+  opacity: 1;
+}
+
+.detailsDescriptionItem:not(:last-child) {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.detailsDescriptionItemName {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.detailsDescriptionItemWrap {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: keep-all;
+  line-break: auto;
+  overflow-wrap: anywhere;
+}
+
+.detailsDescriptionItem.notDisabled {
+  opacity: 1 !important;
+}

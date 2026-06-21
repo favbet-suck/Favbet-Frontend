@@ -1,0 +1,91 @@
+.overlay {
+  position: fixed;
+  z-index: 12;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.modalDialog {
+  position: absolute;
+  z-index: 20;
+  width: 100%;
+  max-width: 488px;
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--po_bg_body);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.header {
+  background-color: var(--po_bg_color_1);
+}
+
+.title {
+  flex-grow: 1;
+  height: 40px;
+  padding-inline-start: var(--b-spacing-ms);
+  border-radius: var(--b-border-radius-xs) var(--b-border-radius-xs) 0 0;
+  line-height: 40px;
+}
+
+.closeIcon {
+  margin-inline-end: var(--b-spacing-m);
+  cursor: pointer;
+}
+
+.contentContainer {
+  padding: var(--b-spacing-l) var(--b-spacing-ms);
+}
+
+.supportLink {
+  width: auto;
+  padding: 0;
+}
+
+.successContentImage,
+.errorContentImage {
+  width: 64px;
+  height: 64px;
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.successContentDescription {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.successContentHint {
+  margin-bottom: var(--b-spacing-m);
+  white-space: pre;
+}
+
+.uploadFileButtonContainer {
+  margin: 0;
+}
+
+.uploadedItemCloseIcon {
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.errorContentMessage {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.errorContentButton {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.uploadDocumentsWrapper {
+  width: 100%;
+}
+
+.subHeader,
+.subHeaderJumio {
+  margin: 0;
+}
+
+.submitButton {
+  width: 100%;
+  margin: var(--b-spacing-ms) 0;
+}
+
+.minFilesCount {
+  margin-top: var(--b-spacing-m);
+}

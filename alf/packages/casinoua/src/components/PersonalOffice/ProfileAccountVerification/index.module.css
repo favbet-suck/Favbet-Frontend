@@ -1,0 +1,17 @@
+.wrapper {
+  width: 100%;
+  max-width: 456px;
+}
+
+.title {
+  font-weight: var(--b-font-weight-semibold);
+}
+
+.form {
+  margin-top: var(--b-spacing-ms);
+}
+
+.verificationContainer {
+  gap: var(--b-spacing-m);
+  margin-top: var(--b-spacing-m);
+}

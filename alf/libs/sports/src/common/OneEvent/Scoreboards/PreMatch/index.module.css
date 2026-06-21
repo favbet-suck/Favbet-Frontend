@@ -1,0 +1,62 @@
+.container {
+  padding: calc(var(--b-spacing-s) + var(--b-spacing-xxs)) var(--b-spacing-ms)
+    calc(var(--b-spacing-ms) + var(--b-spacing-xs)) var(--b-spacing-ms);
+  background-color: var(--accent_color_1);
+}
+
+.participantContainer {
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--line_bg_1);
+}
+
+.pName {
+  width: 40%;
+}
+
+.dateTime {
+  position: absolute;
+  right: 50%;
+  bottom: 0;
+  transform: translate(50%, 65%);
+}
+
+.cancelledEventLabel {
+  position: absolute;
+  top: -8px;
+  right: 50%;
+  height: 18px;
+  padding: var(--b-spacing-xxs) var(--b-spacing-xs);
+  transform: translate(50%, 0);
+  border-radius: var(--b-border-radius-s);
+  background: var(--state_warning);
+}
+
+@media (--desktop) {
+
+  .container {
+    padding: calc(var(--b-spacing-s) + var(--b-spacing-xxs))
+      var(--b-spacing-xxl) calc(var(--b-spacing-ms) + var(--b-spacing-xs))
+      var(--b-spacing-xxl);
+  }
+}
+
+.event {
+  filter: drop-shadow(0px -1px 2px rgba(0, 0, 0, 0.15));
+}
+
+.date,
+.time {
+  width: 100%;
+  min-width: 65px;
+  white-space: nowrap;
+}
+
+.date {
+  border-radius: var(--b-border-radius-xs) 0 0 var(--b-border-radius-xs);
+  background-color: var(--timer_bg_1);
+}
+
+.time {
+  border-radius: 0 var(--b-border-radius-xs) var(--b-border-radius-xs) 0;
+  background-color: var(--timer_bg_3);
+}

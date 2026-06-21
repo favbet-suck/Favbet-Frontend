@@ -1,0 +1,19 @@
+export const STATUSES = [
+  'completed',
+  'win',
+  'Win',
+  'canceled',
+  'lose',
+  'Lost',
+  'pending',
+  'undefined',
+  'Undefined',
+  'bet',
+  'refund',
+  'return',
+  'Cancel',
+  'Return',
+  'bonusWin',
+  'freespin',
+  'cashout'
+];

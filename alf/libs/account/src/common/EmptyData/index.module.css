@@ -1,0 +1,24 @@
+.icon {
+  display: block;
+  width: 48px;
+  height: 48px;
+  margin-bottom: var(--b-spacing-m);
+}
+
+.noData {
+  justify-content: start;
+  height: calc(100vh - 200px);
+}
+
+.text {
+  max-width: 248px;
+}
+
+@media (--tablet), (--desktop) {
+
+  .icon {
+    width: 64px;
+    height: 64px;
+    margin-bottom: var(--b-spacing-l);
+  }
+}

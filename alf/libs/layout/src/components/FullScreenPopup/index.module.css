@@ -1,0 +1,24 @@
+.fullScreenPopup {
+  position: fixed;
+  z-index: 21;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: auto;
+  background: var(--po_bg_body);
+}
+
+.fullScreenPopup.withMenu {
+  height: calc(100% - var(--bottom-padding));
+}
+
+:global(.supportPopupOpen) .fullScreenPopup.withMenu {
+  height: 100vh;
+}
+
+.fullScreenPopup.navMenu {
+  top: var(--header-height);
+  height: calc(100% - var(--bottom-padding) - var(--header-height));
+  overflow: hidden;
+}

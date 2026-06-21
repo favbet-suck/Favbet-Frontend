@@ -1,0 +1,16 @@
+@media (--desktop) {
+
+  .wrapperClassName {
+    top: 50%;
+    left: 50%;
+    height: auto;
+    max-height: 650px;
+    transform: translate(-50%, -50%);
+  }
+
+  html[dir='rtl'] .wrapperClassName {
+    right: 50%;
+    left: auto;
+    transform: translate(50%, -50%);
+  }
+}

@@ -1,0 +1,7 @@
+.infoMessage p {
+  margin: var(--b-spacing-s) 0 0;
+}
+
+.infoMessage p > a {
+  color: var(--txt_link);
+}

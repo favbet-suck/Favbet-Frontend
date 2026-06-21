@@ -1,0 +1,7 @@
+.pinnedIcon {
+  cursor: pointer;
+}
+
+.pinIconWrapper {
+  margin-inline-end: var(--b-spacing-s);
+}

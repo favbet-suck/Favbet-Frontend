@@ -1,0 +1,36 @@
+.wrapper {
+  height: 100%;
+  padding: var(--b-spacing-m);
+}
+
+.innerContainer {
+  gap: var(--b-spacing-m);
+}
+
+.exchangeWrapper {
+  margin-top: auto;
+}
+
+.title {
+  font-weight: var(--b-font-weight-black);
+  text-wrap: nowrap;
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    flex: 1;
+    height: 100%;
+  }
+}
+
+@media (--desktop) {
+
+  .socialMedia {
+    max-width: 180px;
+  }
+
+  .wrapper {
+    padding: unset;
+  }
+}

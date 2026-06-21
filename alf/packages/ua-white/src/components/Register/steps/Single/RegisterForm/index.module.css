@@ -1,0 +1,11 @@
+.rulesListWrapper {
+  margin-top: var(--b-spacing-s);
+}
+
+.phoneInputWrapper .PhoneSearch_general {
+  max-height: 48px;
+}
+
+.checkboxWrapper label {
+  align-items: flex-start;
+}

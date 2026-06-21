@@ -1,0 +1,18 @@
+.wrapper {
+  height: 100%;
+}
+
+.promotionsCategories {
+  margin: 0;
+}
+
+.noDataWrap {
+  padding-top: var(--b-spacing-xxl);
+}
+
+@media (--desktop) {
+
+  .categoriesWrapper {
+    padding: var(--promo-empty-padding, var(--b-spacing-l));
+  }
+}

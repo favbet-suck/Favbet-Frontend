@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`OUGTaxInfo should render correct layout 1`] = `
+<div>
+  <div
+    class="box infoMessage"
+  >
+    <span
+      class="infoMessageColor base general f_s left bold l_normal"
+    >
+      personaloffice.balance.sw.deposit.header.additionalinfo
+    </span>
+  </div>
+</div>
+`;

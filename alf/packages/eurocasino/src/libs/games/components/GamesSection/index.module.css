@@ -1,0 +1,10 @@
+.container {
+  width: 100%;
+}
+
+@media (--desktop) {
+
+  .container:first-child {
+    margin-top: 0;
+  }
+}

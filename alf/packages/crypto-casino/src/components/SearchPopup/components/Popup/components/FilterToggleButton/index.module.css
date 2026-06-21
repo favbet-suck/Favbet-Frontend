@@ -1,0 +1,7 @@
+.content {
+  gap: var(--b-spacing-mxxs);
+}
+
+.content.hasLabel {
+  gap: var(--b-spacing-s);
+}

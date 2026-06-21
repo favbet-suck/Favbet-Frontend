@@ -1,0 +1,29 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.goBackButtonWrapper {
+  display: flex;
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  align-items: center;
+  background-color: var(--header_bg_color_1);
+  inset-inline: 0;
+}
+
+.goBackIconWrapper {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  place-items: center;
+}
+
+@media (--desktop) {
+
+  .goBackButtonWrapper {
+    display: none;
+  }
+}

@@ -1,0 +1,30 @@
+.container {
+  margin-top: 0 !important;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  padding-bottom: var(--b-spacing-s);
+  column-gap: var(--b-spacing-xs);
+  cursor: pointer;
+}
+
+.hiddenContent {
+  height: 0;
+  opacity: 0;
+}
+
+.hiddenContent.visible {
+  height: auto;
+  opacity: 1;
+}
+
+.icon {
+  transition: transform 0.3s ease;
+}
+
+.iconDown {
+  transform: rotate(90deg);
+}

@@ -1,0 +1,36 @@
+.fixedButtonsContainer {
+  position: fixed;
+  z-index: var(--z-index-support-button, 100);
+  right: var(--fixed-buttons-padding, var(--b-spacing-l));
+  bottom: var(--fixed-buttons-padding, var(--b-spacing-l));
+  flex-direction: column;
+  gap: var(--b-spacing-m);
+}
+
+.buttonWrapper {
+  display: none;
+}
+
+@media (--mobile) {
+
+  .chatButtonSupportedMobile {
+    display: flex;
+  }
+
+  .fixedButtonsContainer {
+    right: var(--fixed-buttons-padding-mobile, var(--b-spacing-m));
+    bottom: var(--fixed-buttons-padding-mobile, var(--b-spacing-m));
+  }
+}
+
+@media (--desktop) {
+
+  .buttonWrapper {
+    display: flex;
+  }
+}
+
+html[dir='rtl'] .fixedButtonsContainer {
+  right: unset;
+  left: var(--fixed-buttons-padding, var(--b-spacing-l));
+}

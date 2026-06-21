@@ -1,0 +1,53 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/Box should render Box with additional params 1`] = `
+<div>
+  <div>
+    test
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Box should render Box with danger 1`] = `
+<div>
+  <div
+    class="box"
+    style="padding: 8px 0px; margin: 0px 0px;"
+  />
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Box should render Box with default params 1`] = `
+<div>
+  <div
+    class="box"
+  />
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Box should render Box with incorrect paddings and margins 1`] = `
+<div>
+  <div
+    class="box"
+    style="padding: 8px 0px; margin: 0px;"
+  />
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Box should render Box with multiple paddings and margins 1`] = `
+<div>
+  <div
+    class="box"
+    style="padding: 8px 16px; margin: 4px 48px;"
+  />
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Box should render Box with single padding and margin 1`] = `
+<div>
+  <div
+    class="box"
+    style="padding: 8px; margin: 4px;"
+  />
+</div>
+`;

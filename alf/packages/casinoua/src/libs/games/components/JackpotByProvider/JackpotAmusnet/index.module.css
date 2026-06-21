@@ -1,0 +1,102 @@
+.amusnetJpWrapper {
+  width: 100%;
+}
+
+.amusnetJpDesktop,
+.amusnetJpMobileLobby,
+.amusnetJpMobileProvider {
+  border: var(--b-border-width-s) solid var(--accent_color_4);
+  border-radius: var(--b-border-radius-m);
+}
+
+.amusnetJpDesktop {
+  width: auto;
+  height: 150px;
+  padding: 0 var(--b-spacing-ms) 0 var(--b-spacing-xxxl);
+  background-image: url('./images/amusnetBgDesktop.png');
+  background-repeat: no-repeat;
+  background-position: left;
+  background-size: cover;
+  gap: var(--b-spacing-ms);
+}
+
+.amusnetJpMobileLobby {
+  flex-direction: column;
+  height: auto;
+  padding: var(--b-spacing-m) var(--b-spacing-ms) var(--b-spacing-ms)
+    var(--b-spacing-ms);
+  background-image: url('./images/amusnetBgMobileLobby.png');
+  background-repeat: no-repeat;
+  background-position: top left;
+  background-size: cover;
+}
+
+.amusnetJpMobileProvider {
+  flex-direction: column;
+  height: auto;
+  padding: var(--b-spacing-m) var(--b-spacing-s) var(--b-spacing-m)
+    var(--b-spacing-xxxl);
+  background-image: url('./images/amusnetBgMobileProvider.png');
+  background-repeat: no-repeat;
+  background-position: top left;
+  background-size: cover;
+}
+
+.mainJpWrapper {
+  white-space: nowrap;
+}
+
+.amusnetMainJpTitle {
+  font-size: var(--b-font-size-xxl);
+}
+
+.jackpotProviderImage {
+  width: 180px;
+}
+
+.jpItemsWrapper {
+  gap: var(--b-spacing-xs);
+}
+
+@media screen and (max-width: 1400px) {
+  /* custom padding in this case to prevent overlapping spades on bg image */
+
+  .amusnetJpDesktop {
+    padding-inline-start: 210px;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+
+  .amusnetJpDesktop {
+    gap: var(--b-spacing-m);
+    padding-inline-end: var(--b-spacing-m);
+  }
+
+  .jackpotProviderImage {
+    width: 145px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+
+  .amusnetJpDesktop {
+    gap: var(--b-spacing-s);
+    padding-inline-end: var(--b-spacing-s);
+  }
+}
+
+@media (--tabletS), (--mobile) {
+
+  .amusnetMainJpTitle {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .jackpotProviderImage {
+    width: 145px;
+  }
+
+  .jpItemsWrapper {
+    gap: var(--b-spacing-xs);
+  }
+}

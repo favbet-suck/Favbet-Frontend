@@ -1,0 +1,78 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 10px; /* the value from a const will not work here */
+  padding: var(--b-spacing-m) var(--b-spacing-ms);
+  overflow: hidden;
+  border-radius: var(--b-border-radius-m);
+}
+
+.content {
+  justify-content: space-between;
+  width: 100%;
+  gap: var(--b-spacing-m);
+}
+
+.bg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-image: url('./images/bg.svg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+.buttonContainer {
+  width: 100%;
+  max-width: 250px;
+}
+
+.buttonContent {
+  width: 100%;
+}
+
+.button {
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.borderElement {
+  position: absolute;
+  left: 50%;
+  width: 90%;
+  height: var(--b-border-width-xs);
+  transform: translateX(-50%);
+  background: var(--custom_bottom_gradient);
+}
+
+.borderTop {
+  top: 0;
+}
+
+.borderBottom {
+  bottom: 0;
+}
+
+@media (--tablet), (--mobile) {
+
+  .wrapper {
+    padding: var(--b-spacing-m);
+  }
+
+  .content {
+    flex-direction: column;
+  }
+
+  .buttonContainer {
+    max-width: 310px;
+    margin: 0 auto;
+  }
+
+  .bg {
+    background-image: url('./images/bg-mobile.svg');
+  }
+}

@@ -1,0 +1,47 @@
+.paymentMethodsWrapper {
+  align-items: center;
+}
+
+.payments {
+  margin-top: var(--b-spacing-ms);
+  padding: 0 var(--b-spacing-m);
+}
+
+.firstPaymentMethod {
+  height: 42px;
+}
+
+.divider {
+  width: 0;
+  height: var(--b-spacing-l);
+  border-left: 1px solid var(--footer_bg_color_4);
+}
+
+@media (min-width: 481px) {
+
+  .payments {
+    margin-top: 0;
+    padding: 0;
+    column-gap: var(--b-spacing-s);
+  }
+
+  .paymentMethodsWrapper {
+    align-items: center;
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 1180px) {
+
+  .payments {
+    flex-wrap: wrap;
+    padding: 0;
+    column-gap: var(--b-spacing-m);
+    row-gap: var(--b-spacing-m);
+  }
+
+  .paymentMethodsWrapper {
+    align-items: flex-start;
+    margin-top: 0;
+  }
+}

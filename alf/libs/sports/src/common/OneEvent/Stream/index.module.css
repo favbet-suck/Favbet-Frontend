@@ -1,0 +1,37 @@
+.iframePlayer {
+  width: 100%;
+  border: 0;
+  outline: none;
+}
+
+.restrictedPlayerSize {
+  /* We need to restrict player size to 33% of available screen space. Player does not respect height restrictions. We can't calculate this exactly in CSS and relying on width alone is not possible since aspect ratio can be different. For aspect ratio 16:9 max-width should be around 57.7vw (because 0.577^2 = 0.33), but we take with some overhead in case of different aspect ratios of video or screen.
+
+   In case it's not good enough - we'll implement proper resize in JS which will respect actual area size and aspect ratios.
+   */
+  max-width: 45vw;
+}
+
+@media (--desktop) {
+
+  .iframePlayer,
+  .errorContainer {
+    min-height: 320px;
+  }
+}
+
+@media (--tablet) {
+
+  .iframePlayer,
+  .errorContainer {
+    min-height: 480px;
+  }
+}
+
+@media (--mobile) {
+
+  .iframePlayer,
+  .errorContainer {
+    min-height: 240px;
+  }
+}

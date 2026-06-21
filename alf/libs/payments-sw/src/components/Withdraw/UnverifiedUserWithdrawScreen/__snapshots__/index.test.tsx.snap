@@ -1,0 +1,139 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`../../common/UnverifiedUserWithdrawScreen if both PaymentServices and PaymentMethods are loaded, correct layout should be rendered 1`] = `
+<div>
+  <div
+    direction="column"
+  >
+    <div
+      data-testid="payment-carousel"
+    />
+    <div
+      class="message"
+    >
+      <div
+        color="po_txt_color_3"
+      >
+        personaloffice.balance.sw.withdraw.header
+      </div>
+    </div>
+    <div
+      data-testid="unverified-user-service-properties"
+    />
+    <div
+      direction="column"
+    >
+      <div
+        top="m"
+      >
+        <div
+          breed="B"
+          color="po_txt_color_3"
+        >
+          web.balance.sw.withdraw.NTFverification
+        </div>
+      </div>
+      <button
+        actiontype="color1"
+        class="verifyButton"
+        data-testid="verification-button"
+        intent="primary"
+      >
+        web.balance.sw.withdraw.verification
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`../../common/UnverifiedUserWithdrawScreen when paymentMethods is loaded but paymentServices are not, the content should be rendered 1`] = `
+<div>
+  <div
+    direction="column"
+  >
+    <div
+      data-testid="payment-carousel"
+    />
+    <div
+      class="message"
+    >
+      <div
+        color="po_txt_color_3"
+      >
+        personaloffice.balance.sw.withdraw.header
+      </div>
+    </div>
+    <div
+      data-testid="unverified-user-service-properties"
+    />
+    <div
+      direction="column"
+    >
+      <div
+        top="m"
+      >
+        <div
+          breed="B"
+          color="po_txt_color_3"
+        >
+          web.balance.sw.withdraw.NTFverification
+        </div>
+      </div>
+      <button
+        actiontype="color1"
+        class="verifyButton"
+        data-testid="verification-button"
+        intent="primary"
+      >
+        web.balance.sw.withdraw.verification
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`../../common/UnverifiedUserWithdrawScreen when paymentServices is loaded but paymentMethods are not, the content should be rendered 1`] = `
+<div>
+  <div
+    direction="column"
+  >
+    <div
+      data-testid="payment-carousel"
+    />
+    <div
+      class="message"
+    >
+      <div
+        color="po_txt_color_3"
+      >
+        personaloffice.balance.sw.withdraw.header
+      </div>
+    </div>
+    <div
+      data-testid="unverified-user-service-properties"
+    />
+    <div
+      direction="column"
+    >
+      <div
+        top="m"
+      >
+        <div
+          breed="B"
+          color="po_txt_color_3"
+        >
+          web.balance.sw.withdraw.NTFverification
+        </div>
+      </div>
+      <button
+        actiontype="color1"
+        class="verifyButton"
+        data-testid="verification-button"
+        intent="primary"
+      >
+        web.balance.sw.withdraw.verification
+      </button>
+    </div>
+  </div>
+</div>
+`;

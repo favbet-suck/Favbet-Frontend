@@ -1,0 +1,20 @@
+.wrapperHeader {
+  position: absolute;
+  z-index: 99;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--header-height);
+  padding: 0 var(--b-spacing-m);
+}
+
+.buttonClose {
+  width: 40px;
+  height: 40px;
+  border: none !important;
+  background-color: transparent !important;
+}
+
+.clapsLogo {
+  width: var(--logo-mobile-max-width);
+}

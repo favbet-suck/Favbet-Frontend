@@ -1,0 +1,53 @@
+:root {
+  --jackpotWidgetGap: 8px;
+  --bg_color_1_opacity_effect: rgba(0, 0, 85, 0.3);
+  --bg_color_arrow_dark: rgba(38, 40, 50, 0.3);
+}
+
+.collectionsCarousel {
+  width: 100%;
+  height: 161px;
+}
+
+.collectionsCarouselMobile {
+  height: 161px;
+}
+
+.slideWrapper {
+  display: flex;
+  align-items: center;
+  margin-left: 7px;
+}
+
+.slideWrapper:first-child {
+  margin-left: 0px;
+}
+
+.sliderArrow {
+  position: absolute;
+  z-index: 10;
+  top: 0;
+  bottom: 0;
+  align-items: center;
+  max-width: 32px;
+  max-height: 44px;
+  margin: auto;
+  padding: var(--b-spacing-m) var(--b-spacing-s);
+  border-radius: 2px;
+  background-color: var(--bg_color_1_opacity_effect);
+  cursor: pointer;
+  user-select: none;
+}
+
+.sliderArrow.sliderArrowDark {
+  background-color: var(--bg_color_arrow_dark);
+}
+
+.sliderArrow path {
+  fill: var(--txt_color_4);
+}
+
+.sliderArrowRight {
+  right: 0;
+  transform: rotate(180deg);
+}

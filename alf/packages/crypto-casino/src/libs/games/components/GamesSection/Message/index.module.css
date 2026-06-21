@@ -1,0 +1,4 @@
+.wrapper {
+  border-radius: var(--b-border-radius-m);
+  background: var(--header_balance_bg, #3a3451);
+}

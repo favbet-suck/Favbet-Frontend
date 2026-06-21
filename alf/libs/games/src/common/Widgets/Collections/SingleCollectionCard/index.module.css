@@ -1,0 +1,89 @@
+.collectionCardWrapper {
+  padding: var(--b-border-width-s);
+}
+
+.collectionCard {
+  display: flex;
+  position: relative;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 276px;
+  height: 157px;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-m);
+  cursor: pointer;
+}
+
+.collectionCard:hover,
+.collectionCardSelected {
+  outline: var(--b-border-width-s) solid var(--accent_color_3);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 253px;
+  height: 129px;
+}
+
+.collectionCardTopSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.titleSection {
+  display: flex;
+  align-items: center;
+  gap: var(--b-spacing-s);
+}
+
+.titleText {
+  max-width: calc(196px - var(--b-spacing-s) - 24px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.image {
+  justify-self: flex-end;
+  align-self: center;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.gamesWrapper {
+  flex-grow: 1;
+  align-items: end;
+  width: 100%;
+}
+
+.bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg_color_6);
+  background-image: var(--collection-card-bg-image-dark, none);
+  background-repeat: no-repeat;
+  /*background-image: var(--collection-card-bg-image, none); !!!!! TEMPORARY SOLUTION FOR FIRST REDESIGN ITERATION, SHOULD BE FIXED IN NEXT */
+  background-position: top left;
+  background-size: cover;
+}
+
+.bgDark {
+  background-image: var(--collection-card-bg-image-dark, none);
+}
+
+@media (--mobileTablet) {
+
+  .collectionCard:hover {
+    outline: none;
+  }
+}

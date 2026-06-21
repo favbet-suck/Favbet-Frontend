@@ -1,0 +1,30 @@
+.promotionsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  justify-items: center;
+  padding-bottom: var(--b-spacing-s);
+}
+
+.titleClass {
+  margin-bottom: var(--b-spacing-m);
+  font-weight: 700;
+}
+
+.wrapper {
+  margin: 0;
+  padding: var(--b-spacing-m) var(--b-spacing-s);
+  overflow-x: hidden;
+}
+
+.contentWrapper {
+  width: 100%;
+  gap: var(--b-spacing-ms);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-ms);
+  }
+}

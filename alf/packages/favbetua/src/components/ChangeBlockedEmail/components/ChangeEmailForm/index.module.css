@@ -1,0 +1,10 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-spacing-m);
+  margin-top: var(--b-spacing-m);
+}
+
+.globalErrorClassName {
+  margin: 0 !important;
+}

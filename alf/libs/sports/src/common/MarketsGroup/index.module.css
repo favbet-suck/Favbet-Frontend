@@ -1,0 +1,74 @@
+.container {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.container.table {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.accordion {
+  padding: var(--b-spacing-s) var(--b-spacing-s) var(--b-spacing-xs);
+  border-bottom: var(--b-border-width-m) solid var(--line_border);
+  background: var(--line_bg_1);
+}
+
+.accordion.table {
+  align-items: flex-start;
+  min-height: 36px;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  border-bottom: none;
+  background-color: var(--line_bg_7);
+}
+
+@media (--mobileTablet) {
+
+  .accordion {
+    padding: 12px 16px 8px 16px;
+  }
+
+  .accordion.table {
+    padding: var(--b-spacing-s) var(--b-spacing-m);
+  }
+}
+
+.accordionContainer {
+  margin: 0 6px 1px;
+  cursor: default;
+}
+
+.accordionContainer.table {
+  margin: 0 0 var(--b-spacing-xxs);
+}
+
+@media (--mobileTablet) {
+
+  .accordionContainer {
+    margin: 0;
+  }
+}
+
+.eventGroup {
+  margin-inline-end: 5px;
+}
+
+.eventGroupLabel {
+  border-radius: 2px;
+}
+
+.star {
+  margin-inline-end: 12px;
+}
+
+.accordion:hover .star {
+  opacity: 1;
+}
+
+.pinIcon {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.accordionBodyClassName {
+  background: var(--line_bg_1);
+}

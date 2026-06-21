@@ -1,0 +1,14 @@
+export { betsoftLauncherControl } from './betsoftLauncherControl';
+export { bingoLauncherControl } from './bingoLauncherControl';
+export { boomingLauncherControl } from './boomingLauncherControl';
+export { egtDigitalLauncherControl } from './egtDigitalLauncherControl';
+export { egtLauncherControl } from './egtLauncherControl';
+export { endorphinaLauncherControl } from './endorphinaLauncherControl';
+export { oryxLauncherControl } from './oryxLauncherControl';
+export { pateplayLauncherControl } from './pateplayLauncherControl';
+export { pinnacleLauncherControl } from './pinnacleLauncherControl';
+export { playNGoLauncherControl } from './playNGoLauncherControl';
+export { playtechLauncherControl } from './playtechLauncherControl';
+export { resizeControl } from './resizeControl';
+export { stakelogicRlxLauncherControl } from './stakelogicRlxLauncherControl';
+export { useBetGamesControl } from './useBetGamesControl';

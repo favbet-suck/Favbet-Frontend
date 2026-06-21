@@ -1,0 +1,26 @@
+.label {
+  width: 100%;
+  padding: var(--welcome-pack-select-padding, var(--b-spacing-s));
+  overflow: hidden;
+  border: var(--b-border-width-xs) solid var(--po_line_1);
+  border-radius: var(
+    --welcome-pack-select-border-radius,
+    var(--b-border-radius-m)
+  );
+  background: var(--po_bg_card);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.labelText {
+  display: block;
+  width: 100%;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.activeLabel {
+  border-color: var(--accent_color_2);
+}

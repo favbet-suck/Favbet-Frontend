@@ -1,0 +1,56 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "all",
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "redirect"
+        ]
+      ]
+    },
+    "components": {
+      "redirect": {
+        "type": "redirect",
+        "config": {
+          "link": "/multiple-day",
+          "redirectLink": "/sports/sport"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "back-header-2",
+          "multiple-day-2",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "back-header-2": {
+        "type": "back-header",
+        "config": {
+          "title": "expressDay.teaser.title"
+        }
+      },
+      "multiple-day-2": {
+        "type": "multiple-of-the-day",
+        "config": {}
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

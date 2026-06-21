@@ -1,0 +1,13 @@
+.itemContainer {
+  width: 100%;
+  height: 84px;
+  border-radius: var(--b-border-radius-l);
+  background: var(--po_bg_color_5);
+}
+
+@media (--mobileS) and (orientation: portrait) {
+
+  .itemContainer.wideItem {
+    grid-column: 1 / span 3;
+  }
+}

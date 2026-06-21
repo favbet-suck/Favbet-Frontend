@@ -1,0 +1,14 @@
+.step {
+  width: 100%;
+}
+
+@media (--mobileTablet) {
+
+  .step {
+    margin-bottom: var(--b-spacing-xl);
+  }
+
+  .backButton {
+    margin-bottom: var(--b-spacing-l);
+  }
+}

@@ -1,0 +1,20 @@
+.lobbyTeaserGeneral {
+  height: 168px;
+  margin: var(--b-spacing-m) 0 var(--b-spacing-s);
+  padding: 0 var(--b-spacing-m);
+}
+
+.teaser {
+  width: 312px;
+  max-height: 168px;
+  margin-right: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xl);
+}
+
+@media (--desktop) {
+
+  .lobbyTeaserGeneral {
+    margin: var(--b-spacing-l) 0 var(--b-spacing-m);
+    padding: 0 var(--b-spacing-l);
+  }
+}

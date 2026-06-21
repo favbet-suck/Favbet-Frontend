@@ -1,0 +1,82 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "html-segmented-snippet-1"
+        ]
+      ]
+    },
+    "components": {
+      "html-segmented-snippet-1": {
+        "type": "html-segmented-snippet",
+        "config": {
+          "slides": [
+            {
+              "snippetId": "newVIPPromotion",
+              "userSegments": [
+                "vipUserHighBalance",
+                "userVIPBetting"
+              ]
+            },
+            {
+              "snippetId": "promoForLowBalance",
+              "userSegments": [
+                "lowBalanceUsers",
+                "guests"
+              ]
+            },
+            {
+              "snippetId": "cashback_on_olympic_games"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "html-segmented-snippet-1"
+        ]
+      ]
+    },
+    "components": {
+      "html-segmented-snippet-1": {
+        "type": "html-segmented-snippet",
+        "config": {
+          "slides": [
+            {
+              "snippetId": "newVIPPromotion",
+              "userSegments": [
+                "vipUserHighBalance",
+                "userVIPBetting"
+              ]
+            },
+            {
+              "snippetId": "promoForLowBalance",
+              "userSegments": [
+                "lowBalanceUsers",
+                "guests"
+              ]
+            },
+            {
+              "snippetId": "cashback_on_olympic_games"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+.notification {
+  top: 75px;
+  right: 15px;
+  left: auto;
+  width: 342px;
+  padding: var(--b-spacing-m);
+  transform: none;
+  background-color: var(--state_error);
+}
+
+.closeIcon {
+  top: 18px;
+  right: 18px;
+}
+
+html[dir='rtl'] .notification {
+  left: 15px;
+}
+
+html[dir='rtl'] .closeIcon {
+  right: unset;
+  left: 18px;
+}
+
+@media (--mobile) {
+
+  .notification {
+    right: var(--mobile-toast-spacing);
+    left: var(--mobile-toast-spacing);
+    width: var(--mobile-toast-width);
+  }
+}
+
+@media (--desktop) {
+
+  html[dir='rtl'] .notification {
+    right: unset;
+    left: 15px;
+  }
+}

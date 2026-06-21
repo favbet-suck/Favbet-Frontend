@@ -1,0 +1,13 @@
+.rememberMe {
+  display: inline-flex;
+  width: 50%;
+  margin: var(--b-spacing-ms) 0;
+  color: var(--txt_color_7);
+  font-size: var(--b-font-size-m);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.rememberMeCheckbox {
+  padding-inline-start: var(--b-spacing-s);
+}

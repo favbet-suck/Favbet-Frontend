@@ -1,0 +1,97 @@
+.filtersContainer {
+  flex-direction: column;
+  margin-bottom: var(--b-spacing-m);
+}
+
+.bonusesListWrapper {
+  margin-bottom: var(--b-spacing-l);
+  padding: 0 var(--b-spacing-s);
+  border-top: none;
+  background: var(--bg_color_7);
+}
+
+.bonusSectionToggle {
+  margin-top: var(--b-spacing-m);
+}
+
+.promotionsContainer,
+.tournamentsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  justify-items: center;
+  padding-bottom: var(--b-spacing-s);
+}
+
+.bonusesContainer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--b-spacing-m);
+  margin: 0 var(--b-spacing-s) var(--b-spacing-xxxl) var(--b-spacing-s);
+}
+
+@media (768px <= width < 1280px) {
+
+  .tournamentsContainer {
+    align-items: stretch;
+    justify-content: space-between;
+    justify-items: unset;
+  }
+}
+
+@media (--tabletM) {
+
+  .promotionsContainer,
+  .tournamentsContainer {
+    margin: 0 var(--b-spacing-s);
+  }
+}
+
+@media (--desktop) {
+
+  .filtersContainer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    height: 36px;
+    margin: var(--b-spacing-ms) 0;
+  }
+
+  .wrapper {
+    margin: 0 var(--b-spacing-xxl);
+  }
+
+  .promotionsContainer,
+  .tournamentsContainer {
+    padding-bottom: var(--b-spacing-m);
+  }
+
+  .bonusesContainer {
+    margin: 0 0 var(--b-spacing-xxxl);
+  }
+}
+
+@media (--tablet) {
+
+  .bonusesContainer {
+    grid-template-columns: 1fr;
+    align-items: flex-start;
+    margin: 0 var(--b-spacing-m) var(--b-spacing-xxxl) var(--b-spacing-m);
+  }
+}
+
+@media (--desktop) {
+
+  .bonusSectionToggle {
+    margin-top: 0;
+  }
+
+  .bonusesContainer {
+    grid-template-columns: 1fr 1fr;
+    align-items: flex-start;
+  }
+
+  .bonusesListWrapper {
+    padding: 0;
+  }
+}

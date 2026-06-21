@@ -1,0 +1,42 @@
+.general {
+  width: 100%;
+  margin-top: var(--b-spacing-s);
+  padding-inline-end: var(--b-spacing-s);
+}
+
+.container {
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--betslip_bg_color_2);
+}
+
+.chevron {
+  margin: var(--b-spacing-xs) var(--b-spacing-xs) var(--b-spacing-xs) 0;
+  cursor: pointer;
+}
+
+.taxDetails {
+  max-height: 200px; /* "auto" ain't works here; need possible max height or more. Or remove animation altogether. */
+  padding: var(--b-spacing-xs) var(--b-spacing-s) var(--b-spacing-xs)
+    var(--b-spacing-l);
+  overflow: hidden;
+  transition:
+    max-height 0.5s ease-in-out,
+    padding-top 0.5s ease-in-out;
+  background: var(--betslip_bg_color_2);
+}
+
+.taxDetails.hidden {
+  max-height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  overflow: hidden;
+}
+
+@media (--desktop) {
+
+  .general {
+    margin-top: 0;
+    margin-bottom: var(--b-spacing-s);
+  }
+}

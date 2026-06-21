@@ -1,0 +1,26 @@
+.container {
+  width: 100vw;
+  height: 48px;
+  padding: 0 var(--b-spacing-m);
+  background: var(--betslip_accent_color_3);
+  box-shadow: var(--b-box-shadow-7);
+}
+
+.info {
+  width: calc(100% - 100px);
+  height: 100%;
+  cursor: pointer;
+}
+
+.count {
+  display: inline-block;
+  margin-inline-end: var(--b-spacing-s);
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  border-radius: var(--betslip_counter_border_radius, var(--b-border-radius-m));
+  background-color: var(--betslip_counter_bg_2);
+  font-size: var(--b-font-size-s);
+}
+
+.betType {
+  margin-inline-end: var(--b-spacing-s);
+}

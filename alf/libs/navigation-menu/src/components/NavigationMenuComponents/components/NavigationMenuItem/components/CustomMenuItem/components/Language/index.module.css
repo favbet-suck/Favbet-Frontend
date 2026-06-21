@@ -1,0 +1,18 @@
+.iconWrapper {
+  padding: var(--b-spacing-xxxs);
+}
+
+.flagIcon {
+  align-items: center;
+  justify-content: center;
+  min-width: 100%;
+  max-width: 100%;
+  min-height: 100%;
+  max-height: 100%;
+  overflow: hidden;
+  border-radius: 50%;
+
+  svg {
+    scale: 1.5;
+  }
+}

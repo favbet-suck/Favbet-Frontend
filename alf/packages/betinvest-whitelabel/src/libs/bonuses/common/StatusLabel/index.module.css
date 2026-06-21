@@ -1,0 +1,69 @@
+.container {
+  height: 16px;
+  padding: 0 var(--b-spacing-s) 0 var(--b-spacing-m);
+  border-radius: 0 var(--b-border-radius-s) var(--b-border-radius-s) 0;
+}
+
+html[dir='rtl'] .container {
+  border-radius: var(--b-border-radius-s) 0 0 var(--b-border-radius-s);
+}
+
+.roundedContainer {
+  height: 16px;
+  padding: 0 var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+}
+
+.allRounded {
+  border-radius: var(--b-border-radius-s);
+}
+
+.offer {
+  background: var(--tag_bg_2);
+  color: var(--tag_txt_6);
+}
+
+.available {
+  background: var(--tag_bg_3);
+  color: var(--tag_txt_3);
+}
+
+.inProgress {
+  background: var(--tag_bg_6);
+  color: var(--tag_txt_6);
+}
+
+.new {
+  background: var(--tag_new);
+  color: var(--tag_txt_4);
+}
+
+.casino {
+  background: var(--tag_casino);
+  color: var(--tag_txt_2);
+}
+
+.sportsbook {
+  background: var(--tag_sport);
+  color: var(--tag_txt_2);
+}
+
+.completed,
+.expired,
+.canceled,
+.wasNotActivated,
+.wagering,
+.completedBS {
+  background: var(--tag_bg_5);
+}
+
+.expired,
+.completed,
+.completedBS,
+.canceled {
+  color: var(--tag_txt_5);
+}
+
+.accepted {
+  background: var(--tag_bg_3);
+}

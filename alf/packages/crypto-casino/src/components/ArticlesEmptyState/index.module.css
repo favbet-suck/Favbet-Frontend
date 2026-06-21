@@ -1,0 +1,14 @@
+.wrapper {
+  height: 100%;
+}
+
+.promotionsCategories {
+  margin: 0;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-ms) var(--b-spacing-xl);
+  }
+}

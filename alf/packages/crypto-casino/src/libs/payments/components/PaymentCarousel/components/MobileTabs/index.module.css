@@ -1,0 +1,9 @@
+.wrapper {
+  width: 100%;
+}
+
+.tab {
+  flex: 1;
+  justify-content: flex-start;
+  padding-inline: var(--b-spacing-m);
+}

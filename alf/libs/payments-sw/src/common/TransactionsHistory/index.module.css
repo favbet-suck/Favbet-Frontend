@@ -1,0 +1,24 @@
+.wrapper {
+  position: static;
+  flex: 1;
+}
+
+.skeletNameItem {
+  height: 37px;
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.skeletWrapper {
+  margin-top: var(--b-spacing-l);
+}
+
+@media (--mobile) {
+
+  .skeletWrapper {
+    margin-top: 0;
+  }
+
+  .skeletNameItem {
+    height: 127px;
+  }
+}

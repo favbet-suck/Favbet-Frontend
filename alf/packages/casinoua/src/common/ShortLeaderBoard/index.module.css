@@ -1,0 +1,28 @@
+.wrapper {
+  width: 100%;
+}
+
+.leaderboardItem {
+  display: grid;
+  grid-gap: var(--b-spacing-xxs) var(--b-spacing-s);
+  grid-template-columns: 30px repeat(auto-fit, minmax(0, 1fr));
+  width: 100%;
+}
+
+.leaderboardItemYou {
+  border-radius: 120px;
+  background-color: var(--bg_color_6);
+}
+
+.leaderboardPlace {
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--bg_color_1);
+}
+
+.leaderboardPlaceYou {
+  border: 1px solid var(--accent_color_5);
+}

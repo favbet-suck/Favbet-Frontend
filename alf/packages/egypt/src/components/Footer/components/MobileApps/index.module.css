@@ -1,0 +1,21 @@
+.mobileAppsWrapper {
+  flex-direction: row;
+}
+
+.mobileApp {
+  width: 50%;
+  padding: var(--b-spacing-s) var(--b-spacing-mxxs);
+  border-radius: var(--b-border-radius-xxxxl);
+  background-color: var(--footer_btn_bg_default);
+}
+
+@media (--tablet), (--desktop) {
+
+  .mobileAppsWrapper {
+    flex-direction: column;
+  }
+
+  .mobileApp {
+    width: 160px;
+  }
+}

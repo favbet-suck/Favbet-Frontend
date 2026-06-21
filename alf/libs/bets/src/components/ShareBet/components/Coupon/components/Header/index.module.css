@@ -1,0 +1,43 @@
+.header {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 6px;
+}
+
+.logoWrapper {
+  width: 50%;
+
+  svg {
+    width: 100%;
+  }
+}
+
+.timeWrapper {
+  display: flex;
+  row-gap: var(--b-spacing-s);
+  opacity: 0.7;
+}
+
+.time {
+  display: flex;
+  align-items: center;
+  margin-right: var(--b-spacing-s);
+
+  svg {
+    margin-right: 4px;
+  }
+}
+
+.idWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-top: var(--b-spacing-xxs);
+  margin-right: var(--b-spacing-s);
+  opacity: 0.7;
+}

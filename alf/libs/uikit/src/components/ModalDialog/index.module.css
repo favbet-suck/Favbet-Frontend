@@ -1,0 +1,42 @@
+.modalDialog {
+  max-width: 500px;
+  background-color: var(--po_bg_body);
+  border-radius: var(--b-border-radius-xs);
+  box-shadow: var(--b-box-shadow-1);
+  position: absolute;
+  z-index: 20;
+}
+
+.close {
+  cursor: pointer;
+}
+
+.titleWrapper {
+  height: 40px;
+  background-color: var(--po_bg_color_1);
+  padding-inline-start: var(--b-spacing-ms);
+  padding-inline-end: var(--b-spacing-s);
+}
+
+.title {
+  border-radius: var(--b-border-radius-xs) var(--b-border-radius-xs) 0 0;
+  line-height: 40px;
+}
+
+.content {
+  padding: var(--b-spacing-l) var(--b-spacing-ms);
+  border-radius: 0 0 var(--borderRadiusDefault) var(--borderRadiusDefault);
+  color: var(--po_txt_color_1);
+}
+
+.acceptBtn {
+  margin: var(--b-spacing-ms) 0 var(--b-spacing-s) 0;
+}
+
+@media (--mobile) {
+  .modalDialog {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 var(--b-spacing-s);
+  }
+}

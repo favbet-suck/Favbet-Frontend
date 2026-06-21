@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@payments-sw/src/components/Deposit/PaymentForms/BC/components/AddCardForm should render AddCardForm 1`] = `
+<div>
+  <button
+    components="[object Object],[object Object],[object Object],[object Object]"
+    componentsmap="[object Object]"
+    data-testid="submit-btn"
+    formconfig="[object Object]"
+    formprops="[object Object]"
+    wrapperclassname="modalFormWrapper"
+  />
+</div>
+`;

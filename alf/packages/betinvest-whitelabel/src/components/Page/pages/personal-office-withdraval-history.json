@@ -1,0 +1,238 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "transactions-history-withdrawals"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "sw-deposit",
+              "link": "/personal-office/balance/sw-deposit"
+            },
+            {
+              "title": "sw-withdraw",
+              "link": "/personal-office/balance/sw-withdraw"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/deposits-history"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/withdrawals-history"
+            }
+          ]
+        }
+      },
+      "transactions-history-withdrawals": {
+        "type": "transactions-history",
+        "config": {
+          "type": "withdraw",
+          "transactionHistory": {
+            "columns": [
+              "status",
+              "date",
+              "wallet",
+              "details",
+              "amount",
+              "id"
+            ]
+          },
+          "dataFields": [
+            "status",
+            "date",
+            "wallet",
+            "details",
+            "amount",
+            "id"
+          ]
+        }
+      }
+    }
+  },
+  "tablet": {
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-2"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "transactions-history-withdrawals"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-2": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "sw-deposit",
+              "link": "/personal-office/balance/sw-deposit"
+            },
+            {
+              "title": "sw-withdraw",
+              "link": "/personal-office/balance/sw-withdraw"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/deposits-history"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/withdrawals-history"
+            }
+          ]
+        }
+      },
+      "transactions-history-withdrawals": {
+        "type": "transactions-history",
+        "config": {
+          "type": "withdraw",
+          "transactionHistory": {
+            "columns": [
+              "status",
+              "date",
+              "wallet",
+              "details",
+              "amount",
+              "id"
+            ]
+          },
+          "dataFields": [
+            "status",
+            "date",
+            "wallet",
+            "details",
+            "amount",
+            "id"
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "transactions-history-withdrawals"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "sw-deposit",
+              "link": "/personal-office/balance/sw-deposit"
+            },
+            {
+              "title": "sw-withdraw",
+              "link": "/personal-office/balance/sw-withdraw"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/deposits-history"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/withdrawals-history"
+            }
+          ]
+        }
+      },
+      "transactions-history-withdrawals": {
+        "type": "transactions-history",
+        "config": {
+          "type": "withdraw",
+          "transactionHistory": {
+            "columns": [
+              "status",
+              "date",
+              "wallet",
+              "details",
+              "amount",
+              "id"
+            ]
+          },
+          "dataFields": [
+            "status",
+            "date",
+            "wallet",
+            "details",
+            "amount",
+            "id"
+          ]
+        }
+      }
+    }
+  }
+}

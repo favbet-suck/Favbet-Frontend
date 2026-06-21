@@ -1,0 +1,18 @@
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 40px;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  background-color: var(--sm_bg_color_1);
+  color: var(--sm_txt_color_2);
+  gap: var(--b-spacing-m);
+}
+
+.active {
+  color: var(--sm_accent_color_2);
+}
+
+.icon {
+  margin: var(--b-spacing-xxs);
+}

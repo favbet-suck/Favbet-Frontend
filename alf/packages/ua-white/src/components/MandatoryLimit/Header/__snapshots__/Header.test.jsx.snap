@@ -1,0 +1,34 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Header should render correct layout 1`] = `
+<div>
+  <div
+    class="box align_center"
+    style="gap: 16px; flex-direction: column;"
+  >
+    <div
+      alt=""
+      data-testid="image"
+      name="general/responsible"
+    />
+    <span
+      class="base general f_3xl left bold l_normal"
+    >
+      web.responsiblegambling.simplifiedinterface.title
+    </span>
+    <span
+      class="base general f_m center l_normal"
+    >
+      web.responsiblegambling.simplifiedinterface.description1
+       
+      <span
+        class="base general f_m left bold l_normal"
+      >
+        web.responsiblegambling.simplifiedinterface.description2
+         
+      </span>
+      web.responsiblegambling.simplifiedinterface.description3
+    </span>
+  </div>
+</div>
+`;

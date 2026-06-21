@@ -1,0 +1,6 @@
+@media (--desktop) {
+
+  .loginBtn {
+    border-radius: 6px; /* REMOVE IN NEXT REDESIGN PHASE */
+  }
+}

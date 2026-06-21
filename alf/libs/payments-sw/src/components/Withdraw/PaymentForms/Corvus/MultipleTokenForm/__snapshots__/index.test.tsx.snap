@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@payments-sw/src/components/Deposit/PaymentForms/CorvusPay should render form 1`] = `
+<div>
+  <div>
+    <button
+      formview="primary"
+      translations="[object Object]"
+    />
+    <button
+      data-testid="btn"
+    >
+      Submit
+    </button>
+  </div>
+</div>
+`;

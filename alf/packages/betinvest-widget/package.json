@@ -1,0 +1,10 @@
+{
+  "name": "@partner/betinvest-widget",
+  "version": "1.7.3",
+  "private": true,
+  "scripts": {
+    "start": "yarn g:start",
+    "build": "yarn g:build",
+    "serve": "yarn g:serve"
+  }
+}

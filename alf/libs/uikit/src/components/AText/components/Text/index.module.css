@@ -1,0 +1,155 @@
+.general {
+  word-break: break-word;
+  font-weight: var(--b-font-weight-regular);
+}
+
+.f_2xs {
+  font-size: var(--b-font-size-xxs);
+}
+
+.f_xs {
+  font-size: var(--b-font-size-xs);
+}
+
+.f_s {
+  font-size: var(--b-font-size-s);
+}
+
+.f_m {
+  font-size: var(--b-font-size-m);
+}
+
+.f_l {
+  font-size: var(--b-font-size-l);
+}
+
+.f_xl {
+  font-size: var(--b-font-size-xl);
+}
+
+.f_2xl {
+  font-size: var(--b-font-size-xxl);
+}
+
+.f_3xl {
+  font-size: var(--b-font-size-xxxl);
+}
+
+.f_4xl {
+  font-size: var(--b-font-size-xxxxl);
+}
+
+.l_normal {
+  line-height: normal;
+}
+
+.left {
+  text-align: start;
+}
+
+.right {
+  text-align: end;
+}
+
+.center {
+  text-align: center;
+}
+
+.justify {
+  text-align: justify;
+}
+
+.capitalize {
+  text-transform: capitalize;
+}
+
+.initial {
+  text-transform: initial;
+}
+
+.lowercase {
+  text-transform: lowercase;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.semibold {
+  font-weight: var(--b-font-weight-semibold);
+}
+
+.bold {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.xbold {
+  font-weight: var(--a-text-weight-xbold, var(--b-font-weight-bold));
+}
+
+.base {
+  font-family: var(--b-font-family-base);
+}
+
+.fbDisplay {
+  font-family: var(--b-font-family-fb);
+}
+
+.secondary {
+  font-family: var(--fontFamilySecondary);
+}
+
+.secondaryExtra {
+  font-family: var(--fontFamilySecondaryExtra);
+}
+
+.ellipsis {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.hidden {
+  overflow: hidden;
+}
+
+.none {
+  text-decoration: none;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.overline {
+  text-decoration: overline;
+}
+
+.line-through {
+  text-decoration: line-through;
+}
+
+.break-word {
+  word-break: break-word;
+}
+
+.break-all {
+  word-break: break-all;
+}
+
+.keep-all {
+  word-break: keep-all;
+}
+
+.normal {
+  word-break: normal;
+}
+
+.rtl {
+  direction: rtl;
+}
+
+.ltr {
+  direction: ltr;
+}

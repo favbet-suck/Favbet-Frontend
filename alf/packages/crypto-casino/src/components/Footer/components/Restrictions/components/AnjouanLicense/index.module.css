@@ -1,0 +1,12 @@
+.iconWrapper img {
+  width: 46px !important;
+  height: 46px !important;
+}
+
+@media (--tabletM), (--desktop) {
+
+  .iconWrapper img {
+    width: 52px !important;
+    height: 52px !important;
+  }
+}

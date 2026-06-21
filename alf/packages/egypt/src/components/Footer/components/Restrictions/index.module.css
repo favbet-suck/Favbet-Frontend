@@ -1,0 +1,21 @@
+.wrapper {
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.text {
+  text-align: center;
+}
+
+@media (--tablet), (--desktop) {
+
+  .wrapper {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .text {
+    text-align: left;
+  }
+}

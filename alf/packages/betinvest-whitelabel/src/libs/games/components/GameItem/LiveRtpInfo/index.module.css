@@ -1,0 +1,27 @@
+.rtpInfoWrapper {
+  position: absolute;
+  z-index: 1;
+  top: var(--b-spacing-s);
+  right: 0;
+}
+
+.rtpInfo {
+  position: relative;
+  height: 20px;
+  padding: var(--b-spacing-xxs) var(--b-spacing-s) var(--b-spacing-xxs)
+    var(--b-spacing-xs);
+  overflow: hidden;
+  border-radius: var(--b-border-radius-s) 0 0 var(--b-border-radius-s);
+}
+
+.rtpValue {
+  margin-inline-start: var(--b-spacing-xxs);
+}
+
+.rtpInfoHot {
+  background: var(--tag_bg_2);
+}
+
+.rtpInfoCold {
+  background: var(--tag_bg_3);
+}

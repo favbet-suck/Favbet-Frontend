@@ -1,0 +1,124 @@
+.wrapper {
+  top: var(--header-height);
+  right: 0;
+  width: 312px;
+  border: var(--b-border-width-l) solid var(--po_bg_color_2) !important;
+  background: var(--po_bg_color_2);
+}
+
+.header {
+  border: none;
+  background: var(--header_bg_color_1);
+}
+
+.header > span,
+.header svg {
+  color: var(--po_subheader_txt_color_1) !important;
+}
+
+.emptyState {
+  background: var(--po_bg_color_2);
+}
+
+.notificationWrapper {
+  background: var(--po_bg_card);
+}
+
+.notificationWrapper + .notificationWrapper {
+  border-top: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.text {
+  margin-bottom: var(--b-font-size-s);
+  color: var(--txt_color_1);
+  font-size: var(--b-font-size-m);
+  text-transform: uppercase;
+}
+
+.subtext {
+  color: var(--txt_color_1);
+  font-size: var(--b-font-size-s);
+}
+
+.icon {
+  margin-right: var(--b-spacing-s);
+  padding: var(--b-spacing-s);
+}
+
+.icon > svg:hover {
+  color: var(--btn_quaternary_hover_3) !important;
+}
+
+.iconCounter {
+  right: 10px;
+}
+
+.messageCloseIcon > svg {
+  width: 16px;
+  height: 16px;
+  color: var(--btn_close_dark_color) !important;
+}
+
+.messageMoreInfo {
+  text-transform: capitalize;
+}
+
+.criticalMessageWrapper {
+  padding: var(--b-spacing-mxxs);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--notification_bg_color_1);
+}
+
+.criticalMessageText {
+  margin-right: var(--b-spacing-ms);
+  font-size: var(--b-font-size-m);
+  text-align: left;
+}
+
+.criticalMessageClose {
+  padding: var(--b-spacing-mxxs) !important;
+}
+
+@media (--tablet), (--desktop) {
+
+  .header {
+    background: var(--po_bg_color_2);
+  }
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    width: 100%;
+    border: var(--b-border-width-l) solid var(--header_bg_color_1) !important;
+    background: var(--header_bg_color_1);
+  }
+
+  .emptyState {
+    background: var(--header_bg_color_1);
+  }
+
+  .emptyStateWrapper {
+    background: transparent;
+  }
+
+  .emptyStateImage {
+    width: 120px;
+    height: 120px;
+  }
+
+  .text {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .subtext {
+    font-size: var(--b-font-size-m);
+  }
+
+  .criticalMessageWrapper {
+    top: calc(var(--header-height));
+    bottom: auto;
+    left: var(--b-spacing-m);
+    width: calc(100% - var(--b-spacing-l));
+  }
+}

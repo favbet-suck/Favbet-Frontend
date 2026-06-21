@@ -1,0 +1,19 @@
+.wrapper {
+  width: 60px;
+  height: 100%;
+  cursor: pointer;
+}
+
+@media (--tabletS) {
+
+  .wrapper {
+    width: 70px;
+  }
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    width: 53px;
+  }
+}

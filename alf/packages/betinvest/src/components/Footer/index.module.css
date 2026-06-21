@@ -1,0 +1,11 @@
+.footerWrapper {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--footer_bg_color_1);
+}
+
+.containerWrapper {
+  background: var(--body_color_2);
+}

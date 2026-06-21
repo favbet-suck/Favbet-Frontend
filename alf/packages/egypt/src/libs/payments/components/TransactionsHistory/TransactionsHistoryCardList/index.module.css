@@ -1,0 +1,39 @@
+.dataCard {
+  border: none;
+  border-radius: var(--b-border-radius-xl);
+}
+
+.childCard {
+  border-top-style: dashed;
+}
+
+.header {
+  min-height: 32px;
+  background-color: var(--po_bg_color_5);
+}
+
+.header,
+.content,
+.footer {
+  border-bottom: none;
+}
+
+.content + .footer {
+  border-top: none;
+}
+
+.showMoreButtonWrapper {
+  min-height: 36px;
+  margin: var(--b-spacing-m) auto 0;
+}
+
+@media (--mobile) {
+
+  .dataCard + .dataCard {
+    margin-top: var(--b-spacing-m);
+  }
+
+  .content {
+    min-height: 44px;
+  }
+}

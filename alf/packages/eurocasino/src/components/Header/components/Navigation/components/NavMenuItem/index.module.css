@@ -1,0 +1,90 @@
+.link {
+  display: flex;
+  position: relative;
+  align-items: center;
+  height: 100%;
+  padding: 0 var(--b-spacing-s);
+}
+
+.activeBg,
+.activeIcon {
+  display: none;
+}
+
+.active .activeIcon,
+.link:hover .activeIcon {
+  display: block;
+}
+
+.active .defaultIcon,
+.link:hover .defaultIcon {
+  display: none;
+}
+
+.active .activeBg {
+  display: block;
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  width: 107px;
+  height: 58px;
+  transform: translate(-50%, 0);
+}
+
+.activeUnderline {
+  display: none;
+}
+
+.active .activeUnderline,
+.link:hover .activeUnderline {
+  display: block;
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  width: 54px;
+  height: 2px;
+  transform: translate(-50%, 0);
+}
+
+.linkContainer {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.title {
+  color: var(--header_txt_1);
+  white-space: nowrap;
+}
+
+.active .title,
+.activeNewButton .titleIcon,
+.activeNewButton .title,
+.link:hover .title,
+.link:hover .titleIcon {
+  color: var(--header_active_txt);
+}
+
+.animationButtonBorder {
+  position: relative;
+  overflow: hidden;
+}
+
+.activeNewButton {
+  border-radius: var(--b-border-width-s);
+  background: var(--header_accent_color_1) !important;
+}
+
+.activeNewButton:after {
+  content: none;
+}
+
+.dropdownContainer {
+  padding: var(--b-spacing-s) 0;
+}
+
+.iconContainer {
+  margin: 0 var(--b-spacing-xs) 0 0;
+}
+
+.iconDropdownContainer {
+  margin: 0 var(--b-spacing-s) 0 0;
+}

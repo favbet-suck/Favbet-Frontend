@@ -1,0 +1,19 @@
+.container {
+  width: 100%;
+  max-width: 426px;
+  height: 100%;
+  padding-top: 25%;
+}
+
+.icon {
+  width: 80px;
+  height: 80px;
+}
+
+.title {
+  max-width: 370px;
+}
+
+.fontWeightXbold {
+  font-weight: 900;
+}

@@ -1,0 +1,48 @@
+.jackpotLevelImageWrapper {
+  width: 20px;
+  height: 20px;
+}
+
+.amountCurrencyWrapper {
+  gap: var(--b-spacing-xs);
+  white-space: nowrap;
+}
+
+.amountCurrencyWrapperSpades {
+  gap: var(--b-spacing-s);
+}
+
+.amount,
+.currency {
+  font-size: var(--b-font-size-l);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.amountSpades,
+.currencySpades {
+  color: var(--accent_color_1);
+  font-size: var(--b-font-size-xxxxl);
+}
+
+@media (--mobileTablet) {
+
+  .amountSpades,
+  .currencySpades {
+    font-size: var(--b-font-size-xxxl);
+  }
+}
+
+@media (--mobile) {
+
+  .amountCurrencyWrapperSpades {
+    gap: var(--b-spacing-xs);
+  }
+}
+
+@media (--mobileS) {
+
+  .amountSpades,
+  .currencySpades {
+    font-size: var(--b-font-size-xxl);
+  }
+}

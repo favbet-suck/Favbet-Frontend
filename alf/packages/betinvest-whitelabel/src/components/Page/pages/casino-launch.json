@@ -1,0 +1,63 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "routes": [
+        {
+          "path": "/casino/launch/:providerId/:gameId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+          [
+              "654cfe1f-4b47-4e5b-ae14-df8ae80ffad8"
+          ]
+      ],
+      "columnsWithIndependentScroll": []
+  },
+    "components": {
+      "654cfe1f-4b47-4e5b-ae14-df8ae80ffad8": {
+          "target": [
+              "nativeScreen",
+              "page",
+              "header",
+              "footer"
+          ],
+          "_id": "654cfe1f-4b47-4e5b-ae14-df8ae80ffad8",
+          "category": "General",
+          "config": {
+              "defaultFeed": "casino",
+              "showInhouseJackpot": false
+          },
+          "title": "Custom",
+          "type": "game-launcher",
+          "id": "654cfe1f-4b47-4e5b-ae14-df8ae80ffad8"
+      }
+  }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "game-launcher"
+        ]
+      ]
+    },
+    "components": {
+      "game-launcher": {
+        "type": "game-launcher",
+        "config": {
+          "casinoType": "casino"
+        }
+      }
+    }
+  }
+}

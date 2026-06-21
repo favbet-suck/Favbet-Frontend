@@ -1,0 +1,23 @@
+.general {
+  width: 448px;
+  margin: 0 auto;
+  padding: var(--b-spacing-xxxl) 0;
+}
+
+.action {
+  width: 100%;
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+}
+
+@media (--mobileTablet) {
+
+  .general {
+    flex-grow: 1;
+    width: auto;
+    padding: var(--b-spacing-xl) 0;
+  }
+}

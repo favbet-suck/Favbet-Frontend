@@ -1,0 +1,22 @@
+.root {
+  padding-top: var(--b-spacing-l);
+}
+
+@media (--tablet), (--mobile) {
+
+  .closeIcon {
+    top: var(--b-spacing-s);
+    right: var(--b-spacing-s);
+  }
+}
+
+@media (--desktop) {
+
+  .root {
+    padding-top: 54px;
+  }
+
+  .currencyInfo {
+    padding-inline-start: 0;
+  }
+}

@@ -1,0 +1,26 @@
+.showMoreButtonWrapper {
+  min-height: 36px;
+  margin: var(--b-spacing-m) auto 0;
+}
+
+.commonStyle {
+  min-height: 30px;
+  border: none !important;
+}
+
+.card {
+  border-radius: var(--b-border-radius-xl);
+  background: var(--po_bg_card);
+}
+
+.card:not(:first-child) {
+  margin-top: var(--b-spacing-m);
+}
+
+.header {
+  background: var(--po_bg_color_5);
+}
+
+.cardFooter {
+  padding: 14px 6px !important;
+}

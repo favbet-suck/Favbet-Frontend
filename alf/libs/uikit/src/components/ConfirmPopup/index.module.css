@@ -1,0 +1,28 @@
+.wrapper {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 2 * var(--b-spacing-mxs));
+  top: calc(var(--b-spacing-mxs) + var(--header-height));
+  z-index: 100;
+  background: var(--notification_bg_color_1);
+  border-radius: var(--b-border-radius-xl);
+}
+
+.icon {
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+@media (--desktop) {
+  .wrapper {
+    width: 395px;
+    right: var(--b-spacing-mxs);
+    left: auto;
+    transform: unset;
+  }
+  html[dir='rtl'] .wrapper {
+    left: var(--b-spacing-mxs);
+    right: auto;
+  }
+}

@@ -1,0 +1,12 @@
+.infoWrapper {
+  max-width: 448px;
+  padding-top: var(--b-spacing-s);
+}
+
+.link {
+  text-decoration: underline;
+}
+
+.infoLink {
+  margin-inline-start: var(--b-spacing-xxs);
+}

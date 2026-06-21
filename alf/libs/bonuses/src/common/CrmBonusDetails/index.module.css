@@ -1,0 +1,118 @@
+.content {
+  color: var(--po_txt_color_3);
+  font-size: var(--b-font-size-m);
+}
+
+.bonusDetailsWrapper {
+  width: 100%;
+}
+
+/* TODO: remove global styles for tag <a> */
+
+.content a:-webkit-any-link {
+  color: -webkit-link;
+  text-decoration: underline;
+}
+
+.statusLabel {
+  position: absolute;
+  top: 19px;
+  left: 0px;
+}
+
+.container {
+  position: relative;
+  padding: var(--b-spacing-xxl) var(--b-spacing-m) var(--b-spacing-ms)
+    var(--b-spacing-m) !important;
+}
+
+.mainContent {
+  position: initial;
+  max-width: 430px;
+  margin-top: var(--b-spacing-l);
+}
+
+.title {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.descriptionTitle {
+  margin-top: var(--b-spacing-l);
+  padding-bottom: var(--b-spacing-s);
+  border-bottom: 1px solid var(--po_line_1);
+}
+
+.acceptButtonContainer {
+  position: sticky;
+  z-index: 5;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  max-width: 520px;
+  background: var(--po_bg_body);
+  box-shadow: var(--b-box-shadow-7);
+}
+
+.acceptButtonContainer.withNavMenu {
+  bottom: 70px;
+}
+
+.bonusDetails {
+  margin: 0;
+}
+
+.countdownTimer {
+  margin-top: var(--b-spacing-s);
+}
+
+.statusLabelItem {
+  padding: var(--b-spacing-xs) var(--b-spacing-m);
+  font-size: var(--b-font-size-s);
+  font-weight: 700;
+}
+
+@media (--tabletM) {
+
+  .statusLabelItem {
+    padding-inline-start: var(--b-spacing-ms);
+  }
+
+  .container {
+    padding: var(--b-spacing-xxl) var(--b-spacing-ms) var(--b-spacing-ms)
+      var(--b-spacing-ms) !important;
+  }
+
+  .acceptButtonContainer {
+    position: relative;
+    width: auto;
+    max-width: 440px;
+    box-shadow: none;
+  }
+}
+
+@media (--desktop) {
+
+  .acceptButtonContainer {
+    position: relative;
+    width: auto;
+    box-shadow: none;
+  }
+
+  .acceptButton {
+    width: auto;
+  }
+
+  .container {
+    padding: var(--b-spacing-xxl) var(--b-spacing-xl) var(--b-spacing-ms)
+      var(--b-spacing-xl) !important;
+  }
+
+  .statusLabelItem {
+    padding-inline-start: var(--b-spacing-ms);
+  }
+
+  .mainContent {
+    max-width: 520px;
+    margin-top: var(--b-spacing-ms);
+  }
+}

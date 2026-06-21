@@ -1,0 +1,85 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "instant-games-launch",
+      "pageTitle": "launch",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "654cfe1f-4b47-4e5b-ae14-df8ae80ffad8"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "654cfe1f-4b47-4e5b-ae14-df8ae80ffad8": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "654cfe1f-4b47-4e5b-ae14-df8ae80ffad8",
+        "category": "General",
+        "config": {
+          "defaultFeed": "instant_casino_feed",
+          "casinoType": "instantGames",
+          "showInhouseJackpot": false
+        },
+        "title": "Custom",
+        "type": "game-launcher",
+        "id": "654cfe1f-4b47-4e5b-ae14-df8ae80ffad8"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "c0874b47-36fb-40ec-be78-492c8f1e35a2"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "c0874b47-36fb-40ec-be78-492c8f1e35a2": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "category": "General",
+        "config": {
+          "defaultFeed": "instant_casino_feed",
+          "casinoType": "instantGames",
+          "showInhouseJackpot": false
+        },
+        "title": "Custom",
+        "type": "game-launcher",
+        "id": "c0874b47-36fb-40ec-be78-492c8f1e35a2",
+        "_id": "c0874b47-36fb-40ec-be78-492c8f1e35a2"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "headerColorScheme": "secondary",
+      "isNavMenuVisible": false
+    }
+  }
+}

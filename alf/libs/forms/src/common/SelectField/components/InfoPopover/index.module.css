@@ -1,0 +1,9 @@
+.tooltipContent {
+  position: absolute;
+  z-index: 10;
+  bottom: 22px;
+  width: 280px;
+  transform: translateX(-93%);
+  border-radius: var(--b-border-radius-s);
+  background: var(--bg_color_4);
+}

@@ -1,0 +1,8 @@
+.labelWrapper {
+  margin-top: var(--b-spacing-ms);
+}
+
+.rulesListItem {
+  margin-top: var(--b-spacing-xs);
+  margin-bottom: var(--b-spacing-xs);
+}

@@ -1,0 +1,65 @@
+.wrapper {
+  position: relative;
+  height: 100%;
+  min-height: 100%;
+}
+
+.stepperContainer {
+  height: 100%;
+}
+
+.passwordRecoveryContainer {
+  height: 100%;
+}
+
+.stepLineClassName {
+  width: 30px;
+}
+
+.stepsWrapperClassName {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.stepsClassNames {
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.formWrapper {
+  padding-top: var(--b-spacing-xxl);
+  padding-bottom: 0;
+}
+
+.passwordRecoveryContainer .closeIconClassName {
+  top: var(--b-spacing-ms);
+}
+
+.submitButtonClassName {
+  margin-top: var(--b-spacing-m);
+}
+
+.stepWrapper {
+  margin-top: 0;
+}
+
+.container {
+  background-color: var(--bg_color_7);
+}
+
+@media (--desktop) {
+
+  .stepperContainer {
+    max-width: 325px;
+  }
+}
+
+@media (--mobile) {
+
+  .formWrapper {
+    padding-top: var(--b-spacing-m);
+  }
+
+  .stepperContainer {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,33 @@
+.wrapper {
+  top: 0;
+  height: 100%;
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  background: var(--color-background-primary-2);
+}
+
+.footer {
+  margin-top: auto;
+  box-shadow: var(--b-box-shadow-7);
+  padding: var(--b-spacing-s);
+}
+
+.body {
+  height: calc(100vh - var(--header-height));
+  overflow-y: auto;
+}
+
+.titleWrapper {
+  background-color: var(--color-background-primary-2);
+  height: 50px;
+  text-transform: uppercase;
+  color: var(--color-primary-text-1);
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  font-size: var(--b-font-size-m);
+}
+
+.closeIcon {
+  margin-inline-start: auto;
+  margin-inline-end: var(--b-spacing-xs);
+}

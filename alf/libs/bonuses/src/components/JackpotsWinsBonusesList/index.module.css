@@ -1,0 +1,20 @@
+.skeletWrapper {
+  margin-top: 0;
+  padding: var(--b-spacing-ms);
+}
+
+.skeletHeight {
+  height: 270px;
+  margin-top: var(--b-spacing-s);
+}
+
+.skeletHeight:first-child {
+  margin-top: 0;
+}
+
+@media (--desktopBonuses) {
+
+  .skeletHeight {
+    height: 132px;
+  }
+}

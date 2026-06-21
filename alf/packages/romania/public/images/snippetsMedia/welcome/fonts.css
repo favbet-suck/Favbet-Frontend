@@ -1,0 +1,35 @@
+@font-face {
+  font-family: 'Druk-Cy';
+  font-style: normal;
+  font-weight: 700;
+  src: url('fonts/Druk-Bold-Cy.eot');
+  src:
+    local('☺'),
+    url('fonts/Druk-Bold-Cy.woff') format('woff'),
+    url('fonts/Druk-Bold-Cy.ttf') format('truetype'),
+    url('fonts/Druk-Bold-Cy.svg') format('svg');
+}
+
+@font-face {
+  font-family: 'DrukText-Cy';
+  font-style: normal;
+  font-weight: 500;
+  src: url('fonts/DrukText-Medium-Cy.eot');
+  src:
+    local('☺'),
+    url('fonts/DrukText-Medium-Cy.woff') format('woff'),
+    url('fonts/DrukText-Medium-Cy.ttf') format('truetype'),
+    url('fonts/DrukText-Medium-Cy.svg') format('svg');
+}
+
+@font-face {
+  font-family: 'DrukWide-Cy';
+  font-style: normal;
+  font-weight: 700;
+  src: url('fonts/DrukWide-Bold-Cy.eot');
+  src:
+    local('☺'),
+    url('fonts/DrukWide-Bold-Cy.woff') format('woff'),
+    url('fonts/DrukWide-Bold-Cy.ttf') format('truetype'),
+    url('fonts/DrukWide-Bold-Cy.svg') format('svg');
+}

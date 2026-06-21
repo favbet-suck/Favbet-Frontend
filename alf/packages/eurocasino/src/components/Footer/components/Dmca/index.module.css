@@ -1,0 +1,10 @@
+.dmcaImage {
+  max-height: 30px;
+}
+
+@media (--mobile) {
+
+  .dmcaImage {
+    max-height: 23px;
+  }
+}

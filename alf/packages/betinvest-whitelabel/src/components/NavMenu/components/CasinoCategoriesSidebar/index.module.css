@@ -1,0 +1,107 @@
+.wrapper {
+  width: 56px;
+  height: 100%;
+  transition: all 0.3s ease-in-out;
+  background-color: var(--sm_bg_color_1);
+}
+
+.mobileMenuWrapper {
+  top: 0;
+}
+
+.openWrapper {
+  width: 240px;
+}
+
+.openWrapperMobile {
+  position: relative;
+  width: 100%;
+}
+
+.block {
+  flex-direction: column;
+  color: var(--sm_txt_color_2);
+}
+
+.blockItem {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 40px;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  cursor: pointer;
+}
+
+.arrowButton {
+  justify-content: space-between;
+}
+
+.arrowButton:hover {
+  color: var(--sm_txt_color_2);
+}
+
+.searchTitle {
+  color: var(--casino_menu_search_txt_default);
+}
+
+.blockItemIcon {
+  flex-shrink: 0;
+}
+
+.instructionsContainerCustom {
+  position: absolute;
+  right: var(--b-spacing-m);
+  bottom: var(--b-spacing-m);
+  left: var(--b-spacing-m);
+  width: calc(100% - var(--b-spacing-m) * 2);
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-m);
+  background: linear-gradient(90deg, #ae6bb5 0%, #3a3451 100%);
+}
+
+@media (--desktop) {
+
+  .blockItem:hover {
+    color: var(--sm_accent_color_2);
+  }
+}
+
+.searchButton {
+  border-bottom: var(--b-border-width-xs) solid
+    var(--casion_menu_search_stroke_default);
+  background-color: var(--casino_menu_search_bg_default);
+}
+
+.arrowIcon {
+  flex-shrink: 0;
+  transition: all 0.3s ease-in-out;
+  color: white;
+  cursor: pointer;
+}
+
+html[dir='rtl'] .arrowIcon {
+  transform: rotate(180deg);
+}
+
+.arrowTitle {
+  visibility: hidden;
+  font-weight: var(--b-font-weight-black);
+}
+
+.openWrapper .arrowTitle {
+  visibility: visible;
+}
+
+.content {
+  height: 100%;
+}
+
+@media (--desktop) {
+
+  .content {
+    position: sticky;
+    top: var(--header-height);
+    max-height: calc(100vh - var(--header-height));
+    overflow: auto;
+  }
+}

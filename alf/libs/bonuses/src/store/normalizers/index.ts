@@ -1,0 +1,9 @@
+export { normalizeAllTypesBonuses } from './normalizeAllTypesBonuses';
+export { normalizeBonusesList } from './normalizeBonusesList';
+export { normalizeBonusSystemWager } from './normalizeBonusSystemWager';
+export { normalizeBsBonus } from './normalizeBsBonus';
+export { normalizeBsBonusesList } from './normalizeBsBonusesList';
+export { normalizeFreeSpinBonusDetails } from './normalizeFreeSpinBonusDetails';
+export { normalizeFundsBonusDetails } from './normalizeFundsBonusDetails';
+export { normalizeJackpotWinBonusDetails } from './normalizeJackpotWinBonusDetails';
+export { normalizeRiskFreeBonusDetails } from './normalizeRiskFreeBonusDetails';

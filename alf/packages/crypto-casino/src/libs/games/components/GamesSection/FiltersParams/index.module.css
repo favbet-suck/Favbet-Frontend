@@ -1,0 +1,55 @@
+.root {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.filterGroup {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.tagsContainer {
+  flex-wrap: nowrap;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.label {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.clearAllWrapper {
+  flex-shrink: 0;
+}
+
+.tag {
+  flex-shrink: 1;
+  min-width: 0;
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--bg_color_9);
+  cursor: pointer;
+}
+
+.tag:hover {
+  background-color: var(--btn_secondary_hover_2) !important;
+}
+
+.tag:hover .contentInside {
+  color: var(--accent_color_3) !important;
+}
+
+.tagText {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+}
+
+.container {
+  max-width: calc(100% - 100px - var(--b-spacing-m));
+}

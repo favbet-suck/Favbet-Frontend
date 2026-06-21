@@ -1,0 +1,36 @@
+@import '~@namespace/themes/src/bosons/bosons.css';
+@import '~@namespace/themes/src/themes/egypt_dark.css';
+@import './custom_var.css';
+
+* {
+  font-family: 'Noto Sans', sans-serif;
+}
+
+:root {
+  --fontFamily: 'Noto Sans', sans-serif;
+  --b-font-family-base: 'Noto Sans', sans-serif;
+  --header-height: 60px !important;
+  --oneColumnLayoutWidth: 1366px;
+}
+
+html[dir='rtl'] :root {
+  --fontFamily: 'Noto Sans Arabic', sans-serif;
+  --b-font-family-base: 'Noto Sans Arabic', sans-serif;
+}
+
+html[dir='rtl'] *:not(.material-icons):not(.material-symbols-outlined) {
+  font-family: 'Noto Sans Arabic', sans-serif;
+  line-height: 1.2;
+}
+
+@media (width >= 1024px) {
+  /* hack for :root */
+
+  :root {
+    --header-height: 60px !important;
+  }
+}
+
+button {
+  letter-spacing: 0.5px;
+}

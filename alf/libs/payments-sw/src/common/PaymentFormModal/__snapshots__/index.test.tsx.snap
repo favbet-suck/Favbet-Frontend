@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`payments-sw/src/common/PaymentFormModal should render without props 1`] = `
+<div>
+  <div
+    classnames="[object Object]"
+  >
+    <div
+      class="modal"
+      data-role="payment-form-modal"
+      direction="column"
+    >
+      <div
+        align="center"
+        justify="center"
+        padding="ms"
+      >
+        children
+      </div>
+    </div>
+  </div>
+</div>
+`;

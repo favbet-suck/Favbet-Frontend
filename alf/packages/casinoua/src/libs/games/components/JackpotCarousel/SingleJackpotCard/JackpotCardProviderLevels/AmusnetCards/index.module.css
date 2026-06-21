@@ -1,0 +1,119 @@
+.amusnetCardsLvl1,
+.amusnetCardsLvl2,
+.amusnetCardsLvl3,
+.amusnetCardsLvl4 {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.amusnetCardsLvl1AmountCurrency,
+.amusnetCardsLvl2AmountCurrency,
+.amusnetCardsLvl3AmountCurrency,
+.amusnetCardsLvl4AmountCurrency {
+  position: absolute;
+  width: 100%;
+}
+
+.amusnetCardsLvl1 {
+  width: 270px;
+  height: 52px;
+  background-image: url('./images/lvl1_desktop.png');
+}
+
+.amusnetCardsLvl1AmountCurrency {
+  padding-left: 20px; /* to ignore jp icon width while centering */
+}
+
+.amusnetCardsLvl1Text {
+  font-size: var(--b-font-size-xxl);
+}
+
+.amusnetCardsLvl2 {
+  width: 270px;
+  height: 52px;
+  background-image: url('./images/lvl2_desktop.png');
+}
+
+.amusnetCardsLvl2AmountCurrency {
+  padding-left: 20px; /* to ignore jp icon width while centering */
+}
+
+.amusnetCardsLvl2Text {
+  font-size: var(--b-font-size-xxl);
+}
+
+.amusnetCardsLvl3And4Wrapper {
+  gap: var(--b-spacing-xs);
+}
+
+.amusnetCardsLvl3 {
+  width: 162px;
+  height: 44px;
+  background-image: url('./images/lvl3_desktop.png');
+}
+
+.amusnetCardsLvl3AmountCurrency {
+  padding-left: 25px; /* to ignore jp icon width while centering */
+}
+
+.amusnetCardsLvl3Text {
+  font-size: var(--b-font-size-l);
+}
+
+.amusnetCardsLvl4 {
+  width: 162px;
+  height: 44px;
+  background-image: url('./images/lvl4_desktop.png');
+}
+
+.amusnetCardsLvl4AmountCurrency {
+  padding-left: 25px; /* to ignore jp icon width while centering */
+}
+
+.amusnetCardsLvl4Text {
+  font-size: var(--b-font-size-l);
+}
+
+@media (--mobileTablet) {
+
+  .amusnetCardsLvl1 {
+    width: 260px;
+    height: 40px;
+    background-image: url('./images/lvl1_mobile.png');
+  }
+
+  .amusnetCardsLvl1AmountCurrency {
+    padding-left: 15px; /* to ignore jp icon width while centering */
+  }
+
+  .amusnetCardsLvl2 {
+    width: 260px;
+    height: 40px;
+    background-image: url('./images/lvl2_mobile.png');
+  }
+
+  .amusnetCardsLvl2AmountCurrency {
+    padding-left: 15px; /* to ignore jp icon width while centering */
+  }
+
+  .amusnetCardsLvl3 {
+    width: 132px;
+    height: 36px;
+    background-image: url('./images/lvl3_mobile.png');
+  }
+
+  .amusnetCardsLvl3AmountCurrency {
+    padding-left: 20px; /* to ignore jp icon width while centering */
+  }
+
+  .amusnetCardsLvl4 {
+    width: 132px;
+    height: 36px;
+    background-image: url('./images/lvl4_mobile.png');
+  }
+
+  .amusnetCardsLvl4AmountCurrency {
+    padding-left: 20px; /* to ignore jp icon width while centering */
+  }
+}

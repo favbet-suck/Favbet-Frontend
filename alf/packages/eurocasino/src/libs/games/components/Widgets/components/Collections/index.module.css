@@ -1,0 +1,19 @@
+.carousel {
+  width: 100%;
+  height: 120px;
+}
+
+@media (--tabletS), (--mobile) {
+
+  .carousel {
+    height: 130px;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .carousel {
+    width: calc(100% + var(--b-spacing-m));
+    margin-right: calc(-1 * var(--b-spacing-m));
+  }
+}

@@ -1,0 +1,100 @@
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.shimer {
+  animation: skeletShimmer 4s both infinite linear;
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 18%,
+      var(--line_skeleton_2) 33%
+    );
+  background-size: 100vw 100%;
+}
+
+.skeletBlock {
+  width: 100%;
+  height: 40px;
+}
+
+.underSkeletBlockWrapper {
+  padding: 28px 104px 0;
+}
+
+.underSkeletBlock {
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftBlock {
+  width: 100px;
+  height: 18px;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+}
+
+.rightBlock {
+  width: 58px;
+  height: 18px;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+}
+
+.skeletLine {
+  height: 40px;
+  margin-top: var(--b-spacing-m);
+}
+
+@media (--mobileTablet) {
+
+  .rightBlock {
+    display: none;
+  }
+
+  .underSkeletBlock {
+    justify-content: flex-start;
+  }
+}
+
+@media screen and (max-width: 1751px) {
+
+  .underSkeletBlockWrapper {
+    padding: 28px 84px;
+  }
+}
+
+@media screen and (max-width: 1384px) {
+
+  .underSkeletBlockWrapper {
+    padding: 28px 42px;
+  }
+}
+
+@media screen and (max-width: 1125px) {
+
+  .underSkeletBlockWrapper {
+    padding: 28px var(--b-spacing-m);
+  }
+}
+
+@media screen and (max-width: 374px) {
+
+  .underSkeletBlockWrapper {
+    padding: 28px var(--b-spacing-s);
+  }
+}
+
+.show {
+  display: block;
+}
+
+.hide {
+  display: none;
+}

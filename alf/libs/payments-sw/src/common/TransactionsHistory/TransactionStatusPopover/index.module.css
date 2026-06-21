@@ -1,0 +1,29 @@
+.popoverWrapper {
+  position: initial;
+}
+
+.popoverContentWrapper {
+  bottom: 25px;
+  width: auto;
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--state_info);
+  color: var(--txt_color_5);
+}
+
+.description {
+  width: 240px;
+}
+
+.description a {
+  text-decoration: underline;
+  text-wrap: nowrap;
+}
+
+.arrow {
+  position: absolute;
+  bottom: -16px;
+  transform: translateX(-50%);
+  border-width: 8px;
+  border-style: solid;
+  border-color: var(--state_info) transparent transparent transparent;
+}

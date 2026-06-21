@@ -1,0 +1,13 @@
+.wrapper {
+  width: 100%;
+}
+
+.header {
+  height: 40px;
+  background-color: var(--po_bg_color_4);
+}
+
+.backIcon {
+  margin-inline-end: var(--b-spacing-s);
+  cursor: pointer;
+}

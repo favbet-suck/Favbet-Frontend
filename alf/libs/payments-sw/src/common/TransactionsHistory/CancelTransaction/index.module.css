@@ -1,0 +1,45 @@
+.wrapper {
+  width: 100%;
+  padding: 0 var(--b-spacing-m);
+  background-color: inherit;
+}
+
+.child {
+  top: -21px;
+}
+
+.cancelButton {
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.modalContent {
+  width: 100%;
+}
+
+.submitButton {
+  margin-top: calc(var(--b-spacing-ms) + var(--b-spacing-xxs));
+}
+
+@media (--mobile) {
+
+  .child {
+    top: 0;
+  }
+
+  .cancelButton {
+    margin-left: auto;
+  }
+
+  .wrapper {
+    margin-top: var(--b-spacing-s);
+    padding: 0;
+  }
+}
+
+@media (--tablet) {
+
+  .child {
+    top: -31px;
+  }
+}

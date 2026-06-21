@@ -1,0 +1,51 @@
+.notification {
+  top: 60px;
+  right: 0;
+  left: auto;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 8px;
+  padding: var(--b-spacing-s);
+  transform: none;
+  border-radius: var(--b-border-radius-s);
+  box-shadow: var(--b-box-shadow-5);
+}
+
+.completed {
+  background-color: var(--state_success);
+}
+
+.canceled {
+  background-color: var(--state_error);
+}
+
+.pending {
+  background-color: var(--notification_bg_color_1);
+}
+
+.messageWrapper,
+.messageContainer {
+  flex: 1;
+}
+
+.message {
+  align-items: center;
+}
+
+.icon {
+  width: 100%;
+  max-width: 24px;
+}
+
+.closeIcon {
+  top: 50%;
+  right: 8px;
+  margin-top: -8px;
+}
+@media (--mobile) {
+
+  .notification {
+    top: 48px;
+  }
+}

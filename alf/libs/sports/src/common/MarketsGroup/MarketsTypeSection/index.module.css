@@ -1,0 +1,35 @@
+.titleContainer {
+  height: 30px;
+}
+
+.titleContainer.table {
+  margin-top: -1px;
+  border-right: 1px solid var(--outcome_btn_border2);
+  border-left: 1px solid var(--outcome_btn_border2);
+  background-color: var(--line_bg_6);
+}
+
+.outcomeWithNameContainer {
+  position: relative;
+  width: 100%;
+}
+
+.outcomeWithNameContainer.table {
+  border-left: 1px solid var(--outcome_btn_border2);
+}
+
+.outcomeWithName.table {
+  padding: 0;
+  border-radius: 0;
+}
+
+@media (--mobileTablet) {
+
+  .outcomeWithNameContainer {
+    padding: 0 var(--b-spacing-xs);
+  }
+
+  .outcomeWithNameContainer.table {
+    padding: 0;
+  }
+}

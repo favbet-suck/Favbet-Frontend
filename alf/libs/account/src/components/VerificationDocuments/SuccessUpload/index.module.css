@@ -1,0 +1,19 @@
+.profile {
+  display: flex;
+  justify-content: center;
+  padding: 0 var(--b-spacing-xs);
+}
+
+.button {
+  flex-grow: 0;
+  width: 100%;
+  margin-top: var(--b-spacing-ms);
+}
+
+.successInfo {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.preLinkText {
+  margin-bottom: 0;
+}

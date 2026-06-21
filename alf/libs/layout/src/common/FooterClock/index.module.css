@@ -1,0 +1,20 @@
+.clockWrapper {
+  margin-top: var(--b-spacing-l);
+  margin-bottom: var(--b-spacing-l);
+}
+
+.clock {
+  width: var(--date-width, 115px);
+}
+
+.icon {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+@media (--desktop) {
+
+  .clockWrapper {
+    margin-top: var(--b-spacing-ms);
+    margin-bottom: var(--b-spacing-ms);
+  }
+}

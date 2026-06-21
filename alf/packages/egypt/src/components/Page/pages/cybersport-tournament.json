@@ -1,0 +1,166 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "tournament",
+      "pageTitle": "tournament",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/e-sports/tournament/:categoryId/:tournamentId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columns": [
+        [
+          "sports-book-search-1",
+          "presets-1",
+          "cybersport-menu-1",
+          "cybersport-breadcrumbs-microdata"
+        ],
+        [
+          "sports-book-submenu-1",
+          "sports-book-cybersport-preMatch-tournament-events-1",
+          "cyber-sports-microdata"
+        ],
+        ["betslip-local-4"]
+      ],
+      "stickyComponents": ["betslip-local-4"],
+      "columnsWithIndependentScroll": [true, false, true]
+    },
+    "components": {
+      "cyber-sports-microdata": {
+        "type": "cyber-sports-microdata",
+        "config": {}
+      },
+      "sports-book-search-1": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "cybersport",
+              "title": "cybersport",
+              "link": "/e-sports/all"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "presets-1": {
+        "type": "presets",
+        "config": {
+          "slides": [
+            {
+              "id": "3441da34-cf46-44ab-9ea8-929c62c7e45d",
+              "presetName": "CounterStrike",
+              "userSegments": []
+            }
+          ]
+        }
+      },
+      "cybersport-menu-1": {
+        "type": "cybersport-menu",
+        "config": {
+          "showCategories": true,
+          "sportIds": []
+        }
+      },
+      "sports-book-cybersport-preMatch-tournament-events-1": {
+        "type": "sports-book-cybersport-preMatch-tournament-events",
+        "config": {
+          "isHeadGroupsSortingEnabled": true,
+          "isShowEventGroup": false,
+          "paginationType": false,
+          "filters": {
+            "hours": [360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": false,
+            "default": "all"
+          }
+        }
+      },
+      "betslip-local-4": {
+        "type": "betslip-local"
+      },
+      "cybersport-breadcrumbs-microdata": {
+        "type": "cybersport-breadcrumbs-microdata"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "sports-book-cybersport-preMatch-tournament-events-extended-1",
+          "betslip-global-1",
+          "cybersport-breadcrumbs-microdata",
+          "cyber-sports-microdata"
+        ]
+      ]
+    },
+    "components": {
+      "cyber-sports-microdata": {
+        "type": "cyber-sports-microdata",
+        "config": {}
+      },
+      "sports-book-cybersport-preMatch-tournament-events-extended-1": {
+        "type": "sports-book-cybersport-preMatch-tournament-events-extended",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true,
+          "paginationType": false,
+          "filters": {
+            "hours": [360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": false,
+            "default": "all"
+          }
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      },
+      "cybersport-breadcrumbs-microdata": {
+        "type": "cybersport-breadcrumbs-microdata"
+      }
+    }
+  }
+}

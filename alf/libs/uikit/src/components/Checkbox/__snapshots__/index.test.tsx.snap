@@ -1,0 +1,60 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@alf-uikit/src/components/Checkbox should render Checkbox with additional params 1`] = `
+<div>
+  <label
+    class="root s disabled checked"
+    for="«r1»"
+  >
+    <input
+      checked=""
+      class="input"
+      data-role="checkbox"
+      disabled=""
+      id="«r1»"
+      name=""
+      type="checkbox"
+    />
+    <div
+      class="box checkbox align_center"
+      data-role="checkbox-element-checked"
+    >
+      svg
+    </div>
+    <div
+      class="box labelWrapper"
+      style="gap: 4px;"
+    >
+      <span
+        class="label base general f_s left l_normal"
+        data-role="checkbox-label"
+      >
+        test
+      </span>
+    </div>
+  </label>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Checkbox should render Checkbox with default params 1`] = `
+<div>
+  <label
+    class="root s"
+    for="«r0»"
+  >
+    <input
+      class="input"
+      data-role="checkbox"
+      id="«r0»"
+      name=""
+      type="checkbox"
+    />
+    <div
+      class="box checkbox align_center"
+      data-role="checkbox-element"
+    >
+      svg
+    </div>
+  </label>
+</div>
+`;

@@ -1,0 +1,260 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`QRCode renders QR code image and text when formData is provided 1`] = `
+<div>
+  <span
+    class="base general f_l center bold uppercase l_normal"
+  >
+    balance.deposit.qrcode.title.info
+  </span>
+  <div
+    class="box"
+    style="margin: 24px 0px 0px;"
+  >
+    <img
+      alt=""
+      class="img"
+      src="data:image/png;base64, base64ImageString"
+    />
+  </div>
+  <div
+    class="box"
+    style="margin: 24px 0px;"
+  >
+    <span
+      class="base general f_l left bold l_normal"
+    >
+      balance.deposit.qrcode.additional.info
+    </span>
+  </div>
+  <div
+    class="box wrapper left s default"
+    data-role="undefined-wrapper"
+    style="flex-direction: column;"
+  >
+    <input
+      class="input"
+      placeholder=""
+      readonly=""
+      type="hidden"
+      value="sampleCode"
+    />
+  </div>
+  <div
+    class="box btn"
+  >
+    <button
+      class="button primary m color3 fullWidth"
+      type="button"
+    >
+      <span
+        class="box content"
+      >
+        balance.deposit.qrcode.btn.title
+      </span>
+    </button>
+  </div>
+  <div
+    class="box"
+    style="margin-top: 24px;"
+  >
+    <span
+      class="base general f_l center bold l_normal"
+    >
+      balance.deposit.qrcode.info.text
+      <span
+        class="info infoLink base general f_l left bold l_normal"
+      >
+        balance.deposit.qrcode.info.text1
+      </span>
+      balance.deposit.qrcode.info.text2
+    </span>
+  </div>
+  <div
+    class="box"
+    style="margin-top: 24px;"
+  >
+    <span
+      class="base general f_l center bold l_normal"
+    >
+      balance.deposit.qrcode.deposit.info
+    </span>
+  </div>
+</div>
+`;
+
+exports[`QRCode renders correctly with empty formData 1`] = `
+<div>
+  <span
+    class="base general f_l center bold uppercase l_normal"
+  >
+    balance.deposit.qrcode.title.info
+  </span>
+  <div
+    class="box"
+    style="margin: 24px 0px 0px;"
+  >
+    <img
+      alt=""
+      class="img"
+      src="data:image/png;base64, undefined"
+    />
+  </div>
+  <div
+    class="box"
+    style="margin: 24px 0px;"
+  >
+    <span
+      class="base general f_l left bold l_normal"
+    >
+      balance.deposit.qrcode.additional.info
+    </span>
+  </div>
+  <div
+    class="box wrapper left s default"
+    data-role="undefined-wrapper"
+    style="flex-direction: column;"
+  >
+    <input
+      class="input"
+      placeholder=""
+      readonly=""
+      type="hidden"
+      value=""
+    />
+  </div>
+  <div
+    class="box btn"
+  >
+    <button
+      class="button primary m color3 fullWidth"
+      type="button"
+    >
+      <span
+        class="box content"
+      >
+        balance.deposit.qrcode.btn.title
+      </span>
+    </button>
+  </div>
+  <div
+    class="box"
+    style="margin-top: 24px;"
+  >
+    <span
+      class="base general f_l center bold l_normal"
+    >
+      balance.deposit.qrcode.info.text
+      <span
+        class="info infoLink base general f_l left bold l_normal"
+      >
+        balance.deposit.qrcode.info.text1
+      </span>
+      balance.deposit.qrcode.info.text2
+    </span>
+  </div>
+  <div
+    class="box"
+    style="margin-top: 24px;"
+  >
+    <span
+      class="base general f_l center bold l_normal"
+    >
+      balance.deposit.qrcode.deposit.info
+    </span>
+  </div>
+</div>
+`;
+
+exports[`QRCode renders tooltip when copying is triggered 1`] = `
+<div>
+  <span
+    class="base general f_l center bold uppercase l_normal"
+  >
+    balance.deposit.qrcode.title.info
+  </span>
+  <div
+    class="box"
+    style="margin: 24px 0px 0px;"
+  >
+    <img
+      alt=""
+      class="img"
+      src="data:image/png;base64, undefined"
+    />
+  </div>
+  <div
+    class="box"
+    style="margin: 24px 0px;"
+  >
+    <span
+      class="base general f_l left bold l_normal"
+    >
+      balance.deposit.qrcode.additional.info
+    </span>
+  </div>
+  <div
+    class="box wrapper left s default"
+    data-role="undefined-wrapper"
+    style="flex-direction: column;"
+  >
+    <input
+      class="input"
+      placeholder=""
+      readonly=""
+      type="hidden"
+      value="123"
+    />
+  </div>
+  <div
+    class="box btn"
+  >
+    <div
+      class="box tooltip"
+      style="padding: 4px 8px;"
+    >
+      <span
+        class="base general f_m left"
+      >
+        personalOffice_balance_pix_copied
+      </span>
+    </div>
+    <button
+      class="button primary m color3 fullWidth"
+      type="button"
+    >
+      <span
+        class="box content"
+      >
+        balance.deposit.qrcode.btn.title
+      </span>
+    </button>
+  </div>
+  <div
+    class="box"
+    style="margin-top: 24px;"
+  >
+    <span
+      class="base general f_l center bold l_normal"
+    >
+      balance.deposit.qrcode.info.text
+      <span
+        class="info infoLink base general f_l left bold l_normal"
+      >
+        balance.deposit.qrcode.info.text1
+      </span>
+      balance.deposit.qrcode.info.text2
+    </span>
+  </div>
+  <div
+    class="box"
+    style="margin-top: 24px;"
+  >
+    <span
+      class="base general f_l center bold l_normal"
+    >
+      balance.deposit.qrcode.deposit.info
+    </span>
+  </div>
+</div>
+`;

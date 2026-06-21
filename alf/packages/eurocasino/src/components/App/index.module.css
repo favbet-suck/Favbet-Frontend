@@ -1,0 +1,127 @@
+.headerWrapper {
+  background-color: var(--header_bg_color_1) !important;
+  box-shadow: unset !important;
+}
+
+/* Button size overrides for eurocasino */
+
+.button {
+  border-width: var(--b-border-width-xs);
+  font-style: italic;
+}
+
+.button_s {
+  height: 24px;
+  padding: var(--b-spacing-xs) var(--b-spacing-m);
+  font-size: var(--b-font-size-xs);
+}
+
+.button_s.button_iconOnly {
+  min-width: 24px;
+  padding: var(--b-spacing-xs);
+}
+
+.button_m {
+  height: 28px;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  font-size: var(--b-font-size-xs);
+}
+
+.button_m.button_iconOnly {
+  min-width: 28px;
+}
+
+.button_l {
+  height: 34px;
+  padding: var(--b-spacing-mxs) var(--b-spacing-m);
+  font-size: var(--b-font-size-s);
+}
+
+.button_l.button_iconOnly {
+  min-width: 34px;
+}
+
+.button_xl {
+  height: 40px;
+  padding: var(--b-spacing-mxs) var(--b-spacing-m);
+  font-size: var(--b-font-size-m);
+}
+
+.button_xl.button_iconOnly {
+  min-width: 40px;
+}
+
+/* PaymentsView */
+
+.paymentsViewWrapperPOwrapper {
+  align-items: center;
+}
+
+.paymentsViewWrapper {
+  width: 100%;
+  max-width: 480px;
+}
+
+.infoMessage {
+  padding-bottom: var(--b-spacing-s);
+  border-bottom: var(--b-border-width-s) solid var(--po_line_1);
+}
+
+.calendarIcon {
+  right: var(--b-spacing-s);
+}
+
+.settingsWrapper {
+  flex: 1;
+  background-color: var(--po_bg_body);
+}
+
+.applyBtn {
+  height: 40px;
+}
+
+body .triggerContent {
+  padding: 11px var(--b-spacing-m);
+}
+
+.triggerContentTitle {
+  margin-left: var(--b-spacing-s);
+}
+
+body .languageSelect {
+  padding-left: 0;
+}
+
+body .additionSelectTitleStyleClass {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+@media (--desktop) {
+  /* to allow more items to be visible on desktop (not scrollable) */
+
+  .paymentsCarousel {
+    margin: 0 -80px;
+  }
+
+  .personalOffice {
+    min-height: calc(
+      100% - (var(--b-spacing-m) * 2)
+    ); /* height minus margins top and bottom */
+    margin: var(--b-spacing-m);
+    padding: 0;
+    border: 1px solid var(--txt_color_1);
+    gap: 0;
+  }
+
+  .triggerContentTitle {
+    margin-left: var(--b-spacing-xxs);
+  }
+
+  .transactionsHistoryWrapper {
+    padding: 0 var(--b-spacing-ms);
+  }
+
+  .controlWrapperClassName {
+    max-width: 240px;
+  }
+}

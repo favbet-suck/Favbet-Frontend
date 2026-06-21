@@ -1,0 +1,133 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "userGroup": "user",
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "risk-free-bonuses-list-2"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "bonuses"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "bonusSport",
+              "link": "/personal-office/bonuses/realmoney",
+              "countable": true,
+              "counterName": "bonusCount"
+            },
+            {
+              "title": "casinoBonuses",
+              "link": "/personal-office/bonuses/casino",
+              "countable": true,
+              "counterName": "freeSpinCount"
+            },
+            {
+              "title": "riskFree",
+              "link": "/personal-office/bonuses/riskfree",
+              "countable": true,
+              "counterName": "riskFreeCount"
+            },
+            {
+              "title": "promoCode",
+              "link": "/personal-office/bonuses/promocode",
+              "countable": false
+            }
+          ]
+        }
+      },
+      "risk-free-bonuses-list-2": {
+        "type": "risk-free-bonuses-list"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "risk-free-bonuses-list-2"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "bonuses"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "bonusSport",
+              "link": "/personal-office/bonuses/realmoney",
+              "countable": true,
+              "counterName": "bonusCount"
+            },
+            {
+              "title": "casinoBonuses",
+              "link": "/personal-office/bonuses/casino",
+              "countable": true,
+              "counterName": "freeSpinCount"
+            },
+            {
+              "title": "riskFree",
+              "link": "/personal-office/bonuses/riskfree",
+              "countable": true,
+              "counterName": "riskFreeCount"
+            },
+            {
+              "title": "promoCode",
+              "link": "/personal-office/bonuses/promocode",
+              "countable": false
+            }
+          ]
+        }
+      },
+      "risk-free-bonuses-list-2": {
+        "type": "risk-free-bonuses-list"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PhoneInfoMessage should render correct layout 1`] = `
+<div>
+  <div
+    class="box"
+    style="margin-top: 4px;"
+  >
+    <span
+      class="base general f_m left"
+    >
+      web.login.phone.info1
+       
+      <span
+        class="base general f_m left bold l_normal"
+      >
+        web.login.phone.info2
+      </span>
+       
+      web.login.phone.info3
+    </span>
+  </div>
+</div>
+`;

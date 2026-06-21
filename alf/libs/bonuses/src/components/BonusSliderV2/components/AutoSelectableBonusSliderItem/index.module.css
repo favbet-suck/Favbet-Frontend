@@ -1,0 +1,18 @@
+.itemContainer {
+  width: var(--deposit-freespin-width, 165px);
+  height: var(--deposit-freespin-height, 76px);
+  border: var(--b-border-width-xs) solid var(--bg_color_6);
+  border-radius: var(--b-border-radius-l);
+  background-color: var(--bg_color_6);
+  background-size: cover;
+}
+
+.itemContainer.active {
+  border: var(--b-border-width-xs) solid
+    var(--deposit-freespin-active-color, var(--accent_color_2));
+  box-shadow: var(--deposit-freespin-active-shadow, none);
+}
+
+.unavailable {
+  opacity: 0.6;
+}

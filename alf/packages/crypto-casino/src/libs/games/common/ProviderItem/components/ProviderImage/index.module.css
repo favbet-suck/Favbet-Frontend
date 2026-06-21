@@ -1,0 +1,9 @@
+.providerLogo {
+  height: auto;
+  object-fit: contain;
+}
+
+.label {
+  color: var(--txt_color_3);
+  font-size: var(--b-font-size-m);
+}

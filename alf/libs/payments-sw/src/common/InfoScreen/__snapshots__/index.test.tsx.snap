@@ -1,0 +1,44 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`payments-sw/src/common/InfoScreen should render with props 1`] = `
+<div>
+  <mocked
+    align="center"
+    class="general"
+    direction="column"
+    justify="center"
+    originalcomponent="Box"
+  >
+    <div
+      bottom="ms"
+      originalcomponent="Box"
+    >
+      <div
+        align="center"
+        breed="R"
+        color="po_txt_color_3"
+        originalcomponent="AText"
+      >
+        personalOffice.balance.sw.forms.withdraw.pix.emptyCardsText
+      </div>
+    </div>
+    <div
+      bottom="ms"
+      originalcomponent="Box"
+    >
+      <div
+        name="general/wallet"
+        originalcomponent="Image"
+      />
+    </div>
+    <div
+      actiontype="color3"
+      class="action"
+      iconleft="[object Object]"
+      originalcomponent="Button"
+    >
+      personalOffice.balance.sw.forms.withdraw.pix.emptyCards.action.title
+    </div>
+  </mocked>
+</div>
+`;

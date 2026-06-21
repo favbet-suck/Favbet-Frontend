@@ -1,0 +1,10 @@
+.wrapper {
+  flex-direction: column;
+  border-radius: var(--b-border-radius-m);
+  background: var(--po_bg_color_2);
+}
+
+.itemWrapper {
+  border-radius: 0;
+  background: none;
+}

@@ -1,0 +1,10 @@
+.promoCodeInput {
+  margin: var(--b-spacing-ms) 0;
+}
+
+@media (--desktop) {
+
+  .promocodeWrapper {
+    max-width: 448px;
+  }
+}

@@ -1,0 +1,131 @@
+.amusnetEqLvl1,
+.amusnetEqLvl2,
+.amusnetEqLvl3,
+.amusnetEqLvl4 {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.amusnetEqLvl1AmountCurrency,
+.amusnetEqLvl2AmountCurrency,
+.amusnetEqLvl3AmountCurrency,
+.amusnetEqLvl4AmountCurrency {
+  position: absolute;
+  width: 100%;
+}
+
+.amusnetEqLvl1 {
+  width: 198px;
+  height: 52px;
+  background-image: url('./images/lvl1_desktop.png');
+}
+
+.amusnetEqLvl1AmountCurrency {
+  top: var(--b-spacing-s);
+}
+
+.amusnetEqLvl1Text {
+  font-size: var(--b-font-size-xxl);
+}
+
+.amusnetEqLvl2 {
+  width: 184px;
+  height: 52px;
+  background-image: url('./images/lvl2_desktop.png');
+}
+
+.amusnetEqLvl2AmountCurrency {
+  top: var(--b-spacing-s);
+}
+
+.amusnetEqLvl2Text {
+  font-size: var(--b-font-size-xxl);
+}
+
+.amusnetEqLvl3And4Wrapper {
+  gap: var(--b-spacing-xs);
+}
+
+.amusnetEqLvl3 {
+  width: 162px;
+  height: 44px;
+  background-image: url('./images/lvl3_desktop.png');
+}
+
+.amusnetEqLvl3AmountCurrency {
+  top: var(--b-spacing-s);
+  gap: var(--b-spacing-s);
+}
+
+.amusnetEqLvl3Text {
+  font-size: var(--b-font-size-xl);
+}
+
+.amusnetEqLvl4 {
+  width: 166px;
+  height: 44px;
+  background-image: url('./images/lvl4_desktop.png');
+}
+
+.amusnetEqLvl4AmountCurrency {
+  top: var(--b-spacing-s);
+  gap: var(--b-spacing-s);
+}
+
+.amusnetEqLvl4Text {
+  font-size: var(--b-font-size-xl);
+}
+
+@media (--mobileTablet) {
+
+  .amusnetEqLvl1 {
+    width: 160px;
+    height: 42px;
+    background-image: url('./images/lvl1_mobile.png');
+  }
+
+  .amusnetEqLvl1Text {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .amusnetEqLvl2 {
+    width: 149px;
+    height: 42px;
+    background-image: url('./images/lvl2_mobile.png');
+  }
+
+  .amusnetEqLvl2Text {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .amusnetEqLvl3 {
+    width: 132px;
+    height: 36px;
+    background-image: url('./images/lvl3_mobile.png');
+  }
+
+  .amusnetEqLvl3AmountCurrency {
+    top: var(--b-spacing-xs);
+    gap: var(--b-spacing-xs);
+  }
+
+  .amusnetEqLvl3Text {
+    font-size: var(--b-font-size-l);
+  }
+
+  .amusnetEqLvl4 {
+    width: 137px;
+    height: 36px;
+    background-image: url('./images/lvl4_mobile.png');
+  }
+
+  .amusnetEqLvl4AmountCurrency {
+    top: var(--b-spacing-xs);
+    gap: var(--b-spacing-xs);
+  }
+
+  .amusnetEqLvl4Text {
+    font-size: var(--b-font-size-l);
+  }
+}

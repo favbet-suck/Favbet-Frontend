@@ -1,0 +1,11 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@alf-uikit/src/components/LazyLoadImage should render LazyLoadImage with default params 1`] = `
+<div>
+  <img
+    alt=""
+    height="100%"
+    width="100%"
+  />
+</div>
+`;

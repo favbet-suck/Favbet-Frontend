@@ -1,0 +1,6 @@
+@media (--desktop) {
+
+  .acceptCoefButton span {
+    max-width: fit-content;
+  }
+}

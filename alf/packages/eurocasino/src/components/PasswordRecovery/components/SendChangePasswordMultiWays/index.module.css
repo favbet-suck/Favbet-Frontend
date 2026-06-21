@@ -1,0 +1,70 @@
+.tabsClassName {
+  height: 42px;
+  padding: var(--b-spacing-xs);
+  border: 1px solid var(--bg_color_5);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--sc_txt_item_selected);
+}
+
+.tab {
+  flex-basis: 50%;
+  height: 100%;
+  border-radius: var(--b-border-radius-xs);
+}
+
+.tabContent {
+  width: 100%;
+  margin-top: var(--b-spacing-m);
+}
+
+.activeTab {
+  background: var(--sc_bg_item);
+}
+
+.activeTab span {
+  color: var(--sc_txt_item_selected);
+}
+
+.tab span {
+  font-size: var(--b-font-size-m);
+  font-style: italic;
+  font-weight: var(--b-font-weight-bold);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.activeTab:after {
+  display: none;
+}
+
+.floatingRight {
+  display: flex;
+  position: absolute;
+  z-index: 100;
+  top: -55px;
+  align-items: center;
+  width: 450px;
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--state_warning);
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-right: var(--b-spacing-s);
+}
+
+@media (--tablet) {
+
+  .floatingRight {
+    top: -200px;
+    width: 100%;
+  }
+}
+
+@media (--mobile) {
+
+  .floatingRight {
+    top: -150px;
+    width: 100%;
+  }
+}

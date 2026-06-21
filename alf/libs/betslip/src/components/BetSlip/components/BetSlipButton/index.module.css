@@ -1,0 +1,46 @@
+.betSlipButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: var(--b-border-width-xs) solid var(--betslip_line_1);
+  border-radius: var(--b-border-radius-custom, var(--b-border-radius-xs));
+  color: var(--betslip_txt_color_1);
+  text-transform: uppercase;
+  cursor: pointer;
+  appearance: none;
+}
+
+.disabled {
+  opacity: 0.3;
+  cursor: default;
+  pointer-events: none;
+}
+
+@media (--desktop) {
+
+  .betSlipButton:hover {
+    border-color: var(--betslip_line_2);
+  }
+}
+
+.fix {
+  min-width: 38px;
+  height: 20px;
+  padding: 0 var(--b-spacing-s);
+  background-color: transparent;
+  font-size: var(--b-font-size-xs);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.system {
+  min-width: 64px;
+  height: 30px;
+  background: var(--betslip_bg_color_2);
+  font-size: var(--b-font-size-s);
+}
+
+.active {
+  background: var(--betslip_bg_color_5);
+  color: var(--betslip_txt_color_3);
+}

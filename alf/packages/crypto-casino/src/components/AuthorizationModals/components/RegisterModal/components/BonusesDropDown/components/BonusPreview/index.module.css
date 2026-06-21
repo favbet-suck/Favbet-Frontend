@@ -1,0 +1,29 @@
+.previewRow {
+  min-width: 0;
+  padding: 0 var(--b-spacing-s);
+}
+
+.secondaryText {
+  color: #8587a2;
+}
+
+.prefix {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.ellipsis {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ellipsis :global(.snippet) {
+  display: inline;
+}
+
+.ellipsis :global(.snippet > div) {
+  display: inline;
+}

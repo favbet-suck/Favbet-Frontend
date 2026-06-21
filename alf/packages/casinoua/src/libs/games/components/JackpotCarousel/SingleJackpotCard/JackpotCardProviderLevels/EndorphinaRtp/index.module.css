@@ -1,0 +1,77 @@
+.endorphinaRtpLvl1,
+.endorphinaRtpLvl2,
+.endorphinaRtpLvl3,
+.endorphinaRtpLvl4 {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.endorphinaRtpLvl1AmountCurrency,
+.endorphinaRtpLvl2AmountCurrency,
+.endorphinaRtpLvl3AmountCurrency {
+  position: absolute;
+  width: 100%;
+  gap: var(--b-spacing-s);
+  padding-left: 40px;
+}
+
+.endorphinaRtpLvl1,
+.endorphinaRtpLvl2,
+.endorphinaRtpLvl3 {
+  width: 270px;
+  height: 53px;
+}
+
+.endorphinaRtpLvl1Text,
+.endorphinaRtpLvl2Text,
+.endorphinaRtpLvl3Text {
+  font-size: var(--b-font-size-xxl);
+}
+
+.endorphinaRtpLvl1 {
+  background-image: url('./images/lvl1_desktop.png');
+}
+
+.endorphinaRtpLvl2 {
+  background-image: url('./images/lvl2_desktop.png');
+}
+
+.endorphinaRtpLvl3 {
+  background-image: url('./images/lvl3_desktop.png');
+}
+
+@media (--mobileTablet) {
+
+  .endorphinaRtpLvl1,
+  .endorphinaRtpLvl2,
+  .endorphinaRtpLvl3 {
+    width: 202px;
+    height: 40px;
+  }
+
+  .endorphinaRtpLvl1AmountCurrency,
+  .endorphinaRtpLvl2AmountCurrency,
+  .endorphinaRtpLvl3AmountCurrency {
+    gap: var(--b-spacing-xs);
+    padding-left: 30px;
+  }
+
+  .endorphinaRtpLvl1Text,
+  .endorphinaRtpLvl2Text,
+  .endorphinaRtpLvl3Text {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .endorphinaRtpLvl1 {
+    background-image: url('./images/lvl1_mobile.png');
+  }
+
+  .endorphinaRtpLvl2 {
+    background-image: url('./images/lvl2_mobile.png');
+  }
+
+  .endorphinaRtpLvl3 {
+    background-image: url('./images/lvl3_mobile.png');
+  }
+}

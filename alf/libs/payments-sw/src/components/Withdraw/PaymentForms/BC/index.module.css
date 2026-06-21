@@ -1,0 +1,61 @@
+.wrapperForm {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 448px;
+  row-gap: var(--b-spacing-m);
+}
+
+.labelClassName {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.rowContainer {
+  gap: var(--b-spacing-s);
+  align-items: start;
+}
+
+.shortFieldWrapper {
+  width: 60px;
+  max-width: 60px;
+}
+
+.dropDownIcon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.infoMessage {
+  width: 100%;
+  max-width: 448px;
+  padding: var(--b-spacing-s);
+  background-color: var(--bg_color_6);
+  color: var(--txt_color_3);
+}
+
+.customServiceWrapper {
+  margin-top: var(--b-spacing-s) !important;
+}
+
+@media (--mobile), (--tablet) {
+
+  .rowContainer {
+    flex-wrap: wrap;
+    gap: var(--b-spacing-m);
+  }
+
+  .rowContainer > div:nth-child(2) {
+    width: 100%;
+  }
+
+  .shortFieldWrapper {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (--mobile) {
+
+  .wrapperForm {
+    width: 100%;
+  }
+}

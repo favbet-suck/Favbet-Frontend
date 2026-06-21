@@ -1,0 +1,31 @@
+.tagsContainer {
+  position: relative;
+  width: 100%;
+  padding: var(--b-spacing-m) 0 var(--b-spacing-m) var(--b-spacing-ms);
+  overflow-x: auto;
+  background: var(--bg_color_6);
+}
+
+.tagsContainerItem {
+  margin-inline-end: var(--b-spacing-ms);
+}
+
+.tagTitle {
+  white-space: nowrap;
+}
+
+@media (--desktop) {
+
+  .tagsContainer {
+    justify-content: flex-end;
+    width: 100%;
+    padding: 0;
+    background: transparent;
+  }
+
+  .tagsContainerItem {
+    margin-inline-start: var(--b-spacing-ms);
+    margin-inline-end: 0;
+    cursor: pointer;
+  }
+}

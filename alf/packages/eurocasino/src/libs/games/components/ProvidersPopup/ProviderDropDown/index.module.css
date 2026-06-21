@@ -1,0 +1,39 @@
+.drawerWrapper {
+  z-index: 23;
+  left: 0;
+  height: calc(100vh - 60px);
+  height: calc(100dvh - 60px); /* iOS-friendly */
+  padding: var(--b-spacing-m);
+  padding-bottom: 0;
+  background-color: var(--body_color_1);
+}
+
+.drawerTitle {
+  flex-shrink: 0;
+  height: fit-content;
+  padding: 0 0 var(--b-spacing-m) 0;
+}
+
+.close {
+  margin-inline-end: 0;
+  cursor: pointer;
+}
+
+@media (--desktop) {
+
+  .drawerWrapper {
+    top: calc(50% - 320px);
+    right: 0;
+    left: 0;
+    width: 85%;
+    max-width: 1110px;
+    height: auto;
+    max-height: 648px;
+    margin: 0 auto;
+    padding: var(--b-spacing-ms);
+  }
+
+  .drawerTitle {
+    padding: var(--b-spacing-s) 0;
+  }
+}

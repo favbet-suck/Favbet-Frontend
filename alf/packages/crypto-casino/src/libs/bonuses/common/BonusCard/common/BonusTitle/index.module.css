@@ -1,0 +1,22 @@
+.titleWrapper {
+  display: -webkit-box;
+  max-width: 240px;
+  margin-top: var(--b-spacing-xs);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 2;
+  line-clamp: 2; /* Number of lines to show */
+  -webkit-box-orient: vertical;
+}
+
+.title {
+  font-size: var(--b-font-size-l);
+  font-weight: var(--b-font-weight-black);
+}
+
+@media (--mobile) {
+
+  .titleWrapper {
+    max-width: 230px;
+  }
+}

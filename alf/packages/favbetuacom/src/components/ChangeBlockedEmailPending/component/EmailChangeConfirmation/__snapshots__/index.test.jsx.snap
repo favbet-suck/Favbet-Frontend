@@ -1,0 +1,48 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`EmailChangeConfirmation should render correct layout 1`] = `
+<div>
+  <div
+    class="box wrapper"
+    style="gap: 16px; flex-direction: column;"
+  >
+    <div
+      class="box justify_center"
+    >
+      <div
+        alt="email"
+        height="100px"
+        name="general/email"
+        width="100px"
+      >
+        Mocked Image
+      </div>
+    </div>
+    <div
+      class="box justify_center"
+      style="margin-top: 16px;"
+    >
+      <span
+        class="base general f_2xl center bold uppercase l_normal"
+      >
+        web.login.confirmationemail.1
+      </span>
+    </div>
+    <span
+      class="base general f_m left"
+    >
+      web.login.confirmationemail.2
+    </span>
+    <span
+      class="base general f_m left"
+    >
+      web.login.confirmationemail.3
+    </span>
+    <span
+      class="base general f_m center"
+    >
+      web.login.confirmationemail.4
+    </span>
+  </div>
+</div>
+`;

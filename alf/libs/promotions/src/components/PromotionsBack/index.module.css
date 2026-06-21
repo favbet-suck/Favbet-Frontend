@@ -1,0 +1,18 @@
+.header {
+  width: 100%;
+  padding: var(--b-spacing-xxs) var(--b-spacing-m) var(--b-spacing-s)
+    var(--b-spacing-s);
+  background-color: var(--header_bg_color_1);
+}
+
+.backIconWrapper {
+  padding: var(--b-spacing-s);
+}
+
+.backIcon {
+  cursor: pointer;
+}
+
+html[dir='rtl'] .backIcon {
+  transform: scaleX(-1);
+}

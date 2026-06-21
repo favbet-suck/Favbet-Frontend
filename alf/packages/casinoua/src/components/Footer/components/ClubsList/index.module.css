@@ -1,0 +1,22 @@
+.clubsListWrapper {
+  gap: var(--b-spacing-ms);
+  padding: 0 var(--b-spacing-s);
+}
+
+.icon {
+  height: 25px;
+}
+
+@media (--tablet), (--desktop) {
+
+  .icon {
+    height: 30px;
+  }
+}
+
+@media (min-width: 1180px) {
+
+  .clubsListWrapper {
+    padding: 0;
+  }
+}

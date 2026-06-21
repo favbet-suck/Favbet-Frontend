@@ -1,0 +1,13 @@
+.googleButton {
+  padding: var(--b-spacing-mxs) var(--b-spacing-m);
+  font-weight: 700;
+  text-transform: none;
+}
+
+.googleButton > span {
+  margin-inline-end: var(--b-spacing-s) !important;
+}
+
+.googleButtonImage {
+  width: var(--b-spacing-m);
+}

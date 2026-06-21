@@ -1,0 +1,128 @@
+.container {
+  min-height: 44px;
+  padding: var(--b-spacing-s) var(--b-spacing-m) var(--b-spacing-s)
+    var(--b-spacing-s);
+  background: var(--line_bg_6);
+}
+
+.detailsContainer {
+  width: 100%;
+}
+
+.detailsButton {
+  min-width: 28px;
+  min-height: 28px;
+  margin-inline-start: auto;
+  border-radius: var(--bets-details-button-radius, 50%);
+  background: var(--accent_color_1);
+  cursor: pointer;
+}
+
+.betInfoData {
+  padding-inline-end: var(--b-spacing-m);
+}
+
+html[dir='rtl'] .detailsButton {
+  transform: rotate(180deg);
+}
+
+.payoutData {
+  padding-inline-start: var(--b-spacing-m);
+  border-left: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+html[dir='rtl'] .payoutData {
+  border-right: var(--b-border-width-xs) solid var(--po_line_1);
+  border-left: none;
+}
+
+.betInfoTitle {
+  margin-bottom: var(--b-spacing-xxs);
+}
+
+.betPayoutAmount,
+.betInfoAmount {
+  display: flex;
+  flex-direction: column;
+}
+
+.cashoutBigScreen {
+  display: none;
+}
+
+.cashoutSmallScreen {
+  width: 100%;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-inline-start: 0;
+  padding: var(--b-spacing-s);
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.cashoutButtonWrapper {
+  margin-top: 0;
+  margin-inline-start: 0;
+  padding: var(--b-spacing-s);
+}
+
+.cashoutButton {
+  max-width: 100%;
+}
+
+.confirmCashoutButton {
+  max-width: 50%;
+}
+
+.head {
+  padding: var(--b-spacing-s) var(--b-spacing-s) var(--b-spacing-xs);
+  background: var(--po_bg_card);
+}
+
+.betInfo {
+  padding: var(--b-spacing-xs) var(--b-spacing-s) var(--b-spacing-s);
+  background: var(--line_bg_6);
+}
+
+.iconStyle {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.betInfoRow {
+  margin: var(
+    --bets-history-header-mobile-margin,
+    var(--b-spacing-s) var(--b-spacing-s) 0 var(--b-spacing-m)
+  );
+  padding: var(--bets-history-header-mobile-padding, 0 0 0 var(--b-spacing-xs));
+}
+
+@media (--desktopL) {
+
+  .cashoutSmallScreen {
+    display: none;
+  }
+
+  .cashoutBigScreen {
+    display: flex;
+    flex-grow: 1;
+    justify-content: center;
+  }
+
+  .cashoutButtonWrapper {
+    margin-inline-start: auto;
+  }
+}
+
+@media (--desktop) {
+
+  .cashoutButtonWrapper {
+    padding: 0;
+  }
+
+  .cashoutButton {
+    max-width: 250px;
+  }
+
+  .cashoutSmallScreen {
+    justify-content: center;
+  }
+}

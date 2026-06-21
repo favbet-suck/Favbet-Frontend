@@ -1,0 +1,43 @@
+.title {
+  font-size: var(--b-font-size-s);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+}
+
+.label {
+  padding: var(--b-spacing-xxs);
+  font-weight: var(--b-font-weight-regular);
+  text-transform: math-auto;
+}
+
+.header {
+  min-height: 36px;
+  padding: var(--b-spacing-mxs) var(--b-spacing-m);
+  border-bottom: 2px solid var(--po_bg_body);
+  background: var(--po_bg_color_5);
+}
+
+.customGameResultWrapper {
+  margin: var(--b-spacing-s) var(--b-spacing-ms) 0 var(--b-spacing-ms) !important;
+  background-color: var(--po_bg_card);
+}
+
+.customFont {
+  font-size: var(--b-font-size-xs);
+}
+
+.casinoHistoryHeaderDate {
+  font-size: var(--b-font-size-xs);
+  font-weight: var(--b-font-weight-regular);
+}
+
+@media (--mobileTablet) {
+
+  .customGameResultWrapper {
+    margin: 0 var(--b-spacing-m) 0 var(--b-spacing-m) !important;
+  }
+}

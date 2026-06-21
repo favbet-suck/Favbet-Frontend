@@ -1,0 +1,34 @@
+.controlContainer {
+  width: 100%;
+}
+
+.inputHint {
+  margin-top: var(--input-hint-spacing, var(--b-spacing-xs));
+}
+
+.inputHintError {
+  margin-top: var(--input-hint-spacing, var(--b-spacing-xs));
+}
+
+.inputAuthHintError {
+  position: absolute;
+  bottom: var(--input-hint-absolute);
+  left: var(--b-spacing-s);
+}
+
+.wrapper {
+  width: 100%;
+}
+
+.authWrapper {
+  position: relative;
+  width: 100%;
+  margin-bottom: var(--b-spacing-l);
+}
+
+.fieldLabel {
+  display: block;
+  margin-bottom: var(--b-input-label-margin, var(--b-spacing-s));
+  color: var(--input_label_txt);
+  font-size: var(--b-font-size-m);
+}

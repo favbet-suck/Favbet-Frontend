@@ -1,0 +1,62 @@
+.betItem {
+  width: 100%;
+  background: var(--betslip_bg_color_2);
+}
+
+.outcomeWrapper {
+  flex: 1;
+  min-width: 0;
+}
+
+.header {
+  padding-inline-end: var(--b-spacing-s);
+}
+
+.fixMarker {
+  flex: 0 0 auto;
+  margin-inline-end: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--betslip_bg_color_5);
+}
+
+.fixText {
+  color: var(--betslip_txt_color_3);
+}
+
+.sportInfo {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.marketName {
+  color: var(--txt_color_2);
+  font-size: var(--b-font-size-s);
+  line-height: var(--b-line-height-normal);
+}
+
+.outcome {
+  color: var(--betslip_txt_color_4);
+}
+
+.outcomeCoefContainer {
+  padding-inline-end: var(--b-spacing-s);
+}
+
+.outcomeCoef {
+  white-space: nowrap;
+}
+
+.outcomeIcon {
+  margin-top: var(--bets-header-icon-margin-top, 0);
+  margin-inline-start: var(--b-spacing-xs);
+  opacity: 0.5;
+}
+
+.link {
+  flex: 1;
+  min-width: 0;
+}
+
+.bonusIcon {
+  color: var(--accent_color_3);
+}

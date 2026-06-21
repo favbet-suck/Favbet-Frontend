@@ -1,0 +1,21 @@
+@media (--desktop) {
+
+  .container {
+    padding: var(--b-spacing-ms) var(--b-spacing-xs) 0;
+  }
+}
+
+.title {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.subtitle {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.loginLink,
+.loginButton {
+  margin-inline-start: var(--b-spacing-xs);
+  text-decoration: none;
+  cursor: pointer;
+}

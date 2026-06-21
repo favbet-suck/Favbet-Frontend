@@ -1,0 +1,81 @@
+.wrapper {
+  align-self: center;
+  width: 82px;
+}
+
+.footerLanguageSelect {
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.footerLanguageSelect .select {
+  display: flex;
+  align-items: center;
+  height: auto;
+}
+
+.footerLanguageSelect .triggerClassName {
+  bottom: 0;
+}
+
+.triggerContent > div:last-of-type svg path {
+  fill: var(--footer_txt_2);
+}
+
+.triggerContent {
+  width: 82px;
+}
+
+.triggerContentTitle {
+  color: var(--footer_txt_2) !important;
+  font-size: var(--b-font-size-s);
+  font-weight: bold;
+}
+
+.header {
+  color: var(--txt_color_2) !important;
+}
+
+.arrowColor {
+  right: 0;
+  color: var(--footer_txt_2);
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    width: 100%;
+    margin: 0;
+  }
+
+  .footerLanguageSelect {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 46px;
+    margin: 0;
+    background: var(--footer_bg_color_3);
+  }
+
+  .footerLanguageSelect .select {
+    width: 78px;
+    height: auto;
+  }
+}
+
+.wrapper.customFooter {
+  width: 100%;
+  margin: 0;
+}
+
+.footerLanguageSelect.customFooter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 46px;
+  margin: 0;
+  background: var(--footer_bg_color_3);
+}
+
+.footerLanguageSelect.customFooter .select {
+  height: auto;
+}

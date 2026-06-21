@@ -1,0 +1,22 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`DevelopmentInfo should render correct layout 1`] = `
+<div>
+  <div
+    class="box justify_center align_center"
+    style="margin-top: 128px; gap: 24px; flex-direction: column;"
+  >
+    <div
+      data-testid="Image"
+      height="170px"
+      name="payments/developmentIcon"
+      width="210px"
+    />
+    <span
+      class="base general f_m left l_normal"
+    >
+      personalOffice.balance.development.info
+    </span>
+  </div>
+</div>
+`;

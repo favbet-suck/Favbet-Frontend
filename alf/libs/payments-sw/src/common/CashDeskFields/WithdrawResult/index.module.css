@@ -1,0 +1,26 @@
+.formWrapper {
+  max-width: 448px;
+}
+
+.row {
+  width: 100%;
+}
+
+.row > span {
+  width: 50%;
+  padding: 0 var(--b-spacing-xs);
+}
+
+.row > span:nth-child(odd) {
+  text-align: right;
+}
+
+.img {
+  width: 64px;
+  margin-bottom: var(--b-spacing-s);
+}
+
+.notification {
+  width: 100%;
+  max-width: 342px;
+}

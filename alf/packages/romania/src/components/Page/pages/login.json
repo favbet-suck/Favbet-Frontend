@@ -1,0 +1,101 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "guest",
+        "logged-out"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false,
+      "routes": [
+        {
+          "path": "/login/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "login"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "login-banner"
+        }
+      },
+      "login": {
+        "type": "login-stepper",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "hideNeedHelpLabel": true,
+          "isShowSupport": true,
+          "isShowNeedHelp": true,
+          "needHelpText": "web.login.needhelp.link",
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showForgotPasswordSection": true,
+                  "showLicenseSection": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "login"
+        ]
+      ]
+    },
+    "components": {
+      "login": {
+        "type": "login-stepper",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "hideNeedHelpLabel": true,
+          "isShowSupport": true,
+          "isShowNeedHelp": true,
+          "needHelpText": "web.login.needhelp.link",
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showForgotPasswordSection": true,
+                  "showLicenseSection": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

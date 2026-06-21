@@ -1,0 +1,22 @@
+.text {
+  text-align: center;
+}
+
+.icon {
+  width: 92px;
+  height: 92px;
+}
+
+.wrapper > * {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.wrapper > *:last-child {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.submitButton {
+  width: 100%;
+  font-size: var(--b-font-size-xl);
+}

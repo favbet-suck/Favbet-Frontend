@@ -1,0 +1,14 @@
+.infoBox {
+  width: 100%;
+  padding: var(--b-spacing-s);
+  background-color: var(--notification_bg_color_1);
+}
+
+.textWrapper {
+  margin: var(--b-spacing-xs) var(--b-spacing-s) var(--b-spacing-xs)
+    var(--b-spacing-s);
+}
+
+.icon {
+  flex-shrink: 0;
+}

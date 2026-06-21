@@ -1,0 +1,13 @@
+.qrCodeWrapper {
+  max-height: fit-content;
+  border-radius: var(--b-border-radius-custom);
+  background-color: #fff;
+}
+
+.addressInput:read-only {
+  background-color: var(--input_bg_color_1);
+}
+
+.inputContainer {
+  width: 100%;
+}

@@ -1,0 +1,6 @@
+.optionIcon,
+.optionIcon svg {
+  width: var(--b-spacing-ms);
+  height: var(--b-spacing-ms);
+  fill: var(--input_text_color_1);
+}

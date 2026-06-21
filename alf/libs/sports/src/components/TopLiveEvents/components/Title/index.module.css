@@ -1,0 +1,7 @@
+.title {
+  margin: var(--b-spacing-s);
+}
+
+.secondTitle {
+  margin-inline-start: var(--b-spacing-xs);
+}

@@ -1,0 +1,51 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/BottomSheetPopup should handle empty children 1`] = `
+<div>
+  <div
+    class="box wrapper justify_end align_center"
+    style="flex-direction: column;"
+  >
+    <div
+      class="box contentWrapper"
+      style="gap: 32px; flex-direction: column;"
+    />
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/BottomSheetPopup should render BottomSheetPopup when isOpen is true 1`] = `
+<div>
+  <div
+    class="box wrapper justify_end align_center"
+    style="flex-direction: column;"
+  >
+    <div
+      class="box contentWrapper"
+      style="gap: 32px; flex-direction: column;"
+    >
+      <div>
+        Test content
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/BottomSheetPopup should render BottomSheetPopup with default params 1`] = `
+<div>
+  <div
+    class="box wrapper justify_end align_center"
+    style="flex-direction: column;"
+  >
+    <div
+      class="box contentWrapper"
+      style="gap: 32px; flex-direction: column;"
+    >
+      <div>
+        Test content
+      </div>
+    </div>
+  </div>
+</div>
+`;

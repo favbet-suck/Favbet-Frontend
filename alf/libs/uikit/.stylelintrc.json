@@ -1,0 +1,28 @@
+{
+    "extends": "stylelint-config-recommended",
+    "rules": {
+    "declaration-block-no-duplicate-properties": [true,
+        {
+            "ignore": [
+                "consecutive-duplicates"
+            ]
+        }],
+        "at-rule-no-unknown": [
+        true,
+        {
+            "ignoreAtRules": ["extends"]
+        }
+    ],
+        "property-no-unknown":[true, {
+        "ignoreProperties":["composes"]
+    }],
+        "block-no-empty": null,
+        "unit-allowed-list": ["%", "px", "deg", "s", "cm", "fr", "vh", "vw", "em"],
+        "selector-pseudo-class-no-unknown": [
+        true,
+        {
+            "ignorePseudoClasses": ["global"]
+        }
+    ]
+}
+}

@@ -1,0 +1,32 @@
+.casinoPlay {
+  width: calc((100vw - 108px - 64px));
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.tournamentContainer {
+  margin-bottom: var(--b-spacing-m);
+}
+
+@media screen and (max-width: 1023px) {
+
+  .casinoPlay {
+    width: 100%;
+    max-width: 992px;
+  }
+}
+
+.loader {
+  background-color: var(--bg_color_7);
+}
+
+.casinoPlayContent {
+  position: relative;
+  margin-top: var(--b-spacing-m);
+}
+@media (--desktop) {
+
+  .casinoPlayContent {
+    margin-top: 0;
+  }
+}

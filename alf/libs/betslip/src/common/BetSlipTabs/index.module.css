@@ -1,0 +1,18 @@
+.container {
+  height: 40px;
+  padding-inline-end: 80px;
+  overflow-x: unset;
+  background: var(--betslip_bg_color_4);
+}
+
+.overflow {
+  height: 100%;
+  overflow-y: auto;
+}
+
+@media (--desktop) {
+
+  .container {
+    padding-inline-end: 0;
+  }
+}

@@ -1,0 +1,30 @@
+.info {
+  max-width: 459px;
+  margin-bottom: var(--b-spacing-ms);
+  padding: var(--b-spacing-m);
+  border: 1px solid var(--po_line_1);
+  border-radius: var(--b-border-radius-s);
+  background: var(--po_bg_color_5);
+}
+
+.toggle {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.container {
+  flex-direction: column;
+  width: 100%;
+}
+
+.disabled {
+  opacity: 0.5;
+}
+
+.form + .form {
+  margin-top: var(--b-spacing-ms);
+}
+
+.buttonWrapper,
+.loader {
+  max-width: 459px;
+}

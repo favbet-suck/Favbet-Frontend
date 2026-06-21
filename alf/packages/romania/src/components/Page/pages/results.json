@@ -1,0 +1,70 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "results.head.title",
+      "routes": [
+        {
+          "path": "/results/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "sports-book-submenu-1",
+          "sports-results-1"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport/soccer"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ]
+        }
+      },
+      "sports-results-1": {
+        "type": "sports-results",
+        "config": {
+          "isShowCategoryName": true,
+          "isShowTournamentName": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "sports-results-1"
+        ]
+      ]
+    },
+    "components": {
+      "sports-results-1": {
+        "type": "sports-results",
+        "config": {
+          "isShowCategoryName": true,
+          "isShowTournamentName": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+.nameAndIndicatorWrapper {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.nameAndIndicatorWrapperMinimised {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.withLiveData {
+  padding: var(--b-spacing-xxs) var(--b-spacing-xs);
+  border-radius: var(--b-spacing-xxs);
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.tableOpenIndicator {
+  width: 8px;
+  min-width: 8px;
+  height: 8px;
+  margin-inline-end: var(--b-spacing-xs);
+  border-radius: 50%;
+}
+
+.tableOpenIndicatorMinimised {
+  width: 4px;
+  min-width: 4px;
+  height: 4px;
+  margin-right: var(--b-spacing-xs);
+  border-radius: 50%;
+}
+
+.tableOpenIndicator.open,
+.tableOpenIndicatorMinimised.open {
+  background-color: var(--state_success);
+}
+
+.tableOpenIndicator.closed,
+.tableOpenIndicatorMinimised.closed {
+  background-color: var(--state_error);
+}

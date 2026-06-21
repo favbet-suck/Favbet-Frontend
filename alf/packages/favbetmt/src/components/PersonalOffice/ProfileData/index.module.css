@@ -1,0 +1,55 @@
+.form {
+  width: 100%;
+  max-width: 456px;
+}
+
+.fieldWrap + .fieldWrap,
+.answerWrapper {
+  margin-top: var(--b-spacing-m);
+}
+
+.saveBtn {
+  margin-top: var(--b-spacing-m);
+}
+
+.phone::-webkit-outer-spin-button,
+.phone::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.radioGroup {
+  display: flex;
+  margin-top: var(--b-spacing-m);
+  margin-bottom: var(--b-spacing-m);
+}
+
+.hr {
+  height: 1px;
+  border-radius: var(--b-border-radius-xxs);
+  background-color: var(--po_line_1);
+}
+
+.select {
+  color: var(--input_txt);
+}
+
+.info {
+  margin-inline-start: 50px;
+}
+
+.info svg path,
+.info svg ellipse {
+  fill: var(--txt_color_7);
+}
+
+.verificationFields {
+  margin-bottom: var(--b-spacing-xl);
+}
+
+@media (--desktop) {
+
+  .form {
+    min-width: 456px;
+  }
+}

@@ -1,0 +1,39 @@
+.wrapper {
+  width: 308px;
+  min-width: 308px;
+}
+
+.wrapperMobile {
+  width: 100%;
+}
+
+.searchWrapper {
+  width: 100%;
+}
+
+.expandedWrapper {
+  position: absolute;
+  z-index: 2;
+  width: 100%;
+}
+
+.list {
+  max-height: 349px;
+  overflow: hidden;
+  overflow-y: auto;
+}
+
+.searchImageWrapper {
+  width: 64px;
+  height: 64px;
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.searchItemGameAvatar {
+  border-radius: var(--b-border-radius-xs);
+}
+
+.searchItem {
+  align-items: center;
+  padding: var(--b-spacing-xxs);
+}

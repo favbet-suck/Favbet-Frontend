@@ -1,0 +1,116 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "event",
+      "pageTitle": "event",
+      "pageNameTranslation": "sports-event.title",
+      "pageTitleTranslation": "sports-event.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "89f490b8-1e18-4587-a7ec-5793f2846b1c",
+          "2df20bca-23f0-4b51-9923-a7a3082712a6",
+          "4b4d461e-3362-4529-90b5-f22196353a53"
+        ],
+        [
+          "208920e9-4b3c-44cd-a8ba-f4a9e3f8b301",
+          "d6133258-bc08-46d5-a57e-7d6009c45d7a"
+        ],
+        [
+          "betslip-local-2"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-2"
+      ]
+    },
+    "components": {
+      "89f490b8-1e18-4587-a7ec-5793f2846b1c": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "208920e9-4b3c-44cd-a8ba-f4a9e3f8b301": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "2df20bca-23f0-4b51-9923-a7a3082712a6": {
+        "type": "sports-book-top-events-menu",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        }
+      },
+      "4b4d461e-3362-4529-90b5-f22196353a53": {
+        "type": "preMatch-sports-menu",
+        "config": {
+          "showCategories": true
+        }
+      },
+      "d6133258-bc08-46d5-a57e-7d6009c45d7a": {
+        "type": "preMatch-one-event",
+        "config": {
+          "isShowEventGroup": false
+        }
+      },
+      "betslip-local-2": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "01bafdf0-778c-4059-86d4-bad6fb516188",
+          "c65a0e6a-cb72-4386-9602-75e074946e82"
+        ]
+      ]
+    },
+    "components": {
+      "01bafdf0-778c-4059-86d4-bad6fb516188": {
+        "type": "preMatch-one-event",
+        "config": {
+          "isShowEventGroup": false
+        }
+      },
+      "c65a0e6a-cb72-4386-9602-75e074946e82": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

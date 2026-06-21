@@ -1,0 +1,25 @@
+.cardWrapper {
+  height: 40px;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  transform: scale(1);
+  transition:
+    border-color 0.3s ease-in-out,
+    border-width 0.2s ease-in-out,
+    transform 0.2s ease-in-out;
+  border: var(--b-border-width-xs) solid transparent;
+  border-radius: var(--b-border-radius-s);
+  background: var(--po_bg_color_3);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.active {
+  border: var(--b-border-width-xs) solid var(--tag_bg_1);
+}
+
+@media (--desktop) {
+
+  .cardWrapper:hover:not(.active) {
+    transform: scale(1.01);
+  }
+}

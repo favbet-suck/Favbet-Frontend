@@ -1,0 +1,11 @@
+.wrapper {
+  width: 100%;
+  margin: var(--margin-profile-content, unset);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    max-width: 480px;
+  }
+}

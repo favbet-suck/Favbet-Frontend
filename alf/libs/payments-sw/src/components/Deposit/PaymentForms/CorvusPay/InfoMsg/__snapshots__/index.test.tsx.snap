@@ -1,0 +1,27 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@payments-sw/src/components/CorvusPay/InfoMsg should renders 1`] = `
+<div>
+  <div
+    direction="column"
+  >
+    <div
+      color="txt_color_2"
+    >
+      balance.deposit.form.corvus.info1
+      <a
+        class="link corvusLink"
+        href="deposit_info"
+        rel="noopener noreferrer"
+        target="_blank"
+      >
+        balance.deposit.form.corvus.info2
+      </a>
+      balance.deposit.form.corvus.info3
+    </div>
+    <div
+      margin="m 0 0"
+    />
+  </div>
+</div>
+`;

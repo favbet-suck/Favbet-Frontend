@@ -1,0 +1,36 @@
+.marketsWrapper {
+  background-color: var(--line_bg_1);
+}
+
+.markets {
+  min-height: 400px;
+}
+
+@media (--desktop) {
+
+  .markets {
+    padding: 10px;
+  }
+
+  .markets.table {
+    padding: 0;
+  }
+
+  .marketsWrapper.table {
+    padding-inline-end: var(--b-spacing-xs);
+  }
+}
+
+.twoColumns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.column {
+  width: 50%;
+}
+
+.column.table {
+  width: calc(50% - var(--b-spacing-s));
+}

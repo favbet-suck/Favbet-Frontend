@@ -1,0 +1,50 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "claps privacy policy",
+      "pageTitle": "claps privacy policy",
+      "pageTitleTranslation": "seo.claps-privacy-policy.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [["6bf8f04b-25fa-43aa-b7c1-ed9ac5963139"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "6bf8f04b-25fa-43aa-b7c1-ed9ac5963139": {
+        "_id": "6bf8f04b-25fa-43aa-b7c1-ed9ac5963139",
+        "category": "General",
+        "title": "HTML Snippet",
+        "type": "html-snippet",
+        "target": ["page", "footer"],
+        "config": {
+          "id": "content.privacy.policy__with-preloader",
+          "title": ""
+        },
+        "id": "6bf8f04b-25fa-43aa-b7c1-ed9ac5963139"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "isNavMenuVisible": true
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [[]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {},
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "isNavMenuVisible": true
+    }
+  }
+}

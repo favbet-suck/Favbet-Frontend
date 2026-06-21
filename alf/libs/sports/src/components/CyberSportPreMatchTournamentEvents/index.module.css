@@ -1,0 +1,29 @@
+.container {
+  height: 100%;
+}
+
+.overlay {
+  align-items: flex-start;
+  justify-content: flex-start;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.cyberPreMatchWrapper {
+  overflow: hidden;
+}
+
+.subtitle {
+  display: flex;
+  white-space: nowrap;
+}
+
+@media (--desktop) {
+
+  .tournamentsContainer {
+    min-height: 100vh;
+  }
+}
+
+.listMaxHeight {
+  max-height: 150px;
+}

@@ -1,0 +1,14 @@
+.lineWrapper {
+  margin-top: var(--b-spacing-xs);
+}
+
+@media (--desktop) {
+
+  .headGroups {
+    margin: 0 var(--b-spacing-s) 0 auto;
+  }
+}
+
+[dir='rtl'] .headGroups {
+  margin: 0 auto 0 var(--b-spacing-s);
+}

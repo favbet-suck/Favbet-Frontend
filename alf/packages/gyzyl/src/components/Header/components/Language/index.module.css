@@ -1,0 +1,8 @@
+@media (--desktop) {
+
+  .languageWrapper {
+    width: 96px;
+    height: 32px;
+    padding-inline-start: var(--b-spacing-s);
+  }
+}

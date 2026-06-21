@@ -1,0 +1,73 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@alf-uikit/src/components/Field should render Field with additional params 1`] = `
+<div>
+  <div
+    class="box align_start"
+    style="flex-direction: column;"
+  >
+    <label
+      class="label label label-top base general f_m left l_normal"
+    >
+      Label
+    </label>
+    <div
+      class="box"
+      style="flex-direction: column;"
+    >
+      <div
+        class="box wrapper left s default"
+        data-role="undefined-wrapper"
+        style="flex-direction: column;"
+      >
+        <input
+          class="input"
+          placeholder=""
+          type="text"
+          value=""
+        />
+      </div>
+      <div
+        class="box align_center"
+        style="margin-top: 4px; margin-inline-start: 8px;"
+      >
+        <span
+          class="base general f_s left l_normal"
+        >
+          test
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Field should render Field with default params 1`] = `
+<div>
+  <div
+    class="box"
+    style="flex-direction: column;"
+  >
+    <div
+      class="box align_center"
+      style="flex-direction: row;"
+    >
+      <label
+        class="label label label-left base general f_m left l_normal"
+      />
+    </div>
+    <div
+      class="box"
+    >
+      <div
+        class="box"
+        style="visibility: hidden;"
+      >
+        <label
+          class="label label label-left base general f_m left l_normal"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,14 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-top: var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-m);
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+  background-color: var(--po_bg_color_2);
+}
+
+.wrapper:last-child {
+  border-bottom: none;
+}

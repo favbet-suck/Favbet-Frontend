@@ -1,0 +1,130 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "top",
+      "pageTitle": "top",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "f44f47fa-9b45-441d-b457-8ed43aa076fa",
+          "8723d7a3-bff0-4edb-9c47-e8a8229d75c4",
+          "6f731b88-96ad-4cfe-8a91-54b768c340c9"
+        ],
+        [
+          "4ed482f9-1325-412b-940a-817ce125f8d0",
+          "e32d86f5-b998-4453-a354-1b4b7a8407f7"
+        ],
+        [
+          "betslip-local-10"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-10"
+      ]
+    },
+    "components": {
+      "f44f47fa-9b45-441d-b457-8ed43aa076fa": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "8723d7a3-bff0-4edb-9c47-e8a8229d75c4": {
+        "type": "sports-book-top-events-menu",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        }
+      },
+      "6f731b88-96ad-4cfe-8a91-54b768c340c9": {
+        "type": "preMatch-sports-menu",
+        "config": {
+          "showCategories": true
+        }
+      },
+      "e32d86f5-b998-4453-a354-1b4b7a8407f7": {
+        "type": "sports-book-top-events",
+        "config": {
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": false,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-local-10": {
+        "type": "betslip-local"
+      },
+      "4ed482f9-1325-412b-940a-817ce125f8d0": {
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ],
+          "secondMenu": []
+        },
+        "type": "submenu"
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "afd53c6d-d115-4751-b997-aa552a13f907",
+          "29761499-3b98-4bcd-97d8-974d38c2c0c1"
+        ]
+      ]
+    },
+    "components": {
+      "afd53c6d-d115-4751-b997-aa552a13f907": {
+        "config": {
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": false,
+          "oddFormats": [
+            "decimal"
+          ]
+        },
+        "type": "sports-book-top-events"
+      },
+      "29761499-3b98-4bcd-97d8-974d38c2c0c1": {
+        "type": "betslip-global"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

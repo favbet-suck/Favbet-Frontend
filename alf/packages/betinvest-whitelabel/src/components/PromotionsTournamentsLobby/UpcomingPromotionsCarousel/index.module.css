@@ -1,0 +1,15 @@
+.titleWrapper {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.titleTxt {
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+@media (--mobileTablet) {
+
+  .titleTxt {
+    font-size: var(--b-font-size-l);
+  }
+}

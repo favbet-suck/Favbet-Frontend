@@ -1,0 +1,9 @@
+.redCard {
+  position: absolute;
+  top: calc(50% - var(--b-spacing-s));
+  right: 0;
+  width: 10px;
+  height: 14px;
+  border-radius: var(--b-border-radius-xs);
+  background: var(--state_error);
+}

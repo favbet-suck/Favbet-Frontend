@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TaxComponentTitle should render correct layout 1`] = `
+<div>
+  <div
+    class="box infoMessage"
+  >
+    <span
+      class="infoMessageColor base general f_s left bold l_normal"
+    >
+      web.balance.deposit.tax.title
+    </span>
+  </div>
+</div>
+`;

@@ -1,0 +1,97 @@
+.recentlyPromoItem {
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-l);
+  background: var(--bg_color_6);
+  box-shadow: var(--b-box-shadow-1);
+  cursor: pointer;
+}
+
+.recentlyPromoItemError {
+  height: 100%;
+  background: var(--bg_color_6);
+}
+
+.recentlyPromoItemLoaded {
+  height: auto;
+}
+
+.recentlyPromoImage {
+  width: 100%;
+  border-radius: var(--b-border-radius-l);
+}
+
+.dateWrapperFinished {
+  border-radius: var(--b-border-radius-s);
+}
+
+.filterImage {
+  filter: grayscale(100%);
+}
+
+.tournamentTitle,
+.promotionTitle {
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+
+.recentlyPromoTitle {
+  position: absolute;
+  z-index: 1;
+  bottom: var(--b-spacing-s);
+}
+
+.descriptionWrapper {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  border-radius: 0 0 var(--b-border-radius-l) var(--b-border-radius-l);
+}
+
+.descriptionContainer,
+.descriptionBackground {
+  width: 100%;
+  height: 100%;
+}
+
+.descriptionBackground {
+  position: absolute;
+  bottom: 0;
+  height: 115px;
+  background: linear-gradient(0deg, #18181f 9.16%, rgba(0, 0, 0, 0) 72.59%);
+}
+
+.dateWrapper {
+  position: absolute;
+  z-index: 2;
+  bottom: 28px;
+  width: 100%;
+}
+
+.tournamentTitleTxtWrapper,
+.promotionTitleTxtWrapper {
+  width: 100%;
+}
+
+.promotionsItemTag {
+  position: absolute;
+  top: var(--b-spacing-m);
+  margin-inline-end: var(--b-spacing-xs);
+  padding: var(--b-spacing-xxs) var(--b-spacing-s) var(--b-spacing-xxs)
+    var(--b-spacing-m);
+  background: var(--tag_bg_5);
+  border-start-end-radius: var(--b-border-radius-s);
+  border-end-end-radius: var(--b-border-radius-s);
+}
+
+.smallCardPrizeTxt {
+  font-weight: var(--b-font-weight-black);
+}
+
+@media (--desktop) {
+
+  .recentlyPromoItem:hover {
+    opacity: 0.75;
+  }
+}

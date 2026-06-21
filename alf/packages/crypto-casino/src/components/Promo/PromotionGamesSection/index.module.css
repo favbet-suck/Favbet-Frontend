@@ -1,0 +1,46 @@
+.wrapper {
+  width: 100%;
+  margin-top: var(--b-spacing-ms);
+  padding: var(--b-spacing-ms) 0;
+}
+
+.gamesContainer {
+  padding: var(--b-spacing-m) var(--b-spacing-m) var(--b-spacing-l);
+}
+
+.sectionTitleWrapper {
+  max-width: 100%;
+}
+
+.sectionContent {
+  width: 100%;
+}
+
+.gamesListWrapper {
+  width: 100%;
+}
+
+.takePartButtonWrapper {
+  width: 100%;
+}
+
+.takePartButton {
+  width: 100%;
+  max-width: 300px;
+}
+
+.showMoreClassName {
+  border-radius: var(--b-border-radius-m);
+}
+
+.showMoreTextClassName {
+  color: var(--accent_color_2);
+  font-size: var(--b-font-size-l);
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    margin-top: var(--b-spacing-m);
+  }
+}

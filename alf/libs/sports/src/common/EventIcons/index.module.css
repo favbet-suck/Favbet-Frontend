@@ -1,0 +1,25 @@
+.icons {
+  flex-shrink: 0;
+  margin-inline-start: var(--b-spacing-xs);
+  margin-inline-end: var(--b-spacing-xs);
+  cursor: pointer;
+}
+
+.iconItem {
+  margin: 0 var(--b-spacing-xs);
+}
+
+.marketsCount {
+  padding: var(--b-spacing-xxs) var(--b-spacing-xs);
+  border: var(--b-border-width-xs) solid var(--line_infotxt_5);
+  border-radius: var(--b-border-radius-xs);
+}
+
+.eventId {
+  margin-inline-start: var(--b-spacing-s);
+  color: var(--line_txt_1);
+}
+
+.iconItemTable {
+  padding-bottom: var(--b-spacing-xxs);
+}

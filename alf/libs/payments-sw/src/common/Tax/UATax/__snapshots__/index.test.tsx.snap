@@ -1,0 +1,94 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`UATax Component should render correctly with initial values 1`] = `
+<div>
+  <div
+    class="box"
+    style="gap: 16px; flex-direction: column;"
+  >
+    <div
+      class="box"
+      style="flex-direction: column;"
+    >
+      <span
+        class="base general f_m left"
+      >
+        web.newTaxInfo.title
+      </span>
+      <span
+        class="base general f_m left"
+        data-role="no-tax-return-of-deposit"
+      >
+        web.newTaxInfo.part1.returnDeposit
+      </span>
+      <span
+        class="base general f_m left"
+        data-role="no-tax-fee"
+      >
+        web.newTaxInfo.part1.fee
+      </span>
+      <div
+        class="box"
+        data-role="no-tax-amount-to-receive"
+        style="gap: 4px; flex-direction: row;"
+      >
+        <span
+          class="base general f_m left"
+        >
+          web.newTaxInfo.part1.amountReceived
+        </span>
+        <span
+          class="base general f_m left bold l_normal"
+        >
+          0 USD
+        </span>
+      </div>
+    </div>
+    <div
+      class="box"
+      style="flex-direction: column;"
+    >
+      <span
+        class="base general f_m left"
+        data-role="tax-taxable-winning"
+      >
+        web.newTaxInfo.part2.taxableWinning
+      </span>
+      <span
+        class="base general f_m left"
+        data-role="tax-personal-income-tax"
+      >
+        web.newTaxInfo.part2.personalIncomeTax
+      </span>
+      <span
+        class="base general f_m left"
+        data-role="tax-military-tax"
+      >
+        web.newTaxInfo.part2.militaryTax
+      </span>
+      <span
+        class="base general f_m left"
+        data-role="tax-fee"
+      >
+        web.newTaxInfo.part2.fee
+      </span>
+      <div
+        class="box"
+        data-role="tax-amount-to-receive"
+        style="gap: 4px; flex-direction: row;"
+      >
+        <span
+          class="base general f_m left"
+        >
+          web.newTaxInfo.part2.amountReceived
+        </span>
+        <span
+          class="base general f_m left bold l_normal"
+        >
+          0 USD
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+`;

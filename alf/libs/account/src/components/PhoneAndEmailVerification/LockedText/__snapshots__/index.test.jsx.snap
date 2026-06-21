@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`account/PhoneAndEmailVerification/LockedText should render with correct time format" 1`] = `
+<div>
+  <span
+    class="base general f_s left bold l_normal"
+  >
+    02:05:42
+  </span>
+   
+  <span
+    class="base general f_s left l_normal"
+  />
+</div>
+`;
+
+exports[`account/PhoneAndEmailVerification/LockedText should render without props 1`] = `
+<div>
+  <span
+    class="base general f_s left bold l_normal"
+  >
+    02:05:42
+  </span>
+   
+  <span
+    class="base general f_s left l_normal"
+  />
+</div>
+`;

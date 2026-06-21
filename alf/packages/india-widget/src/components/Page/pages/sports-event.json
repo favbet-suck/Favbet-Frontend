@@ -1,0 +1,105 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "sports-book-search-23",
+          "sports-book-top-events-menu-13",
+          "preMatch-filter-menu-63"
+        ],
+        [
+          "sports-book-submenu-1",
+          "preMatch-one-event-32"
+        ],
+        [
+          "betslip-local-1"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-1"
+      ]
+    },
+    "components": {
+      "sports-book-search-23": {
+        "type": "sports-book-search"
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "live",
+              "title": "live",
+              "link": "/live/all"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ]
+        }
+      },
+      "sports-book-top-events-menu-13": {
+        "type": "sports-book-top-events-menu",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        }
+      },
+      "preMatch-filter-menu-63": {
+        "type": "preMatch-filter-menu",
+        "config": {
+          "showCategories": true
+        }
+      },
+      "preMatch-one-event-32": {
+        "type": "preMatch-one-event",
+        "config": {
+          "isShowEventGroup": false,
+          "isShowScoreboard": false
+        }
+      },
+      "betslip-local-1": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "preMatch-one-event-32",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "preMatch-one-event-32": {
+        "type": "preMatch-one-event",
+        "config": {
+          "isShowEventGroup": false,
+          "isShowScoreboard": false
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

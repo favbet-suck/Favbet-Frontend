@@ -1,0 +1,31 @@
+.skeletonWrapper {
+  display: grid;
+  grid-auto-rows: 224px;
+  grid-template-columns: repeat(auto-fill, 100%);
+  align-content: center;
+  justify-content: center;
+  padding: var(--b-spacing-m);
+  gap: var(--b-spacing-m);
+}
+
+.skeletItem {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--b-border-radius-l);
+}
+
+@media (--tablet) {
+
+  .skeletonWrapper {
+    grid-template-columns: repeat(auto-fill, 340px);
+  }
+}
+
+@media (--desktop) {
+
+  .skeletonWrapper {
+    grid-template-columns: repeat(auto-fill, 350px);
+    justify-content: start;
+    padding: 0;
+  }
+}

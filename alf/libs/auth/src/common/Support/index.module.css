@@ -1,0 +1,32 @@
+.wrapper {
+  position: fixed;
+  right: var(--b-spacing-m);
+  bottom: var(--b-spacing-m);
+  cursor: pointer;
+}
+
+.button {
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--accent_color_1);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.button.hidden {
+  opacity: 0.3;
+}
+
+.needHelp {
+  margin-inline-end: var(--b-spacing-ms);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    right: calc(var(--b-spacing-l) + var(--b-spacing-s));
+    bottom: var(--b-spacing-ms);
+  }
+}

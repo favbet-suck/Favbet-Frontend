@@ -1,0 +1,47 @@
+.container {
+  gap: var(--b-spacing-lg);
+}
+
+.title {
+  margin-block: var(--b-spacing-l) 0;
+}
+
+.buttonsContainer {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.overlay::before {
+  content: '';
+  position: absolute;
+  opacity: 0.83;
+  background: var(--betslip_bg_color_3);
+  inset: 0;
+}
+
+@media (--desktop) {
+
+  .overlay {
+    position: fixed;
+  }
+
+  .container {
+    top: 50%;
+    left: 50%;
+    max-width: 392px;
+    padding: var(--b-spacing-lg);
+    transform: translate(-50%, -50%);
+    border-radius: var(--b-border-radius-xxl);
+    background: var(--body_color_1);
+    gap: var(--b-spacing-lg);
+  }
+
+  .buttonsContainer {
+    flex-direction: column;
+    margin-bottom: 0;
+  }
+
+  .button {
+    height: 40px;
+    font-size: var(--b-font-size-l);
+  }
+}

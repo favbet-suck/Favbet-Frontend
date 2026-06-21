@@ -1,0 +1,112 @@
+.casinoHistoryClass {
+  padding: 0 var(--b-spacing-m) var(--b-spacing-m);
+}
+
+.wrapper {
+  position: relative;
+  flex: 1;
+  padding-top: var(--b-spacing-m);
+  font-family: var(--fontFamily);
+}
+
+.filterButton {
+  height: 40px !important;
+}
+
+.filterWrapper {
+  flex: 1;
+  max-width: none;
+  margin-bottom: var(--b-spacing-m);
+}
+
+.title {
+  font-size: var(--b-font-size-s);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.filterClassName {
+  margin: 0;
+  padding: 0 var(--b-spacing-m);
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+}
+
+.label {
+  padding: var(--b-spacing-xxs);
+  background: var(--tag_bg_1);
+  font-weight: var(--b-font-weight-regular);
+  text-transform: none;
+}
+
+.header {
+  min-height: 36px;
+  padding: var(--b-spacing-mxs) var(--b-spacing-m);
+  border-bottom: 2px solid var(--po_bg_body);
+  background: var(--po_bg_color_5);
+}
+
+.customGameResultWrapper {
+  background-color: var(--po_bg_card);
+}
+
+.moreBets {
+  text-transform: none;
+}
+
+.customFont {
+  font-size: var(--b-font-size-xs);
+}
+
+.casinoHistoryHeaderDate {
+  font-size: var(--b-font-size-xs);
+}
+
+.customContainerItem {
+  padding: var(--b-spacing-s);
+}
+
+.customLabelWrapper {
+  gap: var(--b-spacing-xs);
+}
+
+.noDataWrapperClass {
+  margin-top: var(--b-spacing-xxl);
+}
+
+.selectedIconClassName path:last-of-type {
+  fill: var(--accent_color_5);
+}
+
+@media (--mobile) {
+
+  .filterButton {
+    margin-bottom: 0;
+  }
+}
+
+@media (--tablet), (--desktop) {
+
+  .casinoHistoryClass {
+    margin-top: var(--b-spacing-m) !important;
+    padding: 0;
+  }
+
+  .filterClassName {
+    margin-top: 0;
+    padding: 0;
+  }
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-m) var(--b-spacing-ms) 0 var(--b-spacing-ms);
+  }
+
+  .filterWrapper {
+    margin-bottom: 0;
+  }
+}

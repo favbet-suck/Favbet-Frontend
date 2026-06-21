@@ -1,0 +1,58 @@
+.inputWrapper,
+.newPasswordWrapper {
+  margin: 0;
+}
+
+.newPasswordWrapper {
+  margin-top: 20px;
+}
+
+.label {
+  margin-bottom: 12px;
+  color: var(--input_label_txt);
+}
+
+.input {
+  height: 40px;
+  color: var(--input_txt);
+}
+
+.questionLabel {
+  display: block;
+  margin-bottom: 20px;
+  color: var(--input_label_txt);
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.errorWrap {
+  margin-top: 40px;
+}
+
+.error {
+  color: var(--state_error);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.submitButton {
+  width: 100%;
+  height: 48px;
+  margin-top: 40px;
+  padding: var(--b-spacing-ms);
+  background: var(--btn_primary_bg_color_1);
+  color: var(--btn_primary_txt_color_1);
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+  text-transform: uppercase;
+}
+
+.submitButton:disabled {
+  opacity: var(--opacityDisabled);
+  cursor: not-allowed;
+}
+
+.submitButton:hover:not([disabled]) {
+  background-color: var(--btn_primary_bg_hover_1);
+}

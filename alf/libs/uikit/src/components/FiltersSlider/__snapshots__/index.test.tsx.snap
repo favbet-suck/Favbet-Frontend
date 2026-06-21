@@ -1,0 +1,92 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/FiltersSlider should render FiltersSlider with addtional params 1`] = `
+<div>
+  <div
+    class="box container  align_center"
+  >
+    <div
+      class="box wrapper nextDisabled"
+    >
+      <div
+        class="box slider align_center"
+        data-role="slider-items-container"
+        style="transform: translateX(falsepx);"
+      >
+        <div
+          class="box item test active  align_center"
+        >
+          <span
+            class="itemText test textActive test base general f_m left"
+          >
+            All games
+          </span>
+        </div>
+        <div
+          class="box item test align_center"
+        >
+          <span
+            class="itemText test base general f_m left"
+          >
+            All games
+          </span>
+          <img
+            alt="All games"
+            class="box"
+            height="14px"
+            src="test"
+            style="margin-inline-start: 2px;"
+            width="14px"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/FiltersSlider should render FiltersSlider with default params 1`] = `
+<div>
+  <div
+    class="box container  align_center"
+  >
+    <div
+      class="box wrapper nextDisabled"
+    >
+      <div
+        class="box slider align_center"
+        data-role="slider-items-container"
+        style="transform: translateX(falsepx);"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/FiltersSlider should render FiltersSlider with items 1`] = `
+<div>
+  <div
+    class="box container  align_center"
+  >
+    <div
+      class="box wrapper nextDisabled"
+    >
+      <div
+        class="box slider align_center"
+        data-role="slider-items-container"
+        style="transform: translateX(falsepx);"
+      >
+        <div
+          class="box item active  align_center"
+        >
+          <span
+            class="itemText textActive  base general f_m left"
+          >
+            All games
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

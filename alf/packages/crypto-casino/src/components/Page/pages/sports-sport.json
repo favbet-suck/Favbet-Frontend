@@ -1,0 +1,271 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "sport",
+      "pageTitle": "sport",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/sports/sport"
+        },
+        {
+          "path": "/sports/sport/:sportName"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [false, false, true],
+      "columns": [
+        ["casino-categories-sidebar"],
+        [
+          "331c1326-349f-4e0a-9e15-989c3cd82b2d",
+          "4d05bbb8-ffe0-41b4-8c98-09fd3933f547",
+          "29addfcc-99c5-4c45-8073-a55bbbc032c3",
+          "66794782-e443-45c7-b9bc-7cb6e589df01",
+          "8eeaf1a2-c593-4229-b8b7-4f84bad44c1a",
+          "top-events-microdata"
+        ],
+        ["531ac5bc-071c-43ef-88cf-6609b55e5658"]
+      ],
+      "stickyComponents": ["531ac5bc-071c-43ef-88cf-6609b55e5658"]
+    },
+    "components": {
+      "casino-categories-sidebar": {
+        "_id": "casino-categories-sidebar",
+        "category": "General",
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "casino-categories-sidebar",
+        "id": "casino-categories-sidebar"
+      },
+      "top-events-microdata": {
+        "config": {},
+        "type": "top-events-microdata",
+        "id": "top-events-microdata"
+      },
+      "331c1326-349f-4e0a-9e15-989c3cd82b2d": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ],
+          "secondMenu": [],
+          "components": [
+            {
+              "type": "header-time-zone-switcher"
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "submenu",
+        "id": "331c1326-349f-4e0a-9e15-989c3cd82b2d"
+      },
+      "66794782-e443-45c7-b9bc-7cb6e589df01": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "live-events-button",
+        "id": "66794782-e443-45c7-b9bc-7cb6e589df01"
+      },
+      "8eeaf1a2-c593-4229-b8b7-4f84bad44c1a": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [180, 360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "today"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": ["decimal"]
+        },
+        "title": "Custom",
+        "type": "sports-book-preMatch-events",
+        "id": "8eeaf1a2-c593-4229-b8b7-4f84bad44c1a"
+      },
+      "531ac5bc-071c-43ef-88cf-6609b55e5658": {
+        "target": ["page", "header"],
+        "category": "General",
+        "title": "Custom",
+        "type": "betslip-local",
+        "id": "531ac5bc-071c-43ef-88cf-6609b55e5658"
+      },
+      "29addfcc-99c5-4c45-8073-a55bbbc032c3": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": ["decimal"]
+        },
+        "title": "Custom",
+        "type": "sports-book-popular-bets-events",
+        "id": "29addfcc-99c5-4c45-8073-a55bbbc032c3"
+      },
+      "4d05bbb8-ffe0-41b4-8c98-09fd3933f547": {
+        "target": ["page"],
+        "category": "Sports",
+        "title": "Teasers",
+        "type": "teasers",
+        "config": {
+          "rotationDelay": 5,
+          "pauseRotationOnFocus": false,
+          "height": "200px",
+          "slides": [
+            {
+              "from": null,
+              "id": "440a4f1e-ca30-4e79-83ef-d22e9ae4930b",
+              "snippetId": "promo_eurocups_15",
+              "source": "HTML snippet",
+              "to": null,
+              "userSegments": []
+            },
+            {
+              "id": "Argentina-Croatia",
+              "source": "Teaser",
+              "teaserName": "Argentina-Croatia",
+              "userSegments": []
+            },
+            {
+              "id": "Borussia-Chelsea",
+              "source": "Teaser",
+              "teaserName": "Borussia-Chelsea",
+              "userSegments": []
+            },
+            {
+              "id": "rangers-new_jersey",
+              "source": "Teaser",
+              "teaserName": "rangers-new_jersey",
+              "userSegments": []
+            }
+          ]
+        },
+        "id": "4d05bbb8-ffe0-41b4-8c98-09fd3933f547"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "3c35946f-4c98-4072-9931-9f694f390dc6",
+          "11134743-71aa-4ee5-97d0-933c3731ea91",
+          "138b8e19-2b0d-42b9-a6db-dde80ec53b70",
+          "924c12ea-1c93-42d9-97ec-2edf3d9c7a80",
+          "854d39a4-9d49-403f-ab1d-90165a20d711",
+          "72ce6750-0695-4d25-afbc-d1c5dfd674d8"
+        ]
+      ]
+    },
+    "components": {
+      "3c35946f-4c98-4072-9931-9f694f390dc6": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {
+          "forActiveSport": true
+        },
+        "title": "Custom",
+        "type": "back-header",
+        "id": "3c35946f-4c98-4072-9931-9f694f390dc6"
+      },
+      "11134743-71aa-4ee5-97d0-933c3731ea91": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "sports-book-cards-popular-bets-events",
+        "id": "11134743-71aa-4ee5-97d0-933c3731ea91"
+      },
+      "138b8e19-2b0d-42b9-a6db-dde80ec53b70": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "live-events-button",
+        "id": "138b8e19-2b0d-42b9-a6db-dde80ec53b70"
+      },
+      "924c12ea-1c93-42d9-97ec-2edf3d9c7a80": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [180, 360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "today"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": ["decimal"]
+        },
+        "title": "Custom",
+        "type": "sports-book-preMatch-events",
+        "id": "924c12ea-1c93-42d9-97ec-2edf3d9c7a80"
+      },
+      "854d39a4-9d49-403f-ab1d-90165a20d711": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "preMatch-sports-categories-menu",
+        "id": "854d39a4-9d49-403f-ab1d-90165a20d711"
+      },
+      "72ce6750-0695-4d25-afbc-d1c5dfd674d8": {
+        "target": ["page", "header"],
+        "category": "General",
+        "title": "Custom",
+        "type": "betslip-global",
+        "id": "72ce6750-0695-4d25-afbc-d1c5dfd674d8"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

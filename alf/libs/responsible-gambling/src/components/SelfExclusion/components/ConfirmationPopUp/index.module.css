@@ -1,0 +1,10 @@
+.wrapperClassOverlay {
+  position: fixed;
+  z-index: 100;
+  overflow: hidden;
+  background-color: var(--popup_bg);
+}
+
+.modalDialogContent {
+  padding: var(--b-spacing-l) var(--b-spacing-ms);
+}

@@ -1,0 +1,29 @@
+.wrapperClassOverlay {
+  position: fixed;
+  z-index: 100;
+  overflow: hidden;
+  background-color: rgba(191, 191, 203, 0.5);
+}
+
+.modalDialogClassNames {
+  max-width: 375px;
+  border-radius: var(--b-border-radius-l);
+}
+
+.modalDialogContentClassName {
+  padding: var(--b-spacing-ms) var(--b-spacing-m);
+}
+
+@media (--mobile) {
+
+  .modalDialogClassNames {
+    bottom: 0;
+    max-width: 100%;
+    margin: 0;
+    border-radius: var(--b-border-radius-l) var(--b-border-radius-l) 0 0;
+  }
+
+  .modalDialogContentClassName {
+    padding-bottom: var(--b-spacing-l);
+  }
+}

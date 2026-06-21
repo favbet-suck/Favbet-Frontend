@@ -1,0 +1,338 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "banner",
+          "games"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "banner",
+        "config": {
+          "height": "300px",
+          "navigation": {
+            "dots": {
+              "background": false,
+              "position": "inside"
+            },
+            "arrows": true
+          },
+          "rotationInterval": 10,
+          "pauseRotationOnFocus": false,
+          "showOnlyFirstSlide": true,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/promo/417",
+              "siteTrackerID": "123,234,345",
+              "creativeID": "835",
+              "anidZoneID": "",
+              "affiliateID": "",
+              "defaultImageLink": "/images/casino/casino/banner/1/1920x300_desktop_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/live/banner/1/1920x300_desktop_eng.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/1/1920x300_desktop_rus.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/1/1920x300_desktop_ukr.png"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/launch/spribe/aviator",
+              "siteTrackerID": "123,234,345",
+              "creativeID": "835",
+              "anidZoneID": "",
+              "affiliateID": "",
+              "defaultImageLink": "/images/casino/casino/banner/2/1920x300_desktop_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/live/banner/1/1920x300_desktop_eng.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/2/1920x300_desktop_rus.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/2/1920x300_desktop_ukr.png"
+                }
+              ]
+            },
+            {
+              "id": "3",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/show-game/wazdantellyreels",
+              "siteTrackerID": "123,234,345",
+              "creativeID": "835",
+              "anidZoneID": "",
+              "affiliateID": "",
+              "defaultImageLink": "/images/casino/casino/banner/3/1920x300_desktop.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/3/1920x300_desktop.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/3/1920x300_desktop.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/3/1920x300_desktop.png"
+                }
+              ]
+            },
+            {
+              "id": "4",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/promo/424",
+              "siteTrackerID": "123,234,345",
+              "creativeID": "835",
+              "anidZoneID": "",
+              "affiliateID": "",
+              "defaultImageLink": "/images/casino/casino/banner/4/1920x300_desktop_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/4/1920x300_desktop_eng.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/4/1920x300_desktop_rus.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/4/1920x300_desktop_ukr.png"
+                }
+              ]
+            },
+            {
+              "id": "5",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/show-game/spinomenalpennyfruitsxtreme",
+              "siteTrackerID": "",
+              "creativeID": "2,3,4",
+              "anidZoneID": "anid1,2,anid3",
+              "affiliateID": "141",
+              "defaultImageLink": "/images/casino/casino/banner/5/1920x300_desktop_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/5/1920x300_desktop_eng.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/5/1920x300_desktop_rus.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/5/1920x300_desktop_ukr.png"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "games": {
+        "type": "games",
+        "config": {
+          "showSearch": true,
+          "showHome": true,
+          "showProviders": true,
+          "showFavoritesCategory": true,
+          "showGlobalJackpot": true,
+          "showJackpot": false,
+          "isTournamentLink": false,
+          "tournamentLink": "",
+          "isPromoLink": true,
+          "promoLink": "",
+          "placeholderImage": "/game-images/zaglushka_300x300.png"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "banner",
+          "games"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "banner",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "dots": {
+              "background": false,
+              "position": "inside"
+            },
+            "arrows": false
+          },
+          "rotationInterval": 10,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/promo/417",
+              "defaultImageLink": "/images/casino/casino/banner/1/812x150_mobile_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/1/812x150_mobile_eng.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/1/812x150_mobile_rus.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/1/812x150_mobile_ukr.png"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/launch/spribe/aviator",
+              "defaultImageLink": "/images/casino/casino/banner/2/812x150_mobile_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/2/812x150_mobile_eng.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/2/812x150_mobile_rus.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/2/812x150_mobile_ukr.png"
+                }
+              ]
+            },
+            {
+              "id": "3",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/show-game/wazdantellyreels-mobile",
+              "defaultImageLink": "/images/casino/casino/banner/3/812x150_mobile.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/3/812x150_mobile.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/3/812x150_mobile.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/3/812x150_mobile.png"
+                }
+              ]
+            },
+            {
+              "id": "4",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/promo/424",
+              "defaultImageLink": "/images/casino/casino/banner/4/812x150_mobile_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/4/812x150_mobile_eng.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/4/812x150_mobile_rus.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/4/812x150_mobile_ukr.png"
+                }
+              ]
+            },
+            {
+              "id": "5",
+              "source": "Image",
+              "action": "URL",
+              "url": "https://new.favorit.com.ua/uk/show-game/spinomenalpennyfruitsxtreme-mobile",
+              "defaultImageLink": "/images/casino/casino/banner/5/812x150_mobile_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/5/812x150_mobile_eng.png"
+                },
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/casino/banner/5/812x150_mobile_rus.png"
+                },
+                {
+                  "lang": "ukr",
+                  "imagePath": "/images/casino/casino/banner/5/812x150_mobile_ukr.png"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "games": {
+        "type": "games",
+        "config": {
+          "showSearch": true,
+          "showHome": true,
+          "showProviders": true,
+          "showFavoritesCategory": true,
+          "showJackpot": false,
+          "isTournamentLink": false,
+          "tournamentLink": "",
+          "isPromoLink": true,
+          "promoLink": "",
+          "placeholderImage": "/game-images/zaglushka_94x140.png"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+.container {
+  display: block;
+}
+
+.wrapper {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.wrapper > div:first-child {
+  text-transform: uppercase;
+}
+
+.stepperWrapper {
+  width: 100%;
+}
+
+.header {
+  font-size: var(--b-font-size-xxl);
+  text-transform: uppercase;
+}
+
+.form > * {
+  margin-top: var(--b-spacing-m);
+}
+
+.submitButtonClassName {
+  margin-top: var(--b-spacing-m) !important;
+}
+
+.label {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.stepsContainer {
+  width: 250px;
+}
+
+@media (--mobileTablet) {
+
+  .form > *:first-child {
+    margin-top: 0 !important;
+  }
+
+  .stepperWrapper {
+    gap: var(--b-spacing-m);
+  }
+
+  .stepperWrapper > div:first-child > div:first-child {
+    margin-bottom: 0 !important;
+  }
+}
+
+@media (--desktop) {
+
+  .container {
+    padding: var(--b-spacing-m) 0;
+    overflow-y: auto;
+  }
+
+  .wrapper {
+    padding: var(--b-spacing-m);
+  }
+}
+
+@media (--tablet), (--desktop) {
+
+  .container {
+    padding: var(--b-spacing-ms) 0;
+  }
+
+  .wrapper {
+    max-width: 356px;
+    min-height: calc(660px - 2 * var(--b-spacing-ms));
+  }
+}

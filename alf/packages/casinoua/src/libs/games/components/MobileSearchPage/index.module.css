@@ -1,0 +1,70 @@
+.mobileSearchPage {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  background-color: var(--body_color_1);
+}
+
+.header {
+  position: sticky;
+  z-index: 21;
+  top: 0;
+  width: 100%;
+  padding: 0 var(--b-spacing-m);
+  border-bottom: var(--b-border-width-xs) solid var(--border_color_1);
+  background-color: var(--body_color_1);
+}
+
+.headerTopContent {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 40px;
+  padding: var(--b-spacing-m) 0;
+  padding-bottom: var(--b-spacing-s);
+}
+
+.headerFilterContent,
+.headerTopContent {
+  width: 100%;
+}
+
+.closeButton {
+  margin-inline-end: 0;
+  color: var(--txt_color_1);
+  font-size: var(--b-font-size-xxl);
+  cursor: pointer;
+}
+
+.general {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  max-width: 100%;
+}
+
+.gamesWrapper {
+  overflow-y: auto;
+  scrollbar-width: none; /* hide scroll bar for Firefox */
+  /* flex: 1; */
+}
+
+.gamesWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.filtersBlock {
+  margin-top: var(--b-spacing-s);
+}
+
+.filtersBlockWrapper {
+  display: flex;
+  gap: var(--b-spacing-s);
+}
+
+.sectionWrapper {
+  flex-direction: column;
+  width: 100%;
+}

@@ -1,0 +1,10 @@
+.icon {
+  align-items: center;
+  justify-content: center;
+  max-width: 120px;
+  max-height: 33px;
+}
+
+.icon img {
+  object-fit: contain;
+}

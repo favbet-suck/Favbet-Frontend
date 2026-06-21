@@ -1,0 +1,82 @@
+.containerItem {
+  min-height: 40px;
+  padding: var(--b-spacing-s);
+  border-bottom: 1px solid var(--po_bg_body);
+}
+
+.label {
+  margin-inline-start: var(--b-spacing-xxs);
+  padding: var(--b-spacing-xxxs) var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--tag_bg_3);
+  color: var(--tag_txt_3);
+}
+
+.marginRight {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.multiWin {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-spacing-xxs);
+}
+
+.wrapperResult {
+  width: 100%;
+}
+
+.wrapper {
+  align-items: center;
+  margin-top: 0;
+  font-size: var(--b-font-size-xs);
+}
+
+.convertationSize {
+  font-size: var(--b-font-size-xs);
+}
+
+.verticalLine {
+  width: 1px;
+  height: 100%;
+  background-color: var(--po_line_1);
+}
+
+.roundsWrapper {
+  flex-direction: column;
+}
+
+.cryptoCurrency {
+  opacity: 0.8;
+}
+
+@media (--desktop) {
+
+  .textCopy:hover {
+    opacity: 0.8;
+  }
+}
+
+@media (--desktopBonuses) {
+
+  .containerItem {
+    width: 50%;
+  }
+
+  .containerItem:nth-child(2n + 1) {
+    border-right: 1px solid var(--po_bg_body) !important;
+  }
+
+  .containerItem:only-child,
+  .containerItem:nth-last-child(1):nth-child(3) {
+    border-bottom: none;
+  }
+}
+
+@media (--desktopL) {
+
+  .roundsWrapper {
+    flex-direction: row;
+    align-items: end;
+  }
+}

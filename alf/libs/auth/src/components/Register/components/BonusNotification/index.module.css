@@ -1,0 +1,48 @@
+.container {
+  position: fixed;
+  background: var(--popup_bg);
+}
+
+.notificationContainer {
+  width: 480px;
+  max-width: 480px;
+  padding: var(--b-spacing-ms);
+  background: var(--po_bg_body);
+}
+
+.closeIcon {
+  position: absolute;
+  top: var(--b-spacing-m);
+  right: var(--b-spacing-m);
+  cursor: pointer;
+}
+
+.title {
+  margin-top: var(--b-spacing-ms);
+}
+
+.bonusImage {
+  width: 128px;
+  height: 128px;
+  margin-top: var(--b-spacing-m);
+}
+
+.subtitle {
+  margin-top: var(--b-spacing-m);
+}
+
+.text {
+  margin-top: var(--b-spacing-s);
+}
+
+.buttonContainer {
+  width: 100%;
+  margin-top: var(--b-spacing-lg);
+}
+
+@media (--mobile) {
+
+  .overlayContent {
+    align-items: flex-end;
+  }
+}

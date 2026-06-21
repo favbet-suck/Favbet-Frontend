@@ -1,0 +1,47 @@
+.root {
+  padding-top: var(--b-spacing-l);
+}
+
+.checkboxInput {
+  width: auto;
+}
+
+.email {
+  margin-top: 0;
+}
+
+.currencyInfo {
+  padding-inline-start: 0;
+}
+
+.haveAnAccount {
+  margin-top: 8px;
+}
+
+.haveAnAccountLink {
+  text-decoration: underline;
+  text-transform: none;
+}
+
+.rulesListWrapper {
+  margin-top: var(--b-spacing-s);
+}
+
+@media (--tablet), (--mobile) {
+
+  .closeIcon {
+    top: var(--b-spacing-s);
+    right: var(--b-spacing-s);
+  }
+}
+
+@media (--desktop) {
+
+  .root {
+    padding-top: 54px;
+  }
+
+  .currencyInfo {
+    padding-inline-start: 0;
+  }
+}

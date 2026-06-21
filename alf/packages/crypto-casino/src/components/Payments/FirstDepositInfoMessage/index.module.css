@@ -1,0 +1,23 @@
+.button {
+  width: 100%;
+  margin-top: var(--b-spacing-l);
+}
+
+.wrapperEmptyDeposit {
+  width: 100%;
+}
+
+.content {
+  align-items: center;
+}
+
+.icon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+@media (--tablet), (--desktop) {
+
+  .wrapperEmptyDeposit {
+    width: 375px;
+  }
+}

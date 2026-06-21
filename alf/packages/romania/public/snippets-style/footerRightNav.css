@@ -1,0 +1,81 @@
+.footer-right-nav {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+}
+
+.footer-right-nav > div:not(:last-of-type) {
+  margin-inline-end: 30px;
+}
+
+.footer-right-nav .menuTitle {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.footer-list,
+.footer-contacts-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 17px;
+}
+
+.footer-list li,
+.footer-contacts-list li {
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.footer-payments-list {
+  max-width: 198px;
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.footer-socials-list > * {
+  margin-inline-end: 10px;
+}
+
+.contacts-icons > * {
+  margin-inline-end: 12px;
+}
+
+.contacts-icons a {
+  cursor: pointer;
+}
+
+.footer-payments-list > * {
+  margin: 4px;
+}
+
+.footer-socials-list > *,
+.footer-payments-list > *,
+.footer-list > * {
+  opacity: 0.8;
+}
+
+.footer-socials-list > *:hover,
+.footer-payments-list > *:hover,
+.footer-list > *:hover {
+  opacity: 1;
+}
+
+.footer-contacts-list *:not(.contacts-icons-title):not(.contacts-icons) {
+  opacity: 0.8;
+}
+
+.footer-contacts-list *:not(.contacts-icons-title):not(.contacts-icons):hover {
+  opacity: 1;
+}
+
+.footer-socials-list {
+  display: flex;
+}
+
+.footer-contacts-list > .contacts-phone {
+  color: #d1d7e5;
+  font-size: 17px;
+}

@@ -1,0 +1,86 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "virtual-sports",
+      "pageTitle": "virtual-sports",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "virtual-sports-sub-menu-1",
+          "cadd33c2-1d97-4009-9799-b186352e5747"
+        ]
+      ]
+    },
+    "components": {
+      "virtual-sports-sub-menu-1": {
+        "type": "virtual-sports-sub-menu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "virtualSports",
+              "title": "virtual-lobby",
+              "link": "/virtual-sports"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "cadd33c2-1d97-4009-9799-b186352e5747": {
+        "config": {},
+        "type": "virtual-sports-lobby"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "virtual-sports-sub-menu-1",
+          "b3d5e3cf-23c2-4c00-9d47-2f21c7551ed2"
+        ]
+      ]
+    },
+    "components": {
+      "virtual-sports-sub-menu-1": {
+        "type": "virtual-sports-sub-menu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "virtualSports",
+              "title": "virtual-lobby",
+              "link": "/virtual-sports"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "b3d5e3cf-23c2-4c00-9d47-2f21c7551ed2": {
+        "config": {},
+        "type": "virtual-sports-lobby"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

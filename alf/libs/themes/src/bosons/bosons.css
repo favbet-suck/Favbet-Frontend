@@ -1,0 +1,62 @@
+:root {
+  --b-spacing-xxxs: 1px;
+  --b-spacing-xxs: 2px;
+  --b-spacing-xs: 4px;
+  --b-spacing-s: 8px;
+  --b-spacing-mxs: 10px;
+  --b-spacing-mxxs: 12px;
+  --b-spacing-m: 16px;
+  --b-spacing-ms: 24px;
+  --b-spacing-l: 32px;
+  --b-spacing-lg: 40px;
+  --b-spacing-xl: 48px;
+  --b-spacing-xxl: 64px;
+  --b-spacing-xxxl: 128px;
+
+  --b-font-family-base: 'Roboto Condensed', Roboto, Arial, Helvetica, sans-serif;
+
+  --b-font-size-xxs: 8px;
+  --b-font-size-xs: 10px;
+  --b-font-size-s: 12px;
+  --b-font-size-m: 14px;
+  --b-font-size-l: 16px;
+  --b-font-size-xl: 18px;
+  --b-font-size-xxl: 24px;
+  --b-font-size-xxxl: 32px;
+  --b-font-size-xxxxl: 40px;
+  --b-font-size-xxxxxl: 60px;
+
+  --b-font-weight-regular: 400;
+  --b-font-weight-medium: 500;
+  --b-font-weight-semibold: 600;
+  --b-font-weight-bold: 700;
+  --b-font-weight-extrabold: 800;
+  --b-font-weight-black: 900;
+
+  --b-line-height-normal: 1.2;
+
+  --b-border-width-xs: 1px;
+  --b-border-width-s: 2px;
+  --b-border-width-m: 3px;
+  --b-border-width-l: 4px;
+
+  --b-border-radius-xxs: 1px;
+  --b-border-radius-xs: 2px;
+  --b-border-radius-s: 4px;
+  --b-border-radius-m: 8px;
+  --b-border-radius-l: 10px;
+  --b-border-radius-xl: 12px;
+  --b-border-radius-xxl: 16px;
+  --b-border-radius-xxxl: 18px;
+  --b-border-radius-xxxxl: 24px;
+
+  --b-box-shadow-1: 0px 2px 4px rgba(0, 0, 0, 0.08);
+  --b-box-shadow-2: 0px 1px 16px rgba(0, 0, 0, 0.1);
+  --b-box-shadow-3: 0px 5px 10px rgba(0, 0, 0, 0.1);
+  --b-box-shadow-4: 0px 5px 32px 10px rgba(0, 0, 0, 0.1);
+  --b-box-shadow-5: 0px 1px 7px rgba(0, 0, 0, 0.2);
+  --b-box-shadow-6: inset 3px 0px 7px rgba(0, 0, 0, 0.1);
+  --b-box-shadow-7: 0px -1px 2px rgba(0, 0, 0, 0.15);
+  --b-box-shadow-8: 0px -2px 6px rgba(0, 0, 0, 0.3);
+  --b-box-shadow-9: 0 1px 15px 0 rgba(0, 0, 85, 0.18);
+}

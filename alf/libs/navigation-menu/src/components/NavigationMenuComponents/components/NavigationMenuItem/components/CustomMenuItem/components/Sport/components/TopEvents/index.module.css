@@ -1,0 +1,17 @@
+.categoriesWrapper {
+  margin: 0 var(--b-spacing-s);
+  overflow: hidden;
+  border-radius: var(--b-border-radius-ms);
+  background-color: var(--bg_color_9);
+
+  &.expanded {
+    margin-bottom: var(--b-spacing-s);
+  }
+}
+
+.categoryName {
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}

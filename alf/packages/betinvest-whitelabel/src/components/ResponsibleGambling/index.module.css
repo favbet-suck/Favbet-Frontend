@@ -1,0 +1,19 @@
+.wrapper {
+  align-items: center;
+}
+
+.wrapper .blockWrapper {
+  margin-bottom: 0;
+}
+
+.wrapper .blockWrapper:not(:last-child) {
+  border: none;
+}
+
+.wrapper .blockTitle {
+  margin-bottom: var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-m);
+  border-bottom: var(--b-border-width-s) solid var(--po_line_1);
+  font-size: var(--b-font-size-m) !important;
+  text-transform: none !important;
+}

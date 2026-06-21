@@ -1,0 +1,37 @@
+.icon {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--state_info);
+}
+.statusColor_completed,
+.statusColor_win,
+.statusColor_Win {
+  background-color: var(--state_success);
+}
+.statusColor_canceled,
+.statusColor_lose,
+.statusColor_Lost {
+  background-color: var(--state_error);
+}
+.statusColor_pending,
+.statusColor_undefined,
+.statusColor_Undefined {
+  background-color: var(--state_info);
+}
+.statusColor_bet,
+.statusColor_refund,
+.statusColor_return,
+.statusColor_Cancel,
+.statusColor_Return {
+  background-color: var(--state_warning);
+}
+.statusColor_bonusWin {
+  background-color: var(--state_odd_up);
+}
+.statusColor_freespin {
+  background-color: var(--state_freespin);
+}
+.statusColor_cashout {
+  background-color: var(--state_favorite);
+}

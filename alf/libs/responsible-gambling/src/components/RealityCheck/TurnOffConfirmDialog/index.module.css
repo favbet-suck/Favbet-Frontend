@@ -1,0 +1,12 @@
+.title {
+  margin-bottom: var(--b-spacing-m);
+  font-size: var(--rg-title-font-size, var(--b-font-size-l));
+}
+
+.text {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.buttons {
+  gap: var(--b-spacing-s);
+}

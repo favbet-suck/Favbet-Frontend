@@ -1,0 +1,1 @@
+export default '<span>This site uses cookies, as explained in our <a href="/cookie-policy" class="link" target="_blank" rel="noopener noreferrer">cookie policy</a>. If you agree to our use of cookies, please close this message and continue to use this site.</span><style>.link{color: var(--accent_color_5); text-decoration: underline}</style>';

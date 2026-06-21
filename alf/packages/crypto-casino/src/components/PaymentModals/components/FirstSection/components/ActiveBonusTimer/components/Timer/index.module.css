@@ -1,0 +1,9 @@
+.wrapper {
+  width: fit-content;
+  border: 1px solid var(--line_txt_4);
+  border-radius: var(--b-border-radius-s);
+}
+
+.timer {
+  flex: 1;
+}

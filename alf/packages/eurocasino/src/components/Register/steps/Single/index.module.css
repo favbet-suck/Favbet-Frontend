@@ -1,0 +1,131 @@
+.link {
+  cursor: pointer;
+}
+
+.container {
+  background-color: var(--bg_color_7);
+}
+
+.haveAnAccountClassName {
+  margin-inline-start: 0;
+  font-weight: var(--b-font-weight-semibold);
+  text-transform: none;
+}
+
+.closeIconClassName {
+  top: var(--b-spacing-ms);
+}
+
+.quickRegistrationSubmitButtonClass {
+  margin-top: var(--b-spacing-m);
+}
+
+.formWrapper {
+  padding-top: var(--b-spacing-xxl);
+  padding-bottom: 0;
+}
+
+.formClassName > * {
+  margin-top: var(--b-spacing-m);
+}
+
+.registerClassName {
+  margin-top: var(--b-spacing-lg);
+  margin-bottom: var(--b-spacing-s);
+}
+
+.gambleawere {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  transform: translate(-50%, 0);
+  gap: var(--b-spacing-s);
+}
+
+.linkUnderline {
+  text-decoration: underline;
+}
+
+.checkboxRootClassName {
+  align-items: flex-start;
+}
+
+.misspellHintClassName {
+  margin-top: var(--b-spacing-xs);
+}
+
+.registrationTypeRadioWrapper {
+  width: 100%;
+}
+
+.phoneInputWrapper {
+  position: relative;
+}
+
+.phoneInputWrapper input {
+  height: 46px !important;
+}
+
+.tabsClassName {
+  background: var(--bg_color_6);
+}
+
+@media (--desktop) {
+
+  .stepperContainer {
+    max-width: 325px;
+  }
+
+  .quickRegistrationFormWrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+  }
+}
+
+@media (--tablet) {
+
+  .gambleawere {
+    top: -30px;
+  }
+
+  .formClassNameWithPhoneRegistration {
+    margin-top: 0;
+  }
+
+  .quickRegistrationSubmitButtonClass {
+    margin-top: var(--b-spacing-s);
+  }
+}
+
+@media (--mobile) {
+
+  .stepperContainer {
+    max-width: 100%;
+  }
+
+  .formClassNameWithPhoneRegistration {
+    margin-top: 0;
+  }
+
+  .formWrapper {
+    padding-top: var(--b-spacing-m);
+  }
+
+  .closeIconClassName {
+    top: calc(var(--b-spacing-m) - var(--b-spacing-s));
+    right: var(--b-spacing-m);
+  }
+
+  .gambleawere {
+    top: -5px;
+  }
+
+  .quickRegistrationSubmitButtonClass {
+    margin-top: var(--b-spacing-s);
+  }
+}

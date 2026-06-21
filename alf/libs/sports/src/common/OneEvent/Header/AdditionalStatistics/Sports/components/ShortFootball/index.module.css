@@ -1,0 +1,13 @@
+.statTitle {
+  margin: 0 var(--b-spacing-s);
+  padding: var(--b-spacing-xxs) var(--b-spacing-xs);
+  background: var(--line_bg_5);
+}
+
+.stat {
+  margin: 0 var(--b-spacing-m);
+}
+
+.container {
+  padding: var(--b-spacing-xs);
+}

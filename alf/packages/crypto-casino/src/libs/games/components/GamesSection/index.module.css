@@ -1,0 +1,8 @@
+.container {
+  width: 100%;
+  overflow: hidden;
+}
+
+.headerWithMessage {
+  margin-bottom: 0;
+}

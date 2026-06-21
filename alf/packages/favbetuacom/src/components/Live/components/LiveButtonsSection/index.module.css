@@ -1,0 +1,11 @@
+.buttonsWrapper {
+  background-color: var(--line_bg_1);
+  gap: var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .buttonsWrapper {
+    gap: var(--b-spacing-s);
+  }
+}

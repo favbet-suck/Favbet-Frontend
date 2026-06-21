@@ -1,0 +1,23 @@
+.wageringProgressBar {
+  margin: var(--b-spacing-xs) 0 0 0;
+}
+
+.wageringProgressBarOnBonusDetails {
+  margin: var(--b-spacing-s) 0 0 0;
+}
+
+.notActive,
+.disabled,
+.completed,
+.expired,
+.completedBS {
+  opacity: 0.6;
+}
+
+.progressBarWrapper {
+  width: 100%;
+}
+
+.progressBarContainerClassName {
+  height: 6px;
+}

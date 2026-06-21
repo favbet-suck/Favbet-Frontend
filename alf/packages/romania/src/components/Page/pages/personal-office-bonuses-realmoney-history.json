@@ -1,0 +1,57 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true,
+      "routes": [
+        {
+          "path": "/personal-office/bonuses/realmoney/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "redirect"
+        ]
+      ]
+    },
+    "components": {
+      "redirect": {
+        "type": "redirect",
+        "config": {
+          "link": "/personal-office/bonuses/realmoney",
+          "redirectLink": "/personal-office/bonuses/list"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "redirect"
+        ]
+      ]
+    },
+    "components": {
+      "redirect": {
+        "type": "redirect",
+        "config": {
+          "link": "/personal-office/bonuses/realmoney",
+          "redirectLink": "/personal-office/bonuses/list"
+        }
+      }
+    }
+  }
+}

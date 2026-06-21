@@ -1,0 +1,72 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-back-1",
+          "deposit-1"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "deposit-1": {
+        "type": "deposit"
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "personalOffice.balance.deposit.container.title",
+          "backLink": "/personal-office/balance/wallets"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-back-1",
+          "deposit-3"
+        ]
+      ]
+    },
+    "components": {
+      "deposit-3": {
+        "type": "deposit"
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "personalOffice.balance.deposit.container.title",
+          "backLink": "/personal-office/balance/wallets"
+        }
+      }
+    }
+  }
+}

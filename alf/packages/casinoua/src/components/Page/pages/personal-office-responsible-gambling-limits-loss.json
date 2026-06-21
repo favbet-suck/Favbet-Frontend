@@ -1,0 +1,108 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "hasCreateWallet": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-back-1",
+          "limits-loss"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "responsibleGambling.lossLimits.title"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "limits.loss",
+              "link": "/personal-office/responsible-gambling/limits/loss"
+            },
+            {
+              "title": "limits.bet",
+              "link": "/personal-office/responsible-gambling/limits/bets"
+            }
+          ]
+        }
+      },
+      "limits-loss": {
+        "type": "limit",
+        "config": {
+          "type": "lossLimit",
+          "currency": "UAH"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-back-1",
+          "limits-loss"
+        ]
+      ]
+    },
+    "components": {
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "responsibleGambling.lossLimits.title"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "limits.loss",
+              "link": "/personal-office/responsible-gambling/limits/loss"
+            },
+            {
+              "title": "limits.bet",
+              "link": "/personal-office/responsible-gambling/limits/bets"
+            }
+          ]
+        }
+      },
+      "limits-loss": {
+        "type": "limit",
+        "config": {
+          "type": "lossLimit",
+          "currency": "UAH"
+        }
+      }
+    }
+  }
+}

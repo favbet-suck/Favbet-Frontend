@@ -1,0 +1,29 @@
+.showMore,
+.link {
+  cursor: pointer;
+}
+
+.buttonSpace {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.email {
+  margin-top: 0;
+}
+
+.currencyInfo {
+  padding-left: 0;
+}
+
+.haveAnAccount {
+  margin-top: 8px;
+}
+
+.haveAnAccountLink {
+  text-decoration: underline;
+  text-transform: none;
+}
+
+.rulesListWrapper {
+  margin-top: var(--b-spacing-s);
+}

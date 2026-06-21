@@ -1,0 +1,70 @@
+.gameItem {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-xl);
+}
+
+.content {
+  z-index: 1;
+}
+
+.wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.wrapper .content {
+  visibility: hidden;
+}
+
+.tagsWrapper {
+  top: var(--b-spacing-xs);
+  right: var(--b-spacing-xs);
+  left: unset;
+}
+
+.tagIconWrapper {
+  width: 24px;
+  margin-top: unset;
+}
+
+html[dir='rtl'] .tagsWrapper {
+  right: unset;
+  left: var(--b-spacing-xs);
+}
+
+.tagIcon {
+  width: 24px;
+  height: 24px;
+}
+
+.tagsContainer {
+  height: 16px;
+  padding-top: var(--b-spacing-xxs);
+  padding-bottom: var(--b-spacing-xxs);
+  padding-inline-start: var(--b-spacing-s);
+  padding-inline-end: var(--b-spacing-m);
+  border-radius: var(--b-border-radius-s) 0 0 var(--b-border-radius-s);
+  color: var(--tag_txt_5);
+  font-size: var(--b-font-size-xs);
+  line-height: unset;
+}
+
+.tagsContainer:before {
+  content: unset;
+}
+
+html[dir='rtl'] .tagsContainer {
+  border-radius: 0 var(--b-border-radius-s) var(--b-border-radius-s) 0;
+}
+
+@media (--desktop) {
+
+  .wrapper:hover .content {
+    visibility: visible;
+  }
+
+  .tagsContainer {
+    padding-inline-end: var(--b-spacing-ms);
+  }
+}

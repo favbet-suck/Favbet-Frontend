@@ -1,0 +1,16 @@
+.wrapper {
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+
+  svg,
+  img {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.active {
+  color: var(--tag_bg_1);
+}

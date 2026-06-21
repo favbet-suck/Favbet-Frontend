@@ -1,0 +1,37 @@
+.guestChatButton {
+  padding: 0;
+}
+
+.chatButton,
+.guestChatButton {
+  cursor: pointer;
+}
+
+.chatIcon {
+  width: 24px;
+  color: var(--notification_icon);
+}
+
+@media (--tablet) {
+
+  .chatButton,
+  .guestChatButton {
+    padding: var(--b-spacing-xs) var(--b-spacing-m) 0 var(--b-spacing-m);
+  }
+
+  .chatIcon {
+    width: 32px;
+  }
+}
+
+@media (--desktop) {
+
+  .chatButton,
+  .guestChatButton {
+    padding: 0;
+  }
+
+  .chatIcon {
+    width: 32px;
+  }
+}

@@ -1,0 +1,42 @@
+.container {
+  position: relative;
+  flex-direction: column;
+  width: 100%;
+}
+
+.counter {
+  display: none;
+  visibility: hidden;
+  align-items: center;
+  justify-content: center;
+  width: 0;
+  height: 0;
+  margin-left: auto;
+  transition: opacity 0.3s ease;
+  border-radius: var(--b-border-radius-s);
+  opacity: 1;
+  background-color: var(--accent_color_2);
+  cursor: pointer;
+}
+
+.counter.isOpen {
+  display: flex;
+  visibility: visible;
+  position: absolute;
+  top: 50%;
+  right: var(--b-spacing-m);
+  width: 20px;
+  height: 20px;
+  transform: translateY(-50%);
+}
+
+.menuCollapsed .counter {
+  opacity: 0;
+}
+
+@media (--desktop) {
+
+  .counter.isOpen {
+    right: var(--b-spacing-s);
+  }
+}

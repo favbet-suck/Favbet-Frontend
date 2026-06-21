@@ -1,0 +1,10 @@
+{
+  "name": "@alf/eslint-plugin-i18n",
+  "version": "1.0.0",
+  "main": "./index.js",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  }
+}

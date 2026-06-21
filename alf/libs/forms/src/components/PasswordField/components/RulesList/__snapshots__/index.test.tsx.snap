@@ -1,0 +1,36 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`RulesList should render without error 1`] = `
+<div>
+  <div
+    class="labelWrapper"
+    direction="column"
+  >
+    <div
+      align="center"
+      class="rulesListItem"
+      data-role="reg-rules-list-0"
+      left="s"
+    >
+      <div
+        data-role="reg-rules-icon-0"
+        padding="0 xs"
+        right="xs"
+      >
+        <div
+          color="state_info"
+          data-role="rules-list-invalid"
+          name="icons/general/state/notverified"
+          style="width: 4px; height: auto;"
+        />
+      </div>
+      <div
+        breed="R"
+        color="input_help_txt"
+      >
+        lessMore
+      </div>
+    </div>
+  </div>
+</div>
+`;

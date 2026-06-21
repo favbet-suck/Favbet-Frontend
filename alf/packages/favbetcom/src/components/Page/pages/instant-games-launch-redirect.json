@@ -1,0 +1,40 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "instant-games-launch-redirect"
+        ]
+      ]
+    },
+    "components": {
+      "instant-games-launch-redirect": {
+        "type": "instant-games-launch-redirect"
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "instant-games-launch-redirect"
+        ]
+      ]
+    },
+    "components": {
+      "instant-games-launch-redirect": {
+        "type": "instant-games-launch-redirect"
+      }
+    }
+  }
+}

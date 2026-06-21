@@ -1,0 +1,12 @@
+.collapsibleMenuContainerClass {
+  width: auto;
+  min-width: 162px;
+}
+
+@media (--mobileTablet) {
+
+  .collapsibleMenuContainerClass {
+    width: 100%;
+    min-width: auto;
+  }
+}

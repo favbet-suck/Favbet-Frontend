@@ -1,0 +1,35 @@
+.taxLine {
+  width: 100%;
+}
+
+.taxLine + .taxLine {
+  margin-top: var(--b-spacing-xs);
+}
+
+.taxSum {
+  margin-inline-end: var(--b-spacing-xxs);
+}
+
+.amountClassName {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.amountClassName span:last-child {
+  padding-inline-start: var(--b-spacing-xxs);
+  white-space: nowrap;
+}
+
+.amountClassName span:first-child {
+  white-space: nowrap;
+}
+
+.labelClassName {
+  padding-inline-end: var(--b-spacing-xs);
+  white-space: nowrap;
+}
+
+.labelWrapperClassName {
+  height: 100%;
+}

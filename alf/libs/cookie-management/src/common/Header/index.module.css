@@ -1,0 +1,9 @@
+.headerWrapper {
+  width: 100%;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  background: var(--po_bg_color_1);
+}
+
+.closeIcon {
+  cursor: pointer;
+}

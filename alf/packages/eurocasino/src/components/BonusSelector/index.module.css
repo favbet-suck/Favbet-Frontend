@@ -1,0 +1,15 @@
+.bonusesContentWrapper {
+  flex-direction: column;
+  gap: var(--b-spacing-xs);
+}
+
+.bonusesSeparator {
+  line-height: 16px;
+}
+
+.bonusesCounter {
+  min-width: 20px;
+  height: 20px;
+  border-radius: var(--b-border-radius-xs);
+  background: var(--bg_color_6);
+}

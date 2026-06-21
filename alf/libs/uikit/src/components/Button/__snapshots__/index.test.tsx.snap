@@ -1,0 +1,50 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/Button should render Button with additional params 1`] = `
+<div>
+  <button
+    class="button primary m color1 disabled fullWidth iconOnly processing"
+    disabled=""
+    type="button"
+  >
+    <span
+      class="box iconLeft"
+    />
+    <div
+      class="box processingIconContainer"
+    >
+      <div
+        class="box icon s_l processingIcon"
+        style="background-color: transparent;"
+      />
+    </div>
+  </button>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Button should render Button with default params 1`] = `
+<div>
+  <button
+    class="button primary m color1"
+    type="button"
+  />
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Button should render Button with iconRight 1`] = `
+<div>
+  <button
+    class="button primary m color1"
+    type="button"
+  >
+    <span
+      class="box content"
+    >
+      Test
+    </span>
+    <span
+      class="box iconRight"
+    />
+  </button>
+</div>
+`;

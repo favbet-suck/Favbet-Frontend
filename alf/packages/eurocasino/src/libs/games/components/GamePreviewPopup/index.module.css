@@ -1,0 +1,88 @@
+@keyframes slideUp {
+
+  from {
+    bottom: -50%;
+  }
+
+  to {
+    bottom: 0px;
+  }
+}
+
+.wrapper {
+  position: fixed;
+  z-index: 22;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--popup_bg);
+}
+
+.contentWrapper {
+  width: 100%;
+  padding: var(--b-spacing-m);
+  overflow: auto;
+  animation: slideUp 0.5s ease;
+  background: var(--body_color_1);
+  box-shadow: 0 24px 250px 0 rgba(226, 112, 14, 0.3);
+
+  .favoriteButton,
+  .closeButton {
+    padding: 0;
+  }
+}
+
+.textTruncate {
+  overflow: hidden;
+}
+
+.gameItemWrapper {
+  width: 134px;
+  min-width: 134px;
+  height: 200px;
+  min-height: 200px;
+  overflow: hidden;
+
+  > div > div {
+    border-radius: 0px;
+  }
+}
+
+.cardItem {
+
+  > div > div {
+    border-radius: 0px;
+  }
+}
+
+.controlsWrapper {
+  padding: var(--b-spacing-mxs) 0 var(--b-spacing-s);
+}
+
+.favoriteButton {
+  width: 24px;
+  height: 24px;
+}
+
+.gamesSectionHeader {
+  padding-inline-start: 0;
+}
+
+.gameList {
+  scrollbar-width: none;
+}
+
+@media (--tabletM) {
+
+  .contentWrapper {
+    padding: var(--b-spacing-m) var(--b-spacing-l) var(--b-spacing-l);
+  }
+
+  .controlsWrapper {
+    padding: var(--b-spacing-ms) 0 var(--b-spacing-s);
+  }
+}

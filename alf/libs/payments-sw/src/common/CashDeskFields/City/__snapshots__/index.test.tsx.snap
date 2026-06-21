@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@payments-sw/src/components/Deposit/PaymentForms/Poslovnica/City should render City 1`] = `
+<div>
+  <mocked
+    cashdesk="1"
+    name="city"
+    originalcomponent="CityField"
+    rules="[object Object]"
+    wallethash=""
+  />
+</div>
+`;

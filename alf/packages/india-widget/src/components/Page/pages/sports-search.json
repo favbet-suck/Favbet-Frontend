@@ -1,0 +1,54 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "redirect"
+        ]
+      ]
+    },
+    "components": {
+      "redirect": {
+        "type": "redirect",
+        "config": {
+          "link": "/sports/search",
+          "redirectLink": "/sports/sport"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "search-back-header-1",
+          "sports-book-search-25"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-search-25": {
+        "type": "sports-book-search",
+        "config": {
+          "isAutofocus": true
+        }
+      },
+      "search-back-header-1": {
+        "type": "search-back-header",
+        "config": {
+          "title": "sports.search.title"
+        }
+      }
+    }
+  }
+}

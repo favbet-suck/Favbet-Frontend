@@ -1,0 +1,69 @@
+.general {
+  min-height: calc(
+    100vh - var(--header-height) - var(--b-spacing-ms) - var(--b-spacing-ms)
+  );
+  border: var(--b-border-width-xs) solid var(--po_line_1);
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--po_bg_color_2);
+}
+
+.userMenuTopContentWrapper {
+  margin: var(--b-spacing-m) var(--b-spacing-m) var(--b-spacing-s)
+    var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-s);
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.menuItemClassName {
+  color: var(--po_txt_color_1);
+  gap: 0;
+}
+
+.menuItemActiveClassName,
+.menuItemClassName:hover {
+  position: relative;
+  background-color: var(--po_bg_color_2) !important;
+  color: var(--po_menutxt_color_3);
+}
+
+.menuItemActiveClassName:after,
+.menuItemClassName:not(.menuItemActiveClassName):hover:after {
+  content: url('/public/images/personalOffice/menuItemActiveLeft.svg');
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 40px;
+}
+
+.menuItemActiveClassName:before,
+.menuItemClassName:not(.menuItemActiveClassName):hover:before {
+  content: url('/public/images/personalOffice/menuItemActiveRight.svg');
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 40px;
+}
+
+.itemMenuCount {
+  width: 18px;
+  height: 18px;
+  border-radius: var(--b-border-radius-s);
+}
+
+.logoutButton {
+  color: var(--po_txt_color_1) !important;
+  font-weight: var(--b-font-weight-bold);
+  text-transform: unset;
+}
+
+.logoutButton:hover {
+  color: var(--btn_quaternary_hover_3) !important;
+}
+
+.menuTitleClassName {
+  margin-inline-start: var(--b-spacing-m) !important;
+}
+
+.logoutIcon {
+  margin-inline-end: var(--b-spacing-xs) !important;
+}

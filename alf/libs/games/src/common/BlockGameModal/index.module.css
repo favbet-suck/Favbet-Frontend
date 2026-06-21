@@ -1,0 +1,79 @@
+.overlay {
+  display: flex;
+  position: fixed;
+  z-index: 22;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: var(--popup_bg);
+}
+
+.modalWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+}
+
+.modal {
+  width: 100%;
+  max-width: 480px;
+  padding: var(--b-spacing-m) var(--b-spacing-m);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--po_bg_body);
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 0 var(--b-spacing-s) 0;
+}
+
+.modalBody {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--b-spacing-s) var(--b-spacing-s) var(--b-spacing-s);
+}
+
+.closeButton {
+  cursor: pointer;
+}
+
+.image {
+  width: 128px;
+  margin-bottom: var(--b-spacing-m);
+}
+
+.text {
+  margin-bottom: var(--b-spacing-lg);
+}
+
+.buttonsWrapper {
+  width: 100%;
+}
+
+@media (--mobile) {
+
+  .modalWrapper {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    height: 100%;
+  }
+
+  .modal {
+    position: absolute;
+    bottom: 0;
+  }
+
+  .modalBody {
+    padding: 0;
+    padding-bottom: var(--b-spacing-s);
+  }
+}

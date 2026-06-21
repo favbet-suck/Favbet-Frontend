@@ -1,0 +1,45 @@
+@media (--mobileTablet) {
+
+  .trigger,
+  .trigger:hover {
+    height: 35px;
+    border: none;
+    border-radius: var(--b-border-radius-xs);
+    background-color: var(--bg_color_3);
+    color: var(--footer_txt_2);
+  }
+
+  .mobileSelect {
+    width: auto;
+    height: 30px;
+    border: none;
+    background-color: transparent;
+    color: var(--header_txt_1);
+    font-size: var(--b-font-size-s);
+    font-weight: var(--b-font-weight-bold);
+    cursor: pointer;
+  }
+
+  .container svg {
+    color: var(--header_txt_1);
+  }
+}
+
+.contentStyle {
+  background-color: var(--bg_color_3);
+}
+
+.contentTitle,
+.contentTitle:hover {
+  color: var(--txt_color_2) !important;
+  font-size: var(--b-font-size-s);
+  font-weight: bold;
+}
+
+.selectOptionActive {
+  background-color: var(--bg_color_8);
+}
+
+.selectOption:hover {
+  background-color: var(--bg_color_8);
+}

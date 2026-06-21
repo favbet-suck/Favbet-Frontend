@@ -1,0 +1,146 @@
+.overlay {
+  position: fixed;
+  z-index: 25;
+  padding-inline: var(--b-spacing-l);
+}
+
+.wheelPopup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  max-width: 604px;
+  padding: var(--b-spacing-xl);
+  transform: translate(-50%, -50%);
+  border: 3px solid #807c9f;
+  border-radius: 30px;
+  background: linear-gradient(144.08deg, #5f5759 0.47%, #231e29 56.49%);
+  box-shadow: 0px 4px 50px 0px #938db9;
+}
+
+.glitterBg {
+  position: absolute;
+  opacity: 0.7;
+  background: url('../../assets/glitters.webp') no-repeat center;
+  inset: 0;
+}
+
+.header {
+  width: 100%;
+  margin-bottom: var(--b-spacing-xxl);
+}
+
+.modalTitle {
+  font-weight: var(--b-font-weight-black);
+}
+
+.close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  cursor: pointer;
+}
+
+.wheelContainer {
+  width: 100%;
+  max-width: 492px;
+}
+
+.buttonContainer {
+  width: 367px;
+  height: 67px;
+  margin: var(--b-spacing-xxl) auto 0;
+}
+
+.spinButton {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--b-border-radius-l);
+  font-size: var(--b-font-size-xxl);
+}
+
+.reward {
+  flex: 1;
+  width: 100%;
+  height: var(--height);
+  text-align: center;
+}
+
+.rewardTitle {
+  font-weight: var(--b-font-weight-black);
+}
+
+.rewardContent {
+  background: linear-gradient(270deg, #ff9600 0%, #daff00 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: 50px;
+  line-height: 100px;
+}
+
+@media (--mobileTablet) or (max-height: 840px) {
+
+  .overlay {
+    padding-inline: var(--b-spacing-m);
+  }
+
+  .wheelPopup {
+    max-width: 500px;
+    padding: var(--b-spacing-ms) var(--b-spacing-m);
+  }
+
+  .wheelContainer {
+    max-width: 392px;
+  }
+
+  .header {
+    margin-bottom: var(--b-spacing-l);
+  }
+
+  .modalTitle {
+    font-size: var(--b-font-size-l);
+  }
+
+  .glitterBg {
+    background-size: contain;
+  }
+
+  .rewardTitle {
+    font-size: var(--b-font-size-xxl);
+  }
+
+  .rewardContent {
+    font-size: var(--b-font-size-xxxl);
+    line-height: var(--b-font-size-xxxxl);
+  }
+
+  .buttonContainer {
+    width: 184px;
+    height: 40px;
+    font-size: var(--b-font-size-l);
+  }
+
+  .spinButton {
+    font-size: var(--b-font-size-m);
+  }
+}
+
+@media (--mobile) {
+
+  .rewardTitle {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .rewardContent {
+    font-size: var(--b-font-size-xxxl);
+  }
+
+  .buttonContainer {
+    height: 36px;
+  }
+
+  .spinButton {
+    font-size: var(--b-font-size-s);
+  }
+}

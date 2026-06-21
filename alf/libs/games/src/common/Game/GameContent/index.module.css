@@ -1,0 +1,167 @@
+.content {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.wideGameContent {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+.wager {
+  position: absolute;
+  bottom: var(--b-spacing-s);
+  width: 100%;
+  white-space: nowrap;
+}
+
+.wideCardWagerInfo {
+  white-space: nowrap;
+}
+
+.wagerMinimised {
+  bottom: var(--b-spacing-xs);
+}
+
+.wideWager {
+  position: absolute;
+  top: var(--b-spacing-s);
+  right: var(--b-spacing-xl);
+  white-space: nowrap;
+}
+
+.content .controls,
+.content .wideGameControls {
+  display: flex;
+  position: absolute;
+  align-items: center;
+}
+
+.content .controls {
+  top: 49.5%;
+  left: 50%;
+  flex-direction: column;
+  width: 130px;
+  transform: translate(-50%, -50%);
+}
+
+.content .controlsMinimised {
+  width: 103px;
+}
+
+.content .wideGameControls {
+  bottom: 0;
+  left: 0;
+  flex-direction: row;
+  max-width: 108px;
+  padding: 0 0 var(--b-spacing-s) var(--b-spacing-s);
+}
+
+.content .control {
+  height: 36px;
+}
+
+.content .controlMinimised {
+  height: 32px;
+}
+
+.control + .control {
+  margin-top: var(--b-spacing-s);
+}
+
+.wideGameControls > .control + .control {
+  margin: 0 0 0 var(--b-spacing-s);
+}
+
+.controls > .control:first-of-type {
+  background-color: var(--btn_primary_bg_color_2);
+}
+
+.controls > .control + .control {
+  border-color: var(--btn_secondary_color_4);
+  color: var(--btn_secondary_color_4);
+}
+
+.controls > .control:first-of-type:hover {
+  background-color: var(--btn_primary_bg_hover_2);
+  color: var(--btn_primary_txt_hover_2);
+}
+
+.controls > .control + .control:hover {
+  border-color: var(--btn_secondary_hover_4);
+  color: var(--btn_secondary_hover_4);
+}
+
+.mobileInfoWrapper {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: 0;
+  margin: 0 var(--b-spacing-s);
+}
+
+.infoIcon {
+  height: 36px;
+  padding: var(--b-spacing-s) var(--b-spacing-s);
+}
+
+.favoriteBtnWrapper {
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+.wideGameInfoWrapper {
+  padding: var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .content .controls {
+    top: 49.5%;
+    width: 100%;
+    max-width: 160px;
+    padding: var(--b-spacing-s) 0;
+    transform: translate(-50%, -50%);
+  }
+
+  .content .control {
+    height: 40px;
+  }
+}
+
+@keyframes slideleft {
+
+  0% {
+    left: 100%;
+  }
+
+  100% {
+    left: 0%;
+  }
+}
+
+@keyframes transformLeftWager {
+
+  0% {
+    transform: translateX(calc(100% * 3));
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@media (--mobileTablet) {
+
+  .wideGameControls,
+  .wideGameInfoWrapper {
+    animation: slideleft 0.5s ease;
+  }
+
+  .wideWagerWrapper {
+    animation: transformLeftWager 0.5s ease;
+  }
+}

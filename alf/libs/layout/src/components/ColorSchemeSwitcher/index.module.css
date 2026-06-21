@@ -1,0 +1,40 @@
+.container {
+  width: 152px;
+  height: 40px;
+  padding: 0 var(--b-spacing-xs);
+  border-radius: 20px;
+  background: var(--footer_bg_color_2);
+}
+
+.theme {
+  position: relative;
+  width: 32px;
+  height: 32px;
+}
+
+.theme:before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 32px;
+  height: 32px;
+  transition: opacity 0.2s ease-in;
+  border-radius: 50%;
+  opacity: 0;
+  background: var(--footer_txt_2);
+}
+
+.theme.active:before {
+  opacity: 1;
+}
+
+.themeIcon {
+  position: relative;
+}
+
+.title {
+  position: absolute;
+  inset: -16px 0 0;
+}

@@ -1,0 +1,48 @@
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.drawerBodyContainer {
+  width: 100%;
+}
+
+.filterCard {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  height: 40px;
+  padding: var(--b-spacing-m);
+  background-color: var(--input_dropdown_bg);
+  color: var(--txt_color_1);
+}
+
+.filterCardSkeleton {
+  display: flex;
+  flex: 1;
+  height: 52px;
+  animation: skeletShimmer 1.5s both infinite linear;
+  border-radius: var(--b-border-radius-l);
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 18%,
+      var(--line_skeleton_2) 33%
+    );
+  background-size: 1000px 100%;
+}
+
+@media (--mobileS) {
+
+  .filterCard {
+    padding: var(--b-spacing-m) var(--b-spacing-s);
+  }
+}

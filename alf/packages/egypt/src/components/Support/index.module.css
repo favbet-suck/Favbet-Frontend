@@ -1,0 +1,11 @@
+.supportContainer {
+  position: fixed;
+  z-index: 100;
+  right: var(--b-spacing-m);
+  bottom: var(--b-spacing-m);
+}
+
+html[dir='rtl'] .supportContainer {
+  right: unset;
+  left: var(--b-spacing-m);
+}

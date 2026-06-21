@@ -1,0 +1,34 @@
+.POwrapper {
+  height: auto;
+  margin-bottom: var(--b-spacing-m);
+  padding: 0 var(--b-spacing-m);
+  border-top: unset;
+}
+
+.skeletWrapper {
+  margin-top: 0;
+  padding: var(--b-spacing-ms);
+}
+
+.skeletHeight {
+  height: 270px;
+  margin-top: var(--b-spacing-s);
+}
+
+.skeletHeight:first-child {
+  margin-top: 0;
+}
+
+@media (--desktop) {
+
+  .POwrapper {
+    padding: 0 var(--b-spacing-ms);
+  }
+}
+
+@media (--desktopBonuses) {
+
+  .skeletHeight {
+    height: 132px;
+  }
+}

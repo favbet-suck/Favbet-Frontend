@@ -1,0 +1,5 @@
+.saveButton {
+  width: 160px;
+  height: 40px;
+  margin-inline-start: var(--b-spacing-s);
+}

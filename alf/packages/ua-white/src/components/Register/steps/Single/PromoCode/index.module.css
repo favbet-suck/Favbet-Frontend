@@ -1,0 +1,5 @@
+.header {
+  padding: var(--b-spacing-s) 0;
+  background: transparent;
+  box-shadow: none;
+}

@@ -1,0 +1,429 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "sports",
+      "pageTitle": "sports",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "metaDescription": "head.descr",
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["redirect-1"]]
+    },
+    "components": {
+      "redirect-1": {
+        "type": "redirect",
+        "config": {
+          "link": "/sports",
+          "redirectLink": "/sports/sport"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "teasers-1",
+          "presets-1",
+          "live-events-button-1",
+          "preMatch-sports-menu-slider-1",
+          "express-day-link-1",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "express-day-link-1": {
+        "type": "express-day-link",
+        "config": {}
+      },
+      "presets-1": {
+        "target": ["page"],
+        "category": "Sports",
+        "title": "Presets",
+        "config": {
+          "slides": [
+            {
+              "id": "2e981d45-f7ad-4c62-ad45-b5553df4bcad",
+              "presetName": "alians-obolon",
+              "userSegments": []
+            },
+            {
+              "id": "849b09c5-4c12-423d-840e-f82a7d3dfac4",
+              "presetName": "rus-ukr",
+              "userSegments": ["presets for ukraine"]
+            },
+            {
+              "id": "2c5cff3c-de60-4049-b5f6-d4a5a183c571",
+              "presetName": "tenerife-girona",
+              "userSegments": []
+            },
+            {
+              "id": "a1e8cc5c-9de3-4aa1-ab8a-d87d376f0f1d",
+              "presetName": "drift",
+              "userSegments": []
+            },
+            {
+              "id": "9f9f6ef3-2961-4ba3-aa97-aee79372ef1f",
+              "presetName": "czech-ukraine",
+              "userSegments": ["presets for ukraine"]
+            },
+            {
+              "id": "3a75a6bf-c3ea-4273-9277-5b02cd2717b4",
+              "presetName": "italy-argentina",
+              "userSegments": []
+            },
+            {
+              "id": "eb2aae0e-a9e7-4f17-ae23-7c5ee79ba1c8",
+              "presetName": "usyk",
+              "userSegments": []
+            },
+            {
+              "id": "20226ab0-08c9-4768-a9c0-cbdd5bf9f8cb",
+              "presetName": "barcelona",
+              "userSegments": []
+            },
+            {
+              "id": "d00aa169-82a6-4ef0-97d7-7d4da5574cde",
+              "presetName": "shakhtar-dynamo",
+              "userSegments": ["presets for ukraine"]
+            },
+            {
+              "id": "d586463e-960f-42c1-bd56-927680bcec63",
+              "presetName": "ukrbasket",
+              "userSegments": ["presets for ukraine"]
+            },
+            {
+              "id": "95a67c5e-dc46-442d-ab89-3605f21326bd",
+              "presetName": "leicester-mancity",
+              "userSegments": []
+            },
+            {
+              "id": "ae98e732-3e2d-49c4-88a4-2774df385566",
+              "presetName": "shakhtar",
+              "userSegments": ["presets for ukraine"]
+            },
+            {
+              "id": "879cd44c-7956-4892-85e4-821b00eccdd3",
+              "presetName": "liverpool",
+              "userSegments": []
+            },
+            {
+              "id": "140be582-91ae-4e4d-be82-1845f70a91da",
+              "presetName": "dynamo-benfica",
+              "userSegments": ["presets for ukraine"]
+            },
+            {
+              "id": "ef2c339b-e18f-4bfd-be0b-bf470e325e65",
+              "presetName": "barcelona-bayern",
+              "userSegments": []
+            },
+            {
+              "id": "1d8c5685-78c4-4aff-8916-f64dd60d9969",
+              "presetName": "zorya",
+              "userSegments": ["presets for ukraine"]
+            },
+            {
+              "id": "a67b6374-d5ca-4c1c-b72d-d075ba444561",
+              "presetName": "inter-real",
+              "userSegments": []
+            },
+            {
+              "id": "d1976083-1e83-4cb8-a648-5b602bbc7350",
+              "presetName": "milan-inter",
+              "userSegments": []
+            },
+            {
+              "id": "be2a392f-9c2f-4b00-a4bc-ca1374dfd08b",
+              "presetName": "svitolina-fernandez",
+              "userSegments": []
+            },
+            {
+              "id": "49220e51-ad13-4792-8610-31e6bda806ee",
+              "presetName": "nations",
+              "userSegments": []
+            },
+            {
+              "id": "c9874efa-fa55-4e23-8fe9-e0f6305bda20",
+              "presetName": "championsleague",
+              "userSegments": []
+            },
+            {
+              "id": "82e36e09-c4bc-478e-930b-8d8fcafad9a9",
+              "presetName": "championsleaguespecials",
+              "userSegments": []
+            },
+            {
+              "id": "46724fa2-112a-4225-8e17-4bd05742e6d6",
+              "presetName": "europeliga",
+              "userSegments": []
+            },
+            {
+              "id": "d6efb087-b706-405b-9d8f-9dcb3fbb480d",
+              "presetName": "conference",
+              "userSegments": []
+            },
+            {
+              "id": "87b86208-7539-4aa9-8709-1319678bae9a",
+              "presetName": "donbass",
+              "userSegments": ["presets for ukraine"]
+            },
+            {
+              "id": "1d930341-4389-4c42-b4d8-8a684ae2e655",
+              "presetName": "upl",
+              "userSegments": ["presets for ukraine"]
+            },
+            {
+              "id": "d9d2f25b-4870-4d9f-9013-46a1a4856b6b",
+              "presetName": "england",
+              "userSegments": []
+            },
+            {
+              "id": "248b56d9-92fe-4ce3-acaa-6225a0cf9f7c",
+              "presetName": "italy",
+              "userSegments": []
+            },
+            {
+              "id": "cdc81f55-bc61-4051-bd93-9f297b75affa",
+              "presetName": "spain",
+              "userSegments": []
+            },
+            {
+              "id": "6d078a98-73e0-47c9-972e-384c00b4b1d1",
+              "presetName": "brazil",
+              "userSegments": ["latinos"]
+            },
+            {
+              "id": "f03d423b-e140-4226-a179-5436d3831776",
+              "presetName": "libertadores",
+              "userSegments": ["latinos"]
+            },
+            {
+              "id": "f52f62bb-dcea-4d24-b48e-0a487d175709",
+              "presetName": "germany",
+              "userSegments": []
+            },
+            {
+              "id": "d81f6d87-30fe-4bc5-8d39-a3170158c1b1",
+              "presetName": "ukrcup",
+              "userSegments": ["presets for ukraine"]
+            },
+            {
+              "id": "a9b386a0-d84b-4be1-8ca5-e2c0be99b3c8",
+              "presetName": "eflcup",
+              "userSegments": []
+            },
+            {
+              "id": "8609136b-8ad6-43e7-b5e7-477415c50421",
+              "presetName": "france",
+              "userSegments": []
+            },
+            {
+              "id": "bb89b168-3bb2-4c49-9f4e-bd7102c132b1",
+              "presetName": "worldcup",
+              "userSegments": []
+            },
+            {
+              "id": "f4722df4-8b6b-42e9-a672-52cb61b66f37",
+              "presetName": "world-cup-2022",
+              "userSegments": []
+            },
+            {
+              "id": "878d4369-e5cd-4a15-8500-9da924743f71",
+              "presetName": "olympic",
+              "userSegments": []
+            },
+            {
+              "id": "ca5173d8-18f5-40a6-b706-a75ddab4c1ee",
+              "presetName": "wimbledon",
+              "userSegments": []
+            },
+            {
+              "id": "421b2611-4922-4971-86ad-1bd100153210",
+              "presetName": "wwfc",
+              "userSegments": ["presets for ukraine"]
+            },
+            {
+              "id": "bf525a4d-7202-430a-a7d3-0c0c4003641c",
+              "presetName": "handball",
+              "userSegments": []
+            },
+            {
+              "id": "10a0adbe-af71-4558-bb74-0f0bcaa5ac5b",
+              "presetName": "nba",
+              "userSegments": []
+            },
+            {
+              "id": "24aca6f6-3e37-4cab-a40a-16dc31e3fe83",
+              "presetName": "nhl",
+              "userSegments": []
+            },
+            {
+              "id": "b7e0676e-596b-422b-8f27-b35b3bf2a4a5",
+              "presetName": "nfl",
+              "userSegments": []
+            },
+            {
+              "id": "38649dda-cf29-46b7-abee-7f7f91873501",
+              "presetName": "hockey",
+              "userSegments": []
+            },
+            {
+              "id": "db0d28ed-f87d-4c4a-80f0-dd8cc3814287",
+              "presetName": "basketball",
+              "userSegments": []
+            },
+            {
+              "id": "83761583-4098-4150-ab35-39f6e664adb1",
+              "presetName": "dota2",
+              "userSegments": []
+            },
+            {
+              "id": "e10f464b-94d6-4b01-9b26-4de4994102ed",
+              "presetName": "counterstrike",
+              "userSegments": []
+            },
+            {
+              "id": "f4283c46-63cd-43df-84d4-a6b5038e9764",
+              "presetName": "formula-1",
+              "userSegments": []
+            },
+            {
+              "id": "2b7462b3-b8ff-4630-a70b-207a72416eaa",
+              "presetName": "dancing",
+              "userSegments": ["presets for ukraine"]
+            },
+            {
+              "id": "f3fbec63-5fdc-4e65-ab0e-948abcf1c361",
+              "presetName": "tennis",
+              "userSegments": []
+            },
+            {
+              "id": "bcf9db97-0cb2-452d-8aca-13db3b794747",
+              "presetName": "preset-tennis-usopen",
+              "userSegments": []
+            },
+            {
+              "id": "350c1731-0e50-47d0-b9e1-d0b5c65e2713",
+              "presetName": "euroleague",
+              "userSegments": []
+            },
+            {
+              "id": "8eb4c1e9-10dd-4e7f-95ce-1629a993c94b",
+              "presetName": "biathlon",
+              "userSegments": []
+            },
+            {
+              "id": "ee54630e-9ba7-4d73-9ff5-b887e0da3500",
+              "presetName": "table_tennis",
+              "userSegments": []
+            },
+            {
+              "id": "38eaded3-a3b4-415c-9e4b-33e5e0319d05",
+              "presetName": "futsal",
+              "userSegments": []
+            },
+            {
+              "id": "a105a798-54c4-4437-b0fe-2f033b8587b2",
+              "presetName": "ufc",
+              "userSegments": []
+            },
+            {
+              "id": "306bff17-fde6-454a-a39b-6a3ce786e8f8",
+              "presetName": "oscar",
+              "userSegments": []
+            },
+            {
+              "id": "a85649ba-edd4-4b6f-b82a-04e1e0bfcf2b",
+              "presetName": "grammy",
+              "userSegments": []
+            },
+            {
+              "id": "65af2749-a8b6-4408-90c5-01da85ea8724",
+              "presetName": "preset-volleyball-euro",
+              "userSegments": []
+            },
+            {
+              "id": "3fb819a0-a3fa-45af-939c-183c462e0d25",
+              "presetName": "atheltics",
+              "userSegments": []
+            }
+          ]
+        },
+        "type": "presets",
+        "id": "presets-1"
+      },
+      "live-events-button-1": {
+        "type": "live-events-button",
+        "config": {
+          "isShowAll": true
+        }
+      },
+      "preMatch-sports-menu-slider-1": {
+        "type": "preMatch-sports-menu-slider",
+        "config": {
+          "showCategories": true,
+          "sportIds": []
+        }
+      },
+      "teasers-1": {
+        "category": "Sports",
+        "config": {
+          "height": "200px",
+          "pauseRotationOnFocus": false,
+          "rotationDelay": 5,
+          "slides": [
+            {
+              "from": null,
+              "id": "440a4f1e-ca30-4e79-83ef-d22e9ae4930b",
+              "snippetId": "promo_eurocups_15",
+              "source": "HTML snippet",
+              "to": null,
+              "userSegments": []
+            },
+            {
+              "id": "Argentina-Croatia",
+              "source": "Teaser",
+              "teaserName": "Argentina-Croatia",
+              "userSegments": []
+            },
+            {
+              "id": "Borussia-Chelsea",
+              "source": "Teaser",
+              "teaserName": "Borussia-Chelsea",
+              "userSegments": []
+            },
+            {
+              "id": "rangers-new_jersey",
+              "source": "Teaser",
+              "teaserName": "rangers-new_jersey",
+              "userSegments": []
+            }
+          ]
+        },
+        "id": "teasers-1",
+        "target": ["page"],
+        "title": "Teasers",
+        "type": "teasers"
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

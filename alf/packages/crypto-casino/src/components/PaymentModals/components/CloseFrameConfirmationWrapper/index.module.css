@@ -1,0 +1,49 @@
+.overlay {
+  position: fixed;
+  z-index: 999999;
+  background: var(--popup_bg);
+}
+
+.container {
+  width: 100%;
+  margin-top: auto;
+  padding: var(--b-spacing-xl) var(--b-spacing-m) var(--b-spacing-lg);
+  border-radius: var(--b-border-radius-m) var(--b-border-radius-m) 0 0;
+  background: var(--body_color_1);
+  gap: var(--b-spacing-l);
+}
+
+.closeIcon {
+  position: absolute;
+  top: var(--b-spacing-m);
+  right: var(--b-spacing-m);
+  cursor: pointer;
+}
+
+.buttonsContainer {
+  flex-direction: column;
+  gap: var(--b-spacing-xs);
+}
+
+@media (--desktop) {
+
+  .overlay {
+    position: absolute;
+    background: transparent;
+  }
+
+  .container {
+    position: absolute;
+    top: var(--b-spacing-ms);
+    right: var(--b-spacing-ms);
+    max-width: 268px;
+    padding: var(--b-spacing-lg) var(--b-spacing-l) var(--b-spacing-ms);
+    border-radius: var(--b-border-radius-m);
+    background: var(--sm_bg_color_4);
+    gap: var(--b-spacing-ms);
+  }
+
+  .buttonsContainer {
+    flex-direction: row-reverse;
+  }
+}

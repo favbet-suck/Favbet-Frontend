@@ -1,0 +1,10 @@
+.wrapper {
+  flex-direction: row;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    flex-direction: column;
+  }
+}

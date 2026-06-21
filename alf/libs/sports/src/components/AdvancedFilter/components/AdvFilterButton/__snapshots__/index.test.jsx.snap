@@ -1,0 +1,64 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`AdvFilterButton should not render for guest 1`] = `<div />`;
+
+exports[`AdvFilterButton should not render if AdvFilter is disabled 1`] = `<div />`;
+
+exports[`AdvFilterButton should render default AdvFilterButton 1`] = `
+<div>
+  <button
+    class="button quaternary s color1"
+    type="button"
+  >
+    <span
+      class="box content buttonContent"
+    >
+      <div
+        class="box align_center"
+        style="gap: 8px;"
+      >
+        <div
+          class="box root align_center"
+        >
+          <span
+            class="text base general f_xs left bold uppercase l_normal"
+          >
+            sportsbook.sportsMenu.advFilter.badge.new
+          </span>
+        </div>
+        <div
+          class="box"
+        >
+          <div
+            class="box icon s_s "
+            style="background-color: transparent;"
+          />
+        </div>
+      </div>
+      <span
+        class="decorationText base general f_m left bold l_normal"
+      >
+        sportsBook.sportsMenu.advFilter.button
+      </span>
+    </span>
+  </button>
+</div>
+`;
+
+exports[`AdvFilterButton should render opened AdvFilterButton 1`] = `
+<div>
+  <button
+    class="button quaternary s color1 iconOnly"
+    type="button"
+  >
+    <span
+      class="box iconLeft"
+    >
+      <div
+        class="box icon s_m "
+        style="background-color: transparent;"
+      />
+    </span>
+  </button>
+</div>
+`;

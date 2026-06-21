@@ -1,0 +1,36 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["guest"],
+      "pageTitleTranslation": "registerEmailUpdate.head.title"
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["content-block-1"]]
+    },
+    "components": {
+      "content-block-1": {
+        "type": "html-snippet",
+        "config": {
+          "id": "register-email-update"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["content-block-3"]]
+    },
+    "components": {
+      "content-block-3": {
+        "type": "html-snippet",
+        "config": {
+          "id": "register-email-update"
+        }
+      }
+    }
+  }
+}

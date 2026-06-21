@@ -1,0 +1,15 @@
+.wrapper {
+  flex-direction: column;
+}
+
+.wrapper.withBottomDivider::after {
+  content: '';
+  display: block;
+  position: absolute;
+  right: var(--b-spacing-mxxs);
+  bottom: 0;
+  left: var(--b-spacing-mxxs);
+  height: 1px;
+  margin: 0 auto;
+  background: var(--btn_primary_bg_hover_6);
+}

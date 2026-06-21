@@ -1,0 +1,52 @@
+.notification {
+  position: fixed;
+  z-index: 100;
+  top: var(--b-spacing-s);
+  left: 50%;
+  width: calc(100% - (var(--b-spacing-s) * 2));
+  transform: translateX(-50%);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--notification_bg_color_1);
+  box-shadow: var(--b-box-shadow-5);
+}
+
+.button + .button {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.text {
+  font-size: var(--b-font-size-m);
+}
+
+.overlayScroll {
+  position: fixed;
+  height: 100%;
+}
+
+.closeIcon {
+  position: absolute;
+  top: var(--b-spacing-s);
+  right: var(--b-spacing-s);
+  height: auto;
+  color: var(
+    --notification-close-icon-mobile-color,
+    var(--notification-close-icon-color, var(--btn_close_dark_color))
+  );
+}
+
+@media (--desktop) {
+
+  .notification {
+    top: var(--b-spacing-m);
+    width: calc(100% - (var(--b-spacing-ms) * 2));
+  }
+
+  .text {
+    font-size: var(--b-font-size-l);
+  }
+
+  .closeIcon {
+    color: var(--txt_color_4);
+    cursor: pointer;
+  }
+}

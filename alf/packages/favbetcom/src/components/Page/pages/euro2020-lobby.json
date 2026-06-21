@@ -1,0 +1,267 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "euro2020",
+      "pageTitle": "euro2020",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "4f16ef6b-f0ee-4ebb-827e-4ec8feb34ba7",
+          "sports-menu-by-config-1"
+        ],
+        [
+          "331c1326-349f-4e0a-9e15-989c3cd82b2d",
+          "97be3c4b-9a18-4f5d-8be4-696da1183283",
+          "sports-book-preMatch-filtered-events-by-config-3",
+          "66794782-e443-45c7-b9bc-7cb6e589df01",
+          "sports-book-preMatch-euro-specials-3"
+        ],
+        [
+          "betslip-local-9"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-9"
+      ]
+    },
+    "components": {
+      "4f16ef6b-f0ee-4ebb-827e-4ec8feb34ba7": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "331c1326-349f-4e0a-9e15-989c3cd82b2d": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "sports-menu-by-config-1": {
+        "type": "sports-menu-by-config",
+        "config": {
+          "mainTitle": "euro.sportsMenu.mainTitle",
+          "categoryTitle": "euro.sportsMenu.categoryTitle",
+          "sportId": 1,
+          "sportSlug": "soccer",
+          "filterPathname": "/euro2020/filter",
+          "tournaments": [
+            {
+              "name": "euro.sportsMenu.tournament.events",
+              "id": 18528,
+              "countryId": 212
+            },
+            {
+              "name": "euro.sportsMenu.tournament.summaries",
+              "id": 252618,
+              "countryId": 212
+            },
+            {
+              "name": "euro.sportsMenu.tournament.specials",
+              "id": 2099656,
+              "countryId": 212
+            }
+          ]
+        }
+      },
+      "97be3c4b-9a18-4f5d-8be4-696da1183283": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": []
+        }
+      },
+      "sports-book-preMatch-filtered-events-by-config-3": {
+        "type": "sports-book-preMatch-filtered-events-by-config",
+        "config": {
+          "paginationType": false,
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "sportSlug": "soccer",
+          "tournamentsIds": [
+            18528
+          ],
+          "lineTitle": "euro.line.mainTitle",
+          "lineSubTitle": "euro.line.subtitle.events",
+          "categoryIds": [],
+          "filters": {
+            "hours": [
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": false,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "eventsLimitByTournament": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "sports-book-preMatch-euro-specials-3": {
+        "type": "sports-book-preMatch-filtered-events-by-config",
+        "config": {
+          "paginationType": false,
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "sportSlug": "soccer",
+          "tournamentsIds": [
+            2099656
+          ],
+          "lineTitle": "euro.line.mainTitle",
+          "lineSubTitle": "euro.line.subtitle.specials",
+          "categoryIds": [],
+          "filters": {
+            "hours": [
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": false,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "eventsLimitByTournament": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "66794782-e443-45c7-b9bc-7cb6e589df01": {
+        "type": "live-events-button",
+        "config": {}
+      },
+      "betslip-local-9": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "sports-book-teasers-1",
+          "33691e20-ed9d-4dcb-a660-252bfb7837a3",
+          "go-to-tournament-button-1",
+          "sports-book-preMatch-euro-specials-3",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-preMatch-euro-specials-3": {
+        "type": "sports-book-preMatch-filtered-events-by-config",
+        "config": {
+          "paginationType": false,
+          "sortingView": "dropdown",
+          "isDisplayHeadMarkets": false,
+          "sortingTypes": [],
+          "sportSlug": "soccer",
+          "tournamentsIds": [
+            2099656
+          ],
+          "lineTitle": "euro.line.mainTitle",
+          "lineSubTitle": "euro.line.subtitle.specials",
+          "categoryIds": [],
+          "filters": {
+            "hours": [
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": false,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "eventsLimitByTournament": 3,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "go-to-tournament-button-1": {
+        "type": "go-to-tournament-button",
+        "config": {
+          "filterPathname": "/euro2020/filter",
+          "tournamentId": 18528,
+          "title": "euro.button.goToEvents",
+          "sportSlug": "soccer"
+        }
+      },
+      "sports-book-teasers-1": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": []
+        }
+      },
+      "33691e20-ed9d-4dcb-a660-252bfb7837a3": {
+        "type": "live-events-button",
+        "config": {}
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

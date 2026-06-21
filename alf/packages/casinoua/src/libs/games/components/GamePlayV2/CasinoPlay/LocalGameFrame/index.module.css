@@ -1,0 +1,41 @@
+:root {
+  --iframeDesktopWidth: calc(100vw - (100vw - 960px) / 2);
+  --iframeDesktopHeight: calc((100vw - (100vw - 960px) / 2) / 1.78);
+}
+
+.wrapper {
+  justify-content: center;
+  width: 100%;
+  height: var(--iframeDesktopHeight);
+  max-height: 720px;
+}
+
+.iframe {
+  width: var(--iframeDesktopWidth);
+  max-width: 1280px;
+  height: var(--iframeDesktopHeight);
+  max-height: 720px;
+  margin: 0;
+  transition: height 0.1s ease-in-out;
+  border-radius: var(--b-border-radius-l);
+}
+
+.loaderWrapper,
+.errorWrapper {
+  width: var(--iframeDesktopWidth);
+  max-width: 1056px;
+}
+
+@media screen and (max-width: 1023px) {
+
+  .iframe {
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+  }
+}

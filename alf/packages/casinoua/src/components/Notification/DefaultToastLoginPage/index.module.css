@@ -1,0 +1,13 @@
+.floatingRight {
+  top: 0;
+  max-width: initial;
+}
+
+@media (--desktop) {
+
+  .floatingRight {
+    top: var(--b-spacing-ms);
+    right: var(--b-spacing-ms);
+    max-width: 46vw;
+  }
+}

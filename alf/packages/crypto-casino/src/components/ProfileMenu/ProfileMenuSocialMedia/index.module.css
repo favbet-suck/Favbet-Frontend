@@ -1,0 +1,24 @@
+.telegramIcon {
+  background: url('images/telegram.png') no-repeat center center;
+  background-size: cover;
+}
+
+.facebookIcon {
+  background: url('images/facebook.png') no-repeat center center;
+  background-size: cover;
+}
+
+.instagramIcon {
+  background: url('images/instagram.png') no-repeat center center;
+  background-size: cover;
+}
+
+.youTubeIcon {
+  background: url('images/youtube.png') no-repeat center center;
+  background-size: cover;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}

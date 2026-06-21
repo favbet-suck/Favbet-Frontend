@@ -1,0 +1,39 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`payments-sw/src/components/Moneybox should renders Moneybox 1`] = `
+<div>
+  <mocked
+    class="box"
+    originalcomponent="PersonalOfficeWrapper"
+    style="gap: 16px; flex-direction: column;"
+  >
+    <div
+      class="generalInfo"
+      icon="info"
+      originalcomponent="InfoMessage"
+    >
+      web.balance.moneybox.attentionmessage
+    </div>
+    <div
+      class="wrapper"
+      component="div"
+      direction="column"
+      gap="m"
+      originalcomponent="Object]"
+    >
+      <div
+        class="tabs"
+        formview="primary"
+        originalcomponent="PaymentFormTypeRadio"
+        translations="[object Object]"
+      />
+      <div
+        components="[object Object],[object Object]"
+        formconfig="[object Object]"
+        formprops="[object Object]"
+        originalcomponent="FormBuilder"
+      />
+    </div>
+  </mocked>
+</div>
+`;

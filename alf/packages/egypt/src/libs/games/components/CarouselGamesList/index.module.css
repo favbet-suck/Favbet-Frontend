@@ -1,0 +1,43 @@
+.sliderContainer {
+  padding: var(--b-spacing-m);
+}
+
+.title {
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+@media (--desktop) {
+
+  .sliderContainer {
+    padding: var(--b-spacing-l) var(--b-spacing-l) var(--b-spacing-m);
+  }
+}
+
+.gameItem {
+  margin-top: var(--b-spacing-s);
+}
+
+.gameItem > div,
+.gameItem > img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gameItem::before {
+  content: '';
+  padding-top: 148%; /* formula -> ratio height / ratio width * 100 */
+  float: left;
+}
+
+.gameItem::after {
+  content: '';
+  display: block;
+  clear: both;
+}

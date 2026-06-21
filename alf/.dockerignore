@@ -1,0 +1,11 @@
+build/
+server-build/
+storybook-static/
+node_modules/
+Dockerfile*
+docker-compose.*
+.gitlab-ci.*
+.git
+.dockerignore
+.gitignore
+.husky

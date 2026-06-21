@@ -1,0 +1,36 @@
+.general {
+  max-width: 100%;
+}
+
+.headerWrapper {
+  margin: var(--b-spacing-m) 0 var(--b-spacing-ms) 0;
+}
+
+.gamesWrapper {
+  overflow-y: auto;
+  scrollbar-width: none; /* hide scroll bar for Firefox */
+}
+
+.gamesWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.emptyImage {
+  width: 140px;
+}
+
+.sectionWrapper {
+  flex-direction: column;
+  width: 100%;
+}
+
+@media (--mobileTablet) {
+
+  .general {
+    margin-bottom: 36px;
+  }
+
+  .headerWrapper {
+    margin-bottom: var(--b-spacing-m);
+  }
+}

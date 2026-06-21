@@ -1,0 +1,13 @@
+.errorBorderClass {
+  border: var(--b-border-width-xs) solid var(--input_border_error_1) !important;
+  border-radius: 6px !important;
+}
+
+.triggerContentClass {
+  padding: var(--b-spacing-s) var(--b-spacing-ms) var(--b-spacing-s)
+    var(--b-spacing-s);
+}
+
+.datePickerWrapper {
+  margin-top: 0;
+}

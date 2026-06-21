@@ -1,0 +1,76 @@
+.general {
+  max-width: 100%;
+}
+
+.headerWrapper {
+  padding-bottom: var(--b-spacing-m);
+}
+
+.filtersWrapper {
+  gap: var(--b-spacing-m);
+}
+
+.filtersBlockWrapper {
+  gap: var(--b-spacing-s);
+}
+
+.filtersInput {
+  border-radius: 0;
+}
+
+.gamesWrapper {
+  overflow-y: auto;
+  scrollbar-width: none; /* hide scroll bar for Firefox */
+}
+
+.gamesWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.sectionWrapper {
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+}
+
+.searchGameListSection {
+  overflow: hidden;
+}
+
+.searchGameListWrap {
+  padding-bottom: var(--b-spacing-m);
+  overflow-y: auto;
+  scrollbar-width: none; /* hide scroll bar for Firefox */
+}
+
+.searchGameListWrap::-webkit-scrollbar {
+  display: none;
+}
+
+.emptyImage {
+  width: 140px;
+}
+
+@media (min-width: 1024px) {
+
+  .headerWrapper {
+    padding-top: var(--b-spacing-ms);
+    padding-bottom: var(--b-spacing-ms);
+  }
+
+  .filtersBlockWrapper {
+    gap: var(--b-spacing-m);
+  }
+}
+
+@media (--desktop) {
+
+  .searchRowsClassName {
+    grid-template-columns: repeat(7, 1fr);
+    height: 100%;
+  }
+
+  .searchGameListWrap {
+    padding-bottom: 0;
+  }
+}

@@ -1,0 +1,79 @@
+.qrCodeWrapper {
+  max-height: fit-content;
+  border-radius: var(--b-border-radius-custom);
+  background-color: #fff;
+}
+
+.addressInput:read-only {
+  background-color: var(--input_bg_color_1);
+}
+
+.closeIcon {
+  padding: 2px;
+}
+
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.skeletonLinesWrapper {
+  width: 100%;
+}
+
+.skeletonLine {
+  width: 100%;
+  height: 48px;
+  animation: skeletShimmer 2s both infinite linear;
+  border-radius: var(--b-border-radius-s);
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 18%,
+      var(--line_skeleton_2) 33%
+    );
+  background-size: 900px 284px;
+}
+
+.skeletonLineMedium {
+  height: 20px;
+}
+
+.skeletonSquare {
+  width: 100%;
+  max-width: 108px;
+  height: 108px;
+  animation: skeletShimmer 2s both infinite linear;
+  border-radius: var(--b-border-radius-custom);
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 18%,
+      var(--line_skeleton_2) 33%
+    );
+  background-size: 900px 284px;
+}
+
+.skeletonLineSmall {
+  display: none;
+}
+
+@media (--mobileTablet) {
+
+  .skeletonLineSmall {
+    display: block;
+    height: 16px;
+  }
+
+  .skeletonSquareWrapper {
+    display: none;
+  }
+}

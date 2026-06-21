@@ -1,0 +1,13 @@
+.eventLinePositionWrapper {
+  height: 16px;
+  margin-inline-end: var(--b-spacing-s);
+  padding: 0 var(--b-spacing-xs);
+  border-radius: var(--b-spacing-xs);
+  background-color: var(--line_color_5);
+}
+
+.eventLinePositionWrapper.eventLinePositionButton {
+  height: 20px;
+  margin: 0;
+  border-radius: 0;
+}

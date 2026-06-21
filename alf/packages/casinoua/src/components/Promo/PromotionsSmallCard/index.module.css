@@ -1,0 +1,78 @@
+.recentlyPromoItem {
+  width: 300px;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-l);
+  background: var(--bg_color_6);
+  box-shadow: var(--b-box-shadow-1);
+  cursor: pointer;
+}
+
+.recentlyPromoImage {
+  width: 100%;
+  height: 135px;
+  border-radius: var(--b-border-radius-l);
+}
+
+.filterImage {
+  filter: grayscale(100%);
+}
+
+.tournamentTitle {
+  z-index: 1;
+  height: 100%;
+}
+
+.recentlyPromoTitle {
+  z-index: 1;
+  padding: var(--b-spacing-ms);
+}
+
+.descriptionWrapper {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 45px;
+  border-radius: 0 0 var(--b-border-radius-l) var(--b-border-radius-l);
+}
+
+.descriptionContainer,
+.descriptionBackground {
+  width: 100%;
+  height: 100%;
+}
+
+.descriptionBackground {
+  position: absolute;
+  opacity: 0.7;
+  background-color: var(--bg_color_1);
+}
+
+.dateWrapper {
+  position: absolute;
+  z-index: 2;
+  bottom: 32px;
+  justify-content: center;
+  width: 100%;
+}
+
+.promotionsItemTag {
+  position: absolute;
+  top: var(--b-spacing-s);
+  margin-inline-end: var(--b-spacing-xs);
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  border-radius: 0 var(--b-border-radius-s) var(--b-border-radius-s) 0;
+  background: var(--tag_bg_5);
+}
+
+@media (--desktop) {
+
+  .recentlyPromoItem:hover::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: var(--b-border-width-xs);
+    background: var(--custom_bottom_gradient, transparent);
+  }
+}

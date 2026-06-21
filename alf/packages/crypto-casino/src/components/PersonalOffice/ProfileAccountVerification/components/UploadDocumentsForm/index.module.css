@@ -1,0 +1,92 @@
+.wrapper {
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+
+.uploadDocumentsWrapper {
+  width: 100%;
+  max-width: 576px;
+  margin: 0 auto;
+}
+
+.formWrapper {
+  width: 100%;
+  max-width: 576px;
+}
+
+.formWrapper + .formWrapper {
+  margin-top: var(--b-spacing-ms);
+  padding-top: var(--b-spacing-ms);
+  border-top: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.message {
+  max-width: 100%;
+  margin-top: var(--b-spacing-ms);
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.message svg {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.header {
+  margin-top: 0;
+  margin-bottom: var(--b-spacing-m);
+}
+
+.subHeader {
+  margin: 0 0 var(--b-spacing-s) 0;
+}
+
+.submitButton {
+  width: 100%;
+  margin-top: auto;
+}
+
+.uploadDocsButtonClass {
+  margin: 0 0 var(--b-spacing-s) 0;
+  padding-top: var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-m);
+  border: var(--b-border-width-xs) solid var(--btn_secondary_color_3);
+  border-radius: var(--b-border-radius-xs);
+}
+
+.filesListItem {
+  padding: 0 0 var(--b-spacing-s) 0;
+}
+
+.filesListItem:last-child {
+  padding: 0 0 var(--b-spacing-s) 0;
+}
+
+@media (--desktop) {
+
+  .message {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .uploadDocsButtonClass {
+    border: none;
+  }
+}
+
+@media (--desktopL) {
+
+  .formWrapper {
+    width: 576px;
+  }
+
+  .formWrapper + .formWrapper {
+    margin-top: 0;
+    margin-inline-start: 100px;
+    padding-top: 0;
+    border-top: none;
+  }
+
+  .wrapper {
+    flex-direction: row;
+    flex-wrap: nowrap;
+  }
+}

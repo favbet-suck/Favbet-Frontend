@@ -1,0 +1,138 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["guest", "logged-out"],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50",
+      "columns": [["html-snippet-1"], ["login-stepper-1"]]
+    },
+    "components": {
+      "login-stepper-1": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowSupport": true,
+          "isNewHeaderGuestSections": true,
+          "hideNeedHelpLabel": true,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showCaptchaSection": false,
+                  "showForgotPasswordSection": true,
+                  "snippetId": "login-title"
+                }
+              }
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "login-stepper",
+        "id": "login-stepper-1"
+      },
+      "html-snippet-1": {
+        "target": ["page", "footer"],
+        "_id": "603915a097632900257769e1",
+        "category": "General",
+        "title": "HTML Snippet",
+        "type": "html-snippet",
+        "config": {
+          "id": "login-banner-modal",
+          "title": ""
+        },
+        "id": "html-snippet-1"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [["header-close-1", "banner-1", "login-stepper-2"]]
+    },
+    "components": {
+      "login-stepper-2": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowSupport": true,
+          "isNewHeaderGuestSections": true,
+          "hideNeedHelpLabel": true,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showForgotPasswordSection": true,
+                  "snippetId": "login-title"
+                }
+              }
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "login-stepper",
+        "id": "login-stepper-2"
+      },
+      "header-close-1": {
+        "category": "General",
+        "config": {},
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "header-close",
+        "id": "header-close-1",
+        "_id": "header-close-1"
+      },
+      "banner-1": {
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "target": ["nativeScreen", "page"],
+        "config": {
+          "height": "2px",
+          "navigation": { "arrows": false, "dots": false },
+          "rotationInterval": 1,
+          "pauseRotationOnFocus": false,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "b5582227-38fd-4545-96ee-e568c12c7ebe",
+              "name": "Main banner 1",
+              "source": "Image",
+              "defaultImageLink": "/minio/claps/Banners/Sign-In-Sign-Up-Banners/sign-in-banner/sign-in-mob.webp",
+              "defaultImageLinkDark": "/minio/claps/Banners/Sign-In-Sign-Up-Banners/sign-in-banner/sign-in-mob.webp",
+              "tablet": {},
+              "action": "Link to page",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            }
+          ]
+        }
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  }
+}

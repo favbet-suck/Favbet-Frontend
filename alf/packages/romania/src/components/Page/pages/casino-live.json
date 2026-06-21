@@ -1,0 +1,216 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "casino-live.head.title",
+      "headerColorScheme": "secondary",
+      "routes": [
+        {
+          "path": "/live-casino/"
+        },
+        {
+          "path": "/live-casino/:categoryId/"
+        },
+        {
+          "path": "/live-casino/:providerId/all/"
+        },
+        {
+          "path": "/live-casino/collections/:collectionId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "banner",
+          "casino-games"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "banner",
+        "config": {
+          "height": "300px",
+          "navigation": {
+            "dots": {
+              "background": false,
+              "position": "outside"
+            },
+            "arrows": true
+          },
+          "rotationInterval": 10,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/1/Desktop_Loto.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/1/Desktop_Loto.jpg",
+                  "url": "https://www.favbet.ro/ro/lottery"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/2/Desktop_Greentube.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/2/Desktop_Greentube.jpg",
+                  "url": "https://www.favbet.ro/ro/casino"
+                }
+              ]
+            },
+            {
+              "id": "3",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/3/desktop_30_runde.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/3/desktop_30_runde.jpg",
+                  "url": "https://www.favbet.ro/ro/30_de_runde"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "casino-games": {
+        "type": "casino-games",
+        "config": {
+          "defaultFeed": "main_casino_live_feed",
+          "casinoType": "casinoLive",
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "showRecentlyPlayedCategory": false,
+          "showRecommendedCategory": false,
+          "showProviders": true,
+          "showProvidersTags": false,
+          "showGlobalJackpot": false,
+          "showGameProviders": false,
+          "showAnimation": false,
+          "showTags": false,
+          "showGameNames": true,
+          "showJackpotTickers": false,
+          "showInhouseJackpot": false,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "placeholderImage": "/link/to/game-image-stub.png",
+          "segmentedFeeds": []
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "banner",
+          "casino-games"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "banner",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "dots": false,
+            "arrows": false
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/1/Mobil_Loto.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/1/Mobil_Loto.jpg",
+                  "url": "https://favbet.ro/ro/lottery"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/2/Mobil_Greentube.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/2/Mobil_Greentube.jpg",
+                  "url": "https://favbet.ro/ro/casino"
+                }
+              ]
+            },
+            {
+              "id": "3",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/3/mobil_30_runde.jpg",
+              "images": [
+                {
+                  "lang": "ro",
+                  "imagePath": "/images/casino/casino/banner/3/mobil_30_runde.jpg",
+                  "url": "https://www.favbet.ro/ro/30_de_runde"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "casino-games": {
+        "type": "casino-games",
+        "config": {
+          "defaultFeed": "main_casino_live_feed",
+          "casinoType": "casinoLive",
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "showRecentlyPlayedCategory": false,
+          "showRecommendedCategory": false,
+          "showProviders": true,
+          "showProvidersTags": false,
+          "showGlobalJackpot": false,
+          "showGameProviders": false,
+          "showAnimation": false,
+          "showTags": false,
+          "showGameNames": true,
+          "showJackpotTickers": false,
+          "showInhouseJackpot": false,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "placeholderImage": "/link/to/game-image-stub.png",
+          "promotionsURL": "/promos1",
+          "tournamentsURL": "",
+          "segmentedFeeds": []
+        }
+      }
+    }
+  }
+}

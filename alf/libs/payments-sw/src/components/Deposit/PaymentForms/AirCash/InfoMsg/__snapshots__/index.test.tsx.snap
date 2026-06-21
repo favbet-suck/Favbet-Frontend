@@ -1,0 +1,52 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@payments-sw/src/components/InfoMsg should renders InfoMsg 1`] = `
+<div>
+  <div>
+    <div
+      class="box icon s_s infoIcon"
+      style="background-color: transparent;"
+    />
+    <div
+      direction="column"
+    >
+      <div
+        breed="R"
+        color="po_txt_color_3"
+      >
+        personalOffice.balance.sw.deposit.airCash.forms.attentionMessage
+      </div>
+      <div
+        breed="R"
+        color="po_txt_color_3"
+      >
+        personalOffice.balance.sw.deposit.airCash.forms.attentionMessage1
+      </div>
+      <div
+        breed="R"
+        color="po_txt_color_3"
+      >
+        personalOffice.balance.sw.deposit.airCash.forms.attentionMessage2
+      </div>
+      <div
+        breed="R"
+        color="po_txt_color_3"
+      >
+        personalOffice.balance.sw.deposit.airCash.forms.attentionMessage3
+      </div>
+      <div
+        breed="R"
+        color="po_txt_color_3"
+      >
+        personalOffice.balance.sw.deposit.airCash.forms.attentionMessage4
+      </div>
+      <div
+        breed="R"
+        color="po_txt_color_3"
+      >
+        personalOffice.balance.sw.deposit.airCash.forms.attentionMessage5
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,14 @@
+.container {
+  height: 24px;
+  padding: var(--b-spacing-xs) 0 var(--b-spacing-xs) var(--b-spacing-s);
+  border-bottom: var(--b-border-width-xs) solid var(--outcome_btn_border2);
+  background: var(--line_bg_1);
+}
+
+html[dir='rtl'] .container {
+  padding: var(--b-spacing-xs) var(--b-spacing-xs) 0 var(--b-spacing-s);
+}
+
+.separator {
+  margin: 0 var(--b-spacing-xs);
+}

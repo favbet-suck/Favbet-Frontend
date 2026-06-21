@@ -1,0 +1,25 @@
+.slide {
+  height: 58px;
+  border: var(--b-border-width-xs) solid var(--po_line_1);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--po_bg_card_2);
+}
+
+.slide:hover {
+  cursor: pointer;
+}
+
+.selected {
+  border: var(--b-border-width-xs) solid var(--po_accent_color_3);
+}
+
+.img {
+  display: block;
+  width: auto;
+  height: 42px;
+  user-select: none;
+}
+
+.inactive {
+  opacity: 0.5;
+}

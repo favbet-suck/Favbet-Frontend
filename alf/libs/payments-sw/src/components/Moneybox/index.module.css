@@ -1,0 +1,30 @@
+.wrapper {
+  max-width: 480px;
+}
+
+.generalInfo {
+  max-width: 480px;
+}
+
+.balance {
+  border: var(--b-border-width-s) solid var(--po_line_1);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.tabs {
+  max-width: 100%;
+}
+
+.autoAmountButton {
+  margin-top: var(--b-spacing-m);
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.submitButton {
+  margin-top: var(--b-spacing-m);
+}
+
+.img {
+  width: 74px;
+  height: 50px;
+}

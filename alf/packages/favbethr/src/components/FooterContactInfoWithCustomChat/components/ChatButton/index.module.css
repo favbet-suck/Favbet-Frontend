@@ -1,0 +1,20 @@
+.chatButton {
+  display: flex;
+  align-items: center;
+  transition: opacity 0.4s;
+  opacity: 0.7;
+  color: var(--footer_txt_1);
+  font-size: var(--b-font-size-l);
+  cursor: pointer;
+}
+
+.chatIcon {
+  margin-inline-end: var(--b-spacing-s);
+  transition: opacity 0.4s;
+  opacity: 0.8;
+}
+
+.chatButtonContainer:hover .chatButton,
+.chatButtonContainer:hover .chatIcon {
+  opacity: 1;
+}

@@ -1,0 +1,97 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["user"],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true,
+      "isDisplayFullNameOnPage": false
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        ["personal-office-menu-1"],
+        ["page-title-1", "page-submenu-1", "profile-data"]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "profile"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "profileData",
+              "link": "/personal-office/profile/data"
+            },
+            {
+              "title": "changePassword",
+              "link": "/personal-office/profile/changepass"
+            }
+          ]
+        }
+      },
+      "profile-data": {
+        "type": "profile-data",
+        "config": {
+          "defaultCountry": "UA",
+          "disableEditUserPhone": false
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [["page-title-1", "page-submenu-1", "profile-data"]]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "profile"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "profileData",
+              "link": "/personal-office/profile/data"
+            },
+            {
+              "title": "changePassword",
+              "link": "/personal-office/profile/changepass"
+            }
+          ]
+        }
+      },
+      "profile-data": {
+        "type": "profile-data",
+        "config": {
+          "defaultCountry": "UA",
+          "disableEditUserPhone": false
+        }
+      }
+    }
+  }
+}

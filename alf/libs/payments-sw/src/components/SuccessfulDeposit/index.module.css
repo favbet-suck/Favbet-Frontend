@@ -1,0 +1,13 @@
+.close {
+  position: absolute;
+  right: 0;
+  padding: var(--b-spacing-ms) var(--b-spacing-ms);
+  cursor: pointer;
+}
+
+@media (--tabletS), (--mobile) {
+
+  .close {
+    padding: calc(var(--b-spacing-s) + var(--b-spacing-xxs));
+  }
+}

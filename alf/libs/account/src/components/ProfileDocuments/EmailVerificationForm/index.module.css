@@ -1,0 +1,24 @@
+.formWrapper {
+  width: 100%;
+  max-width: 456px;
+  margin: 0;
+}
+
+.formWrap {
+  width: 100%;
+  max-width: 456px;
+}
+
+.message {
+  max-width: 456px;
+  margin: 0;
+}
+
+.list {
+  display: block;
+  padding: 0 var(--b-spacing-m);
+}
+
+.button {
+  width: 100%;
+}

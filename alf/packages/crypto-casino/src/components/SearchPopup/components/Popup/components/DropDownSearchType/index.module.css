@@ -1,0 +1,67 @@
+.container {
+  padding-bottom: var(--b-spacing-mxs);
+  gap: var(--b-spacing-m) !important;
+}
+
+.container > .option {
+  position: relative;
+  padding: var(--b-spacing-xs) 0;
+}
+
+.container > .option::after {
+  content: '';
+  position: absolute;
+  top: var(--b-spacing-lg);
+  left: 0;
+  width: 90%;
+  height: var(--b-spacing-xxxs);
+  background-color: var(--bg_color_9);
+}
+
+.container > .option:last-child::after {
+  display: none;
+}
+
+.searchInLabel {
+  display: block;
+}
+
+@media (--desktop) {
+
+  .container {
+    position: absolute;
+    z-index: 99;
+    top: calc(var(--b-spacing-lg) + var(--b-spacing-mxs));
+    right: var(--b-spacing-m);
+    left: var(--b-spacing-l);
+    flex-direction: column;
+    width: calc(100% - var(--b-spacing-m) * 2);
+    max-width: 240px;
+    padding: var(--b-spacing-xs);
+    padding-bottom: var(--b-spacing-xs);
+    border: var(--b-border-width-xs) solid var(--input_border_color_1);
+    border-radius: var(--b-border-radius-m);
+    background-color: var(--po_bg_color_2);
+    gap: var(--b-spacing-xs) !important;
+  }
+
+  .container > .option {
+    position: static;
+    padding: var(--b-spacing-mxs) var(--b-spacing-mxxs) var(--b-spacing-mxs)
+      var(--b-spacing-s);
+    border-radius: var(--b-border-radius-s);
+    cursor: pointer;
+  }
+
+  .container > .option::after {
+    display: none;
+  }
+
+  .container > .option.active {
+    background-color: var(--bg_color_9);
+  }
+
+  .searchInLabel {
+    display: none;
+  }
+}

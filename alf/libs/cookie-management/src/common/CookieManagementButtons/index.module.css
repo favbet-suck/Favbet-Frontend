@@ -1,0 +1,55 @@
+.buttonsWrapper {
+  width: 100%;
+  padding: 0 var(--b-spacing-m) var(--b-spacing-m) var(--b-spacing-m);
+}
+
+.shadow {
+  box-shadow: 0 -40px 16px rgb(255 255 255 / 70%);
+}
+
+.darkShadow {
+  box-shadow: 0 -40px 16px rgb(0 0 0 / 44%);
+}
+
+.allowAllButton {
+  width: 100%;
+  max-width: 100%;
+}
+
+.onlyNecessaryButton {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+@media screen and (max-width: 360px) {
+
+  .secondaryButtonsWrapper {
+    flex-direction: column;
+  }
+}
+
+@media (--tablet), (--desktop) {
+
+  .allowAllButton {
+    max-width: 300px;
+  }
+}
+
+@media (--tabletS), (--mobile) {
+
+  .btn {
+    padding: var(--b-spacing-s);
+  }
+
+  .buttonsWrapper {
+    flex-direction: column-reverse;
+  }
+
+  .allowAllButton {
+    max-width: 100%;
+  }
+
+  .secondaryButtonsWrapper {
+    justify-content: space-around;
+    margin-top: var(--b-spacing-s);
+  }
+}

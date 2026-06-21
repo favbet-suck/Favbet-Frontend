@@ -1,0 +1,26 @@
+.link {
+  position: absolute;
+  z-index: 1;
+  top: var(--b-spacing-m);
+  right: var(--b-spacing-m);
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+.bordered {
+  border: var(--b-border-width-xs) solid var(--bg_color_6);
+  border-radius: 50%;
+  background: var(--bg_color_6);
+}
+
+.link:hover {
+  opacity: 1;
+}
+
+@media (--desktop) {
+
+  .link {
+    top: var(--b-spacing-l);
+    right: var(--b-spacing-l);
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["guest", "logged-out"],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50",
+      "columns": [
+        ["aaa10b7b-990d-4229-b08c-d6d96be00f14"],
+        ["1ee04c0d-bc1c-4d17-a9a0-d3f910928eba"]
+      ]
+    },
+    "components": {
+      "1ee04c0d-bc1c-4d17-a9a0-d3f910928eba": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowSupport": true,
+          "isNewHeaderGuestSections": true,
+          "hideNeedHelpLabel": true,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showCaptchaSection": false,
+                  "showForgotPasswordSection": true,
+                  "snippetId": "login-title"
+                }
+              }
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "login-stepper",
+        "id": "1ee04c0d-bc1c-4d17-a9a0-d3f910928eba"
+      },
+      "aaa10b7b-990d-4229-b08c-d6d96be00f14": {
+        "target": ["page", "footer"],
+        "_id": "603915a097632900257769e1",
+        "category": "General",
+        "title": "HTML Snippet",
+        "type": "html-snippet",
+        "config": {
+          "id": "login-banner-modal",
+          "title": ""
+        },
+        "id": "aaa10b7b-990d-4229-b08c-d6d96be00f14"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "3a3aa417-65fc-4e42-a7c4-47475c3007c8",
+          "d3608662-7136-40fe-9ea0-a3f0870ca803",
+          "3006e9a0-67f1-49f7-8c05-8ff0319ed7d7"
+        ]
+      ]
+    },
+    "components": {
+      "3006e9a0-67f1-49f7-8c05-8ff0319ed7d7": {
+        "target": ["page", "header"],
+        "category": "General",
+        "config": {
+          "isWithCloseButton": true,
+          "isShowSupport": true,
+          "isNewHeaderGuestSections": true,
+          "hideNeedHelpLabel": true,
+          "isShowStepLine": false,
+          "isShowStepLineOnSuccess": false,
+          "steps": [
+            {
+              "type": "welcome-login",
+              "config": {
+                "showSections": {
+                  "showRegisterSection": true,
+                  "showForgotPasswordSection": true,
+                  "snippetId": "login-title"
+                }
+              }
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "login-stepper",
+        "id": "3006e9a0-67f1-49f7-8c05-8ff0319ed7d7"
+      },
+      "3a3aa417-65fc-4e42-a7c4-47475c3007c8": {
+        "category": "General",
+        "config": {},
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "header-close",
+        "id": "3a3aa417-65fc-4e42-a7c4-47475c3007c8",
+        "_id": "3a3aa417-65fc-4e42-a7c4-47475c3007c8"
+      },
+      "d3608662-7136-40fe-9ea0-a3f0870ca803": {
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "target": ["nativeScreen", "page"],
+        "config": {
+          "height": "2px",
+          "navigation": { "arrows": false, "dots": false },
+          "rotationInterval": 1,
+          "pauseRotationOnFocus": false,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "b5582227-38fd-4545-96ee-e568c12c7ebe",
+              "name": "Main banner 1",
+              "source": "Image",
+              "defaultImageLink": "/minio/claps/Banners/Sign-In-Sign-Up-Banners/sign-in-banner/sign-in-mob.webp",
+              "defaultImageLinkDark": "/minio/claps/Banners/Sign-In-Sign-Up-Banners/sign-in-banner/sign-in-mob.webp",
+              "tablet": {},
+              "action": "Link to page",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            }
+          ]
+        }
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  }
+}

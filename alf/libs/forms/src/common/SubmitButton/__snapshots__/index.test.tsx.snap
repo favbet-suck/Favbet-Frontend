@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/common/SubmitButton should be disabled with enableIsValid and not "formState.isValid" 1`] = `
+<div>
+  <mocked
+    class="button"
+    contentclass=""
+    data-gmt=""
+    data-role="submit-btn"
+    disabled=""
+    originalcomponent="Button"
+    type="submit"
+  />
+</div>
+`;
+
+exports[`forms/src/common/SubmitButton should be enabled with enableIsValid and enableIsDirty 1`] = `
+<div>
+  <mocked
+    class="button"
+    contentclass=""
+    data-gmt=""
+    data-role="submit-btn"
+    originalcomponent="Button"
+    type="submit"
+  />
+</div>
+`;
+
+exports[`forms/src/common/SubmitButton should render correctly with loadingOnDisabled 1`] = `
+<div>
+  <mocked
+    class="button"
+    contentclass=""
+    data-gmt=""
+    data-role="submit-btn"
+    originalcomponent="Button"
+    type="submit"
+  />
+</div>
+`;

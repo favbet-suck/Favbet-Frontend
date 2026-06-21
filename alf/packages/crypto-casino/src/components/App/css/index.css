@@ -1,0 +1,76 @@
+@import '~@namespace/layout/src/components/App/css/index.css' layer(root);
+@import '~@namespace/themes/src/themes/crypto_dark.css' layer(root);
+@import './custom_var.css' layer(root);
+
+@layer root {
+
+  * {
+    font-family: 'Sofia Sans', sans-serif;
+  }
+
+  :root {
+    --fontFamily: 'Sofia Sans', sans-serif;
+    --fontFamilySecondary: 'Sofia Sans Condensed', sans-serif;
+    --fontFamilySecondaryExtra: 'Sofia Sans Extra Condensed', sans-serif;
+    --b-font-family-base: 'Sofia Sans', sans-serif;
+    --header-height: 64px !important;
+    --oneColumnLayoutWidth: 1366px;
+
+    --optimove_inbox_z_index: 9000;
+    --optimove_inbox_z_index_1: 2147483645;
+    --optimove_inbox_font_family: Sofia Sans, regular;
+    --optimove_inbox_background_color: #252038;
+    --optimove_inbox_header_background_color: #151122;
+    --optimove_inbox_header_text_color: #fff;
+    --optimove_inbox_header_bell_fill: #fff;
+    --optimove_inbox_header_close_button_fill: #fff;
+    --optimove_inbox_padding: 8px;
+    --optimove_inbox_padding_top: 8px;
+    --optimove_inbox_message_bottom_margin: 8px;
+    --optimove_inbox_message_border_radius: 4px;
+    --optimove_inbox_message_images_border_radius: 4px;
+    --optimove_inbox_message_background_unread: #151122;
+    --optimove_inbox_message_background_read: transparent;
+    --optimove_inbox_message_images_small_border_radius: 50%;
+    --optimove_inbox_message_title_font_color: #fff;
+    --optimove_inbox_message_title_padding_bottom: 4px;
+    --optimove_inbox_message_title_font_size: 14px;
+    --optimove_inbox_message_font_color: #e0e2e6;
+    --optimove_inbox_message_content_font_size: 12px;
+    --optimove_inbox_message_action_button_color: #e0e2e6;
+    --optimove_inbox_message_action_button_text_font_size: 10px;
+    --optimove_inbox_message_default_media_color: #fff;
+    --optimove_inbox_action_menu_font_size: 10px;
+    --optimove_inbox_action_menu_icon_size: 12px;
+    --optimove_inbox_action_menu_color: #000;
+    --optimove_inbox_action_menu_hover_color: #ff0b0b;
+    --optimove_inbox_action_menu_hover_scale: 1;
+    --optimove_inbox_action_menu_icon_padding: 4px 6px;
+  }
+
+  @media (width >= 1024px) {
+    /* hack for :root */
+
+    :root {
+      --header-height: 64px !important;
+    }
+  }
+
+  button {
+    letter-spacing: 0.5px;
+  }
+
+  html,
+  body,
+  * {
+    -ms-overflow-style: none !important;
+    scrollbar-width: none !important;
+  }
+
+  *::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    background: transparent !important;
+  }
+}

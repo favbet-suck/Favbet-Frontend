@@ -1,0 +1,8 @@
+.skeletonContainer {
+  margin-top: var(--b-spacing-s);
+  overflow: hidden;
+}
+
+.sliderContainer {
+  height: 150px;
+}

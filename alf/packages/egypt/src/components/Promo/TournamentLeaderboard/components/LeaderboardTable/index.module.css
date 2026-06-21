@@ -1,0 +1,40 @@
+.leaderboard {
+  width: 100%;
+}
+
+.leaderboardHeader {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: 40px;
+  border-radius: var(--b-border-radius-xl) var(--b-border-radius-xl) 0 0;
+  background-color: var(--bg_color_4);
+}
+
+.leaderboardHeaderItemText {
+  color: var(--txt_color_4);
+  font-size: var(--b-font-size-l);
+  white-space: nowrap;
+}
+
+.leaderboardGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  overflow: hidden;
+  border-radius: 0 0 var(--b-border-radius-xl) var(--b-border-radius-xl);
+}
+
+.qualificationProgressWrapper {
+  grid-column: 1 / -1;
+  justify-content: flex-end;
+  height: 50px;
+}
+
+.qualification {
+  font-weight: 700;
+}
+
+.outputText {
+  display: inline-flex;
+  direction: ltr;
+}

@@ -1,0 +1,32 @@
+.dataCard {
+  overflow: visible;
+  border: none;
+  border-top: var(--b-border-width-xs) solid var(--po_txt_color_3);
+}
+
+.childCard {
+  border-top-style: dashed;
+}
+
+.header {
+  background-color: var(--po_bg_color_5);
+}
+
+.header,
+.content,
+.footer {
+  border-bottom: none;
+}
+
+.content + .footer {
+  border-top: none;
+}
+
+.showMoreButtonWrapper {
+  min-height: 36px;
+  margin: var(--b-spacing-m) auto 0;
+}
+
+.fullWidthWrapper {
+  width: 100%;
+}

@@ -1,0 +1,11 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/Label should render Label with default params 1`] = `
+<div>
+  <label
+    class="label  base general f_m left l_normal"
+  >
+    Label
+  </label>
+</div>
+`;

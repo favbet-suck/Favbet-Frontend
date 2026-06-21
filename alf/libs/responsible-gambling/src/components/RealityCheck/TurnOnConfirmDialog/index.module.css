@@ -1,0 +1,3 @@
+.title {
+  font-size: var(--rg-title-font-size, var(--b-font-size-l));
+}

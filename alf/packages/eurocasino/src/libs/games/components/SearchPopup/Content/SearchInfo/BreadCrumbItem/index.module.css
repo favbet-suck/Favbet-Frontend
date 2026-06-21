@@ -1,0 +1,19 @@
+.breadCrumbItem {
+  margin: var(--b-spacing-xs);
+  padding: var(--b-spacing-xs) 6px;
+  background-color: var(--bg_color_8);
+}
+
+.breadCrumbText {
+  display: -webkit-box;
+  margin-inline-end: var(--b-spacing-xs);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+}
+
+.closeIcon {
+  cursor: pointer;
+}

@@ -1,0 +1,70 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "search",
+      "pageTitle": "search",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "ef65b73a-7186-4d02-a153-1e50c725ab8e"
+        ]
+      ]
+    },
+    "components": {
+      "ef65b73a-7186-4d02-a153-1e50c725ab8e": {
+        "config": {
+          "link": "/sports/search",
+          "redirectLink": "/sports/sport"
+        },
+        "type": "redirect"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "3e1c1837-5f10-47f0-9c65-a5f3520b1d51",
+          "6dc0957a-610f-4025-bdb3-901573a77bd1"
+        ]
+      ]
+    },
+    "components": {
+      "6dc0957a-610f-4025-bdb3-901573a77bd1": {
+        "type": "sports-book-search",
+        "config": {
+          "isAutofocus": true
+        }
+      },
+      "3e1c1837-5f10-47f0-9c65-a5f3520b1d51": {
+        "type": "search-back-header",
+        "config": {
+          "title": "sports.search.title"
+        }
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

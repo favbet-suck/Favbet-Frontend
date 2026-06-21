@@ -1,0 +1,16 @@
+.image {
+  width: 100%;
+  height: 245px;
+  margin-bottom: var(--b-spacing-m);
+  border-radius: var(--b-border-radius-m);
+  object-fit: cover;
+}
+
+@media (--desktop), (--tablet) {
+
+  .image {
+    height: 305px;
+    margin-bottom: var(--b-spacing-xl);
+    border-radius: var(--b-border-radius-xxxl);
+  }
+}

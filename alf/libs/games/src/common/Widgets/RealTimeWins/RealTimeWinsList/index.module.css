@@ -1,0 +1,23 @@
+.headerTitleWrapperClassName {
+  width: 100%;
+}
+
+.carouselContainer {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.carouselContent {
+  display: flex;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+@media (--mobileTablet) {
+
+  .carouselContainer {
+    width: calc(100% + var(--b-spacing-m));
+    margin-right: calc(-1 * var(--b-spacing-m));
+  }
+}

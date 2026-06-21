@@ -1,0 +1,17 @@
+.betSlipHeaderWrapper {
+  padding: var(--b-spacing-m) var(--b-spacing-m) var(--b-spacing-xs);
+}
+
+.oneClickBetText {
+  margin-inline-start: var(--b-spacing-s);
+  color: var(--betslip_txt_color_4);
+}
+
+.oneClickBetText.active {
+  color: var(--betslip_txt_color_1);
+}
+
+.wrapper {
+  position: relative;
+  z-index: 4;
+}

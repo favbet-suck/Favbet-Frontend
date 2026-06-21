@@ -1,0 +1,121 @@
+.link {
+  cursor: pointer;
+}
+
+.haveAnAccountClassName {
+  margin-inline-start: 0;
+  font-weight: var(--b-font-weight-semibold);
+  text-transform: none;
+}
+
+.registerClassName {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.closeIconClassName {
+  top: var(--b-spacing-ms);
+}
+
+.submitButtonClass {
+  text-transform: none;
+}
+
+.formWrapper {
+  padding-top: var(--b-spacing-xl);
+  padding-bottom: 0;
+}
+
+/* because there is no header (there is one on the login) we have to make an additional margin */
+
+.formClassName {
+  margin-top: var(--b-spacing-s);
+}
+
+.formClassName > * {
+  margin-top: var(--b-spacing-m);
+}
+
+.gambleawere {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  transform: translate(-50%, 0);
+  gap: var(--b-spacing-s);
+}
+
+.linkUnderline {
+  text-decoration: underline;
+}
+
+/* TODO: find out how to render color without "important"  */
+
+.checkboxClassName {
+  color: var(--accent_color_6) !important;
+}
+
+.checkboxRootClassName {
+  align-items: flex-start;
+}
+
+.misspellHintClassName {
+  margin-top: var(--b-spacing-xs);
+}
+
+.registrationTypeRadioWrapper {
+  width: 100%;
+  margin: var(--b-spacing-ms) 0 var(--b-spacing-m);
+}
+
+.phoneInputWrapper {
+  position: relative;
+}
+
+.phoneInputWrapper input {
+  height: 46px !important;
+}
+
+@media (--tablet) {
+
+  .gambleawere {
+    top: -30px;
+  }
+
+  .formClassName {
+    margin-top: var(--b-spacing-m);
+  }
+
+  .formClassNameWithPhoneRegistration {
+    margin-top: 0;
+  }
+}
+
+@media (--mobile) {
+
+  .formClassName {
+    margin-top: var(--b-spacing-l);
+  }
+
+  .formClassNameWithPhoneRegistration {
+    margin-top: 0;
+  }
+
+  .formWrapper {
+    padding-top: var(--b-spacing-m);
+  }
+
+  .closeIconClassName {
+    top: calc(var(--b-spacing-m) - var(--b-spacing-s));
+    right: var(--b-spacing-m);
+  }
+
+  .gambleawere {
+    top: -5px;
+  }
+
+  .registrationTypeRadioWrapper {
+    margin: var(--b-spacing-xl) 0 var(--b-spacing-m);
+  }
+}

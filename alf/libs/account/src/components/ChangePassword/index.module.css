@@ -1,0 +1,21 @@
+.form {
+  width: 100%;
+  max-width: 448px;
+}
+
+.fieldWrap + .fieldWrap {
+  margin-top: var(--b-spacing-m);
+}
+
+.saveBtn {
+  margin-top: var(--b-spacing-m);
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-bold);
+}
+
+@media (--desktop) {
+
+  .form {
+    min-width: 456px;
+  }
+}

@@ -1,0 +1,40 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/Menu should render Menu with default params 1`] = `
+<div>
+  <ul
+    class="menu "
+  />
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Menu should render Menu with empty items 1`] = `
+<div>
+  <ul
+    class="menu "
+  />
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Menu should render Menu with items 1`] = `
+<div>
+  <ul
+    class="menu "
+  >
+    <li
+      class="box"
+      style="flex-direction: column;"
+    >
+      <a
+        href="test"
+      >
+        <span
+          class="title base general f_l left bold l_normal"
+        >
+          test
+        </span>
+      </a>
+    </li>
+  </ul>
+</div>
+`;

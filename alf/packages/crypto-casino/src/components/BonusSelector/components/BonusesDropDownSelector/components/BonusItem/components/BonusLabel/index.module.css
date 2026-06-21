@@ -1,0 +1,11 @@
+.label {
+  padding: 0 var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-s);
+  background-color: #0085ff;
+  font-weight: var(--b-font-weight-extrabold);
+  white-space: nowrap;
+
+  &.sports {
+    background-color: var(--line_color_4);
+  }
+}

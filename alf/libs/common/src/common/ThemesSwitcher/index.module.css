@@ -1,0 +1,32 @@
+.wrapper {
+  align-self: center;
+  width: 102px;
+}
+
+.select {
+  width: 78px;
+}
+
+.triggerContent > div:last-of-type svg path {
+  fill: var(--footer_txt_2);
+}
+
+.arrowColor {
+  right: 0;
+  color: var(--txt_color_2) !important;
+}
+
+.triggerContentTitle {
+  color: var(--txt_color_2) !important;
+  font-size: var(--b-font-size-s);
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    width: 100%;
+    margin-inline-end: var(--b-spacing-m);
+  }
+}

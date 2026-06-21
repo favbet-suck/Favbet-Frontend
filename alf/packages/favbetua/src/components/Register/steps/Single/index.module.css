@@ -1,0 +1,33 @@
+.email {
+  margin-top: 0;
+}
+
+.currencyInfo {
+  padding-inline-start: 0;
+}
+
+.tab {
+  flex-basis: 50%;
+  text-transform: uppercase;
+}
+
+.tab span {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.tabContent {
+  width: 100%;
+  margin-top: var(--b-spacing-ms);
+}
+
+.activeTab {
+  background-color: var(--btn_primary_bg_color_3);
+}
+
+.activeTab span {
+  color: var(--btn_primary_txt_color_3);
+}
+
+.activeTab:after {
+  display: none;
+}

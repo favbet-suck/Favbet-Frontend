@@ -1,0 +1,60 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/NavigationDrawer should render NavigationDrawer with additional params 1`] = `
+<div>
+  <div
+    class="box wrapper "
+    data-role="navigation-drawer"
+    style="flex-direction: column;"
+  >
+    <div
+      class="box titleWrapper  align_center"
+      data-role="navigation-drawer-title-container"
+    >
+      <span
+        class="box closeIcon  align_center"
+        data-role="navigation-drawer-icon-container"
+      >
+        svg
+      </span>
+    </div>
+    <div
+      class="box body "
+      data-role="navigation-drawer-body-container"
+    >
+      test
+    </div>
+    <div
+      class="box footer "
+      data-role="navigation-drawer-footer-container"
+    >
+      test
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/NavigationDrawer should render NavigationDrawer with default params 1`] = `
+<div>
+  <div
+    class="box wrapper "
+    data-role="navigation-drawer"
+    style="flex-direction: column;"
+  >
+    <div
+      class="box titleWrapper  align_center"
+      data-role="navigation-drawer-title-container"
+    >
+      <span
+        class="box closeIcon  align_center"
+        data-role="navigation-drawer-icon-container"
+      >
+        <div
+          class="box icon s_m "
+          style="background-color: transparent;"
+        />
+      </span>
+    </div>
+  </div>
+</div>
+`;

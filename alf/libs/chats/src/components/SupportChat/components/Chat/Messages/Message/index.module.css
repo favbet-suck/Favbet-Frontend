@@ -1,0 +1,15 @@
+.message {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xs);
+}
+
+.messageIn {
+  background-color: var(--bg_color_5);
+}
+
+.messageOut {
+  background-color: var(--bg_color_4);
+}

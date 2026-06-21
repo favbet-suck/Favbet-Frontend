@@ -1,0 +1,24 @@
+.item {
+  display: flex;
+  align-items: center;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  cursor: pointer;
+  gap: var(--b-spacing-m);
+}
+
+.icon path {
+  fill: var(--sm_txt_color_2);
+}
+
+.active .icon path {
+  fill: var(--sm_menu_link_hover);
+}
+
+.title {
+  flex-grow: 1;
+  color: var(--sm_txt_color_2);
+}
+
+.active .title {
+  color: var(--sm_menu_link_hover);
+}

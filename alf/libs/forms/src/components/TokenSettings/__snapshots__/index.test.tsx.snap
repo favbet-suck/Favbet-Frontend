@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/TokenSettings should renders correctly with initial inactive state 1`] = `
+<div>
+  <div
+    align="start"
+  >
+    <div
+      padding="s xs"
+    >
+      <mocked
+        class="icon"
+        color="accent_color_2"
+        data-testid="btn"
+        name="icons/general/state/settings"
+        originalcomponent="Icon"
+      />
+    </div>
+  </div>
+</div>
+`;

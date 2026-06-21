@@ -1,0 +1,12 @@
+{
+  "name": "@partner/favbetua",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "yarn g:start:vite",
+    "start:webpack": "yarn g:start",
+    "serve": "yarn g:serve",
+    "build": "yarn g:build:vite",
+    "build:webpack": "yarn g:build"
+  }
+}

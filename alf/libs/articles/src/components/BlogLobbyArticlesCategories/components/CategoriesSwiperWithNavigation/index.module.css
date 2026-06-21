@@ -1,0 +1,17 @@
+.categoriesWithNavButtons {
+  gap: var(--b-spacing-m);
+  width: 100%;
+}
+
+.categoriesSwiper {
+  width: 100%;
+}
+
+.swiperSlide {
+  width: unset !important;
+}
+
+.categoriesNavButtons {
+  align-items: center;
+  gap: var(--b-spacing-m);
+}

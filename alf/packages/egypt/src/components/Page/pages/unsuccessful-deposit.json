@@ -1,0 +1,37 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["user"],
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [["unsuccessful-deposit"]]
+    },
+    "components": {
+      "unsuccessful-deposit": {
+        "type": "unsuccessful-deposit",
+        "config": {
+          "snippetId": "unsuccessful-deposit"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [["unsuccessful-deposit"]]
+    },
+    "components": {
+      "unsuccessful-deposit": {
+        "type": "unsuccessful-deposit",
+        "config": {
+          "snippetId": "unsuccessful-deposit"
+        }
+      }
+    }
+  }
+}

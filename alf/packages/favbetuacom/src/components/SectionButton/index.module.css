@@ -1,0 +1,19 @@
+.sportName {
+  gap: var(--b-spacing-s);
+}
+
+.buttonContainer {
+  border-radius: var(--b-border-radius-m);
+}
+
+.eventsCount {
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-m);
+  background: var(--btn_crossection_accent_color);
+  inset-inline-end: 6px;
+}
+
+.sportText {
+  color: var(--btn_crossection_txt_color_1);
+  font-size: var(--b-font-size-l);
+}

@@ -1,0 +1,82 @@
+.wrapper {
+  background: var(--body_color_1);
+}
+
+.backButton {
+  padding: 0 var(--b-spacing-m) var(--b-spacing-s);
+}
+
+.backIcon {
+  cursor: pointer;
+}
+
+.title {
+  max-width: 100%;
+  margin-top: var(--b-spacing-m);
+  padding: 0 var(--b-spacing-m);
+}
+
+.shortDescription {
+  padding: var(--b-spacing-m);
+}
+
+.dateTimeBlock {
+  margin-top: var(--b-spacing-m);
+}
+
+.dateTimeButton {
+  width: 100%;
+  max-width: 328px;
+}
+
+.snippetClassname {
+  padding: 0 var(--b-spacing-m);
+}
+
+.takePartButtonWrapper {
+  margin-top: var(--b-spacing-m);
+}
+
+.takePartButton {
+  justify-content: center !important;
+  width: 100%;
+  max-width: 328px;
+}
+
+.youAreInWrapper {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--b-spacing-ms) 0 var(--b-spacing-m);
+  gap: var(--b-spacing-m);
+}
+
+.youAreInArrowWrapper:hover {
+  cursor: pointer;
+}
+
+@media (--mobile) {
+
+  .shortDescription {
+    text-align: left;
+  }
+
+  .dateTimeBlock {
+    margin-top: var(--b-spacing-m);
+  }
+}
+
+@media (--tablet), (--desktop) {
+
+  .wrapper {
+    padding: 0 var(--b-spacing-m);
+    padding-bottom: var(--b-spacing-l);
+  }
+}
+
+@media (--desktop) {
+
+  .backButton {
+    padding: var(--b-spacing-ms) var(--b-spacing-m);
+  }
+}

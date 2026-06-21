@@ -1,0 +1,70 @@
+.wrapper {
+  padding: var(--b-spacing-m);
+}
+
+.methodsWrapper {
+  display: grid;
+  grid-template-columns: repeat(6, max-content);
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--b-spacing-m) 0;
+  border-block: var(--b-border-width-xs) solid var(--bg_color_9);
+  gap: var(--b-spacing-mxxs);
+}
+
+.methodItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.methodIcon {
+  width: 43px;
+  height: 29px;
+}
+
+.collapsableButton {
+  min-width: 43px;
+  height: 29px;
+  padding-block: var(--b-spacing-s);
+  cursor: pointer;
+  gap: var(--b-spacing-xs);
+}
+
+.collapsableText,
+.collapsableIcon {
+  color: var(--txt_color_2);
+}
+
+@media (--tabletM), (min-width: 1330px) {
+
+  .methodsWrapper {
+    grid-template-columns: repeat(8, max-content);
+  }
+
+  .methodIcon {
+    width: 62px;
+    height: 43px;
+  }
+
+  .collapsableButton {
+    min-width: 62px;
+    height: 43px;
+    padding-block: var(--b-spacing-s);
+  }
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: 0 var(--b-spacing-l) var(--b-spacing-m) var(--b-spacing-l);
+  }
+}
+
+@media (hover: hover) {
+
+  .collapsableButton:hover :is(.collapsableText, .collapsableIcon) {
+    color: var(--txt_link);
+  }
+}

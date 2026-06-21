@@ -1,0 +1,46 @@
+.recentlyPromoItem {
+  width: 300px;
+  min-width: 300px;
+  border-radius: var(--b-border-radius-s);
+  background: var(--bg_color_6);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.recentlyPromoImage {
+  width: 100%;
+  height: 120px;
+  border-top-left-radius: var(--b-border-radius-s);
+  border-top-right-radius: var(--b-border-radius-s);
+  filter: grayscale(100%);
+}
+
+.recentlyPromoTitle {
+  padding: var(--b-spacing-s);
+}
+
+.layout {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.tagsWrapper {
+  height: 30px;
+  background: var(--bg_color_7);
+}
+
+.promotionsItemTag {
+  margin-inline-end: var(--b-spacing-xs);
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  border: var(--b-border-width-xs) solid var(--txt_color_3);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--bg_color_7);
+}
+
+@media (--desktop) {
+
+  .recentlyPromoItem {
+    width: 300px;
+  }
+}

@@ -1,0 +1,15 @@
+.text {
+  margin-bottom: var(--b-spacing-m);
+  text-align: center;
+}
+
+.supportLink {
+  margin-top: var(--b-spacing-m);
+  cursor: pointer;
+}
+
+.icon {
+  width: 92px;
+  max-width: 100%;
+  height: 92px;
+}

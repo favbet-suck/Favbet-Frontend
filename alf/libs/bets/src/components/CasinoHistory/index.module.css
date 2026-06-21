@@ -1,0 +1,25 @@
+.wrapper {
+  position: relative;
+  flex: 1;
+  padding-top: var(--b-spacing-s);
+  font-family: var(--fontFamily);
+}
+
+.filterButton {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.filterContainer {
+  padding: var(--bets-filters-padding-mobile, 0 var(--b-spacing-s));
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-ms);
+  }
+
+  .filterContainer {
+    padding: var(--bets-filters-padding-desktop, 0 var(--b-spacing-s));
+  }
+}

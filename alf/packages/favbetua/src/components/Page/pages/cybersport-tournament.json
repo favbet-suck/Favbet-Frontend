@@ -1,0 +1,173 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "tournament",
+      "pageTitle": "tournament",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/e-sports/tournament/:categoryId/:tournamentId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [
+        true,
+        false,
+        true
+      ],
+      "columns": [
+        [
+          "9ada27b0-897d-44a6-9683-7940a2687565",
+          "7283990e-0737-4f85-ba00-ff6ba25c1250",
+          "cybersport-breadcrumbs-microdata"
+        ],
+        [
+          "sports-book-submenu-1",
+          "a3878b2c-9545-413f-b704-e733b8af6f32",
+          "cyber-sports-microdata"
+        ],
+        [
+          "betslip-local-4"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-4"
+      ]
+    },
+    "components": {
+      "cyber-sports-microdata": {
+        "type": "cyber-sports-microdata",
+        "config": {}
+      },
+      "9ada27b0-897d-44a6-9683-7940a2687565": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "containerDataRole": "cybersport-header-container",
+          "mainMenu": [
+            {
+              "id": "cybersport",
+              "title": "cybersport",
+              "link": "/e-sports/all"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "7283990e-0737-4f85-ba00-ff6ba25c1250": {
+        "type": "cybersport-menu",
+        "config": {
+          "showCategories": true,
+          "sportIds": []
+        }
+      },
+      "a3878b2c-9545-413f-b704-e733b8af6f32": {
+        "type": "sports-book-cybersport-preMatch-tournament-events",
+        "config": {
+          "paginationType": false,
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-local-4": {
+        "type": "betslip-local"
+      },
+      "cybersport-breadcrumbs-microdata": {
+        "type": "cybersport-breadcrumbs-microdata"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "e00db309-39d5-4316-9d9b-c70016004b40",
+          "524e2dab-b732-4796-bb45-84b0c887968b",
+          "cybersport-breadcrumbs-microdata",
+          "cyber-sports-microdata"
+        ]
+      ]
+    },
+    "components": {
+      "cyber-sports-microdata": {
+        "type": "cyber-sports-microdata",
+        "config": {}
+      },
+      "e00db309-39d5-4316-9d9b-c70016004b40": {
+        "type": "sports-book-cybersport-preMatch-tournament-events-extended",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true,
+          "paginationType": false,
+          "filters": {
+            "hours": [
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "default": "all"
+          }
+        }
+      },
+      "524e2dab-b732-4796-bb45-84b0c887968b": {
+        "type": "betslip-global"
+      },
+      "cybersport-breadcrumbs-microdata": {
+        "type": "cybersport-breadcrumbs-microdata"
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+.overlay {
+  z-index: 1000;
+  background-color: var(--popup_bg);
+}
+
+.root {
+  position: fixed;
+  z-index: 1;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-xs);
+  box-shadow: var(--b-box-shadow-5);
+}
+
+.header {
+  min-height: 40px;
+  background-color: var(--bg_color_8);
+}
+
+.content {
+  background-color: var(--po_bg_body);
+}
+
+.description {
+  white-space: pre-line;
+}
+
+.image {
+  width: 64px;
+  height: 64px;
+}
+
+.button {
+  height: 40px;
+  font-size: var(--b-font-size-m);
+}
+
+@media not (--mobile) {
+
+  .root {
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@media (--mobile) {
+
+  .root {
+    bottom: 0;
+    width: 100%;
+  }
+}

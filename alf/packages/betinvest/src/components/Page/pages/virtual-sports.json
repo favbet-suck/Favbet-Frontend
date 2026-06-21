@@ -1,0 +1,40 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "all"
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "virtual-sports-lobby-1"
+        ]
+      ]
+    },
+    "components": {
+      "virtual-sports-lobby-1": {
+        "type": "virtual-sports-lobby",
+        "config": {}
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "virtual-sports-lobby"
+        ]
+      ]
+    },
+    "components": {
+      "virtual-sports-lobby": {
+        "type": "virtual-sports-lobby",
+        "config": {}
+      }
+    }
+  }
+}

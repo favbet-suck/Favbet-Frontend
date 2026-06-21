@@ -1,0 +1,36 @@
+.showMore {
+  cursor: pointer;
+}
+
+.pinWrapper {
+  margin-top: var(--b-spacing-s);
+}
+
+.genderButtonsContainer {
+  gap: var(--b-spacing-xs);
+}
+
+.genderButton {
+  flex-basis: 50%;
+  flex-grow: 0;
+  height: 48px;
+  margin: 0;
+}
+
+.genderButton + .genderButton {
+  margin-left: 0;
+}
+
+.citiesSelect {
+  margin-top: var(--b-spacing-s);
+}
+
+.pepPosition {
+  margin-top: var(--b-spacing-s);
+}
+
+.filledSelectInput::placeholder {
+  /* Haven't found a better solution to overwrite styles for placeholder (ghost element) */
+  -webkit-text-fill-color: var(--input_txt) !important;
+  color: var(--input_txt) !important;
+}

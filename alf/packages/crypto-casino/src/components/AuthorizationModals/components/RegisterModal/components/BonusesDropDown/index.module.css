@@ -1,0 +1,113 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  overflow: visible;
+  border-radius: var(--b-border-radius-m);
+  background: var(--bg_color_9);
+  cursor: pointer;
+}
+
+.wrapper::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  transition: opacity 0.2s ease;
+  border-radius: inherit;
+  opacity: 1;
+  background: linear-gradient(
+      90deg,
+      var(--bonus-gradient-color-1) 0%,
+      var(--bonus-gradient-color-2) 100%
+    ),
+    var(--bg_color_9);
+  inset: 0;
+}
+
+.header {
+  display: flex;
+  position: relative;
+  z-index: 1;
+  align-items: center;
+  width: 100%;
+  height: var(--b-spacing-xl);
+  padding: 0 var(--b-spacing-s);
+  cursor: pointer;
+  gap: var(--b-spacing-s);
+}
+
+.headerDisabled {
+  cursor: default;
+}
+
+.bonusIcon {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+}
+
+.badge {
+  padding: 0 var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-s);
+  font-weight: var(--b-font-weight-extrabold);
+}
+
+.badgeCasino {
+  background-color: #0085ff;
+}
+
+.badgeSport {
+  background-color: var(--line_group_color_3);
+}
+
+.subtitle {
+  color: #8587a2;
+}
+
+.title {
+  padding-top: var(--b-spacing-xs);
+}
+
+.arrowIcon {
+  margin-right: var(--b-spacing-xs);
+  margin-left: auto;
+  transform: rotate(90deg);
+  transition: transform 0.2s ease;
+}
+
+.arrowIconOpen {
+  transform: rotate(-90deg);
+}
+
+.dropdown {
+  display: flex;
+  position: absolute;
+  z-index: 2;
+  top: var(--b-spacing-xl);
+  left: 0;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 0 0 var(--b-border-radius-m) var(--b-border-radius-m);
+  background: var(--bg_color_9);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.4);
+}
+
+.wrapperOpened {
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.wrapperOpened .header {
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.wrapperOpened .dropdown {
+  border-bottom-right-radius: var(--b-border-radius-m);
+  border-bottom-left-radius: var(--b-border-radius-m);
+}
+
+.wrapperOpened::before {
+  opacity: 0;
+  pointer-events: none;
+}

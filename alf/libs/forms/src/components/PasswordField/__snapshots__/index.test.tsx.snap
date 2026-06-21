@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/PasswordField should render with error 1`] = `
+<div>
+  <div
+    classnames="[object Object]"
+    data-role=""
+    error="error"
+    hint=""
+    id=""
+    label=""
+    rulelist=""
+    value=""
+  >
+    <mocked
+      name=""
+      originalcomponent="Controller"
+    />
+  </div>
+</div>
+`;

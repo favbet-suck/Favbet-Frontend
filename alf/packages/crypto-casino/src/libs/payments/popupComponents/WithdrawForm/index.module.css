@@ -1,0 +1,125 @@
+.inputWrapper {
+  flex: 1;
+}
+
+.textarea {
+  height: 48px;
+  min-height: 48px;
+  max-height: 82px;
+  padding: var(--b-spacing-mxxs);
+  transition: height 0.3s ease-out;
+}
+
+.taxWrapper {
+  gap: var(--b-spacing-ms);
+}
+
+.inputLabel {
+  color: var(--input_txt) !important;
+}
+
+.formWrapper {
+  width: 100%;
+  height: 100%;
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  gap: var(--b-spacing-ms);
+}
+
+.stickyFooter {
+  position: sticky;
+  z-index: 5;
+  bottom: 0;
+  width: 100%;
+  margin-top: auto;
+  padding: var(--b-spacing-m) 0;
+  background: var(--bg_color_1);
+}
+
+.rowContainer {
+  gap: var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-ms);
+  border-bottom: var(--b-border-width-xs) solid var(--bg_color_9);
+}
+
+.currencyWrapper {
+  position: absolute;
+  top: 40px;
+  right: var(--b-spacing-mxxs);
+}
+
+.amountHint {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin-top: 0;
+}
+
+.amountInput {
+  padding-inline-end: var(--b-spacing-xxl);
+}
+
+.amountContainer {
+  flex: 1;
+  gap: var(--b-spacing-s);
+}
+
+.taxBlockchainWrapper {
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--po_bg_color_2);
+}
+
+.infoMsgWrapper {
+  width: 100%;
+  max-width: 100%;
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--po_bg_color_2);
+}
+
+.iconWrap {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.currencySelect {
+  padding: 0 var(--b-spacing-ms) 0 var(--b-spacing-s);
+  border: var(--b-border-width-xs) solid var(--input_border_color_1);
+  border-radius: var(--b-border-radius-custom, var(--b-border-radius-xs));
+  background-color: var(--input_bg_color_1);
+}
+
+.currencySelect > div > * {
+  border: none;
+  border-radius: unset;
+}
+
+.formFooter {
+  padding-top: var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .formFooter {
+    padding-top: var(--b-spacing-ms);
+    padding-bottom: var(--b-spacing-m);
+  }
+}
+
+@media (--tablet), (--desktop) {
+
+  .currencySelect {
+    padding: 0;
+  }
+}
+
+@media (--mobile) {
+
+  .iconWrap {
+    display: block;
+  }
+}

@@ -1,0 +1,12 @@
+.wrapper {
+  margin-bottom: var(--b-spacing-s);
+  background-color: var(--body_color_1);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    margin-bottom: var(--b-spacing-m);
+    background-color: var(--sm_bg_color_1);
+  }
+}

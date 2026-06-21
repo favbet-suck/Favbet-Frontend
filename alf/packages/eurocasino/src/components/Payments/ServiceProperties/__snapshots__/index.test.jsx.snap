@@ -1,0 +1,68 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`payments-sw/src/common/ServiceProperties should render without props 1`] = `
+<div>
+  <mocked
+    class="wrapper"
+    originalcomponent="Box"
+  >
+    <div
+      originalcomponent="Box"
+    >
+      <div
+        align="center"
+        originalcomponent="Box"
+        right="m"
+      >
+        <div
+          breed="R"
+          color="po_txt_color_3"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.sw.forms.fee
+        </div>
+        <div
+          left="xs"
+          originalcomponent="Box"
+        >
+          <div
+            breed="B"
+            color="po_txt_color_1"
+            originalcomponent="AText"
+          >
+            10
+          </div>
+        </div>
+      </div>
+      <div
+        align="center"
+        originalcomponent="Box"
+        right="m"
+      >
+        <div
+          breed="R"
+          color="po_txt_color_3"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.sw.forms.makeDeposit
+        </div>
+        <div
+          left="xs"
+          originalcomponent="Box"
+        >
+          <div
+            breed="B"
+            color="po_txt_color_1"
+            originalcomponent="AText"
+          >
+            personalOffice.balance.sw.forms.makeDeposit.instant
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      originalcomponent="Box"
+    />
+  </mocked>
+</div>
+`;

@@ -1,0 +1,27 @@
+.formWrap {
+  width: 100%;
+  max-width: 459px;
+}
+
+.disabledForm {
+  opacity: 0.5;
+}
+
+.form {
+  width: 100%;
+}
+
+.labelClassName {
+  margin-inline-start: 0 !important;
+}
+
+.form > * {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+@media (--tablet), (--desktop) {
+
+  .labelClassName:last-child {
+    margin-inline-end: 0 !important;
+  }
+}

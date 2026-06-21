@@ -1,0 +1,122 @@
+.form {
+  width: 100%;
+  max-width: 456px;
+}
+
+.fieldWrap + .fieldWrap,
+.answerWrapper,
+.info,
+.select {
+  margin-top: var(--b-spacing-m);
+}
+
+.selectContainer {
+  height: 135px;
+}
+
+.saveBtn {
+  margin-top: var(--b-spacing-m);
+}
+
+.phone::-webkit-outer-spin-button,
+.phone::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.radioGroup {
+  display: flex;
+  margin-top: var(--b-spacing-m);
+}
+
+.desktopInfo {
+  margin-left: var(--b-spacing-l);
+  padding-left: var(--b-spacing-s);
+}
+
+.labelledLine {
+  display: block;
+  height: var(--b-spacing-m);
+  padding-top: var(--b-spacing-xs);
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+  text-align: center;
+}
+
+.statusBar {
+  flex-grow: 1;
+  margin-bottom: 0;
+}
+
+.support {
+  bottom: var(--b-spacing-xxl);
+  padding: 0;
+}
+
+.userName {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.personalData {
+  width: 100%;
+}
+
+.personalDataTitle {
+  width: 100%;
+  margin-bottom: var(--b-spacing-s);
+  padding-bottom: var(--b-spacing-s);
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.documentsInVerificationMessage span {
+  margin-left: var(--b-spacing-xs);
+}
+
+.supportContainer {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+@media (--desktop) {
+
+  .profileData {
+    flex-direction: row;
+    align-items: flex-start;
+    max-width: 456px;
+  }
+
+  .profileDataHeader {
+    max-width: 456px;
+  }
+
+  .infoMessageContainer {
+    max-width: 345px;
+  }
+
+  .supportContainer {
+    position: fixed;
+    z-index: 100;
+    right: var(--b-spacing-m);
+    bottom: var(--b-spacing-m);
+  }
+
+  .supportContainer .support {
+    bottom: var(--b-spacing-ms);
+  }
+}
+
+.hr {
+  height: 1px;
+  margin-top: var(--b-spacing-m);
+  border-radius: 1px;
+  background-color: var(--po_line_1);
+}
+
+.showMore {
+  cursor: pointer;
+}
+
+.verificationFields {
+  width: 100%;
+  margin-bottom: var(--b-spacing-xl);
+}

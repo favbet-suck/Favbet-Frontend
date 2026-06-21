@@ -1,0 +1,202 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "bonuses-history"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "pageName": "balance",
+          "officeMenu": [
+            {
+              "title": "sw-deposit",
+              "link": "/personal-office/balance/deposit"
+            },
+            {
+              "title": "sw-withdraw",
+              "link": "/personal-office/balance/withdraw"
+            },
+            {
+              "title": "moneybox",
+              "link": "/personal-office/balance/safebox"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/history-deposits"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/history-withdrawals"
+            },
+            {
+              "title": "bonuses-history",
+              "link": "/personal-office/balance/history-bonuses"
+            }
+          ]
+        }
+      },
+      "bonuses-history": {
+        "type": "bonuses-history",
+        "config": {
+          "type": "bonuses",
+          "amountFilterOptions": [
+            {
+              "value": "all",
+              "label": "web.balance.deposithistory.filter_all"
+            },
+            {
+              "value": ">=100",
+              "label": ">100"
+            },
+            {
+              "value": ">=1000",
+              "label": ">1000"
+            },
+            {
+              "value": ">=10000",
+              "label": ">10000"
+            }
+          ],
+          "bonusesHistory": {
+            "columns": [
+              "type",
+              "amount",
+              "date",
+              "id"
+            ],
+            "filterFields": [
+              "type",
+              "amount",
+              "dateOptionId"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "bonuses-history"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "pageName": "balance",
+          "officeMenu": [
+            {
+              "title": "sw-deposit",
+              "link": "/personal-office/balance/deposit"
+            },
+            {
+              "title": "sw-withdraw",
+              "link": "/personal-office/balance/withdraw"
+            },
+            {
+              "title": "moneybox",
+              "link": "/personal-office/balance/safebox"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/history-deposits"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/history-withdrawals"
+            },
+            {
+              "title": "bonuses-history",
+              "link": "/personal-office/balance/history-bonuses"
+            }
+          ]
+        }
+      },
+      "bonuses-history": {
+        "type": "bonuses-history",
+        "config": {
+          "type": "bonuses",
+          "amountFilterOptions": [
+            {
+              "value": "all",
+              "label": "web.balance.deposithistory.filter_all"
+            },
+            {
+              "value": ">=100",
+              "label": ">100"
+            },
+            {
+              "value": ">=1000",
+              "label": ">1000"
+            },
+            {
+              "value": ">=10000",
+              "label": ">10000"
+            }
+          ],
+          "bonusesHistory": {
+            "columns": [
+              "type",
+              "amount",
+              "date",
+              "id"
+            ],
+            "filterFields": [
+              "type",
+              "amount",
+              "dateOptionId"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

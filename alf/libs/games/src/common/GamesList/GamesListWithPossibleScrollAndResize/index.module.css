@@ -1,0 +1,233 @@
+:root {
+  --lobbyGameCardSize: 192px;
+  --gameCardDefaultMargin: var(--b-spacing-xs);
+  --lobbyGameCardTotalSize: calc(
+    var(--lobbyGameCardSize) + 2 * var(--gameCardDefaultMargin)
+  );
+}
+
+.wrapper {
+  overflow: hidden;
+}
+
+.scrollableWrapperGamesCards {
+  overflow-x: scroll;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  contain: layout paint;
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+.notScrollableHorizontally {
+  overflow-x: hidden;
+}
+
+.scrollableWrapperGamesCards::-webkit-scrollbar {
+  display: none;
+}
+
+.lobbyGamesList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  flex: 1 1 auto;
+  width: 100%;
+  height: auto;
+  margin: calc(-1 * var(--gameCardDefaultMargin));
+}
+
+.verticalLayout {
+  grid-auto-flow: column;
+}
+
+.standardGameSizeCard,
+.wideGameSizeCard,
+.bigGameSizeCard,
+.verticalGameSizeCard {
+  margin: var(--gameCardDefaultMargin);
+}
+
+/* start of section for showing old wide/preview games functionality */
+
+.cardItem,
+.wideCardItem {
+  margin: var(--gameCardDefaultMargin);
+}
+
+.wideCardItem {
+  grid-column-start: span 2;
+}
+
+.wideCardItem:nth-child(even) {
+  grid-column-end: -1;
+}
+
+.firstGamePreview > .cardItem:first-child {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+/* end of section for showing old wide/preview games functionality */
+
+/* start of unique games-sizes */
+
+.wideGameSizeCard {
+  grid-column: span 2;
+}
+
+.bigGameSizeCard {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.verticalGameSizeCard {
+  grid-row: span 2;
+}
+/* end of unique games-sizes */
+
+/* below is polyfill for "aspect-ratio: 2.05 / 1" - "@supports not" doesn't work for some reason so just using polyfill */
+/* > div for game, > img for game skelet element */
+
+.wideGameSizeCard > div,
+.wideGameSizeCard > img,
+.wideCardItem > div,
+.wideCardItem > img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wideGameSizeCard::before,
+.wideCardItem::before {
+  content: '';
+  padding-top: 48.5%; /* formula -> ratio height / ratio width * 100 */
+  float: left;
+}
+
+.wideGameSizeCard::after,
+.wideCardItem::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+/* end of wideGame polyfill */
+
+/* General classes for making lots of rows. I removed rows_5 and further */
+
+.rows_1,
+.rows_2,
+.rows_3,
+.rows_4 {
+  grid-auto-rows: 0;
+}
+
+.rows_1 {
+  grid-template-rows: 1fr;
+}
+
+.rows_2 {
+  grid-template-rows: 1fr auto;
+}
+
+.rows_3 {
+  grid-template-rows: 1fr 1fr auto;
+}
+
+.rows_4 {
+  grid-template-rows: repeat(4, 1fr);
+}
+
+.scrollableWrapperGamesCards .lobbyGamesList {
+  grid-template-columns: repeat(12, var(--lobbyGameCardTotalSize));
+  grid-template-rows: var(--lobbyGameCardTotalSize) auto;
+}
+/* If gamesList should display all games, not just strict amount of cols */
+
+.scrollableWrapperGamesCards.fitColumnsAmountToGamesAmount .lobbyGamesList {
+  display: flex;
+}
+
+.scrollableWrapperGamesCards.fitColumnsAmountToGamesAmount
+  .lobbyGamesList
+  .standardGameSizeCard {
+  min-width: var(--lobbyGameCardSize);
+  max-width: var(--lobbyGameCardSize);
+}
+
+.scrollableWrapperGamesCards .rows_1 {
+  grid-template-rows: var(--lobbyGameCardTotalSize);
+}
+
+.scrollableWrapperGamesCards .rows_2 {
+  grid-template-rows: var(--lobbyGameCardTotalSize) auto;
+}
+
+.scrollableWrapperGamesCards .rows_3 {
+  grid-template-rows:
+    var(--lobbyGameCardTotalSize) var(--lobbyGameCardTotalSize)
+    auto;
+}
+
+.scrollableWrapperGamesCards .rows_4 {
+  grid-template-rows: repeat(4, var(--lobbyGameCardTotalSize));
+}
+
+@media screen and (min-width: 1752px) {
+
+  .lobbyGamesList {
+    grid-template-columns: repeat(8, 1fr);
+  }
+}
+@media screen and (max-width: 1751px) {
+
+  .lobbyGamesList {
+    grid-template-columns: repeat(7, 1fr);
+  }
+}
+@media screen and (max-width: 1384px) {
+
+  .lobbyGamesList {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+@media screen and (max-width: 1125px) {
+
+  .lobbyGamesList {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+@media screen and (max-width: 898px) {
+
+  .lobbyGamesList {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media screen and (max-width: 723px) {
+
+  .lobbyGamesList {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media screen and (max-width: 491px) {
+
+  .lobbyGamesList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width: 320px) {
+
+  .lobbyGamesList {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (--mobileTablet) {
+
+  :root {
+    --lobbyGameCardSize: 137px; /* desktop override */
+  }
+}

@@ -1,0 +1,40 @@
+.alternative {
+  justify-content: center;
+}
+
+.button {
+  width: 100%;
+}
+
+.divider {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid var(--line_color_3);
+}
+
+.divider::before {
+  margin-inline-end: var(--b-spacing-ms);
+}
+
+.divider::after {
+  margin-inline-start: var(--b-spacing-ms);
+}
+
+@media (--mobileTablet) {
+
+  .alternative {
+    flex-direction: column;
+    align-items: center;
+  }
+}

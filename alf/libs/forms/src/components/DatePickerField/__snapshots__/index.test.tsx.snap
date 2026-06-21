@@ -1,0 +1,56 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/DatePickerField should render with date 1`] = `
+<div>
+  <input
+    class="dateField"
+    date="Invalid Date"
+    error=""
+    format="yyyy/MM/DD"
+    label=""
+    maxdate="Invalid Date"
+    maxdatemessage="datePicker.error.dateAfterMaximalDate"
+    mindate="Invalid Date"
+    mindatemessage="datePicker.error.dateBeforeMinimalDate"
+    name="1980/05/23"
+    placeholder=""
+    rules="[object Object]"
+  />
+</div>
+`;
+
+exports[`forms/src/components/DatePickerField should render with label 1`] = `
+<div>
+  <input
+    class="dateField"
+    error=""
+    format="yyyy/MM/DD"
+    label="test"
+    maxdate="Invalid Date"
+    maxdatemessage="datePicker.error.dateAfterMaximalDate"
+    mindate="Invalid Date"
+    mindatemessage="datePicker.error.dateBeforeMinimalDate"
+    name=""
+    placeholder=""
+    rules="[object Object]"
+  />
+</div>
+`;
+
+exports[`forms/src/components/DatePickerField should render without props 1`] = `
+<div>
+  <input
+    class="dateField"
+    error=""
+    format="yyyy/MM/DD"
+    label=""
+    maxdate="Invalid Date"
+    maxdatemessage="datePicker.error.dateAfterMaximalDate"
+    mindate="Invalid Date"
+    mindatemessage="datePicker.error.dateBeforeMinimalDate"
+    name=""
+    placeholder=""
+    rules="[object Object]"
+  />
+</div>
+`;

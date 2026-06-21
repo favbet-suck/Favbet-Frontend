@@ -1,0 +1,18 @@
+.container {
+  background: var(--po_bg_body);
+}
+
+.overlayContent {
+  top: var(--b-spacing-ms);
+  left: var(--b-spacing-ms);
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+@media (--mobile) {
+
+  .overlayContent {
+    top: var(--b-spacing-m);
+    left: var(--b-spacing-m);
+  }
+}

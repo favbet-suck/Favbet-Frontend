@@ -1,0 +1,27 @@
+.link {
+  margin-bottom: var(--b-spacing-s);
+  opacity: 0.7;
+  color: var(--footer_txt_1);
+  font-size: var(--b-font-size-s);
+  font-weight: var(--b-font-weight-regular);
+}
+
+.link:hover {
+  opacity: 1;
+  color: var(--footer_txt_1);
+}
+
+@media (--mobileTablet) {
+
+  .link {
+    font-size: var(--b-font-size-l);
+  }
+}
+
+@media (--desktop) {
+
+  .link {
+    margin-bottom: 0;
+    font-size: var(--b-font-size-l);
+  }
+}

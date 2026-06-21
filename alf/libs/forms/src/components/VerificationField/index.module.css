@@ -1,0 +1,4 @@
+.button {
+  width: 160px;
+  margin-inline-start: var(--b-spacing-s);
+}

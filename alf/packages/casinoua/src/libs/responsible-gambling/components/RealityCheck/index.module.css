@@ -1,0 +1,43 @@
+.info {
+  max-width: 459px;
+  margin-bottom: var(--b-spacing-ms);
+  padding: var(--b-spacing-m);
+  border: 1px solid var(--po_line_1);
+  border-radius: var(--b-border-radius-s);
+  background: var(--po_bg_color_5);
+}
+
+.button {
+  max-width: calc(50% - 4px);
+  margin-top: var(--b-spacing-ms);
+}
+
+.saveButton {
+  margin-top: var(--b-spacing-ms);
+}
+
+.button + .button {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.formDisabled label,
+.formDisabled span {
+  opacity: 0.6;
+}
+
+.wrapper {
+  max-width: 459px;
+}
+
+.currencyClassName {
+  position: absolute;
+  right: var(--b-spacing-m);
+  margin-top: var(--b-spacing-s);
+  color: var(--input_txt_placeholder) !important;
+  font-size: var(--b-font-size-l);
+  font-weight: var(--b-font-weight-regular);
+}
+
+.inputClassName {
+  padding-inline-start: var(--b-spacing-m);
+}

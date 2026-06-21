@@ -1,0 +1,166 @@
+.numberText {
+  position: absolute;
+  z-index: 3;
+  bottom: -4px;
+  left: 0;
+  color: var(--body_color_1);
+  font-size: 100px;
+  font-weight: 900;
+  line-height: 0.8;
+  white-space: nowrap;
+  -webkit-text-stroke-width: 4px;
+  -webkit-text-stroke-color: var(--txt_color_1);
+}
+
+.cardWrapper {
+  position: relative;
+  width: 320px;
+  height: 112px;
+  margin-left: var(--b-spacing-ms);
+  padding: var(--b-spacing-m) var(--b-spacing-m) var(--b-spacing-m)
+    var(--b-spacing-ms);
+  overflow: hidden;
+  border-radius: var(--b-border-radius-l);
+  background: var(--bg_color_8);
+}
+
+.cardWrapper::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: var(--b-border-width-m);
+  background: var(--custom_bottom_gradient, transparent);
+}
+
+.winInfoWrapper {
+  gap: var(--b-spacing-xs);
+  z-index: 2;
+}
+
+.gameBlockWrapper {
+  position: relative;
+}
+
+.bg {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: 166px;
+  height: 141px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(51, 255, 255, 0.39) 0%,
+    rgba(31, 153, 153, 0) 100%
+  );
+  filter: blur(100px);
+}
+
+.gameName {
+  display: -webkit-box;
+  z-index: 2;
+  overflow: hidden;
+  font-size: var(--b-font-size-s);
+  text-overflow: ellipsis;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.playerText {
+  font-size: var(--b-font-size-s);
+}
+
+.amountText {
+  font-size: var(--b-font-size-xxl);
+}
+
+.currencyText {
+  font-size: var(--b-font-size-l);
+}
+
+.amountWrapper {
+  white-space: nowrap;
+}
+
+.top3GameWrapper {
+  z-index: 2;
+  width: 54px;
+  min-width: 54px;
+}
+
+.top3GameWrapper:hover {
+  cursor: pointer;
+}
+
+.coinsBg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+}
+
+@media (--desktopL) {
+
+  .wrapper {
+    width: 100%;
+  }
+
+  .winInfoWrapper {
+    gap: var(--b-spacing-s);
+  }
+
+  .gameName {
+    font-size: var(--b-font-size-m);
+  }
+
+  .playerText {
+    font-size: var(--b-font-size-m);
+  }
+
+  .amountText {
+    font-size: var(--b-font-size-xxxl);
+  }
+
+  .currencyText {
+    font-size: var(--b-font-size-xxl);
+  }
+
+  .cardWrapper {
+    width: 100%;
+    min-width: 410px;
+    max-width: 440px;
+    height: 190px;
+    padding: var(--b-spacing-m) var(--b-spacing-m) var(--b-spacing-m)
+      var(--b-spacing-xxl);
+  }
+
+  .numberText {
+    font-size: 150px;
+  }
+
+  .bg {
+    width: 380px;
+    height: 322px;
+  }
+
+  .top3GameWrapper {
+    width: 106px;
+    min-width: 106px;
+    margin-right: var(--b-spacing-s);
+  }
+}
+
+@media (--mobileS) {
+
+  .wrapper {
+    width: 100%;
+  }
+
+  .cardWrapper {
+    width: 100%;
+    min-width: unset;
+  }
+}

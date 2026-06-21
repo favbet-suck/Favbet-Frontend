@@ -1,0 +1,37 @@
+.wrapper {
+  justify-content: space-between;
+  padding: var(--b-spacing-m);
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--po_bg_color_2);
+  gap: var(--b-spacing-mxs);
+}
+
+.fieldWrap {
+  width: 340px;
+  height: 36px;
+}
+
+.submitButton {
+  width: fit-content;
+  margin-left: var(--b-spacing-mxs);
+}
+
+@media (--tabletS), (--mobile) {
+
+  .wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--b-spacing-s);
+    padding: var(--b-spacing-s);
+  }
+
+  .formContainer,
+  .fieldWrap,
+  .form {
+    width: 100%;
+  }
+
+  .submitButton {
+    margin-left: var(--b-spacing-s);
+  }
+}

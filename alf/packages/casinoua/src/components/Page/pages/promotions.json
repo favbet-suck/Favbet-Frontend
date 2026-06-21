@@ -1,0 +1,356 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "promotions",
+      "pageTitle": "promotions",
+      "pageTitleTranslation": "seo.promos.title",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/promos/promotions/"
+        },
+        {
+          "path": "/promos/tournaments/"
+        },
+        {
+          "path": "/promos/promotions/all/"
+        },
+        {
+          "path": "/promos/tournaments/all/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "305c362c-b166-4104-bdbf-da14209b3bf3",
+          "05f4fc63-15f4-4955-9914-01fa5c542167"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "305c362c-b166-4104-bdbf-da14209b3bf3": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "_id": "305c362c-b166-4104-bdbf-da14209b3bf3",
+        "category": "Promotions",
+        "title": "Promotions",
+        "config": {
+          "promotions": {
+            "enabled": true,
+            "placeholderImage": "/minio/list-promotions/template-promotion/casino-ua/img/nopromos.png",
+            "categories": [
+              {
+                "categoryNameTranslationKey": "content.promo.category.all",
+                "categoryName": "all",
+                "list": [
+                  {
+                    "itemId": "welcome_bonus",
+                    "userSegments": []
+                  },
+                  {
+                    "itemId": "non_stop_drops",
+                    "userSegments": []
+                  },
+                  {
+                    "itemId": "grand_holiday",
+                    "userSegments": []
+                  }
+                ],
+                "userSegments": []
+              }
+            ]
+          },
+          "bonuses": {
+            "enabled": false,
+            "placeholderImage": "/minio/list-promotions/template-promotion/casino-ua/img/nobonuses.png",
+            "categories": []
+          },
+          "tournaments": {
+            "enabled": false,
+            "placeholderImage": "/minio/list-promotions/template-promotion/casino-ua/img/notournaments.png",
+            "categories": [
+              {
+                "categoryNameTranslationKey": "content.all",
+                "categoryName": "all",
+                "list": [],
+                "userSegments": []
+              }
+            ]
+          }
+        },
+        "type": "promotions",
+        "id": "305c362c-b166-4104-bdbf-da14209b3bf3"
+      },
+      "05f4fc63-15f4-4955-9914-01fa5c542167": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "category": "Promotions",
+        "title": "Recently Completed Promotions",
+        "config": {
+          "promotions": {
+            "showRecentlyCompletedPromotions": true,
+            "list": [
+              {
+                "itemId": "non_stop_drops",
+                "userSegments": []
+              },
+              {
+                "itemId": "grand_holiday",
+                "userSegments": []
+              },
+              {
+                "itemId": "winning_spins"
+              },
+              {
+                "itemId": "dragons_luck",
+                "userSegments": []
+              }
+            ]
+          },
+          "tournaments": {
+            "showRecentlyCompletedPromotions": false,
+            "list": []
+          }
+        },
+        "type": "recently-completed-promotions",
+        "id": "05f4fc63-15f4-4955-9914-01fa5c542167",
+        "_id": "05f4fc63-15f4-4955-9914-01fa5c542167"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  },
+  "tablet": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "cefc5b6b-4be4-4742-a0f0-a8e1172b0cae",
+          "b4596ad5-99f1-4ca9-bb28-2dded48fd5e2"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "b4596ad5-99f1-4ca9-bb28-2dded48fd5e2": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "category": "Promotions",
+        "title": "Recently Completed Promotions",
+        "config": {
+          "promotions": {
+            "showRecentlyCompletedPromotions": true,
+            "list": [
+              {
+                "itemId": "non_stop_drops",
+                "userSegments": []
+              },
+              {
+                "itemId": "grand_holiday",
+                "userSegments": []
+              },
+              {
+                "itemId": "winning_spins"
+              },
+              {
+                "itemId": "dragons_luck",
+                "userSegments": []
+              }
+            ]
+          },
+          "tournaments": {
+            "showRecentlyCompletedPromotions": false,
+            "list": []
+          }
+        },
+        "type": "recently-completed-promotions",
+        "id": "b4596ad5-99f1-4ca9-bb28-2dded48fd5e2",
+        "_id": "b4596ad5-99f1-4ca9-bb28-2dded48fd5e2"
+      },
+      "cefc5b6b-4be4-4742-a0f0-a8e1172b0cae": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "category": "Promotions",
+        "title": "Promotions",
+        "config": {
+          "promotions": {
+            "enabled": true,
+            "placeholderImage": "/minio/list-promotions/template-promotion/casino-ua/img/nopromos.png",
+            "categories": [
+              {
+                "categoryNameTranslationKey": "content.promo.category.all",
+                "categoryName": "all",
+                "list": [
+                  {
+                    "itemId": "welcome_bonus",
+                    "userSegments": []
+                  },
+                  {
+                    "itemId": "non_stop_drops",
+                    "userSegments": []
+                  },
+                  {
+                    "itemId": "grand_holiday",
+                    "userSegments": []
+                  }
+                ],
+                "userSegments": []
+              }
+            ]
+          },
+          "bonuses": {
+            "enabled": false,
+            "placeholderImage": "/minio/list-promotions/template-promotion/casino-ua/img/nobonuses.png",
+            "categories": []
+          },
+          "tournaments": {
+            "enabled": false,
+            "placeholderImage": "/minio/list-promotions/template-promotion/casino-ua/img/notournaments.png",
+            "categories": [
+              {
+                "categoryNameTranslationKey": "content.all",
+                "categoryName": "all",
+                "list": [],
+                "userSegments": []
+              }
+            ]
+          }
+        },
+        "type": "promotions",
+        "id": "cefc5b6b-4be4-4742-a0f0-a8e1172b0cae",
+        "_id": "cefc5b6b-4be4-4742-a0f0-a8e1172b0cae"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "23aa9396-c2ac-44b1-bfad-0aff9e264d76",
+          "7511d06f-72d8-4a79-8840-b8e650bb4137"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "7511d06f-72d8-4a79-8840-b8e650bb4137": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "category": "Promotions",
+        "title": "Recently Completed Promotions",
+        "config": {
+          "promotions": {
+            "showRecentlyCompletedPromotions": true,
+            "list": [
+              {
+                "itemId": "non_stop_drops",
+                "userSegments": []
+              },
+              {
+                "itemId": "grand_holiday",
+                "userSegments": []
+              },
+              {
+                "itemId": "winning_spins"
+              },
+              {
+                "itemId": "dragons_luck",
+                "userSegments": []
+              }
+            ]
+          },
+          "tournaments": {
+            "showRecentlyCompletedPromotions": false,
+            "list": []
+          }
+        },
+        "type": "recently-completed-promotions",
+        "id": "7511d06f-72d8-4a79-8840-b8e650bb4137",
+        "_id": "7511d06f-72d8-4a79-8840-b8e650bb4137"
+      },
+      "23aa9396-c2ac-44b1-bfad-0aff9e264d76": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "category": "Promotions",
+        "title": "Promotions",
+        "config": {
+          "promotions": {
+            "enabled": true,
+            "placeholderImage": "/minio/list-promotions/template-promotion/casino-ua/img/nopromos.png",
+            "categories": [
+              {
+                "categoryNameTranslationKey": "content.promo.category.all",
+                "categoryName": "all",
+                "list": [
+                  {
+                    "itemId": "welcome_bonus",
+                    "userSegments": []
+                  },
+                  {
+                    "itemId": "non_stop_drops",
+                    "userSegments": []
+                  },
+                  {
+                    "itemId": "grand_holiday",
+                    "userSegments": []
+                  }
+                ],
+                "userSegments": []
+              }
+            ]
+          },
+          "bonuses": {
+            "enabled": false,
+            "placeholderImage": "/minio/list-promotions/template-promotion/casino-ua/img/nobonuses.png",
+            "categories": []
+          },
+          "tournaments": {
+            "enabled": false,
+            "placeholderImage": "/minio/list-promotions/template-promotion/casino-ua/img/notournaments.png",
+            "categories": [
+              {
+                "categoryNameTranslationKey": "content.all",
+                "categoryName": "all",
+                "list": [],
+                "userSegments": []
+              }
+            ]
+          }
+        },
+        "type": "promotions",
+        "id": "23aa9396-c2ac-44b1-bfad-0aff9e264d76",
+        "_id": "23aa9396-c2ac-44b1-bfad-0aff9e264d76"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  }
+}

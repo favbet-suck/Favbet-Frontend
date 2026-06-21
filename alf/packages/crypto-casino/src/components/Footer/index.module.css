@@ -1,0 +1,146 @@
+.footer {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: var(--b-spacing-m) 0 0;
+  background-color: var(--footer_bg_color_2);
+}
+
+.mobRowWrapper {
+  justify-content: space-between;
+  gap: var(--b-spacing-ms);
+}
+
+.infoMobile {
+  align-items: stretch;
+  width: 435px;
+  max-width: 100%;
+  height: fit-content;
+}
+
+.currencyExchangeWrapper {
+  display: none;
+}
+
+.onlyTablet {
+  display: none;
+}
+
+.onlyMobile {
+  display: flex;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+  width: 419px;
+  height: fit-content;
+  column-gap: var(--b-spacing-m);
+  row-gap: var(--b-spacing-ms);
+}
+
+.mobColumns {
+  display: grid;
+}
+
+.leftColumn,
+.rightColumn {
+  display: grid;
+}
+
+.leftColumn > *:last-child,
+.rightColumn > *:last-child {
+  grid-row: 2;
+  height: fit-content;
+}
+
+@media (--tabletM) {
+
+  .footer {
+    padding-top: var(--b-spacing-ms);
+  }
+
+  .mobRowWrapper {
+    gap: var(--b-spacing-xxl);
+  }
+
+  .leftColumn,
+  .rightColumn {
+    column-gap: var(--b-spacing-xxl);
+  }
+
+  .rightColumn {
+    order: -1;
+  }
+
+  .mobColumns {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 80px;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .currencyExchangeWrapper {
+    display: block;
+  }
+
+  .infoMobile {
+    padding-block: var(--b-spacing-m);
+  }
+}
+
+@media (--desktop) {
+
+  .footer {
+    margin-bottom: 0;
+    padding-top: var(--b-spacing-ms);
+  }
+
+  .sectionWrapper {
+    padding: var(--b-spacing-lg) var(--b-spacing-l);
+  }
+
+  .rowWrapper {
+    flex-direction: row;
+    gap: var(--b-spacing-m);
+  }
+}
+
+@media (--desktopL) {
+
+  .info {
+    column-gap: var(--b-spacing-xxl);
+  }
+}
+
+@media (--mobile) {
+
+  .infoMobile {
+    padding-bottom: 0;
+  }
+}
+
+@media (width >= 420px) {
+
+  .onlyMobile {
+    display: none;
+  }
+
+  .onlyTablet {
+    display: flex;
+  }
+}
+
+@media (--desktop) and (max-width: 1330px) {
+
+  .rowWrapper {
+    flex-direction: column;
+    row-gap: var(--b-spacing-xxl);
+  }
+
+  .info {
+    width: 100%;
+  }
+}

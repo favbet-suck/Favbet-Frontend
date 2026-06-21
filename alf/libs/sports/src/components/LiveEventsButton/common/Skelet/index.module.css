@@ -1,0 +1,42 @@
+.skeletWrapper {
+  width: 100%;
+  padding: var(--b-spacing-m) var(--b-spacing-s) var(--b-spacing-s);
+}
+
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.skelet {
+  animation: skeletShimmer 2s both infinite linear;
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 18%,
+      var(--line_skeleton_2) 33%
+    );
+  background-size: 700px 284px;
+}
+
+.skeletBlock {
+  width: 100%;
+  max-width: 360px;
+  height: 48px;
+  border-radius: var(--sports-menu-border-radius, 0);
+}
+
+@media (--desktop) {
+
+  .skeletWrapper {
+    padding-top: var(--b-spacing-ms);
+    padding-bottom: var(--b-spacing-ms);
+  }
+}

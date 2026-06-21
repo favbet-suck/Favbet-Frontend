@@ -1,0 +1,8 @@
+.backHeader {
+  height: 40px;
+}
+
+.emptyStateText {
+  padding: 0 var(--b-spacing-s);
+  text-align: center;
+}

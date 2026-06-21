@@ -1,0 +1,178 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true,
+      "routes": [
+        {
+          "path": "/personal-office/balance/deposits-history/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "transactions-history-deposits"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "sw-deposit",
+              "link": "/personal-office/balance/sw-deposit"
+            },
+            {
+              "title": "sw-withdraw",
+              "link": "/personal-office/balance/sw-withdraw"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/deposits-history"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/withdrawals-history"
+            }
+          ]
+        }
+      },
+      "transactions-history-deposits": {
+        "type": "transactions-history",
+        "config": {
+          "type": "deposit",
+          "transactionHistory": {
+            "columns": [
+              "status",
+              "date",
+              "wallet",
+              "details",
+              "amount",
+              "id"
+            ],
+            "filterFields": [
+              "status",
+              "dateOptionId",
+              "wallet",
+              "amount"
+            ]
+          },
+          "dataFields": [
+            "status",
+            "date",
+            "wallet",
+            "details",
+            "amount",
+            "id"
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "transactions-history-deposits"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "sw-deposit",
+              "link": "/personal-office/balance/sw-deposit"
+            },
+            {
+              "title": "sw-withdraw",
+              "link": "/personal-office/balance/sw-withdraw"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/deposits-history"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/withdrawals-history"
+            }
+          ]
+        }
+      },
+      "transactions-history-deposits": {
+        "type": "transactions-history",
+        "config": {
+          "type": "deposit",
+          "transactionHistory": {
+            "columns": [
+              "status",
+              "date",
+              "wallet",
+              "details",
+              "amount",
+              "id"
+            ],
+            "filterFields": [
+              "status",
+              "dateOptionId",
+              "wallet",
+              "amount"
+            ]
+          },
+          "dataFields": [
+            "status",
+            "date",
+            "wallet",
+            "details",
+            "amount",
+            "id"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+.submitButton {
+  max-width: 448px;
+  margin-top: var(--b-spacing-m);
+}
+
+.cvvLabelClassName {
+  position: absolute;
+  z-index: 1;
+  top: var(--b-spacing-s);
+  left: var(--b-spacing-s);
+  line-height: var(--b-font-size-xxl);
+  cursor: text;
+}
+
+.inputCVV {
+  -webkit-text-security: disc;
+}
+
+.inputCVV::placeholder {
+  opacity: 0;
+}
+
+.inputCVV::-webkit-input-placeholder {
+  opacity: 0;
+}
+
+.inputCVV::-moz-placeholder {
+  opacity: 0;
+}
+
+.inputCVV:-ms-input-placeholder {
+  opacity: 0;
+}
+
+.inputCVV:not(:placeholder-shown) + .cvvLabelClassName {
+  display: none;
+}
+
+.fieldWrapperS {
+  max-width: 448px;
+  margin-top: var(--b-spacing-s);
+}
+
+.shortFieldWrapper {
+  width: 60px;
+  max-width: 60px;
+}
+
+.rowContainer {
+  gap: var(--b-spacing-s);
+  align-items: start;
+}
+
+.labelClassName {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.modalFormWrapper {
+  width: 100%;
+  margin-top: var(--b-spacing-m);
+}
+
+.content {
+  width: 100%;
+}

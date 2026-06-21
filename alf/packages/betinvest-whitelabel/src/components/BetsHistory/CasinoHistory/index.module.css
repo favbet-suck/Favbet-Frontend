@@ -1,0 +1,137 @@
+.title {
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.filterClassName {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin-bottom: var(--b-spacing-m);
+  padding: 0;
+}
+
+.filterClassName > div {
+  max-width: 100%;
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+}
+
+.label {
+  padding: var(--b-spacing-xxs);
+  background: var(--tag_bg_1);
+  font-weight: var(--b-font-weight-regular);
+  text-transform: none;
+}
+
+.header {
+  min-height: 38px;
+  padding: 0 var(--b-spacing-m);
+  border-bottom: 2px solid var(--po_bg_body) !important;
+  border-radius: var(--b-border-radius-s) var(--b-border-radius-s) 0 0;
+  background: var(--po_bg_color_5) !important;
+}
+
+.customGameResultWrapper {
+  overflow: hidden;
+  border-radius: var(--b-border-radius-xl);
+  background-color: var(--po_bg_card);
+}
+
+.moreBets {
+  border-top: var(--b-border-width-xs) solid var(--po_line_1) !important;
+  border-radius: 0 0 var(--b-border-radius-s) var(--b-border-radius-s) !important;
+}
+
+.customFont {
+  font-size: var(--b-font-size-xs);
+}
+
+.betsCasinoWrapperClass {
+  padding: var(--b-spacing-m) !important;
+}
+
+.betsCasinoFilterClass {
+  padding: 0 !important;
+}
+
+.casinoHistoryHeaderDate {
+  font-size: var(--b-font-size-xs);
+}
+
+.customContainerItem {
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1) !important;
+}
+
+.customLabelWrapper {
+  gap: var(--b-spacing-xs);
+}
+
+.dateWidth {
+  min-width: auto;
+}
+
+.currencySelect {
+  padding: 0 var(--b-spacing-ms) 0 var(--b-spacing-s);
+  border: var(--b-border-width-xs) solid var(--input_border_color_1);
+  border-radius: var(--b-border-radius-custom, var(--b-border-radius-xs));
+  background-color: var(--input_bg_color_1);
+}
+
+.currencySelect > * {
+  border: none;
+  border-radius: unset;
+}
+
+.filterButton {
+  margin-bottom: var(--b-spacing-m) !important;
+  font-size: var(--b-font-size-s);
+}
+
+.applyBtn {
+  margin: 0;
+}
+
+@media (--tablet), (--desktop) {
+
+  .filterClassName {
+    grid-template-columns: repeat(3, 1fr) 168px;
+    max-width: 100%;
+  }
+
+  .currencySelect {
+    padding: 0;
+  }
+
+  .applyBtn {
+    margin: var(--b-spacing-s) 0;
+  }
+}
+
+@media (--tablet) {
+
+  .filterClassName {
+    align-items: flex-end;
+  }
+
+  .filterClassName > div {
+    margin: 0 var(--b-spacing-s);
+  }
+}
+
+@media (--desktop) {
+
+  .filterClassName {
+    margin-bottom: 0;
+  }
+
+  .casinoHistoryClass {
+    margin-top: var(--b-spacing-m) !important;
+  }
+
+  .betsCasinoWrapperClass {
+    padding: var(--b-spacing-m) 0 0 0 !important;
+  }
+}

@@ -1,0 +1,39 @@
+.link {
+  cursor: pointer;
+}
+
+.labelClassName {
+  color: var(--txt-color-1) !important;
+}
+
+.checkboxRootClassName {
+  align-items: flex-start;
+}
+
+.email {
+  margin-top: 0;
+}
+
+.currencyInfo {
+  padding-inline-start: 0;
+}
+
+.haveAnAccount {
+  margin-top: var(--b-spacing-s);
+}
+
+.hidden {
+  display: none;
+}
+
+.rulesListWrapper {
+  margin-top: var(--b-spacing-s);
+}
+
+.label {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.phoneFlag {
+  padding-inline-start: var(--b-spacing-m);
+}

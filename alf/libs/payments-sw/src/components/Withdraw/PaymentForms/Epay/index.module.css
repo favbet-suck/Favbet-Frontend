@@ -1,0 +1,40 @@
+.wrapperForm {
+  width: 448px;
+  margin-top: var(--b-spacing-m);
+}
+
+.submitButton {
+  margin-top: var(--b-spacing-m);
+}
+
+.inputWrapper {
+  margin-top: var(--b-spacing-m);
+}
+
+.autoAmountButton {
+  margin-top: var(--b-spacing-m);
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.hintClassName {
+  font-size: var(--b-font-size-s);
+}
+
+.dropDownIcon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.link {
+  text-decoration: underline;
+}
+
+.link:hover {
+  text-decoration: none;
+}
+
+@media (--mobileTablet) {
+
+  .wrapperForm {
+    width: 100%;
+  }
+}

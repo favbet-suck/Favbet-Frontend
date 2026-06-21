@@ -1,0 +1,22 @@
+.infoMessage {
+  max-width: 456px;
+}
+
+.infoMessage p:first-child {
+  margin-top: 0;
+}
+
+.infoMessageColor {
+  color: var(--info-message-color, var(--po_txt_color_3));
+}
+
+.iconWrap {
+  flex-shrink: 0;
+  margin-inline-end: var(--b-spacing-s);
+}
+
+@media (--mobile) {
+  .iconWrap {
+    display: none;
+  }
+}

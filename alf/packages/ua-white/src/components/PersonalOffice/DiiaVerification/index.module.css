@@ -1,0 +1,13 @@
+.wrapper {
+  margin: 56px 0;
+}
+
+.qrCodeWrapper {
+  margin-top: var(--b-spacing-m);
+  padding: 2px;
+  background-color: #fff;
+}
+
+.expired {
+  opacity: 0.1;
+}

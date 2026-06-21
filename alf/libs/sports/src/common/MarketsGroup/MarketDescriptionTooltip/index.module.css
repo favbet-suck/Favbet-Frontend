@@ -1,0 +1,23 @@
+.root {
+  position: relative;
+}
+
+.tooltip {
+  position: absolute;
+  z-index: 1;
+  top: calc(var(--b-spacing-xxs) - 1px);
+  left: var(--b-spacing-xs);
+  width: 500px;
+  max-width: calc(100% - 2 * var(--b-spacing-xs));
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--po_bg_card);
+  box-shadow: var(--b-box-shadow-1);
+  white-space: pre-line;
+}
+
+@media (--mobile) {
+
+  .tooltip {
+    width: 100vw;
+  }
+}

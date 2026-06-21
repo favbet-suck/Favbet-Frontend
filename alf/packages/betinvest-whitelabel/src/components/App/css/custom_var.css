@@ -1,0 +1,150 @@
+.betinvest_light {
+  --b-font-size-xxs: 7px;
+  --b-font-size-xs: 9px;
+  --b-font-size-s: 11px;
+  --b-font-size-m: 13px;
+  --b-font-size-l: 15px;
+  --b-font-size-xl: 17px;
+  --b-font-size-xxl: 23px;
+  --b-font-size-xxxl: 31px;
+  --b-font-size-xxxxl: 39px;
+  --b-font-size-xxxxxl: 59px;
+
+  --b-spacing-xxxs: 1px;
+  --b-border-radius-custom: var(--b-border-radius-xl);
+
+  --b-border-radius-custom-button: var(--b-border-radius-xl);
+
+  --b-border-radius-3xl: 20px;
+  --alert-notification-border-radius: var(--b-border-radius-xl);
+
+  --custom_bottom_gradient: radial-gradient(
+    50% 50% at 50% 50%,
+    rgb(225, 236, 236) 0%,
+    rgba(51, 255, 255, 0) 100%
+  ) !important;
+
+  --b-font-weight-semibold: 500 !important;
+
+  --b-spacing-custom: 6px;
+
+  --po_userId_color: #999999; /* FIX IT */
+  --navbar-height: calc(var(--isNavBarEnabled) * 60px);
+
+  --input-active-border-width: var(--b-border-width-xs);
+  --input-s-spasing: var(--b-spacing-m);
+  --input-icon-spasing-s: var(--b-spacing-s);
+  --input-spacing-partner: var(--b-spacing-s) var(--b-spacing-m);
+
+  --phone-search-active-border-width: var(--b-border-width-xs);
+  --phone-search-input-gap: var(--b-spacing-s);
+  --phone-search-flag-gap: var(--b-spacing-s);
+  --phone-search-flag-padding-start: var(--b-spacing-m);
+  --phone-search-flag-padding-end: 0;
+
+  --change-phone-margin-bottom: var(--b-spacing-m);
+
+  --button-line-height: none !important;
+  --button-letter-spacing: 0.5px;
+
+  --button-m-font-size: var(--b-font-size-s);
+  --button-s-font-size: var(--b-font-size-s);
+
+  --a-text-weight-xbold: 900;
+
+  --date-picker-modal-shadow: 0px 24px 250px 0px rgba(226, 112, 14, 0.3);
+  --date-picker-modal-overlay: rgba(0, 0, 0, 0.4);
+  --date-picker-modal-overlay-background-filter: 2px;
+  --date_picker_title_font_size: 26px;
+  --data-picker-border-radius-custom: var(--b-border-radius-xl);
+  --date-picker-modal-border-radius: var(--b-border-radius-xl);
+  --date-picker-modal-ok-button-radius: var(--b-border-radius-xl);
+  --date-picker-modal-cancel-button-color: var(--btn_quaternary_color_3);
+  --date-picker-modal-calendar-day-picker-color: var(--txt_color_1);
+  --date-picker-modal-calendar-weekly-color: var(--txt_color_3);
+  --date-picker-modal-calendar-header-month-color: var(--txt_color_4);
+  --date-picker-modal-calendar-buttons-padding: var(--b-spacing-s)
+    var(--b-spacing-m) var(--b-spacing-s);
+
+  --checkbox-width-s: 16px;
+  --checkbox-height-s: 16px;
+
+  --partner_toggle_width: 50px;
+
+  --select-input-option-padding: var(--b-spacing-m);
+  --select-trigger-border-radius: var(--b-border-radius-xl);
+  --select-content-border-radius: var(--b-border-radius-xl);
+  --select-content-border: 1px solid var(--line_color_1);
+  --select-content-position-top: var(--b-spacing-xs);
+  --select-trigger-padding: var(--b-spacing-mxxs) var(--b-spacing-m);
+  --select-trigger-content-title-size: var(--b-font-size-m);
+  --select-trigger-icon-space: var(--b-spacing-m);
+
+  --logo-desktop-tablet-max-height: 24px;
+  --logo-mobile-max-height: 32px;
+  --logo-mobile-s-max-height: 32px;
+
+  --logo-desktop-tablet-max-width: 183px;
+  --logo-mobile-max-width: 32px;
+  --logo-mobile-s-max-width: 32px;
+
+  --no-data-title-font-weight: var(--b-font-weight-black);
+
+  --password-recovery-button-cancel-margin-top: var(--b-spacing-m);
+
+  --welcome-pack-select-padding: var(--b-spacing-s) var(--b-spacing-m);
+  --welcome-pack-select-border-radius: var(--b-border-radius-xl);
+  --radio-label-padding: var(--b-spacing-s);
+
+  --fixed-buttons-padding: var(--b-spacing-m);
+
+  --settings-padding: var(--b-spacing-ms) var(--b-spacing-m);
+  --settings-wrapper-margin: var(--b-spacing-ms);
+
+  --personal-office-columns-padding: var(--b-spacing-m);
+  --personal-office-wrapper-border-width: 0;
+  --personal-office-wrapper-padding-desktop: 0;
+  --personal-office-columns-gap: var(--b-spacing-m);
+
+  --user-menu-item-count-radius: var(--b-border-radius-s);
+  --user-menu-item-radius: var(--b-border-radius-xl);
+  --user-menu-item-text-copy-size: var(--b-font-size-l);
+  --user-menu-radius: 0px 0px var(--b-border-radius-xl)
+    var(--b-border-radius-xl);
+  --user-menu-padding: var(--b-spacing-m) var(--b-spacing-s);
+  --user-menu-log-out-wrapper: 0;
+
+  --notifications-empty-text-color: var(--po_txt_color_4);
+  --notifications-empty-title-font-size: var(--b-font-size-xl);
+
+  --limits-gap: var(--b-spacing-m);
+
+  --bonus-popup-background: var(--popup_bg);
+  --bonus-popup-padding: var(--b-spacing-l) var(--b-spacing-ms);
+  --bonus-popup-radius: var(--b-border-radius-xl);
+  --bonus-popup-shadow: 0px 24px 250px 0px rgba(226, 112, 14, 0.3);
+  --bonus-popup-image-size: 80px;
+  --bonus-popup-button-margin: 0;
+
+  --confirm-modal-gap: var(--b-spacing-m);
+  --confirm-modal-shadow: 0px 24px 250px 0px rgba(226, 112, 14, 0.3);
+  --confirm-modal-radius: var(--b-border-radius-xl);
+  --confirm-modal-mobile-radius: var(--b-border-radius-xl);
+
+  --email-confirm-height: calc(100% - var(--b-spacing-xxl));
+  --email-confirm-padding: var(--b-spacing-xxxl) var(--b-spacing-l);
+
+  --banner-swiper-padding-bottom: var(--b-spacing-s);
+  --banner-swiper-background-color: var(--body_color_1);
+  --banner-swiper-border-radius: var(--b-border-radius-xxl);
+
+  --promo-categories-margin: 0 var(--b-spacing-s);
+  --promo-categories-text-padding: var(--b-spacing-s);
+  --promo-categories-border-bottom: var(--b-border-width-m) solid transparent;
+
+  --promo-empty-padding: var(--b-spacing-l);
+
+  --bottom-popup-shadow: 0px 24px 250px 0px rgba(226, 112, 14, 0.3);
+  --bottom-popup-border-radius: var(--b-border-radius-xl)
+    var(--b-border-radius-xl) 0 0;
+}

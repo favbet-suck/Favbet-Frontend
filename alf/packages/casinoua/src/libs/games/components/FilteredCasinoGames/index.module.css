@@ -1,0 +1,49 @@
+.pageWrapper {
+  height: 100%;
+  min-height: 520px;
+}
+
+.ray {
+  position: absolute;
+  bottom: 0;
+  width: 325px;
+  height: 250px;
+}
+
+@media (--tablet) {
+
+  .ray {
+    width: auto;
+    height: 40%;
+  }
+}
+
+@media (--desktop) and (min-height: 500px) and (max-height: 800px) {
+
+  .ray {
+    width: 25%;
+    height: auto;
+  }
+}
+
+@media (--desktop) {
+
+  .ray {
+    width: 22%;
+    max-width: 280px;
+    height: auto;
+  }
+
+  .pageWrapper {
+    height: 100%;
+    min-height: 450px;
+  }
+
+  .withSupport {
+    padding: var(--b-spacing-xxl) var(--b-spacing-m) 0;
+  }
+
+  .starsWrapper {
+    width: calc(97vw - 206px - var(--b-spacing-m) - var(--b-spacing-m));
+  }
+}

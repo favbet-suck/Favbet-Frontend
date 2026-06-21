@@ -1,0 +1,10 @@
+.itemContainer {
+  width: 100%;
+  padding: 10px;
+  background-color: var(--header_balance_bg);
+}
+
+.itemImg {
+  width: 24px;
+  height: 24px;
+}

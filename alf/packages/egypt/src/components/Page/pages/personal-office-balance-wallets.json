@@ -1,0 +1,96 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["user"],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        ["personal-office-menu-1"],
+        ["page-title-1", "page-submenu-1", "wallets-1"]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "wallets-1": {
+        "type": "wallets"
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "wallets",
+              "link": "/personal-office/balance/wallets"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/deposits-history"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/withdrawals-history"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [["page-title-3", "page-submenu-3", "wallets-3"]]
+    },
+    "components": {
+      "wallets-3": {
+        "type": "wallets"
+      },
+      "page-title-3": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-3": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "wallets",
+              "link": "/personal-office/balance/wallets"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/deposits-history"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/withdrawals-history"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+.newPasswordWrapper {
+  margin-top: var(--b-spacing-m);
+}
+
+.halfWidth {
+  width: calc(50% - var(--b-spacing-m));
+}
+
+.formGroupHorizontal {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--b-spacing-m);
+}
+
+.formGroupSqueezed {
+  position: relative;
+  width: 300px;
+  margin: 0 auto;
+}
+
+.submitButton {
+  margin-top: var(--b-spacing-ms);
+}
+
+.captcha {
+  margin: var(--b-spacing-m) 0;
+  border-radius: var(--b-border-radius-xs);
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+.captchaLabel {
+  margin-top: var(--b-spacing-m);
+  color: var(--txt_color_3);
+  font-size: var(--b-font-size-m);
+}
+
+.errorWrap {
+  margin-top: var(--b-spacing-l);
+}
+
+.error {
+  color: var(--state_error);
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-regular);
+}
+
+.submitButton:disabled {
+  opacity: var(--opacityDisabled);
+  cursor: not-allowed;
+}

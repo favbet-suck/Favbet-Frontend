@@ -1,0 +1,46 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "responsibleGaming.head.title"
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "content-block-1"
+        ]
+      ]
+    },
+    "components": {
+      "content-block-1": {
+        "type": "html-snippet",
+        "config": {
+          "id": "responsible-gaming",
+          "title": "contentPage.title.responsible-gaming"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "content-block-1"
+        ]
+      ]
+    },
+    "components": {
+      "content-block-1": {
+        "type": "html-snippet",
+        "config": {
+          "id": "responsible-gaming",
+          "title": "contentPage.title.responsible-gaming"
+        }
+      }
+    }
+  }
+}

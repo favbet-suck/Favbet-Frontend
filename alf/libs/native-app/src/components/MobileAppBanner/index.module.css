@@ -1,0 +1,61 @@
+.container {
+  height: 60px;
+  margin-top: -60px;
+  transition: margin-top 1s;
+  background-color: var(--bg_color_6);
+}
+
+.containerForImg {
+  height: 175px;
+  margin-top: -175px;
+  transition: margin-top 1.5s;
+}
+
+.show,
+.showNew {
+  margin-top: 0;
+}
+
+.installButton,
+.installButtonNew {
+  min-width: 110px;
+}
+
+.newCloseBtn {
+  position: absolute;
+  top: 8px;
+  right: 16px;
+}
+
+.installButtonNew {
+  position: absolute;
+  bottom: 30px;
+  left: 15px;
+}
+
+.textBanner {
+  position: absolute;
+  scale: 0.8;
+  top: 15px;
+  left: 0;
+}
+
+.fsBonus {
+  align-items: center;
+  justify-content: center;
+  padding: var(--b-spacing-xs);
+  background: var(--bg_color_6);
+  gap: var(--b-spacing-s);
+}
+
+@media (--tablet) {
+
+  .installButtonNew {
+    left: 55px;
+  }
+
+  .textBanner {
+    left: 55px;
+    scale: 1;
+  }
+}

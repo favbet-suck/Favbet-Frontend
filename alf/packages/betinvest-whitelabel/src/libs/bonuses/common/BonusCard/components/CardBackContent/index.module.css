@@ -1,0 +1,58 @@
+.wrapper {
+  width: 100%;
+  height: 100%;
+  padding: var(--b-spacing-m);
+  border-radius: var(--b-border-radius-l);
+}
+
+.wrapper_blue,
+.wrapper_green,
+.wrapper_orange {
+  border: var(--b-border-width-xs) solid var(--tag_bg_1);
+}
+
+.wrapperBg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--b-border-radius-l);
+  opacity: 0.8;
+  background: var(--po_bg_card);
+}
+
+.content {
+  width: 100%;
+  height: 100%;
+}
+
+.contentTop,
+.contentBottom {
+  width: 100%;
+}
+
+.wagerTimer {
+  width: 100%;
+  margin-bottom: var(--b-spacing-m);
+}
+
+.wagerTimer_expired,
+.wagerTimer_completed,
+.wagerTimer_canceled,
+.wagerTimer_completedBS {
+  opacity: 0.5;
+}
+
+.bonusDetails {
+  margin: 0;
+  padding-top: var(--b-spacing-s);
+}
+
+.title {
+  width: 90%;
+  margin-bottom: var(--b-spacing-xs);
+  font-weight: var(--b-font-weight-bold);
+}

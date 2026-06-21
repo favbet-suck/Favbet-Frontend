@@ -1,0 +1,21 @@
+.text {
+  text-align: center;
+}
+
+.wrapper {
+  width: 100%;
+  padding-bottom: var(--b-spacing-xl);
+}
+
+.submitButton {
+  width: 100%;
+}
+
+.wrapperButton {
+  width: 100%;
+}
+
+.icon {
+  margin-top: var(--b-spacing-xl);
+  margin-bottom: var(--b-spacing-s);
+}

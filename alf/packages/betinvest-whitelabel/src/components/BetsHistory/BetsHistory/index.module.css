@@ -1,0 +1,128 @@
+.betsSportFilter {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin-bottom: var(--b-spacing-m);
+  padding: 0;
+}
+
+.betsSportFilter > div {
+  max-width: 100%;
+}
+
+.betsSportWrapper {
+  padding: var(--b-spacing-m) !important;
+}
+
+.betsSportHistory {
+  margin: 0 !important;
+}
+
+.betsSportHistoryEmpty {
+  height: 100%;
+}
+
+.betSportMoreEventsButton {
+  border-radius: 0 !important;
+}
+
+.betSportItemContainer {
+  overflow: hidden;
+  border-radius: 12px !important;
+}
+
+.betSportDetailsButton {
+  border: var(--b-border-width-xs) solid var(--btn_primary_border_color_4);
+  border-radius: var(--b-border-radius-xl) !important;
+  background: var(--btn_primary_bg_color_4) !important;
+}
+
+.betSportCashoutBigWrapper {
+  margin-right: var(--b-spacing-s) !important;
+}
+
+.betSportDate {
+  font-size: var(--b-font-size-xs) !important;
+}
+
+.betSportCopyText {
+  font-size: var(--b-font-size-xs) !important;
+}
+
+.betSportCopyIcon {
+  width: 12px !important;
+  height: 12px !important;
+}
+
+.betSportTopInfo {
+  align-items: center;
+  margin: var(--b-spacing-xs) 0 !important;
+}
+
+.betSportCopyTextWrapper {
+  gap: var(--b-spacing-xs) !important;
+}
+
+.betSportText,
+.betSportTitle {
+  text-transform: none !important;
+}
+
+.betSportText {
+  font-size: var(--b-font-size-s) !important;
+}
+
+.betSportInfoRow {
+  margin: 0 0 var(--b-spacing-s) !important;
+  padding: var(--b-spacing-s) 0 !important;
+}
+
+.betsSportFilterButton {
+  margin-bottom: var(--b-spacing-m) !important;
+  font-size: var(--b-font-size-s);
+}
+
+.betsSportFilterContainer {
+  padding: 0 !important;
+}
+
+.betsSportApplyBtn {
+  margin: 0;
+}
+
+@media (--tablet), (--desktop) {
+
+  .betsSportFilter {
+    grid-template-columns: repeat(3, 1fr) 168px;
+    max-width: 100%;
+  }
+
+  .betsSportApplyBtn {
+    margin: var(--b-spacing-s) 0;
+  }
+
+  .betsSportFilterContainer {
+    padding: 0 0 var(--b-spacing-mxxs) !important;
+  }
+}
+
+@media (--tablet) {
+
+  .betsSportFilter {
+    align-items: flex-end;
+  }
+
+  .betsSportFilter > div {
+    margin: 0 var(--b-spacing-s);
+  }
+}
+
+@media (--desktop) {
+
+  .betsSportFilter {
+    margin-bottom: 0;
+  }
+
+  .betsSportWrapper {
+    padding: var(--b-spacing-m) 0 0 0 !important;
+  }
+}

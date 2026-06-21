@@ -1,0 +1,32 @@
+.wrapper {
+  width: 100%;
+  margin-bottom: var(--b-spacing-m);
+}
+
+.header {
+  min-height: 34px;
+  padding: var(--b-spacing-xxs) var(--b-spacing-m) var(--b-spacing-s);
+  background: var(--header_bg_color_1);
+}
+
+.backIconWrapper {
+  margin-right: var(--b-spacing-s);
+}
+
+.backIcon {
+  cursor: pointer;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-s);
+    border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+  }
+
+  .header {
+    height: auto;
+    padding: 0;
+    background: none;
+  }
+}

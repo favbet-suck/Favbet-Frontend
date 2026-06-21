@@ -1,0 +1,64 @@
+.takePartBtnWrapper {
+  width: 240px;
+}
+
+.takePartBtn {
+  justify-content: center !important;
+}
+
+.takePartBtn svg {
+  display: none;
+}
+
+.button {
+  width: 100%;
+}
+
+.leaderboardWrapper {
+  width: 250px;
+}
+
+@media (--desktop), (--tabletM) {
+
+  .qualificationProgressWrapper {
+    min-width: 260px;
+  }
+
+  .leaderboardWrapper {
+    min-width: 230px;
+  }
+}
+
+@media (--tabletS), (--mobile) {
+
+  .qualificationProgressWrapper {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .leaderboardWrapper {
+    width: 100%;
+  }
+}
+
+/* these breakpoints are independent of variables. They are simply selected to content display beautifully */
+@media screen and (max-width: 1300px) {
+
+  .takePartBtnWrapper {
+    width: 215px;
+  }
+}
+
+@media screen and (max-width: 1150px) {
+
+  .takePartBtnWrapper {
+    width: 250px;
+  }
+}
+
+@media (--tabletS), (--mobile) {
+
+  .takePartBtnWrapper {
+    width: 100%;
+  }
+}

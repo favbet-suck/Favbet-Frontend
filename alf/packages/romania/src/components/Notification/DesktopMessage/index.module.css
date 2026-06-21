@@ -1,0 +1,4 @@
+.link {
+  margin-inline-start: var(--b-spacing-m);
+  font-weight: var(--b-font-weight-bold);
+}

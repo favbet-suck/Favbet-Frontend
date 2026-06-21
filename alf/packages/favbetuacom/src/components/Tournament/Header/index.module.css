@@ -1,0 +1,26 @@
+.prizeContainer {
+  border: 1px solid var(--line_txt_1);
+  border-radius: 100px;
+  background: var(--bg_color_2);
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.prizeSize {
+  font-size: var(--b-font-size-xxl);
+}
+
+.title {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+@media (--mobile) {
+
+  .title {
+    margin-bottom: var(--b-spacing-s);
+    text-align: center;
+  }
+
+  .titleWrapper {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,203 @@
+.footerWrapper {
+  width: 100%;
+  background-color: var(--footer_bg_color_1);
+}
+
+.footerInformation {
+  width: 100%;
+}
+
+.mobileFooter {
+  padding: var(--b-spacing-ms) var(--b-spacing-m);
+}
+
+.desktopFooter {
+  display: none;
+  padding: var(--b-spacing-l);
+}
+
+.breadCrumbsWrapper {
+  padding-left: var(--b-spacing-l);
+}
+
+.firstRowMob {
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  gap: var(--b-spacing-ms);
+}
+
+.firstRowDesktop {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.secondRowMob {
+  flex-direction: column;
+  justify-content: space-between;
+  padding: var(--b-spacing-ms) 0 0 0;
+}
+
+.secondRowDesktop {
+  flex-direction: column;
+  justify-content: space-between;
+  padding: var(--b-spacing-ms) 0 0 0;
+}
+
+.paymentMethods {
+  flex-direction: column;
+  align-items: center;
+  row-gap: var(--b-spacing-ms);
+}
+
+.socialMediaMobileM {
+  display: none;
+}
+
+.socialMediaTabletM {
+  display: none;
+}
+
+.supportInformationMobileM {
+  display: none;
+}
+
+.informationMobileM {
+  display: none;
+}
+
+.mediaAndSupport {
+  align-items: center;
+}
+
+.languageSelectWrapper {
+  margin-block-start: var(--b-spacing-xl);
+}
+
+@media (min-width: 481px) {
+
+  .gambleAware {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .supportInformationMobileS {
+    display: none;
+  }
+
+  .mediaAndSupport {
+    align-items: flex-start;
+  }
+
+  .informationMobileM {
+    display: flex;
+    flex-grow: 1;
+    justify-content: flex-end;
+  }
+
+  .supportInformationMobileM {
+    display: flex;
+  }
+
+  .socialMediaMobileS {
+    display: none;
+  }
+
+  .mobileAppsSocialMedia {
+    width: 100%;
+  }
+
+  .socialMediaMobileM {
+    display: flex;
+  }
+
+  .mobileFooter {
+    padding: var(--b-spacing-l) var(--b-spacing-ms);
+  }
+
+  .firstRowMob {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: var(--b-spacing-xl);
+  }
+
+  .secondRowMob {
+    padding: var(--b-spacing-xl) 0 0 0;
+  }
+
+  .paymentMethods {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+}
+
+@media (min-width: 768px) {
+
+  .mobileAppsSocialMedia {
+    width: auto;
+  }
+
+  .mobileFooter {
+    padding: var(--b-spacing-l);
+  }
+
+  .firstRowMob {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .secondRowMob {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .gambleAware {
+    justify-content: flex-end;
+  }
+
+  .paymentMethods {
+    flex: 1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-block-start: 0;
+    gap: var(--b-spacing-ms);
+  }
+}
+
+@media (--mobileTablet) {
+
+  .breadCrumbsWrapper {
+    padding-left: var(--b-spacing-m);
+  }
+}
+
+@media (min-width: 1180px) {
+
+  .mobileFooter {
+    display: none;
+  }
+
+  .mobileApps {
+    flex-basis: 15%;
+  }
+
+  .desktopFooter {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .socialMediaDesktop {
+    flex-basis: 17%;
+  }
+
+  .paymentMethods {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}

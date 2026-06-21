@@ -1,0 +1,30 @@
+.wrapper {
+  flex-direction: column;
+  height: 100%;
+}
+
+.control {
+  width: 100%;
+  max-width: 300px;
+}
+
+.icon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+@media (--tabletM) {
+
+  .wrapper {
+    flex-direction: row;
+  }
+
+  .control {
+    width: 50%;
+    max-width: unset;
+  }
+
+  .controlDemo {
+    margin-top: 0;
+    margin-inline-start: var(--b-spacing-s);
+  }
+}

@@ -1,0 +1,15 @@
+.overlay {
+  position: relative;
+  background-color: unset;
+}
+
+.wrapper {
+  flex: 1;
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    margin-bottom: -20px;
+  }
+}

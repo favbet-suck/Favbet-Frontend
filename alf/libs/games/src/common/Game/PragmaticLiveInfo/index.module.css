@@ -1,0 +1,18 @@
+.liveData {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.liveDataItem {
+  align-items: center;
+  padding: var(--b-spacing-xxs);
+  border-radius: var(--b-border-radius-xs);
+  background: rgba(0, 0, 0, 0.6); /* todo contact designer to put this to var */
+}
+
+.liveDataIconWrapper {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.liveDataBetsText {
+  font-size: var(--b-font-size-s);
+}

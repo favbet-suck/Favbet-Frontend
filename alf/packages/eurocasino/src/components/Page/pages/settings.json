@@ -1,0 +1,61 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": true,
+      "isFooterVisible": false,
+      "isNavMenuVisible": true
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "redirect-1"
+        ]
+      ]
+    },
+    "components": {
+      "redirect-1": {
+        "type": "redirect",
+        "config": {
+          "link": "/settings",
+          "redirectLink": "/"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "page-title-1",
+          "settings"
+        ]
+      ]
+    },
+    "components": {
+      "settings": {
+        "type": "settings",
+        "config": {
+          "isShowLanguage": true,
+          "isShowThemes": false,
+          "isShowTimeZone": false,
+          "isShowOdds": false,
+          "isShowLineView": false,
+          "arrowSize": "s"
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "settings"
+        }
+      }
+    }
+  }
+}
+

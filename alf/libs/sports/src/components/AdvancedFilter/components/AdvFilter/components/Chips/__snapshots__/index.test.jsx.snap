@@ -1,0 +1,10 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Chips should render Chips component 1`] = `
+<div>
+  <div
+    class="box align_start"
+    style="gap: 16px; flex-direction: column;"
+  />
+</div>
+`;

@@ -1,0 +1,27 @@
+.tournamentImagePrizeAndTimer {
+  width: 100%;
+  min-height: 124px;
+  padding: var(--b-spacing-m);
+  background: linear-gradient(4deg, #0a0a0d 15%, rgba(0, 0, 0, 0) 70.72%);
+}
+
+.tournamentImagePrizeTxt {
+  font-size: var(--b-font-size-xxxl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.dateTimeWrapper {
+  height: auto;
+  margin: 0;
+}
+
+.dateTimeWrapperColumn {
+  padding-inline-end: 0;
+}
+
+@media (--mobileTablet) {
+
+  .tournamentImagePrizeTxt {
+    font-size: var(--b-font-size-xxl);
+  }
+}

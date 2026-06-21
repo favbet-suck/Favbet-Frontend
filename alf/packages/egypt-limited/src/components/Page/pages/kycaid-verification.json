@@ -1,0 +1,60 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["user"],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        ["personal-office-menu-1"],
+        ["page-back-1", "kycaid-verification-1"]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "kycaid-verification-1": {
+        "type": "kycaid-verification",
+        "config": {}
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "web.account.kycaidVerification"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [["page-back-1", "kycaid-verification-2"]]
+    },
+    "components": {
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "web.account.kycaidVerification"
+        }
+      },
+      "kycaid-verification-2": {
+        "type": "kycaid-verification",
+        "config": {}
+      }
+    }
+  }
+}

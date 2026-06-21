@@ -1,0 +1,28 @@
+.sliderContainer {
+  padding: var(--b-spacing-m) var(--b-spacing-m) var(--b-spacing-s);
+}
+
+.sliderClassName {
+  margin-top: var(--b-spacing-s);
+}
+
+.titleWrapper {
+  margin-bottom: var(--b-spacing-xs) !important;
+}
+
+.titleCarousel {
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.allButton {
+  padding: 0 var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .sliderContainer {
+    padding: var(--b-spacing-ms) var(--b-spacing-l) var(--b-spacing-m)
+      var(--b-spacing-l);
+  }
+}

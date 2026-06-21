@@ -1,0 +1,39 @@
+.container {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  padding: var(--b-spacing-ms) var(--b-spacing-ms) var(--b-spacing-l);
+  background: var(--po_bg_body);
+}
+
+.buttonsWrapper {
+  display: flex;
+  width: 100%;
+}
+
+.image {
+  align-self: center;
+  width: 60px;
+  height: 60px;
+}
+
+.btn {
+  flex: 1;
+  width: 100%;
+}
+
+.btn + .btn {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .container {
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: fit-content;
+    transform: translate(-50%, -50%);
+    border-radius: var(--b-border-radius-xs);
+  }
+}

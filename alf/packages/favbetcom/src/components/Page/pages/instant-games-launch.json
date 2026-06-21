@@ -1,0 +1,52 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "routes": [
+        {
+          "path": "/instant-games/launch/:providerId/:gameId/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "game-launcher"
+        ]
+      ]
+    },
+    "components": {
+      "game-launcher": {
+        "type": "game-launcher",
+        "config": {
+          "casinoType": "instantGames"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "game-launcher"
+        ]
+      ]
+    },
+    "components": {
+      "game-launcher": {
+        "type": "game-launcher",
+        "config": {
+          "casinoType": "instantGames"
+        }
+      }
+    }
+  }
+}

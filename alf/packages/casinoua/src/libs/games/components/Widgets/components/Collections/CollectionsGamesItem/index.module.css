@@ -1,0 +1,13 @@
+.wrapper {
+  width: calc((100% - 2 * var(--b-spacing-s)) / 3);
+  margin-inline-end: var(--b-spacing-s);
+  box-shadow: 0px 8px 24px -4px rgba(30, 33, 80, 0.6);
+
+  &:last-child {
+    margin-inline-end: 0;
+  }
+}
+
+.gameItem {
+  width: 100%;
+}

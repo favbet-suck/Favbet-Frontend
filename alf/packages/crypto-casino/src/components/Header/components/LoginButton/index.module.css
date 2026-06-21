@@ -1,0 +1,6 @@
+@media (--desktop) {
+
+  .loginButton {
+    margin-inline-end: var(--b-spacing-s);
+  }
+}

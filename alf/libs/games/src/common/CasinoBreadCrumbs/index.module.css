@@ -1,0 +1,16 @@
+.navigationBreadCrumbs {
+  display: inline-block;
+  margin: var(--b-spacing-ms) 0 var(--b-spacing-xs);
+  font-size: var(--b-font-size-m);
+  word-wrap: break-word;
+}
+
+.navigationBreadCrumbs > :not(:last-child)::after {
+  content: '>';
+  padding: var(--b-spacing-xxs);
+  color: var(--line_infotxt_5);
+}
+
+.navigationBreadCrumbs > :last-child {
+  pointer-events: none;
+}

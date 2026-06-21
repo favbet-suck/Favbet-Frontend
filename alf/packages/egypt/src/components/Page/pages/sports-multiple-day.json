@@ -1,0 +1,65 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "multiple-day",
+      "pageTitle": "multiple-day",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [true, false, true],
+      "columns": [["redirect-1"]]
+    },
+    "components": {
+      "redirect-1": {
+        "config": {
+          "link": "/sports/multiple-day",
+          "redirectLink": "/sports/sport"
+        },
+        "type": "redirect"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        ["back-header-1", "multiple-of-the-day-1", "betslip-global-1"]
+      ]
+    },
+    "components": {
+      "back-header-1": {
+        "config": {
+          "title": "expressDay.teaser.title"
+        },
+        "type": "back-header"
+      },
+      "multiple-of-the-day-1": {
+        "config": {},
+        "type": "multiple-of-the-day"
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

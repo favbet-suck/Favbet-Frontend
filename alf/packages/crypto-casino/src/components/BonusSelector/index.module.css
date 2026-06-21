@@ -1,0 +1,11 @@
+.bonusesContentWrapper {
+  flex-direction: column;
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xxl);
+  background-color: var(--sm_bg_color_2);
+  gap: var(--b-spacing-xs);
+}
+
+.bonusesSeparator {
+  line-height: 25px;
+}

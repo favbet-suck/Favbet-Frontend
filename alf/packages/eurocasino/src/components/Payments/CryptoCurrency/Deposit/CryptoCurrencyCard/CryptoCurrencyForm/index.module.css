@@ -1,0 +1,49 @@
+.wrapper {
+  padding: var(--b-spacing-m);
+}
+
+.infoMessage {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.currencyInfoMessage {
+  margin: var(--b-spacing-s) 0;
+}
+
+.qrCodeWrapper {
+  width: fit-content;
+  padding: var(--b-spacing-s);
+  background-color: #fff;
+}
+
+.currencyForm {
+  border-top: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.cryptoAddressFieldLabel {
+  margin: var(--b-spacing-xs) 0 var(--b-spacing-m);
+  color: var(--po_txt_color_3);
+  font-weight: var(--b-font-weight-bold);
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    padding: var(--b-spacing-ms) var(--b-spacing-s) 0;
+  }
+
+  .qrCodeWrapper {
+    justify-content: center;
+  }
+
+  .cryptoAddressFieldLabel {
+    margin: var(--b-spacing-s) 0;
+  }
+}
+
+@media (--mobile) {
+
+  .currencyInfoMessageIconWrap {
+    display: inline;
+  }
+}

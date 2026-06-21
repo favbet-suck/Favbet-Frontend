@@ -1,0 +1,139 @@
+.slidesPerViewAuto {
+  width: unset !important;
+}
+
+.slide {
+  height: unset !important;
+}
+
+.sliderContainer {
+  position: relative;
+  width: 100%;
+  flex-direction: column;
+}
+
+.slider {
+  width: 100%;
+  display: flex;
+  height: 202px;
+  overflow: hidden;
+}
+
+.link {
+  height: 100%;
+  width: 100%;
+}
+
+.controllerItem {
+  position: absolute;
+  outline: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  height: 44px;
+  padding: var(--b-spacing-xs);
+}
+
+.controllerArrow .icon path {
+  fill: var(--btn_primary_txt_color_2);
+}
+
+.controllerArrow {
+  margin: 0;
+  cursor: pointer;
+  border: none;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.arrowPrevious {
+  z-index: 11;
+  left: 0;
+  border-radius: 0 var(--b-border-radius-xs) var(--b-border-radius-xs) 0;
+}
+
+.arrowPrevious svg {
+  transform: rotate(0deg);
+  -webkit-transform: rotate(0deg);
+}
+
+.arrowNext {
+  z-index: 11;
+  right: 0;
+  border-radius: var(--b-border-radius-xs) 0 0 var(--b-border-radius-xs);
+}
+
+.arrowNext svg {
+  transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);
+}
+
+.controllerDots {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: var(--b-border-radius-s) var(--b-border-radius-s) 0 0;
+}
+
+.background {
+  background-color: var(--bg_color_1);
+  opacity: 0.3;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.snippetBox {
+  width: 100%;
+  right: 0;
+}
+
+.lazyLoadWrapper {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.lazyLoadImg {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.show {
+  height: 100%;
+  width: 100%;
+  max-width: 1920px;
+  visibility: visible;
+}
+
+.hide {
+  height: 0;
+  width: 0;
+  visibility: hidden;
+}
+
+/* Apply these styles globally to change the styles of .flicking-viewport */
+:global(.flicking-viewport) {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+  overflow: hidden; /* Prevent from scroll with mouse, wheel and touch pad */
+}
+
+:global(.flicking-viewport::-webkit-scrollbar) {
+  display: none; /* Safari and Chrome */
+}
+
+@media (--desktop) {
+  .show {
+    border-radius: 0;
+  }
+}

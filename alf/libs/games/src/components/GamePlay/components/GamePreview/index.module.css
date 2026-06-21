@@ -1,0 +1,14 @@
+.gamePreview {
+  width: 100%;
+}
+
+@media (--desktop) {
+
+  .gamePreview {
+    margin-bottom: 0;
+  }
+}
+
+.loader {
+  background-color: rgba(0, 0, 0, 0.7);
+}

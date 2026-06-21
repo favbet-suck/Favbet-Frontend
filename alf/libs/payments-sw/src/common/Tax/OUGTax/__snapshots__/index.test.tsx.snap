@@ -1,0 +1,81 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`OUGTax should render correct layout and normalize amount with comma for deposit 1`] = `
+<div>
+  <div
+    class="box"
+    style="flex-direction: column;"
+  >
+    <span
+      class="base general f_m left l_normal"
+    >
+      web.personaloffice.balance.sw.deposit.taxratetype.oug
+    </span>
+    <span
+      class="base general f_m left l_normal"
+    >
+      web.personalOffice.balance.sw.deposit.tax.totalAmount
+    </span>
+  </div>
+</div>
+`;
+
+exports[`OUGTax should render correct layout and normalize amount with comma for withdraw 1`] = `
+<div>
+  <div
+    class="box"
+    style="flex-direction: column;"
+  >
+    <span
+      class="base general f_m left l_normal"
+    >
+      personaloffice.balance.sw.withdraw.taxratetype.personalincome.romanian
+    </span>
+    <span
+      class="base general f_m left l_normal"
+    >
+      web.personalOffice.balance.sw.withdraw.tax.totalAmount
+    </span>
+  </div>
+</div>
+`;
+
+exports[`OUGTax should render correct layout when payment type is deposit 1`] = `
+<div>
+  <div
+    class="box"
+    style="flex-direction: column;"
+  >
+    <span
+      class="base general f_m left l_normal"
+    >
+      web.personaloffice.balance.sw.deposit.taxratetype.oug
+    </span>
+    <span
+      class="base general f_m left l_normal"
+    >
+      web.personalOffice.balance.sw.deposit.tax.totalAmount
+    </span>
+  </div>
+</div>
+`;
+
+exports[`OUGTax should render correct layout when payment type is withdraw 1`] = `
+<div>
+  <div
+    class="box"
+    style="flex-direction: column;"
+  >
+    <span
+      class="base general f_m left l_normal"
+    >
+      personaloffice.balance.sw.withdraw.taxratetype.personalincome.romanian
+    </span>
+    <span
+      class="base general f_m left l_normal"
+    >
+      web.personalOffice.balance.sw.withdraw.tax.totalAmount
+    </span>
+  </div>
+</div>
+`;

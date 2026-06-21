@@ -1,0 +1,27 @@
+.buttonsContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: var(--b-spacing-m);
+  gap: var(--b-spacing-s);
+}
+
+.skeletWrapper {
+  margin-top: 0;
+}
+
+.skeletHeight {
+  height: 270px;
+  margin-top: var(--b-spacing-m);
+}
+
+.skeletHeight:first-child {
+  margin-top: 0;
+}
+
+@media (--desktopBonuses) {
+
+  .skeletHeight {
+    height: 160px;
+  }
+}

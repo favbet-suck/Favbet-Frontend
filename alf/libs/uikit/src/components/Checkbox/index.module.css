@@ -1,0 +1,84 @@
+.root {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--b-spacing-s);
+}
+
+.input {
+  position: absolute;
+  z-index: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.input:disabled {
+  cursor: not-allowed;
+}
+
+.labelWrapper {
+  overflow: hidden;
+}
+
+.label {
+  position: relative;
+  text-align: left;
+}
+
+.labelTruncated {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.disabled {
+  cursor: not-allowed;
+}
+
+.checkboxIcon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.checkbox {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.s .checkbox {
+  width: var(--checkbox-width-s, 14px);
+  height: var(--checkbox-height-s, 14px);
+}
+
+.m .checkbox {
+  width: 20px;
+  height: 20px;
+}
+
+.root .label,
+.root .checkbox {
+  color: var(--b-checkbox-label-color, var(--txt_color_7));
+}
+
+.checked .checkbox,
+.root:hover .checkbox {
+  color: var(--accent_color_2);
+}
+
+.root.disabled .checkbox,
+.disabled.checked .checkbox,
+.root:hover.disabled .checkbox,
+.root.disabled .label {
+  opacity: 0.5;
+}

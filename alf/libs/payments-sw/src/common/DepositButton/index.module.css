@@ -1,0 +1,18 @@
+.buttonWrapper {
+  position: static;
+}
+
+@media (--mobileTablet) {
+
+  .wideDepositButton {
+    width: 200px;
+  }
+}
+
+@media (--desktop) {
+
+  .button {
+    /*border-radius: var(--b-border-radius-m); */
+    border-radius: 6px; /* REMOVE IN NEXT REDESIGN PHASE */
+  }
+}

@@ -1,0 +1,4 @@
+.feeSectionWrapper {
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--po_bg_color_2);
+}

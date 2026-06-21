@@ -1,0 +1,67 @@
+.container {
+  position: relative;
+  z-index: 1;
+  width: auto;
+  min-height: 60px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  background: var(--bg_color_1);
+}
+
+.tab {
+  height: 60px;
+  cursor: pointer;
+}
+
+.tabLink {
+  line-height: 0.8;
+  text-align: center;
+}
+
+.tabText {
+  white-space: nowrap;
+}
+
+.oldVersionTab {
+  max-width: 65px;
+  background: var(--accent_color_5);
+}
+
+.oldVersionTabText {
+  white-space: normal;
+}
+
+.tab:last-child {
+  margin-inline-end: 0;
+}
+
+.active {
+  background: var(--header_accent_color_1);
+}
+
+.icon {
+  min-width: 60px;
+}
+
+.burgerTag {
+  position: absolute;
+  z-index: 1;
+  top: var(--b-spacing-xxs);
+  right: var(--b-spacing-xxs);
+  border-radius: var(--b-border-radius-xs);
+}
+
+.imgWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 60px;
+}
+
+.imgWrapperTitle {
+  height: 24px;
+}
+
+.imgWrapperNoTitle {
+  height: 40px;
+}

@@ -1,0 +1,84 @@
+.cashout {
+  margin-inline-start: auto;
+  background-color: var(--cashout-background, transparent);
+}
+
+.buttonWidth {
+  width: 100%;
+}
+
+.buttonWidth + .buttonWidth {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.confirmButton + .confirmButton {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.cashoutButton {
+  flex-grow: 1;
+}
+
+.processingButton {
+  pointer-events: none;
+}
+
+.processingButton:disabled {
+  opacity: 1;
+}
+
+.loader {
+  width: 22px;
+  height: 22px;
+  animation: rotateAnimation 1.2s infinite linear;
+}
+
+.amount {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+@keyframes rotateAnimation {
+
+  0% {
+    transform: rotate(0);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@media (--desktopL) {
+
+  .cashout {
+    background-color: transparent;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .cashout {
+    flex-direction: column-reverse !important;
+    width: 100%;
+    margin-top: var(--cashout-margin, var(--b-spacing-m));
+    margin-bottom: var(--cashout-margin, var(--b-spacing-m));
+    gap: var(--b-spacing-s);
+  }
+
+  .confirmButton {
+    width: 100%;
+    max-width: 100% !important;
+  }
+
+  .confirmButton + .confirmButton {
+    margin-inline-start: 0;
+  }
+
+  .firstButton {
+    flex-shrink: 2;
+  }
+
+  .secondButton {
+    flex-shrink: 1;
+  }
+}

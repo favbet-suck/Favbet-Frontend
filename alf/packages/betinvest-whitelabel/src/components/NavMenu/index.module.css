@@ -1,0 +1,28 @@
+.navMenu {
+  width: 100%;
+  background-color: var(--sm_bg_color_1);
+}
+
+.tabsClassName {
+  align-items: flex-start !important;
+  background-color: var(--po_bg_color_2);
+  gap: var(--b-spacing-s);
+}
+
+.tabClassName {
+  flex-grow: 1;
+  height: auto;
+  padding: var(--b-spacing-m) 0
+    calc(var(--b-spacing-s) + var(--b-border-width-m)) 0;
+  cursor: unset;
+}
+
+.tabActiveClassName:after {
+  height: var(--b-border-width-m);
+}
+
+.tabComponentClassName {
+  flex-grow: 1;
+  height: 100%;
+  overflow-y: auto;
+}

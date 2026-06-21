@@ -1,0 +1,12 @@
+.button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 160px;
+  height: 40px;
+  padding: var(--b-spacing-s);
+  background-color: var(--btn_primary_bg_color_1);
+  box-shadow: -2px 0 4px rgba(0, 0, 0, 0.3); /* TODO Design System for this shadow - ? */
+  color: var(--btn_primary_txt_color_1);
+}

@@ -1,0 +1,11 @@
+.step {
+  width: 100%;
+  margin-top: var(--b-spacing-m);
+}
+
+@media (--mobileTablet) {
+
+  .step {
+    margin-top: 0;
+  }
+}

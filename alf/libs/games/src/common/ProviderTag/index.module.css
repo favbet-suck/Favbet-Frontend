@@ -1,0 +1,15 @@
+.providerTagTextWrapper {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  padding: var(--b-spacing-xxs) var(--b-spacing-s);
+  overflow: hidden;
+  box-shadow: 0 2px 4px 0 #00000014;
+  /*border-top-left-radius: var(--b-border-radius-s); - uncomment after border-radius for redesign will returned */
+  /*border-bottom-right-radius: var(--b-border-radius-s);*/
+}
+
+.label {
+  z-index: 1;
+}

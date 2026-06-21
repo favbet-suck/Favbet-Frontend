@@ -1,0 +1,12 @@
+.label {
+  color: var(--txt_color_7);
+  flex-shrink: 0;
+}
+
+.label-left {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.label-top {
+  margin-bottom: var(--b-spacing-xs);
+}

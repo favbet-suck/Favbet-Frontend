@@ -1,0 +1,27 @@
+.wrapper {
+  width: 100%;
+  margin-top: var(--b-spacing-ms);
+}
+
+.gamesHeader {
+  padding-bottom: var(--b-spacing-m);
+}
+
+.carouselContainer {
+  padding: 0 var(--b-spacing-m);
+}
+
+.carouselArrow {
+  display: none;
+}
+
+.sliderArrow {
+  display: none;
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    margin-top: var(--b-spacing-xs);
+  }
+}

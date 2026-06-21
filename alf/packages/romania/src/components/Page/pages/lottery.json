@@ -1,0 +1,58 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "lottery.head.title",
+      "routes": [
+        {
+          "path": "/lottery/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "lottery-1"
+        ]
+      ]
+    },
+    "components": {
+      "lottery-1": {
+        "type": "casino-game-container",
+        "config": {
+          "gameCode": "international-lottery",
+          "launchGameId": 972,
+          "provider": "international-lotteries",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "lottery-1"
+        ]
+      ]
+    },
+    "components": {
+      "lottery-1": {
+        "type": "casino-game-container",
+        "config": {
+          "launchGameId": 972,
+          "gameCode": "international-lottery",
+          "provider": "international-lotteries",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  }
+}

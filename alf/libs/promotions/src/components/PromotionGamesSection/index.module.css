@@ -1,0 +1,51 @@
+.wrapper {
+  width: 100%;
+  padding: var(--b-spacing-l) 0;
+  background-color: var(--bg_color_6);
+}
+
+.sectionTitleWrapper {
+  width: max-content;
+  max-width: 100%;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  background: var(--accent_color_3);
+}
+
+.sectionTitle {
+  font-size: var(--b-font-size-xxxl);
+}
+
+.sectionContent {
+  width: 100%;
+}
+
+.gamesListWrapper {
+  width: 100%;
+  padding: var(--b-spacing-l) var(--b-spacing-m) var(--b-spacing-m);
+}
+
+@media (--tablet) {
+
+  .sectionTitleWrapper {
+    padding: var(--b-spacing-l);
+  }
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-xl) 0;
+  }
+
+  .gamesListWrapper {
+    padding: var(--b-spacing-xl) var(--b-spacing-l) 0;
+  }
+
+  .sectionTitleWrapper {
+    padding: var(--b-spacing-l) var(--b-spacing-xxl);
+  }
+
+  .sectionTitle {
+    font-size: var(--b-font-size-xxxxl);
+  }
+}

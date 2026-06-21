@@ -1,0 +1,9 @@
+.wrapper {
+  margin-bottom: var(--b-spacing-m);
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--bg_color_4);
+}
+
+.icon {
+  flex-shrink: 0;
+}

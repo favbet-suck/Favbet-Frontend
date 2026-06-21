@@ -1,0 +1,43 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@alf-uikit/src/components/ProgressBar should render ProgressBar with additional params 1`] = `
+<div>
+  <div
+    class="container"
+    data-role="progress-bar"
+  >
+    <div
+      class="progressBarContainer reversed"
+      data-role="progress-bar-container"
+    >
+      <div
+        class="progressBar"
+        data-role="progress-bar-value"
+        data-testid="progress-bar-value"
+        style="opacity: 1; width: 100%;"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/ProgressBar should render ProgressBar with default params 1`] = `
+<div>
+  <div
+    class="container"
+    data-role="progress-bar"
+  >
+    <div
+      class="progressBarContainer"
+      data-role="progress-bar-container"
+    >
+      <div
+        class="progressBar"
+        data-role="progress-bar-value"
+        data-testid="progress-bar-value"
+        style="opacity: 1; width: 0%;"
+      />
+    </div>
+  </div>
+</div>
+`;

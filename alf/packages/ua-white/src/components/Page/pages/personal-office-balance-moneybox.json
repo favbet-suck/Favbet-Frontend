@@ -1,0 +1,142 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true,
+      "routes": [
+        {
+          "path": "/personal-office/balance/safebox/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "moneybox-1"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "moneybox-1": {
+        "type": "moneybox"
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "pageName": "balance",
+          "officeMenu": [
+            {
+              "title": "sw-deposit",
+              "link": "/personal-office/balance/deposit"
+            },
+            {
+              "title": "sw-withdraw",
+              "link": "/personal-office/balance/withdraw"
+            },
+            {
+              "title": "moneybox",
+              "link": "/personal-office/balance/safebox"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/history-deposits"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/history-withdrawals"
+            },
+            {
+              "title": "bonuses-history",
+              "link": "/personal-office/balance/history-bonuses"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-2",
+          "page-submenu-2",
+          "moneybox-2"
+        ]
+      ]
+    },
+    "components": {
+      "moneybox-2": {
+        "type": "moneybox"
+      },
+      "page-title-2": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-2": {
+        "type": "page-submenu",
+        "config": {
+          "pageName": "balance",
+          "officeMenu": [
+            {
+              "title": "sw-deposit",
+              "link": "/personal-office/balance/deposit"
+            },
+            {
+              "title": "sw-withdraw",
+              "link": "/personal-office/balance/withdraw"
+            },
+            {
+              "title": "moneybox",
+              "link": "/personal-office/balance/safebox"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/history-deposits"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/history-withdrawals"
+            },
+            {
+              "title": "bonuses-history",
+              "link": "/personal-office/balance/history-bonuses"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

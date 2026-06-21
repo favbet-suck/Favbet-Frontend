@@ -1,0 +1,14 @@
+.wrapper {
+  position: absolute;
+  bottom: 0;
+  height: 32px;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    position: absolute;
+    top: 80px;
+    right: 30px;
+  }
+}

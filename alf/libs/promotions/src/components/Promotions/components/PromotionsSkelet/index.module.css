@@ -1,0 +1,45 @@
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.skeletWrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, max-content));
+  justify-content: center;
+  width: 100%;
+  padding: var(--b-spacing-m);
+  gap: var(--b-spacing-m);
+}
+
+.skeletItem {
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--b-border-width-m);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+@media (--tablet) {
+
+  .skeletWrapper {
+    padding: var(--b-spacing-l);
+  }
+}
+
+@media (--desktop) {
+
+  .skeletWrapper {
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+    justify-items: center;
+    gap: var(--b-spacing-ms);
+    row-gap: var(--b-spacing-ms);
+    padding: var(--b-spacing-xxl);
+  }
+}

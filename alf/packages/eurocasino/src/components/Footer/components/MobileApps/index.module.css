@@ -1,0 +1,54 @@
+.mobileAppsWrapper {
+  position: relative;
+  flex-basis: 100%;
+}
+
+.appsList {
+  position: relative;
+  align-items: center;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+@media (min-width: 481px) {
+
+  .appsList {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .appImage {
+    flex: none;
+  }
+}
+
+@media (min-width: 768px) {
+
+  .mobileAppsWrapper {
+    flex-basis: auto;
+    margin-block-start: 0;
+  }
+
+  .appsList {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: var(--b-spacing-m);
+  }
+}
+
+@media (min-width: 1180px) {
+
+  .mobileAppsWrapper {
+    align-items: flex-start;
+  }
+
+  .appsList {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .mobileApps {
+    align-items: flex-start;
+  }
+}

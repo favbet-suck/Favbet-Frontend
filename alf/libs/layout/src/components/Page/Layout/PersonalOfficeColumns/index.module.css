@@ -1,0 +1,41 @@
+.personalOffice {
+  width: 100%;
+  min-height: auto;
+  background: var(--po_bg_body);
+  gap: var(--personal-office-columns-gap, 0);
+}
+
+.personalOffice .column:nth-child(1) {
+  width: 100%;
+  height: 100%;
+}
+
+.personalOffice .column:nth-child(2) {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--po_bg_body);
+}
+
+@media (--mobile) {
+
+  .personalOffice {
+    overflow: visible;
+  }
+
+  .personalOffice .column:nth-child(2) {
+    overflow: visible;
+  }
+}
+
+.sidebarColumn .column:nth-child(1) {
+  max-width: var(--personal-office-sidebar-column-width, 256px);
+}
+
+@media (--desktop) {
+
+  .personalOffice {
+    min-height: 100%;
+    padding: var(--personal-office-columns-padding, var(--b-spacing-ms));
+  }
+}

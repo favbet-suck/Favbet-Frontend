@@ -1,0 +1,34 @@
+.wrapper {
+  width: 100%;
+  height: 100%;
+  padding: var(--personal-office-wrapper-padding-mobile, var(--b-spacing-m));
+  border: solid var(--po_line_1);
+  border-width: var(--personal-office-wrapper-border-width, 1px 0 0 0);
+  background: var(--po_bg_body);
+}
+
+.userName {
+  width: 100%;
+  max-width: 456px;
+  margin-bottom: var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-m);
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.userIcon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.content {
+  position: initial;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(
+      --personal-office-wrapper-padding-desktop,
+      var(--b-spacing-ms)
+    );
+  }
+}

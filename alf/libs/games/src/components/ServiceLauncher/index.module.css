@@ -1,0 +1,21 @@
+.iframe {
+  width: 100%;
+  height: 100%;
+  /* z-index: -1; !* fix for not to block clicks on the bottom menu *! RECHECK AFTER RELEASE */
+}
+
+@media (--mobileTablet) {
+
+  .golden-race {
+    min-height: calc(100vh - var(--header-height));
+  }
+
+  .PinnacleSolution,
+  .heropicks {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    width: 100%;
+    height: calc(100% - var(--header-height) - 56px);
+  }
+}

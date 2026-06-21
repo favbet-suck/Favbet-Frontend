@@ -1,0 +1,75 @@
+.finished {
+  padding: 0 var(--b-spacing-ms);
+}
+
+.dateWrapper {
+  position: absolute;
+  z-index: 1;
+  bottom: var(--b-spacing-lg);
+  padding: 0 var(--b-spacing-m);
+}
+
+.wrapperDate {
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--po_txt_color_1);
+}
+
+.dateWrapperRecentlyPromo {
+  margin: 0;
+  padding: 0;
+}
+
+.dateWrapperTimer {
+  position: absolute;
+  z-index: 1;
+  bottom: 38px;
+}
+
+.wrapperRow,
+.dateWrapper,
+.dateWrapperTimer {
+  width: 100%;
+}
+
+.wrapperRow {
+  align-items: end;
+  gap: var(--b-spacing-ms);
+}
+
+.wrapperColumn {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--b-spacing-xs);
+}
+
+.wrapperExtraGap {
+  justify-content: start;
+  height: 100%;
+  gap: var(--b-spacing-s);
+}
+
+@media (--mobile) {
+
+  .wrapperRow {
+    gap: var(--b-spacing-s);
+  }
+}
+
+@media (--mobileS) {
+
+  .periodText {
+    display: none;
+  }
+}
+
+@media (--desktop) {
+
+  .dateWrapperRecentlyPromo {
+    padding: 0 var(--b-spacing-s);
+  }
+}

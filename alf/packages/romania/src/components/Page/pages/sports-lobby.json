@@ -1,0 +1,78 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "sports.head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "redirect"
+        ]
+      ]
+    },
+    "components": {
+      "redirect": {
+        "type": "redirect",
+        "config": {
+          "link": "/sports",
+          "redirectLink": "/sports/sport"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "teasers-2",
+          "sports-book-top-events-menu-15",
+          "lobby-live-events-button-2",
+          "sports-menu-slider-63",
+          "express-day-link-1",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "express-day-link-1": {
+        "type": "express-day-link"
+      },
+      "sports-book-top-events-menu-15": {
+        "type": "sports-book-top-events-menu",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        }
+      },
+      "lobby-live-events-button-2": {
+        "type": "live-events-button",
+        "config": {
+          "isShowAll": false
+        }
+      },
+      "sports-menu-slider-63": {
+        "type": "preMatch-sports-menu-slider",
+        "config": {
+          "showCategories": true,
+          "sportIds": []
+        }
+      },
+      "teasers-2": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": []
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

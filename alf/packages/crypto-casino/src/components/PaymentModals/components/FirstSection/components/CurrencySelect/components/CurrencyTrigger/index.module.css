@@ -1,0 +1,16 @@
+.trigger {
+  width: 100%;
+  height: 48px;
+  padding: var(--b-spacing-mxxs);
+  border-radius: var(--b-border-radius-m);
+  background: var(--input_bg_color_1);
+}
+
+.triggerValue {
+  overflow: hidden;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}

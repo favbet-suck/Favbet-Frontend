@@ -1,0 +1,176 @@
+.singleJackpotWidgetCard {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  width: 420px;
+  min-width: 332px;
+  height: 334px;
+  margin-right: var(--b-spacing-s);
+  border-radius: var(--b-spacing-s);
+  cursor: pointer;
+}
+
+.singleJackpotWidgetCard:last-child {
+  margin-right: 0;
+}
+
+.singleJackpotWidgetCardContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+  height: 100%;
+  padding: var(--b-spacing-s) 0;
+  color: var(--txt_color_4);
+  gap: var(--b-spacing-m);
+}
+
+.singleJackpotWidgetCardBackground {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('../images/jackpotWidgetCardLight.svg');
+  background-repeat: no-repeat;
+  background-position: top left;
+  background-size: cover;
+}
+
+.singleJackpotWidgetCardBackgroundDark {
+  background-image: url('../images/jackpotWidgetCardDark.svg');
+}
+
+.singleJackpotWidgetCardLogoTitleWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--b-spacing-m);
+}
+
+.singleJackpotWidgetCardLogoSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 70px;
+}
+
+.image {
+  max-width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.singleJackpotWidgetCardJackpotNameSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 300px;
+  gap: var(--b-spacing-m);
+}
+
+.singleJackpotWidgetCardJackpotNameText {
+  flex-grow: 1;
+  overflow: hidden;
+  font-size: var(--b-font-size-xl);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.singleJackpotWidgetCardJackpotTotalSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: var(--b-spacing-s);
+}
+
+.singleJackpotWidgetCardJackpotAmountSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 51px;
+  gap: 10px;
+}
+
+.singleJackpotWidgetCardJackpotAmountText {
+  font-size: var(--b-font-size-xxxxl);
+  font-weight: var(--b-font-weight-bold);
+  line-height: 100%;
+}
+
+.gamesWrapper {
+  width: 100%;
+}
+
+.gamesWrapperOneGame {
+  justify-content: center;
+}
+
+@media (--desktop) {
+
+  .singleJackpotWidgetCard {
+    width: 336px;
+  }
+
+  .singleJackpotWidgetCardBackground {
+    border-radius: var(--b-spacing-s);
+  }
+}
+
+@media (min-width: 1360px) {
+
+  .singleJackpotWidgetCard {
+    width: 420px;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .singleJackpotWidgetCard {
+    width: 281px;
+    min-width: 281px;
+    height: 245px;
+  }
+
+  .singleJackpotWidgetCardContent {
+    width: 249px;
+    max-width: 249px;
+    height: 100%;
+    gap: var(--b-spacing-s);
+  }
+
+  .singleJackpotWidgetCardLogoTitleWrapper {
+    gap: var(--b-spacing-xs);
+  }
+
+  .singleJackpotWidgetCardLogoSection {
+    height: 51px;
+  }
+
+  .singleJackpotWidgetCardJackpotNameSection {
+    max-width: 249px;
+  }
+
+  .singleJackpotWidgetCardJackpotNameText {
+    font-size: var(--b-font-size-l);
+  }
+
+  .singleJackpotWidgetCardJackpotTotalSection {
+    gap: var(--b-spacing-xs);
+  }
+
+  .singleJackpotWidgetCardJackpotAmountSection {
+    height: 32px;
+  }
+
+  .singleJackpotWidgetCardJackpotAmountText {
+    font-size: var(--b-font-size-xxl);
+  }
+
+  .singleJackpotWidgetCardBackground {
+    width: 281px;
+    border-radius: var(--b-spacing-s);
+  }
+}

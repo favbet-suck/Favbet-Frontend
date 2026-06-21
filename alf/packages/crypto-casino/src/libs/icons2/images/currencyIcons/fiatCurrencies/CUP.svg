@@ -1,0 +1,28 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_226_1345)">
+<g clip-path="url(#clip1_226_1345)">
+<path d="M38.8 -0.0971725H-1.99998V23.9028H38.8V-0.0971725Z" fill="#2F3C85"/>
+<path d="M-1.99998 16.7144H38.8H-1.99998ZM-1.99998 7.0913H38.8H-1.99998Z" fill="#292C2F"/>
+<path d="M-1.99998 19.1109H38.8V14.319H-1.99998V19.1109ZM-1.99998 9.48667H38.8V4.69598H-1.99998V9.48667Z" fill="white"/>
+<path d="M-1.99998 -0.0971725V23.9028L18.5781 11.9237L-1.99998 -0.0971725Z" fill="#D80031"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.87071 7.90162L3.64418 11.6908L5.52475 12.3086L4.87071 7.90162Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.87069 7.90162L6.06079 11.6908L4.18023 12.3086L4.87069 7.90162Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M8.63424 10.6868H4.67856V12.6555L8.63424 10.6868Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M8.63427 10.6868L5.41046 13.0036L4.25924 11.4186L8.63427 10.6868Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M1.07185 10.6868L4.29692 13.0036L5.44807 11.4186L1.07185 10.6868Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M1.07185 10.6868H5.0664V12.6555L1.07185 10.6868Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M7.17677 15.1293L5.94653 11.3439L4.06596 11.9617L7.17677 15.1293Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M7.17677 15.1293L3.99303 12.7732L5.13935 11.1869L7.17677 15.1293Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.53063 15.1293L5.71675 12.7732L4.5656 11.1869L2.53063 15.1293Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.53063 15.1293L3.75717 11.3439L5.64018 11.9617L2.53063 15.1293Z" fill="white"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_226_1345">
+<rect width="24" height="24" rx="12" fill="white"/>
+</clipPath>
+<clipPath id="clip1_226_1345">
+<rect width="40.8" height="24" fill="white" transform="translate(-2 -0.097168)"/>
+</clipPath>
+</defs>
+</svg>

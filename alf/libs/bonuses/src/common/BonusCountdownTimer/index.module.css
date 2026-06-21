@@ -1,0 +1,7 @@
+.title {
+  margin-bottom: var(--b-spacing-xxs);
+}
+
+.dataItem:not(:last-child) {
+  margin-inline-end: var(--b-spacing-ms);
+}

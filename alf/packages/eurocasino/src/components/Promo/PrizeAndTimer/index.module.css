@@ -1,0 +1,15 @@
+.wrapper {
+  padding: var(--b-spacing-ms) var(--b-spacing-m) var(--b-spacing-m)
+    var(--b-spacing-m);
+  gap: var(--b-spacing-m) 0;
+  overflow: hidden;
+}
+
+.prize {
+  font-weight: 700;
+  line-height: 1;
+}
+
+.timerWrapper {
+  margin: 0 auto;
+}

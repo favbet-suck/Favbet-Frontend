@@ -1,0 +1,43 @@
+.container {
+  position: fixed;
+  z-index: 999999;
+  background: rgba(191, 191, 203, 0.5);
+}
+
+.walletImg {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+}
+
+.notificationContainer {
+  width: 100%;
+  max-width: 375px;
+  padding: var(--b-spacing-ms) var(--b-spacing-ms) var(--b-spacing-l);
+  border-radius: var(--b-border-radius-mxs);
+  background: var(--bg_color_1);
+}
+
+.closeIcon {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  align-self: end;
+  cursor: pointer;
+}
+
+.button {
+  flex: 1 1 100%;
+  margin-top: var(--b-spacing-ms);
+}
+
+@media (--mobileTablet) {
+
+  .notificationContainer {
+    align-self: flex-end;
+    max-width: 100%;
+    border-radius: unset;
+    border-top-left-radius: var(--b-border-radius-mxs);
+    border-top-right-radius: var(--b-border-radius-mxs);
+  }
+}

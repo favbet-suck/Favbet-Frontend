@@ -1,0 +1,55 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "all",
+      "pageTitleTranslation": "responsibleGaming.head.title",
+      "routes": [
+        {
+          "path": "/responsible-gambling/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "content-block-1"
+        ]
+      ],
+      "stickyComponents": [
+        "content-page-menu"
+      ]
+    },
+    "components": {
+      "content-block-1": {
+        "type": "html-snippet",
+        "config": {
+          "id": "responsible-gaming",
+          "title": "contentPage.title.responsible-gaming"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "content-block-1"
+        ]
+      ]
+    },
+    "components": {
+      "content-block-1": {
+        "type": "html-snippet",
+        "config": {
+          "id": "responsible-gaming",
+          "title": "contentPage.title.responsible-gaming"
+        }
+      }
+    }
+  }
+}

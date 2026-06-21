@@ -1,0 +1,49 @@
+.outcomeName,
+.coef,
+.eventName {
+  color: var(--po_txt_color_1);
+  font-size: var(--b-font-size-s);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.resultType,
+.carditemResult {
+  color: var(--po_txt_color_3);
+  font-size: var(--b-font-size-s);
+}
+
+.coef {
+  text-align: right;
+}
+
+.carditemResult {
+  text-align: right;
+}
+
+.undefined {
+  color: var(--state_info);
+}
+
+.lose {
+  color: var(--state_error);
+}
+
+.win {
+  color: var(--state_success);
+}
+
+.return {
+  color: var(--state_warning);
+}
+
+.eventDetails {
+  align-items: flex-start;
+  max-width: 75%;
+  font-size: var(--b-font-size-s);
+}
+
+.resultName {
+  margin-top: var(--b-spacing-s);
+  color: var(--po_txt_color_1);
+  font-size: var(--b-font-size-s);
+}

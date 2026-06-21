@@ -1,0 +1,94 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "user",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [
+        "user"
+      ],
+      "showDepositButtonIfCannotDeposit": true,
+      "routes": [
+        {
+          "path": "/personal-office/responsible-gambling/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "responsible-gambling"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": false,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "responsibleGambling"
+        }
+      },
+      "responsible-gambling": {
+        "type": "responsible-gambling",
+        "config": {
+          "showResponsibleGamingLink": true,
+          "blocks": [
+            "exclusionLimit",
+            "limits",
+            "realityCheck"
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "responsible-gambling"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "responsibleGambling",
+          "backLink": "lobby"
+        }
+      },
+      "responsible-gambling": {
+        "type": "responsible-gambling",
+        "config": {
+          "showResponsibleGamingLink": true,
+          "blocks": [
+            "exclusionLimit",
+            "limits",
+            "realityCheck"
+          ]
+        }
+      }
+    }
+  }
+}

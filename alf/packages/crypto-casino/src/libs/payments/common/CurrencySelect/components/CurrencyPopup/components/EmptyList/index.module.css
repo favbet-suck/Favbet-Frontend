@@ -1,0 +1,19 @@
+.emptyStateList {
+  align-items: center;
+  width: 100%;
+  height: calc(100% - 40px);
+  padding-top: var(--b-spacing-xxl);
+  gap: var(--b-spacing-mxxs);
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+}
+
+@media screen {
+
+  .emptyStateList {
+    padding-top: var(--b-spacing-lg);
+  }
+}

@@ -1,0 +1,1 @@
+export default `<p class="title">Увійти</p><style> .title { font-size: 40px; font-weight: bold; text-transform: uppercase; color: #140474; margin: 95px 0 15px; text-align: center; } .mobile .title, .tablet .title { margin: 58px 0 0; }</style>`;

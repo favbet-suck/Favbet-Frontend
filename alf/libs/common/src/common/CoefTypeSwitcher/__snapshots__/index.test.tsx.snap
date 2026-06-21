@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`CoefTypeSwitcher should render CoefTypeSwitcher with default params 1`] = `
+<div>
+  <div>
+    <div
+      data-role="coef-type-switcher"
+    />
+  </div>
+</div>
+`;
+
+exports[`CoefTypeSwitcher should render CoefTypeSwitcher with params 1`] = `
+<div>
+  <div>
+    <div
+      data-role="coef-type-switcher"
+    />
+  </div>
+</div>
+`;

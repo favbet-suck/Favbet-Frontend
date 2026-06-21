@@ -1,0 +1,12 @@
+.wrapper {
+  width: 100%;
+  max-width: 448px;
+}
+
+.text {
+  margin-bottom: var(--limits-gap, var(--b-spacing-ms));
+}
+
+.button {
+  margin-bottom: var(--limits-gap, var(--b-spacing-s));
+}

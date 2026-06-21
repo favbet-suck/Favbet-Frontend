@@ -1,0 +1,23 @@
+.card {
+  border-radius: var(--b-border-radius-xs);
+  box-shadow: var(--b-box-shadow-1);
+  background-color: var(--po_bg_card);
+  border: var(--b-border-width-xs) solid var(--po_line_1);
+  overflow: hidden;
+  width: 100%;
+}
+
+.card + .card {
+  margin-top: var(--b-spacing-s);
+}
+
+.header,
+.content,
+.footer {
+  min-height: 40px;
+  border-bottom: 1px solid var(--po_line_1);
+}
+
+.content + .footer {
+  border-top: 1px solid var(--po_line_1);
+}

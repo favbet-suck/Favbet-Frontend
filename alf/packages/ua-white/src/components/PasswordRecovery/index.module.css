@@ -1,0 +1,9 @@
+.wrapperInside {
+  margin-top: calc(
+    var(--b-spacing-xxl) + var(--b-spacing-mxs) + var(--b-spacing-xs)
+  );
+}
+
+.link {
+  top: -46px;
+}

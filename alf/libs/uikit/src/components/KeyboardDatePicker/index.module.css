@@ -1,0 +1,58 @@
+.disabled {
+  cursor: default;
+}
+
+.datePickerWrapper {
+  position: relative;
+}
+
+.label {
+  color: var(--input_label_txt);
+}
+
+.icon {
+  position: absolute;
+  margin: auto;
+  right: var(--b-font-size-xxs);
+  cursor: pointer;
+}
+
+.xs .icon {
+  top: var(--b-font-size-xxs);
+}
+
+.s .icon {
+  top: var(--b-font-size-s);
+}
+
+.m .icon {
+  top: var(--b-font-size-m);
+}
+
+.icon.s_xs {
+  top: calc(50% - 6px);
+}
+
+.icon.s_s {
+  top: calc(50% - 8px);
+}
+
+.icon.s_m {
+  top: calc(50% - 10px);
+}
+
+.icon.s_l {
+  top: calc(50% - 12px);
+}
+
+.icon.s_xl {
+  top: calc(50% - 16px);
+}
+
+.icon.s_2xl {
+  top: calc(50% - 18px);
+}
+
+.icon.s_3xl {
+  top: calc(50% - 21px);
+}

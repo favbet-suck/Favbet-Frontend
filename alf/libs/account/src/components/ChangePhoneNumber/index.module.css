@@ -1,0 +1,40 @@
+.form {
+  width: 100%;
+  max-width: 456px;
+}
+
+.infoMessage,
+.inputWrapper {
+  margin-bottom: var(--change-phone-margin-bottom, var(--b-spacing-ms));
+}
+
+.phoneButton {
+  width: auto;
+  max-width: 160px;
+  margin-inline-start: var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .phoneButton {
+    width: 100%;
+  }
+}
+
+.button,
+.codeInputWrap {
+  margin-top: var(--b-spacing-m);
+}
+
+.helpText {
+  margin-top: var(--b-spacing-xs);
+}
+
+.input {
+  letter-spacing: 0.2em;
+}
+
+.label {
+  margin-bottom: var(--b-spacing-s);
+  color: var(--input_label_txt);
+}

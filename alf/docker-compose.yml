@@ -1,0 +1,22 @@
+version: '3'
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker-run-ssr-project
+      args:
+        PROJECT_NAME: gyzyl   # instead of "gyzyl", enter the name of your project
+    environment:
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+    ports:
+      - "3000:3000"
+    depends_on:
+      - redis
+    deploy:
+      resources:
+        limits:
+          cpus: '1'
+          memory: '2g'
+  redis:
+    image: redis

@@ -1,0 +1,12 @@
+.pageWrapper {
+  width: 100%;
+}
+
+.img {
+  max-width: 500px;
+  margin-top: 150px;
+}
+
+.link {
+  width: fit-content;
+}

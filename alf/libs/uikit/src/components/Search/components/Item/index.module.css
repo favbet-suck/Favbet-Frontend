@@ -1,0 +1,24 @@
+.highlight {
+  color: var(--search_txt_result_accent);
+}
+
+.wrapper {
+  cursor: pointer;
+  background-color: var(--search_bg_result_color);
+  border-bottom: var(--b-border-width-xs) solid var(--search_line_divider);
+  padding: var(--b-spacing-s);
+}
+
+.wrapper:hover {
+  background-color: var(--search_bg_result_color_hover);
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-inline-end: var(--b-spacing-s);
+  color: var(--search_txt_result_1);
+}
+
+.title {
+  color: var(--search_txt_result_1);
+}

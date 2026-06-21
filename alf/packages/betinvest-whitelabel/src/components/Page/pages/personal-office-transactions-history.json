@@ -1,0 +1,108 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["user"],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        ["personal-office-menu-1"],
+        ["page-title-1", "transactions-history"]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "transactions-history": {
+        "type": "transactions-history",
+        "config": {
+          "transactionHistory": {
+            "columns": [
+							{
+								"name": "status",
+								"key": "web.transaction_history.table.status"
+							},
+							{
+								"name": "type",
+								"key": "web.transaction_history.table.type"
+							},
+							{
+								"name": "amount",
+								"key": "web.transaction_history.table.amount"
+							},
+							{
+								"name": "date",
+								"key": "web.transaction_history.table.date"
+							},
+							{
+								"name": "transaction_id",
+								"key": "web.transaction_history.table.transaction_id"
+							}
+						]
+          }
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "personalOffice",
+      "columns": [["page-back-1", "transactions-history"]]
+    },
+    "components": {
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "web.transaction_history.form.label"
+        }
+      },
+      "transactions-history": {
+        "type": "transactions-history",
+        "config": {
+          "transactionHistory": {
+            "columns": [
+							{
+								"name": "status",
+								"key": "web.transaction_history.table.status"
+							},
+							{
+								"name": "type",
+								"key": "web.transaction_history.table.type"
+							},
+							{
+								"name": "amount",
+								"key": "web.transaction_history.table.amount"
+							},
+							{
+								"name": "date",
+								"key": "web.transaction_history.table.date"
+							},
+							{
+								"name": "transaction_id",
+								"key": "web.transaction_history.table.transaction_id"
+							}
+						]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+.stepperContainer {
+  padding: var(--b-spacing-m);
+}
+
+.closeIcon {
+  position: static;
+  width: 30px;
+}
+
+.closeIconWrapper {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: var(--b-spacing-l) var(--b-spacing-ms);
+  }
+}

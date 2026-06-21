@@ -1,0 +1,20 @@
+User-agent: *
+Disallow: */vflbb*
+Disallow: */s4/*
+Disallow: */ferapont/*
+Disallow: */translate/*
+Disallow: */refer.php*
+Disallow: */vflbb/lineup.php*
+Disallow: */accounting/*
+Disallow: */redirect/*
+Disallow: */page/fvp*
+Disallow: */game/27-free-pass/*
+Disallow: */shop/*
+Disallow: */game/frame/*
+Disallow: */editionsince/*
+Disallow: */page/resources/
+Disallow: */register/
+Disallow: */login/
+Disallow: */login/?redirectUrl=/*
+
+Host: www.favorit.com.ua

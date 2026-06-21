@@ -1,0 +1,30 @@
+.container {
+  max-height: 48px;
+  background: var(--po_bg_color_5);
+}
+
+.messagesFilterAction {
+  width: 32px;
+}
+
+.messagesFilterCheckbox {
+  width: auto;
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.filter {
+  height: 30px;
+  margin-inline-start: auto;
+}
+
+.dateSelect {
+  width: 185px;
+}
+
+@media (--mobile) {
+
+  .dateSelect {
+    width: auto;
+    min-width: 140px;
+  }
+}

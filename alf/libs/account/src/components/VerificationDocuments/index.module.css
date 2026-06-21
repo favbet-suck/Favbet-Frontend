@@ -1,0 +1,107 @@
+.wrapper {
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+
+.uploadDocumentsWrapper {
+  width: 100%;
+}
+
+.formWrapper {
+  width: 100%;
+  max-width: 456px;
+}
+
+.formWrapper + .formWrapper {
+  margin-top: var(--b-spacing-ms);
+  padding-top: var(--b-spacing-ms);
+  border-top: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.message {
+  max-width: 100%;
+  margin-top: var(--b-spacing-ms);
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.message svg {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.header {
+  margin-top: 0;
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.subHeader,
+.subHeaderJumio {
+  margin: 0;
+}
+
+.submitButton {
+  width: 100%;
+  margin-top: auto;
+}
+
+.stepsWrapper {
+  justify-content: center;
+  width: 100%;
+}
+
+.stepperContainer .stepperWrapper {
+  align-items: flex-start;
+  width: 100%;
+  padding: var(--b-spacing-ms);
+  background: var(--po_bg_body);
+}
+
+.minFilesCount {
+  margin-top: var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .message {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .supportLink {
+    position: fixed;
+    z-index: 100;
+    right: 16px;
+    bottom: 18px;
+    width: auto;
+    padding: 0;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .stepperContainer .stepperWrapper {
+    padding: var(--b-spacing-m);
+  }
+
+  .supportLink {
+    padding-bottom: 20px;
+  }
+}
+
+@media (--desktopL) {
+
+  .formWrapper {
+    width: 456px;
+  }
+
+  .formWrapper + .formWrapper {
+    margin-top: 0;
+    margin-inline-start: 100px;
+    padding-top: 0;
+    border-top: none;
+  }
+
+  .wrapper {
+    flex-direction: row;
+    flex-wrap: nowrap;
+  }
+}

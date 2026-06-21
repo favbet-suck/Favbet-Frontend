@@ -1,0 +1,110 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/sports/top/"
+        },
+        {
+          "path": "/sports/top/:id"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "sports-book-search-23",
+          "sports-book-top-events-menu-13",
+          "sports-menu-63"
+        ],
+        [
+          "sports-book-top-events-32"
+        ],
+        [
+          "betslip-local-1"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-1"
+      ]
+    },
+    "components": {
+      "sports-book-search-23": {
+        "type": "sports-book-search"
+      },
+      "sports-book-top-events-menu-13": {
+        "type": "sports-book-top-events-menu",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        }
+      },
+      "sports-menu-63": {
+        "type": "preMatch-sports-menu",
+        "config": {
+          "showCategories": true
+        }
+      },
+      "sports-book-top-events-32": {
+        "type": "sports-book-top-events",
+        "config": {
+          "sortingView": "dropdown",
+          "sortingTypes": [
+            "tournament",
+            "time",
+            "mbn"
+          ],
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": false,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-local-1": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "sports-book-top-events-32",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-top-events-32": {
+        "type": "sports-book-top-events",
+        "config": {
+          "sortingView": "dropdown",
+          "sortingTypes": [
+            "tournament",
+            "time",
+            "mbn"
+          ],
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": false,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

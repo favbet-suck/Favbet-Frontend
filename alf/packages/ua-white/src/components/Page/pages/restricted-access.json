@@ -1,0 +1,43 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": true,
+      "isFooterVisible": false,
+      "isNavMenuVisible": true
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "smartico-restricted-screen"
+        ]
+      ]
+    },
+    "components": {
+      "smartico-restricted-screen": {
+        "type": "smartico-restricted-screen"
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "smartico-restricted-screen"
+        ]
+      ]
+    },
+    "components": {
+      "smartico-restricted-screen": {
+        "type": "smartico-restricted-screen"
+      }
+    }
+  }
+}

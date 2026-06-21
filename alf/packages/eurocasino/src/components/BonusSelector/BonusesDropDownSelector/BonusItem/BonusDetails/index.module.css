@@ -1,0 +1,63 @@
+.toggleButtonWrapper {
+  padding: var(--b-spacing-mxxs);
+  cursor: pointer;
+}
+
+.iconError {
+  opacity: 0.5;
+}
+
+.overlay {
+  position: fixed;
+  z-index: 999999;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #bfbfcb80;
+}
+
+.modal {
+  width: 100%;
+  max-width: 400px;
+  overflow: hidden;
+  background: var(--po_bg_body);
+}
+
+.header {
+  min-height: 40px;
+  background-color: var(--bg_color_8);
+}
+
+.closeIcon {
+  cursor: pointer;
+}
+
+.content {
+  width: 100%;
+}
+
+.detailsRow {
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--b-spacing-m) 0;
+  border-bottom: 1px solid var(--line_color_5);
+  gap: var(--b-spacing-m);
+}
+
+.detailsRowName {
+  white-space: nowrap;
+}
+
+@media (--mobile) {
+
+  .overlayContent {
+    align-items: flex-end;
+  }
+
+  .modal {
+    max-width: none;
+    border-radius: 0;
+  }
+}

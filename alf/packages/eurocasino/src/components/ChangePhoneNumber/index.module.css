@@ -1,0 +1,45 @@
+.form {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.infoMessage,
+.inputWrapper {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.phoneButton {
+  width: auto;
+  max-width: 160px;
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.button,
+.codeInputWrap {
+  margin-top: var(--b-spacing-m);
+}
+
+.helpText {
+  margin-top: var(--b-spacing-xs);
+}
+
+.input {
+  letter-spacing: 0.2em;
+}
+
+.label {
+  margin-bottom: var(--b-spacing-s);
+  color: var(--input_label_txt);
+}
+
+@media (--desktop) {
+
+  .form {
+    padding: 0 var(--b-spacing-m);
+  }
+
+  .phoneButton {
+    width: 100%;
+  }
+}

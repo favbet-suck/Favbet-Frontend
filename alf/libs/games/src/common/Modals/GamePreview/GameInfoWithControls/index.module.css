@@ -1,0 +1,46 @@
+.gameImageBox {
+  min-width: 137px;
+  height: 137px;
+  overflow: hidden;
+  /* --b-border-radius-m was overridden to 2px*/
+  border-radius: 8px;
+  box-shadow: 0 1px 7px 0 rgba(0, 0, 0, 0.5);
+}
+
+.textTruncate {
+  overflow: hidden;
+}
+
+.actionButtons {
+  align-self: center;
+  width: 100%;
+
+  .demoFavoriteButtons {
+    width: 100%;
+
+    button {
+      flex-grow: 1;
+      /* --b-border-radius-m was overridden to 2px*/
+      border-radius: 8px;
+    }
+
+    .favoriteButton {
+      flex-shrink: 1;
+      width: auto;
+      height: auto;
+      min-height: 40px;
+      /* padding in figma design overlap borders */
+      padding: var(--b-spacing-xs)
+        calc(var(--b-spacing-m) - var(--b-spacing-xxs));
+    }
+  }
+}
+
+.realPlayButton {
+  /* --b-border-radius-m was overridden to 2px*/
+  border-radius: 8px;
+}
+
+.favoriteButtonLabel {
+  margin-inline-start: var(--b-spacing-xs);
+}

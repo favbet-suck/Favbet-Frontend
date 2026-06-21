@@ -1,0 +1,54 @@
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.drawerBodyContainer {
+  width: 100%;
+}
+
+.filterCard {
+  display: flex;
+  justify-content: space-between;
+  margin: var(--b-spacing-m) var(--b-spacing-s) 0 var(--b-spacing-s);
+  padding: 16px;
+  border: 1px solid var(--outcome_btn_txt_non-active2);
+  border-radius: 10px;
+  background-color: var(--bg_color_6);
+  color: var(--txt_color_1);
+}
+
+.filterCardSkeleton {
+  display: flex;
+  height: 52px;
+  margin: var(--b-spacing-m) var(--b-spacing-s) 0 var(--b-spacing-s);
+  animation: skeletShimmer 1.5s both infinite linear;
+  border: 1px solid var(--outcome_btn_txt_non-active2);
+  border-radius: 10px;
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 18%,
+      var(--line_skeleton_2) 33%
+    );
+  background-size: 1000px 100%;
+}
+
+.cardTitle {
+  font-weight: 700;
+}
+
+.cardRightText {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.cardTextQuantity {
+  margin-inline-start: var(--b-spacing-xs);
+}

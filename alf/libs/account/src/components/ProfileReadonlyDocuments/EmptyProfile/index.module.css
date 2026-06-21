@@ -1,0 +1,16 @@
+.notification {
+  margin: var(--b-spacing-xl) auto var(--b-spacing-xl);
+}
+
+.link {
+  margin: 0 var(--b-spacing-xs);
+  color: var(--po_txt_color_1);
+  font-size: var(--b-font-size-m);
+}
+
+@media (--desktop) {
+
+  .notification {
+    margin-bottom: 0;
+  }
+}

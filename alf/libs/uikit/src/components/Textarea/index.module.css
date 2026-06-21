@@ -1,0 +1,113 @@
+.textarea {
+  width: 100%;
+  display: block;
+  padding: var(--b-spacing-s);
+  background-color: var(--input_bg_color_1);
+  border: var(--b-control-border-width, var(--b-border-width-xs)) solid
+    var(--input_border_color_1);
+  border-radius: var(--b-border-radius-custom, var(--b-border-radius-m));
+  color: var(--input_txt);
+  font-family: var(--b-font-family-base);
+  font-weight: var(--b-font-weight-regular);
+  line-height: var(--b-line-height-normal);
+  min-height: 100px;
+  outline: none;
+}
+
+.s .textarea {
+  font-size: var(--b-font-size-m);
+}
+
+.m .textarea {
+  font-size: var(--b-font-size-l);
+}
+
+.error .textarea {
+  border-bottom: var(--border-textarea-width, var(--b-border-width-s)) solid
+    var(--input_border_error_1);
+}
+
+.success .textarea {
+  border-bottom: var(--border-textarea-width, var(--b-border-width-s)) solid
+    var(--input_border_success_1);
+}
+
+.success .textarea.fullBorder {
+  border: var(--border-textarea-width, var(--b-border-width-s)) solid
+    var(--input_border_success_1);
+}
+
+.error .textarea.fullBorder {
+  border: var(--border-textarea-width, var(--b-border-width-s)) solid
+    var(--input_border_error_1);
+}
+
+.textarea:focus {
+  border-bottom: var(--border-textarea-width, var(--b-border-width-s)) solid
+    var(--input_border_focus_1);
+}
+
+.textarea:focus.fullBorder {
+  border: var(--border-textarea-width, var(--b-border-width-s)) solid
+    var(--input_border_focus_1);
+}
+
+.textarea:focus .borderBottomCustom {
+  display: none;
+}
+
+.textarea:disabled {
+  cursor: default;
+  background-color: var(--input_bg_color_2);
+  opacity: 1;
+  -webkit-text-fill-color: var(--input_txt);
+}
+
+.textarea::placeholder {
+  -webkit-text-fill-color: var(--input_txt_placeholder);
+  color: var(--input_txt_placeholder);
+  letter-spacing: normal;
+  font-weight: normal;
+  opacity: 1;
+}
+
+.textarea::-webkit-input-placeholder {
+  color: var(--input_txt_placeholder);
+  letter-spacing: normal;
+  font-weight: normal;
+  opacity: 1;
+}
+
+.textarea::-moz-placeholder {
+  color: var(--input_txt_placeholder);
+  letter-spacing: normal;
+  font-weight: normal;
+  opacity: 1;
+}
+
+.textarea:-ms-input-placeholder {
+  color: var(--input_txt_placeholder);
+  letter-spacing: normal;
+  font-weight: normal;
+  opacity: 1;
+}
+
+.resizeNone {
+  resize: none;
+}
+
+.resizeVertical {
+  resize: vertical;
+}
+
+.resizeHorizontal {
+  resize: horizontal;
+}
+
+.s .textarea::placeholder {
+  font-size: var(--b-font-size-m);
+}
+
+.m .textarea::placeholder {
+  font-size: var(--b-font-size-l);
+}

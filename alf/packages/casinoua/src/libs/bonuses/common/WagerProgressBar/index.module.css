@@ -1,0 +1,28 @@
+.wageringProgressBar {
+  max-width: 280px;
+  margin: var(--b-spacing-xs) var(--b-spacing-ms);
+}
+
+@media (--tablet) {
+
+  .wageringProgressBar {
+    padding: var(--b-spacing-xs) 0 0;
+  }
+}
+
+.notActive,
+.disabled,
+.completed,
+.expired,
+.completedBS {
+  opacity: 0.6;
+}
+
+.progressBarWrapper {
+  width: 100%;
+  margin-top: var(--b-spacing-s);
+}
+
+.percentTitle {
+  margin-inline-end: var(--b-spacing-xs);
+}

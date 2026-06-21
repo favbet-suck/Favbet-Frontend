@@ -1,0 +1,22 @@
+.btn + .btn {
+  margin-inline-start: var(--b-spacing-m);
+}
+
+.select {
+  width: 145px;
+}
+
+.input {
+  width: 145px;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.alert {
+  width: fit-content;
+  box-shadow: none;
+}

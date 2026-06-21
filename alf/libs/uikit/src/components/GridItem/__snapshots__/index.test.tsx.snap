@@ -1,0 +1,67 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@alf-uikit/src/components/GridItem should render GridItem with additional params 1`] = `
+<div>
+  <div
+    class="root xs color1"
+  >
+    <div
+      class="box container justify_center align_center"
+      style="flex-direction: column;"
+    >
+      <span
+        class="count base general f_m left bold l_normal"
+      >
+        1
+      </span>
+      <div
+        class="box icon s_xs pin"
+        style="background-color: transparent;"
+      />
+      <div
+        class="box textWrap justify_center align_center"
+      >
+        <span
+          class="text base general f_m center bold normal l_normal"
+        >
+          test
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/GridItem should render GridItem with default params 1`] = `
+<div>
+  <div
+    class="root xs color1"
+  >
+    <div
+      class="box container justify_center align_center"
+      style="flex-direction: column;"
+    />
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/GridItem should render GridItem with isActive 1`] = `
+<div>
+  <div
+    activeclassname="active"
+    class="root xs color1 active"
+    to="test"
+  >
+    <div
+      class="box container justify_center align_center"
+      style="flex-direction: column;"
+    >
+      <span
+        class="count base general f_m left bold l_normal"
+      >
+        1
+      </span>
+    </div>
+  </div>
+</div>
+`;

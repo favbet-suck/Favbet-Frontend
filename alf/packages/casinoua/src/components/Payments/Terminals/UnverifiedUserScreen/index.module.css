@@ -1,0 +1,20 @@
+.general {
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--b-spacing-l) 0;
+}
+
+.action {
+  width: 100%;
+}
+
+.button {
+  width: 100%;
+}
+
+@media (--desktop) {
+
+  .general {
+    max-width: 350px;
+  }
+}

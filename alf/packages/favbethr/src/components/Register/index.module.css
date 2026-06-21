@@ -1,0 +1,17 @@
+.wrapper {
+  height: 100%;
+  min-height: 100vh;
+  background: var(--bg_color_7);
+}
+
+.stepperContainer {
+  margin-top: calc(var(--b-spacing-l) + var(--b-spacing-s));
+}
+
+.stepperContainer > * {
+  margin-bottom: 0;
+}
+
+.itemWrapper > * {
+  margin-top: var(--b-spacing-m);
+}

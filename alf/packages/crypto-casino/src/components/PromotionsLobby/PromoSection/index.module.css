@@ -1,0 +1,19 @@
+.promoContainer {
+  flex-wrap: wrap;
+}
+
+@media (--mobile) {
+
+  .showMoreButtonWrapper {
+    align-self: center;
+    max-width: 114px;
+  }
+}
+
+@media (--tabletM) {
+
+  .promoItem {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}

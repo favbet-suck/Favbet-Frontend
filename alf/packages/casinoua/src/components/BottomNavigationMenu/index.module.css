@@ -1,0 +1,32 @@
+.activeMenuItem:after {
+  content: url(/public/images/header/nav_item_bg.svg);
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  width: 107px;
+  height: 50px;
+  transform: translate(-50%, 0);
+}
+
+.activeMenuItem:before {
+  content: url(/public/images/header/nav_item_underline.svg);
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  width: 54px;
+  height: 2px;
+  transform: translate(-50%, 0);
+}
+
+.customWrapper {
+  background-color: var(--header_bg_color_navbar);
+  box-shadow: 0px -2px 13px 0px rgba(0, 0, 51, 0.78);
+}
+
+.icon {
+  width: 24px;
+}
+
+.itemStyle {
+  font-size: var(--b-font-size-xs);
+}

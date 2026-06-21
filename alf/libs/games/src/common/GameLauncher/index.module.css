@@ -1,0 +1,9 @@
+.loaderContainer {
+  height: 700px;
+}
+
+.errorWrapper {
+  display: flex;
+  justify-content: center;
+  height: calc(100% - var(--header-height));
+}

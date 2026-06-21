@@ -1,0 +1,73 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/live-casino/show-game/:providerId/:gameId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "game-play"
+        ]
+      ]
+    },
+    "components": {
+      "game-play": {
+        "type": "game-play",
+        "config": {
+          "promotionsURL": "/promo-page",
+          "tournamentsURL": "/tournaments-page",
+          "showBackgroundImage": true,
+          "showBackgroundColor": true,
+          "showDescriptionTranslation": true,
+          "showDescriptionSnippet": true,
+          "defaultFeed": "main_casino_feed",
+          "casinoType": "casino",
+          "placeholderImage": "/images/game-images/zaglushka_300x300.png",
+          "hasControls": false
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "game-play"
+        ]
+      ]
+    },
+    "components": {
+      "game-play": {
+        "type": "game-play",
+        "config": {
+          "promotionsURL": "/promo-page",
+          "tournamentsURL": "/tournaments-page",
+          "showBackgroundImage": true,
+          "showBackgroundColor": true,
+          "showDescriptionTranslation": true,
+          "showDescriptionSnippet": true,
+          "defaultFeed": "main_casino_feed",
+          "casinoType": "casino",
+          "placeholderImage": "/images/game-images/zaglushka_300x300.png",
+          "hasControls": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+.wrapperForm {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  row-gap: var(--b-spacing-m);
+}

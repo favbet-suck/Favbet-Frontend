@@ -1,0 +1,149 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isFooterVisible": false
+    },
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [
+        true,
+        false,
+        true
+      ],
+      "columns": [
+        [
+          "sports-book-search-23",
+          "sports-book-top-events-menu-13",
+          "sports-menu-63"
+        ],
+        [
+          "sports-book-submenu-1",
+          "sports-book-live-favorite-events-3",
+          "pre-match-favorites-button-2"
+        ],
+        [
+          "betslip-local-1"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-1"
+      ]
+    },
+    "components": {
+      "sports-book-search-23": {
+        "type": "sports-book-search"
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "in-play",
+              "title": "in-play",
+              "link": "/live/all"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "liveCalendar",
+              "title": "liveCalendar",
+              "link": "/live/calendar",
+              "icon": "liveCalendar",
+              "isPrimary": true
+            }
+          ]
+        }
+      },
+      "sports-book-top-events-menu-13": {
+        "type": "sports-book-top-live-events",
+        "config": {
+          "pageSize": 3,
+          "type": "vertical",
+          "isShowMore": true
+        }
+      },
+      "sports-menu-63": {
+        "type": "live-sports-menu",
+        "config": {
+          "isShowAll": true,
+          "showCategories": true
+        }
+      },
+      "sports-book-live-favorite-events-3": {
+        "type": "sports-book-live-favorite-events",
+        "config": {
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "pre-match-favorites-button-2": {
+        "type": "pre-match-favorites-button"
+      },
+      "betslip-local-1": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "sports-book-top-live-events-23",
+          "sports-menu-slider-5",
+          "sports-book-live-favorite-events-3",
+          "pre-match-favorites-button-2",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-top-live-events-23": {
+        "type": "sports-book-top-live-events",
+        "config": {
+          "pageSize": 3,
+          "type": "horizontal",
+          "isShowMore": false
+        }
+      },
+      "sports-menu-slider-5": {
+        "type": "live-sports-menu-slider",
+        "config": {
+          "isShowAll": true,
+          "showCategories": false,
+          "sportIds": []
+        }
+      },
+      "sports-book-live-favorite-events-3": {
+        "type": "sports-book-live-favorite-events",
+        "config": {
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "pre-match-favorites-button-2": {
+        "type": "pre-match-favorites-button"
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

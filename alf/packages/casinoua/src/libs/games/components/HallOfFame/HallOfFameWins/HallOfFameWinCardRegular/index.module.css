@@ -1,0 +1,103 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: 1fr 2fr 3fr 1fr;
+  width: 100%;
+  min-height: 76px;
+  max-height: 86px;
+  padding: var(--b-spacing-s) var(--b-spacing-ms);
+  border-radius: var(--b-border-radius-s);
+  background: var(--bg_color_8);
+}
+
+.wrapperCurrentUserWin {
+  background-image: url('./winRowBgDesktop.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.wrapperCurrentUserWin::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: var(--b-border-width-m);
+  background: var(--custom_bottom_gradient, transparent);
+}
+
+.numberText {
+  font-size: var(--b-font-size-xxxxl);
+  white-space: nowrap;
+}
+
+.gameInfoWrapper {
+  height: 100%;
+  gap: var(--b-spacing-m);
+}
+
+.regularCardGameWrapper {
+  width: 40px;
+  min-width: 40px;
+}
+
+.regularCardGameWrapper:hover {
+  cursor: pointer;
+}
+
+.amountWrapper {
+  white-space: nowrap;
+}
+
+.amountText {
+  font-size: var(--b-font-size-xxl);
+}
+
+.currencyText {
+  font-size: var(--b-font-size-l);
+}
+
+.winInfoWrapper {
+  justify-content: center;
+}
+
+.gameName {
+  display: -webkit-box;
+  z-index: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+@media (--tabletS), (--mobile) {
+
+  .wrapper {
+    grid-template-columns: 30px 3fr 2fr;
+    padding: var(--b-spacing-s) var(--b-spacing-m);
+    gap: var(--b-spacing-s);
+  }
+
+  .wrapperCurrentUserWin {
+    background-image: url('./winRowBgMobile.svg');
+  }
+
+  .numberText {
+    font-size: var(--b-font-size-xxl);
+  }
+
+  .amountText {
+    font-size: var(--b-font-size-l);
+  }
+
+  .currencyText {
+    font-size: var(--b-font-size-s);
+  }
+
+  .gameInfoWrapper {
+    gap: var(--b-spacing-s);
+  }
+
+  .winInfoWrapper {
+    justify-content: start;
+  }
+}

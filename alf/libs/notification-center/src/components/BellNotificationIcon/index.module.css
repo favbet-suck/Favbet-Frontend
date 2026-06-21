@@ -1,0 +1,11 @@
+.root {
+  cursor: pointer;
+}
+
+.root.active {
+  background-color: var(--po_bg_color_2);
+}
+
+.hasNotifications {
+  position: absolute;
+}

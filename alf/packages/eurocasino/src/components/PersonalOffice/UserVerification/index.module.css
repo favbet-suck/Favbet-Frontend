@@ -1,0 +1,13 @@
+.wrapper {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.divider {
+  width: 100%;
+  height: 2px;
+  margin: var(--b-spacing-s) 0;
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--po_line_1);
+}

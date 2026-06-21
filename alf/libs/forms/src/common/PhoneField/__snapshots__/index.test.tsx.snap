@@ -1,0 +1,76 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/common/PhoneField should render field with maxLength error 1`] = `
+<div>
+  <div
+    classnames="[object Object]"
+    error="error"
+    label=""
+  >
+    <input
+      class="controller"
+      name="phone"
+    />
+  </div>
+</div>
+`;
+
+exports[`forms/src/common/PhoneField should render field with minLength error 1`] = `
+<div>
+  <div
+    classnames="[object Object]"
+    error="error"
+    label=""
+  >
+    <input
+      class="controller"
+      name="phone"
+    />
+  </div>
+</div>
+`;
+
+exports[`forms/src/common/PhoneField should render field without error 1`] = `
+<div>
+  <div
+    classnames="[object Object]"
+    error="error"
+    label=""
+  >
+    <input
+      class="controller"
+      name="phone"
+    />
+  </div>
+</div>
+`;
+
+exports[`forms/src/common/PhoneField should render field without validate value 1`] = `
+<div>
+  <div
+    classnames="[object Object]"
+    error=""
+    label=""
+  >
+    <input
+      class="controller"
+      name="phone"
+    />
+  </div>
+</div>
+`;
+
+exports[`forms/src/common/PhoneField should render with name 1`] = `
+<div>
+  <div
+    classnames="[object Object]"
+    error=""
+    label=""
+  >
+    <input
+      class="controller"
+      name="123"
+    />
+  </div>
+</div>
+`;

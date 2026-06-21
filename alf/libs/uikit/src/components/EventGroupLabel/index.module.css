@@ -1,0 +1,16 @@
+.label {
+  width: 14px;
+  color: var(--betslip_txt_color_3);
+}
+
+.firstGroup {
+  background: var(--line_group_color_1);
+}
+
+.secondGroup {
+  background: var(--line_group_color_2);
+}
+
+.thirdGroup {
+  background: var(--line_group_color_3);
+}

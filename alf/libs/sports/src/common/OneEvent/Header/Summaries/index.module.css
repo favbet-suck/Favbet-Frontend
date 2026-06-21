@@ -1,0 +1,47 @@
+.container {
+  width: 100%;
+  overflow: hidden;
+}
+
+.info {
+  min-height: 46px;
+  padding: var(--b-spacing-s) var(--b-spacing-xs);
+  background: var(--line_bg_8);
+}
+
+.summariesInfo {
+  padding: var(--b-spacing-xs);
+  background: var(--line_bg_6);
+}
+
+.place {
+  height: 16px;
+  margin: var(--b-spacing-xxs) 0;
+  padding: 0 var(--b-spacing-s);
+  border-left: var(--b-border-width-xs) solid var(--line_txt_1);
+}
+
+.place:first-child {
+  padding-inline-start: 0;
+  border-left: none;
+}
+
+.sportIcon {
+  position: absolute;
+  top: calc(100% - 36px);
+  right: -6px;
+  height: 100%;
+}
+
+html[dir='rtl'] .sportIcon {
+  right: unset;
+  left: -6px;
+}
+
+.eventName {
+  z-index: 1;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

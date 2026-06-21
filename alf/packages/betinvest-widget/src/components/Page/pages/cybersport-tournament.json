@@ -1,0 +1,114 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "twoColumnFullHd",
+      "columns": [
+        [
+          "sports-book-search-23",
+          "sports-book-top-events-menu-13",
+          "sports-menu-63"
+        ],
+        [
+          "sports-book-submenu-1",
+          "sports-book-cybersport-preMatch-tournament-events-3"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-search-23": {
+        "type": "sports-book-search"
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "live",
+              "title": "live",
+              "link": "/live/all"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ]
+        }
+      },
+      "sports-book-top-events-menu-13": {
+        "type": "sports-book-top-events-menu",
+        "config": {
+          "serviceId": 0,
+          "isShowImages": true,
+          "sportIds": [85]
+        }
+      },
+      "sports-book-teasers-2": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": []
+        }
+      },
+      "sports-menu-63": {
+        "type": "cybersport-menu",
+        "config": {
+          "showCategories": true,
+          "sportIds": []
+        }
+      },
+      "sports-book-cybersport-preMatch-tournament-events-3": {
+        "type": "sports-book-cybersport-preMatch-tournament-events",
+        "config": {
+          "isHeadGroupsSortingEnabled": true,
+          "isShowEventGroup": false,
+          "paginationType": false,
+          "filters": {
+            "hours": [360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": false,
+            "default": "all"
+          }
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        ["sports-book-cybersport-preMatch-tournament-events-extended-3"]
+      ]
+    },
+    "components": {
+      "sports-book-cybersport-preMatch-tournament-events-extended-3": {
+        "type": "sports-book-cybersport-preMatch-tournament-events-extended",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true,
+          "paginationType": false,
+          "filters": {
+            "hours": [360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": false,
+            "default": "all"
+          }
+        }
+      }
+    }
+  }
+}

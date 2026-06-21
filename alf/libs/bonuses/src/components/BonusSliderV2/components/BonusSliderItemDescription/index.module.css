@@ -1,0 +1,30 @@
+.textWrapper {
+  height: 100%;
+}
+
+.title {
+  display: -webkit-box;
+  flex-shrink: 0;
+  height: 32px;
+  min-height: 32px;
+  overflow: hidden;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.text {
+  max-width: 132px;
+  overflow: hidden;
+}
+
+.textTitle {
+  margin-inline-end: var(--b-spacing-xs);
+  white-space: nowrap;
+}
+
+.textValue {
+  white-space: nowrap;
+}

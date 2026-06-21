@@ -1,0 +1,25 @@
+.container {
+  width: 100%;
+  padding: var(--b-spacing-s);
+}
+
+@media (--mobileTablet) {
+
+  .similarPromo .promoTitle {
+    width: inherit;
+  }
+}
+
+@media (--tablet) {
+
+  .promoTitle {
+    width: 100%;
+  }
+}
+
+@media (--desktop) {
+
+  .promoTitle {
+    width: 100%;
+  }
+}

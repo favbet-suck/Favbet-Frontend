@@ -1,0 +1,55 @@
+.parentBlock {
+  position: relative;
+  z-index: 12;
+  top: -24px;
+}
+
+.container {
+  width: 100%;
+}
+
+.isVisible {
+  visibility: visible;
+  opacity: 1;
+}
+
+.isHidden {
+  visibility: hidden;
+  opacity: 0;
+}
+
+.isFixed {
+  position: fixed;
+  z-index: 11;
+  top: var(--header-height);
+  will-change: transform;
+}
+
+.isFade {
+  animation: fadeIn 0.3s ease-in-out forwards;
+}
+
+.isAbsolute {
+  --scrolled: 0px;
+  position: absolute;
+  top: var(--scrolled);
+  left: 0;
+}
+
+@media (--desktop) {
+
+  .parentBlock {
+    top: -16px;
+  }
+}
+
+@keyframes fadeIn {
+
+  from {
+    transform: translateY(-100%);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}

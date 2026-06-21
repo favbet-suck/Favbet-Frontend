@@ -1,0 +1,43 @@
+.filter {
+  width: 100%;
+  max-width: 456px;
+  margin-bottom: 20px;
+}
+
+.showContainer {
+  visibility: visible;
+  height: auto;
+}
+
+.hideContainer {
+  visibility: hidden;
+  height: 0;
+}
+
+.filterInline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.filterGroupInline {
+  flex-basis: 152px;
+  flex-grow: 1;
+  max-width: 200px;
+}
+
+.filterGroupInline:not(:last-child) {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.applyFiltersButton {
+  width: 100%;
+  margin: var(--b-spacing-s) 0;
+}
+
+@media (--tabletMobile) {
+
+  .applyFiltersButton {
+    margin-bottom: 0;
+  }
+}

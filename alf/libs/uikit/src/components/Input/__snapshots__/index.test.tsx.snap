@@ -1,0 +1,52 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@alf-uikit/src/components/Input should render Input with additional params 1`] = `
+<div>
+  <div
+    class="box wrapper left s default isClearable password"
+    data-role="undefined-wrapper"
+    style="flex-direction: column;"
+  >
+    <input
+      class="input"
+      definitions="[object Object]"
+      mask="test"
+      placeholder=""
+      placeholderchar="_"
+      type="password"
+      value="test"
+    />
+    <div
+      class="box clear"
+      data-role="input-clear-button"
+      style="flex-direction: column;"
+    >
+      <div
+        class="box icon s_s "
+        style="background-color: transparent;"
+      />
+    </div>
+    <span
+      class="box showPassIcon justify_center align_center"
+      data-role="password-eye-show"
+    />
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/Input should render Input with default params 1`] = `
+<div>
+  <div
+    class="box wrapper left s default"
+    data-role="undefined-wrapper"
+    style="flex-direction: column;"
+  >
+    <input
+      class="input"
+      placeholder=""
+      type="text"
+      value=""
+    />
+  </div>
+</div>
+`;

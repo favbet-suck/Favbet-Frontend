@@ -1,0 +1,14 @@
+.blocksWrapper {
+  position: relative;
+  max-height: 390px;
+  margin: var(--b-spacing-m) var(--b-spacing-m) var(--b-spacing-s)
+    var(--b-spacing-m);
+  overflow: auto;
+}
+
+@media (--desktop) {
+
+  .blocksWrapper {
+    max-height: 350px;
+  }
+}

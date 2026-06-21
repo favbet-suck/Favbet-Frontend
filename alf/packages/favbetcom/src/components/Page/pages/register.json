@@ -1,0 +1,149 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "guest",
+        "logged-out"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false,
+      "routes": [
+        {
+          "path": "/register/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "register"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "short-reg-banner"
+        }
+      },
+      "register": {
+        "type": "register",
+        "config": {
+          "hideNeedHelpLabel": true,
+          "isShowNeedHelp": true,
+          "needHelpText": "web.register.needhelp.link",
+          "isShowStepLine": true,
+          "isSubHeaderShown": false,
+          "isShowSupport": true,
+          "isWithCloseButton": true,
+          "steps": [
+            {
+              "type": "step1",
+              "dataRole": "step1",
+              "config": {
+                "defaultCountryCode": "UA",
+                "phoneMaskAllowedCountries": [
+                  "ua"
+                ],
+                "disableCountrySelect": false,
+                "autoSetPhoneIfCountryChanged": true,
+                "termsAndConditionsLink": "/generalterms/",
+                "privacyPolicyLink": "/privacy_policy/",
+                "phoneCodesFallback": [
+                  {
+                    "countryCode": "ua",
+                    "iso1Code": "UA",
+                    "gdpr": 0,
+                    "phoneCode": "380",
+                    "countryName": "Ukraine"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "step2",
+              "dataRole": "step2"
+            },
+            {
+              "type": "step3",
+              "dataRole": "step3",
+              "config": {
+                "defaultCountryCode": "UA"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "register"
+        ]
+      ]
+    },
+    "components": {
+      "register": {
+        "type": "register",
+        "config": {
+          "hideNeedHelpLabel": true,
+          "isShowNeedHelp": true,
+          "needHelpText": "web.register.needhelp.link",
+          "isShowStepLine": true,
+          "isSubHeaderShown": false,
+          "isShowSupport": true,
+          "isWithCloseButton": true,
+          "steps": [
+            {
+              "type": "step1",
+              "dataRole": "step1",
+              "config": {
+                "phoneMaskAllowedCountries": [
+                  "ua"
+                ],
+                "disableCountrySelect": false,
+                "termsAndConditionsLink": "/generalterms/",
+                "privacyPolicyLink": "/privacy_policy/",
+                "defaultCountryCode": "UA",
+                "autoSetPhoneIfCountryChanged": true,
+                "phoneCodesFallback": [
+                  {
+                    "countryCode": "ua",
+                    "iso1Code": "UA",
+                    "gdpr": 0,
+                    "phoneCode": "380",
+                    "countryName": "Ukraine"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "step2",
+              "dataRole": "step2"
+            },
+            {
+              "type": "step3",
+              "dataRole": "step3",
+              "config": {
+                "defaultCountryCode": "UA"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

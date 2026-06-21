@@ -1,0 +1,31 @@
+:root {
+  --chip_background_gradient: linear-gradient(
+    96deg,
+    rgba(229, 255, 58, 0.06) 0%,
+    rgba(229, 255, 58, 0.12) 91.09%
+  );
+}
+
+.container {
+  gap: var(--b-spacing-xs);
+}
+
+.chip {
+  flex-grow: 1;
+  padding: var(--b-spacing-s) var(--b-spacing-s);
+  transition: all 0.1s ease-in-out;
+  border: var(--b-border-width-xs) solid var(--bg_color_9);
+  border-radius: var(--b-border-radius-m);
+  background: var(--po_bg_color_2);
+  color: var(--input_help_txt);
+  cursor: pointer;
+}
+
+@media (--desktop) {
+
+  .chip:hover {
+    border: var(--b-border-width-xs) solid var(--input_border_focus_1);
+    background: var(--chip_background_gradient), var(--po_bg_card);
+    color: var(--accent_color_2);
+  }
+}

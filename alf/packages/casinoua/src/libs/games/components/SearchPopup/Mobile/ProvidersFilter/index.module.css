@@ -1,0 +1,15 @@
+:root {
+  --provider-height: 60px;
+}
+
+.providersWrapper {
+  display: grid;
+  grid-gap: var(--b-spacing-m);
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(auto-fill, var(--provider-height));
+  justify-content: center;
+  margin: var(--b-spacing-s) 0;
+  padding: var(--b-spacing-s) 0;
+  padding-top: 0;
+  border-radius: var(--b-border-radius-xs);
+}

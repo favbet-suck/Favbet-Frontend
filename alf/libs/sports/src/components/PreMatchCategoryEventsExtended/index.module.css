@@ -1,0 +1,17 @@
+.overlay {
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.wrapper {
+  opacity: 1;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.timeFilterDropdown {
+  display: block;
+}
+
+.headerContainer {
+  height: 40px;
+}

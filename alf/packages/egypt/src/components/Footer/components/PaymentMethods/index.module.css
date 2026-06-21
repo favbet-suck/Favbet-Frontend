@@ -1,0 +1,4 @@
+.paymentMethod {
+  border-radius: var(--b-border-radius-xxxl);
+  background-color: var(--footer_btn_bg_default);
+}

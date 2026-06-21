@@ -1,0 +1,36 @@
+.wrapper {
+  width: 100%;
+}
+
+.form {
+  display: block;
+  width: 100%;
+}
+
+.submitButton {
+  margin-top: 13px;
+}
+
+.label {
+  width: 100%;
+  margin-top: 13px !important;
+  padding: var(--b-spacing-m);
+  overflow: hidden;
+  border: var(--b-border-width-xs) solid var(--po_line_1);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--po_bg_color_6);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.label:first-child {
+  margin-top: 0 !important;
+}
+
+.labelText {
+  display: block;
+  width: 100%;
+}
+
+.activeLabel {
+  border-color: var(--po_accent_color_2);
+}

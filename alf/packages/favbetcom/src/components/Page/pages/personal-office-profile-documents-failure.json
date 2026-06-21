@@ -1,0 +1,69 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": false,
+      "routes": [
+        {
+          "path": "/personal-office/profile/documents/failure/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "profile-documents-verification-failure-1"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": false,
+          "showSupportLink": false
+        }
+      },
+      "profile-documents-verification-failure-1": {
+        "type": "profile-documents-verification-failure",
+        "config": {
+          "backLink": "/personal-office/profile/documents"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "profile-documents-verification-failure-3"
+        ]
+      ]
+    },
+    "components": {
+      "profile-documents-verification-failure-3": {
+        "type": "profile-documents-verification-failure",
+        "config": {
+          "backLink": "/personal-office/profile/documents",
+          "okLink": "/personal-office/profile/documents"
+        }
+      }
+    }
+  }
+}

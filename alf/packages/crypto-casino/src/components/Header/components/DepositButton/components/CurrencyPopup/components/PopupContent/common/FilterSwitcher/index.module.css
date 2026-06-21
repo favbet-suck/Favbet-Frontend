@@ -1,0 +1,4 @@
+.wrapper {
+  flex: 1;
+  background-color: var(--po_bg_card);
+}

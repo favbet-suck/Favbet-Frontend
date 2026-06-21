@@ -1,0 +1,12 @@
+.currencyInfo {
+  padding-inline-start: 0;
+}
+
+.overallAgreements label {
+  align-items: flex-start;
+}
+
+.overallAgreementsLink {
+  line-height: normal;
+  text-decoration-line: underline;
+}

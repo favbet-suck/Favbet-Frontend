@@ -1,0 +1,49 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@sports/src/common/OneEvent/Scoreboards/PreMatch/index.js PreMatchScoreboard is render 1`] = `
+<div>
+  <div
+    class="box container default"
+    style="flex-direction: column; flex: 0 0 90px;"
+  >
+    <div
+      class="box participantContainer justify_center"
+      style="flex-direction: column; flex: 0 0 50px; padding: 0px 16px;"
+    >
+      <div
+        class="box justify_center align_start"
+        style="margin-bottom: 8px;"
+      >
+        <span
+          class="base general f_m left bold l_normal"
+        />
+      </div>
+      <div
+        class="box dateTime align_center"
+        style="flex: 0 0 30px;"
+      >
+        <div
+          class="box event"
+        >
+          <div
+            class="box date justify_center align_center"
+            style="flex: 1 0 30px; padding: 8px 16px;"
+          >
+            <span
+              class="base general f_m left l_normal"
+            />
+          </div>
+          <div
+            class="box time justify_center align_center"
+            style="flex: 1 0 30px; padding: 8px 16px;"
+          >
+            <span
+              class="base general f_m left l_normal"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

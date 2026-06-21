@@ -1,0 +1,50 @@
+.combinationWrapper {
+  width: 100%;
+  min-height: 36px;
+  margin-bottom: var(--b-spacing-m);
+  border: var(--b-border-width-xs) solid var(--po_line_1);
+  border-radius: var(--b-border-radius-xs);
+}
+
+.combination .data {
+  margin: var(--b-spacing-xs);
+  padding: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xxs);
+  background-color: var(--po_accent_color_2);
+  white-space: nowrap;
+}
+
+.combination .header {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.bidTypes {
+  flex-wrap: wrap;
+  margin: calc(0px - var(--b-spacing-xs));
+}
+
+.expandButton {
+  width: auto;
+  height: auto;
+  margin-inline-start: var(--b-spacing-s);
+  padding: 0;
+}
+
+.combinationDetails {
+  width: 100%;
+}
+
+.combinationDetailsCell {
+  margin-top: var(--b-spacing-m);
+}
+
+@media screen and (max-width: 768px) {
+
+  .combinationWrapper {
+    margin-top: var(--b-spacing-m);
+  }
+
+  .combination {
+    flex-wrap: wrap;
+  }
+}

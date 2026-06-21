@@ -1,0 +1,39 @@
+.controlHidden {
+  visibility: hidden;
+}
+
+.actionIcon {
+  cursor: pointer;
+}
+
+.controlReal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  height: 70px;
+  transform: translate(-50%, -50%);
+}
+
+.controlReal::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  width: 70px;
+  height: 70px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  opacity: 0.6;
+  background: var(--accent_color_6);
+}
+
+.controlReal:hover::before {
+  opacity: 1;
+  background: var(--accent_color_2);
+  cursor: pointer;
+}
+
+.hiddenButton {
+  padding: var(--b-spacing-s);
+}

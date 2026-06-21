@@ -1,0 +1,1 @@
+export default '<span class="cookie-privacy">To place bets and order funds withdraw, please fill in your personal information in <a href="/en/personal-office/profile/data" class="link" target="_blank" rel="noopener noreferrer">Profile</a>.</span><style> .cookie-privacy{color: var(--txt_color_4);} .link{color: var(--accent_color_5); text-decoration: underline}</style>';

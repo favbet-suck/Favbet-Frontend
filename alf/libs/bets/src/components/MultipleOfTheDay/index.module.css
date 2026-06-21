@@ -1,0 +1,43 @@
+.title {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.coef {
+  line-height: 20px;
+}
+
+.buttonOverall {
+  text-transform: capitalize;
+}
+
+.container {
+  padding: var(--b-spacing-m) 0 0 0;
+  background-color: var(--betslip_bg_color_1);
+}
+
+.overall {
+  display: none;
+}
+
+.button {
+  height: 40px;
+  margin: 4px 8px 8px 8px;
+}
+
+@media (--desktop) {
+
+  .container {
+    /*background: var(--betslip_bg_color_1);*/
+    padding: 4px;
+  }
+
+  .overall {
+    display: flex;
+    padding: 4px 0;
+    border-bottom: 1px dashed var(--betslip_line_1);
+  }
+
+  .button {
+    margin: 8px 0 0 0;
+  }
+}

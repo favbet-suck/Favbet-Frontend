@@ -1,0 +1,36 @@
+.header {
+  width: 100%;
+  background: var(--line_bg_2);
+  padding: var(--b-spacing-s);
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+.header img {
+  padding: 0 var(--b-spacing-xs);
+}
+
+.arrows,
+.collapsible {
+  cursor: pointer;
+}
+
+.iconWrapper,
+.iconStart {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.iconEnd {
+  margin-inline-start: auto;
+}
+
+.titleBlock {
+  flex-grow: 1;
+}
+
+.body {
+  display: none;
+}
+
+.opened.body {
+  display: block;
+}

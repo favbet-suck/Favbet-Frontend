@@ -1,0 +1,59 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "339dc228-6fd7-4460-8488-7eee7b158fdf": {
+          "target": [
+              "nativeScreen",
+              "page",
+              "header",
+              "footer"
+          ],
+          "_id": "339dc228-6fd7-4460-8488-7eee7b158fdf",
+          "category": "General",
+          "config": {},
+          "title": "Custom",
+          "type": "casino-launch-redirect",
+          "id": "339dc228-6fd7-4460-8488-7eee7b158fdf"
+      }
+  },
+    "components": {
+      "339dc228-6fd7-4460-8488-7eee7b158fdf": {
+          "target": [
+              "nativeScreen",
+              "page",
+              "header",
+              "footer"
+          ],
+          "_id": "339dc228-6fd7-4460-8488-7eee7b158fdf",
+          "category": "General",
+          "config": {},
+          "title": "Custom",
+          "type": "casino-launch-redirect",
+          "id": "339dc228-6fd7-4460-8488-7eee7b158fdf"
+      }
+  }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "casino-launch-redirect"
+        ]
+      ]
+    },
+    "components": {
+      "casino-launch-redirect": {
+        "type": "casino-launch-redirect"
+      }
+    }
+  }
+}

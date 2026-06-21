@@ -1,0 +1,27 @@
+.categoriesListWrapper {
+  margin-top: var(--b-spacing-s);
+  margin-bottom: 9px;
+}
+
+.categoriesListWrapper:first-child {
+  margin-top: var(--b-spacing-ms);
+}
+
+.inHouseJackpotWrapperCasino {
+  margin-top: var(--b-spacing-m);
+}
+
+@media (--tablet) {
+
+  .categoriesListWrapper {
+    margin-top: var(--b-spacing-s);
+    margin-bottom: 19px;
+  }
+}
+
+@media (--desktop) {
+
+  .categoriesListWrapper {
+    margin-bottom: 35px;
+  }
+}

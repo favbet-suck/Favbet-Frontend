@@ -1,0 +1,459 @@
+@font-face {
+  font-family: 'Druk-Cy';
+  src: url('/images/snippetsMedia/welcome/fonts/Druk-Bold-Cy.eot');
+  src:
+    local('☺'),
+    url('/images/snippetsMedia/welcome/fonts/Druk-Bold-Cy.woff') format('woff'),
+    url('/images/snippetsMedia/welcome/fonts/Druk-Bold-Cy.ttf')
+      format('truetype'),
+    url('/images/snippetsMedia/welcome/fonts/Druk-Bold-Cy.svg') format('svg');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'DrukText-Cy';
+  src: url('/images/snippetsMedia/welcome/fonts/DrukText-Medium-Cy.eot');
+  src:
+    local('☺'),
+    url('/images/snippetsMedia/welcome/fonts/DrukText-Medium-Cy.woff')
+      format('woff'),
+    url('/images/snippetsMedia/welcome/fonts/DrukText-Medium-Cy.ttf')
+      format('truetype'),
+    url('/images/snippetsMedia/welcome/fonts/DrukText-Medium-Cy.svg')
+      format('svg');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'DrukWide-Cy';
+  src: url('/images/snippetsMedia/welcome/fonts/DrukWide-Bold-Cy.eot');
+  src:
+    local('☺'),
+    url('/images/snippetsMedia/welcome/fonts/DrukWide-Bold-Cy.woff')
+      format('woff'),
+    url('/images/snippetsMedia/welcome/fonts/DrukWide-Bold-Cy.ttf')
+      format('truetype'),
+    url('/images/snippetsMedia/welcome/fonts/DrukWide-Bold-Cy.svg')
+      format('svg');
+  font-weight: 700;
+  font-style: normal;
+}
+
+.wl-section--wrap {
+  width: 100%;
+  height: 100vh;
+  max-height: calc(100vh - var(--header-height));
+  background-repeat: no-repeat;
+  overflow: hidden;
+  position: relative;
+}
+
+@keyframes lines-animation {
+  0% {
+    transform: scale(1, 1);
+  }
+  50% {
+    transform: scale(1.2, 1.2);
+  }
+  100% {
+    transform: scale(1, 1);
+  }
+}
+
+.wl-section--wrap:before {
+  content: '';
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  animation-name: lines-animation;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-out;
+}
+
+.wl-section--wrap__green {
+  background-color: #00ae74;
+}
+
+.wl-section--wrap__green:before {
+  background-image: url('/images/snippetsMedia/welcome/img/greenLines.svg');
+  background-position: 65% 50%;
+  transform-origin: 35% 50%;
+  background-size: 200%;
+}
+
+.wl-section--wrap__red {
+  background-color: #da1a32;
+}
+
+.wl-section--wrap__red:before {
+  background-image: url('/images/snippetsMedia/welcome/img/redLines.svg');
+  background-position: 40% 50%;
+  transform-origin: 60% 50%;
+  background-size: 200%;
+}
+
+.wl-section--wrap__blue {
+  background-color: #0c074c;
+  height: auto;
+}
+
+.wl-section--wrap__blue:before {
+  content: none;
+}
+
+.wl-section {
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: contain;
+  position: relative;
+  z-index: 1;
+}
+
+.tablet .wl-section {
+  background-size: auto;
+}
+
+.mobile .wl-section {
+  padding-inline-end: 10px;
+}
+
+.wl-section--wrap__green .wl-section {
+  padding-top: 265px;
+  padding-inline-start: 100px;
+  background-position: 100% 100%;
+  background-image: url('/images/snippetsMedia/welcome/img/manWithFruits.png');
+}
+
+.wl-section--wrap__red .wl-section {
+  padding-top: 150px;
+  padding-inline-start: 700px;
+  background-position: -40% 100%;
+  background-image: url('/images/snippetsMedia/welcome/img/dealer.png');
+}
+
+.tablet .wl-section--wrap__green .wl-section {
+  padding-top: 156px;
+  padding-inline-start: 127px;
+  background-position: 100% 100%;
+  background-image: url('/images/snippetsMedia/welcome/img/manWithFruits_tablet.png');
+}
+
+.mobile .wl-section--wrap__green .wl-section {
+  padding-inline-start: 28px;
+  padding-top: 28px;
+  background-image: url('/images/snippetsMedia/welcome/img/manWithFruits_mobile.png');
+}
+
+.tablet .wl-section--wrap__red .wl-section {
+  padding-top: 80px;
+  padding-inline-start: 292px;
+  background-position: 0 100%;
+  background-image: url('/images/snippetsMedia/welcome/img/dealer_tablet.png');
+}
+
+.wl-section--title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  font-family: Druk-Cy, sans-serif;
+  color: #d1d7e5;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.mobile .wl-section--title {
+  font-size: 16px;
+}
+
+.wl-section--title:after {
+  content: '';
+  display: block;
+  width: 100px;
+  height: 1px;
+  margin-inline-start: 10px;
+  background-color: #d1d7e5;
+  position: relative;
+  top: -4px;
+}
+
+.mobile .wl-section--title:after {
+  top: 0;
+}
+
+.wl-section--subTxt {
+  width: 100%;
+  max-width: 450px;
+  margin-bottom: 20px;
+  font-family: DrukText-Cy, sans-serif;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.tablet .wl-section--subTxt {
+  font-size: 26px;
+}
+
+.mobile .wl-section--subTxt {
+  max-width: 274px;
+  font-size: 16px;
+}
+
+.wl-section--mainTxt {
+  width: 100%;
+  max-width: 550px;
+  margin-bottom: 20px;
+  font-family: 'DrukWide-Cy', sans-serif;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.tablet .wl-section--mainTxt {
+  max-width: 500px;
+  font-size: 22px;
+}
+
+.mobile .wl-section--mainTxt {
+  max-width: 274px;
+  font-size: 12px;
+}
+
+.wl-section--secondaryTxt {
+  width: 100%;
+  max-width: 440px;
+  margin-bottom: 40px;
+  color: #d1d7e5;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.tablet .wl-section--secondaryTxt {
+  font-size: 16px;
+}
+
+.mobile .wl-section--secondaryTxt {
+  max-width: 274px;
+  margin-bottom: 20px;
+  font-size: 10px;
+}
+
+.wl-section--submitBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 240px;
+  height: 40px;
+  margin-bottom: 40px;
+  border-radius: 2px;
+  background-color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.mobile .wl-section--submitBtn {
+  width: 180px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+@keyframes scaling-text {
+  0% {
+    transform: scale(1, 1);
+  }
+  60% {
+    transform: scale(1, 1);
+  }
+  80% {
+    transform: scale(1.2, 1.2);
+  }
+  100% {
+    transform: scale(1, 1);
+  }
+}
+
+.wl-section--animatedTxt {
+  animation-name: scaling-text;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-out;
+}
+
+.wl-section--wrap__green .wl-section--submitBtn {
+  color: #00ae74;
+}
+
+.wl-section--wrap__red .wl-section--submitBtn {
+  color: #da1a32;
+}
+
+.wl-section--wrap__green .wl-section--submitBtn:hover {
+  box-shadow: 0 8px 10px 0 #028c5e;
+}
+
+.wl-section--wrap__red .wl-section--submitBtn:hover {
+  box-shadow: 0 8px 10px 0 #a71014;
+}
+
+.wl-section--detailsBtn {
+  display: flex;
+  align-items: center;
+  color: #f2f3fc;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.wl-section--detailsBtn:after {
+  content: '';
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-top: 1px solid #f2f3fc;
+  border-right: 1px solid #f2f3fc;
+  transform: rotate(45deg);
+}
+
+@media only screen and (min-width: 1919px) {
+  .wl-section {
+    max-width: 1920px;
+    margin: 0 auto;
+  }
+
+  .wl-section--wrap__green .wl-section {
+    padding-top: 210px;
+    padding-inline-start: 225px;
+    background-position: 92% 100%;
+  }
+
+  .wl-section--wrap__red .wl-section {
+    padding-top: 125px;
+    padding-inline-start: 1012px;
+    background-position: 0 100%;
+  }
+
+  .wl-section--title {
+    margin-bottom: 25px;
+    font-size: 36px;
+  }
+
+  .wl-section--title:after {
+    width: 150px;
+  }
+
+  .wl-section--subTxt {
+    max-width: 570px;
+    font-size: 40px;
+  }
+
+  .wl-section--wrap__red .wl-section--subTxt {
+    font-size: 36px;
+  }
+
+  .wl-section--mainTxt {
+    max-width: 710px;
+    font-size: 32px;
+  }
+
+  .wl-section--secondaryTxt {
+    max-width: 535px;
+    font-size: 22px;
+  }
+
+  .wl-section--submitBtn {
+    width: 360px;
+    height: 60px;
+    font-size: 20px;
+  }
+
+  .wl-section--detailsBtn {
+    font-size: 16px;
+  }
+
+  .wl-section--detailsBtn:after {
+    width: 10px;
+    height: 10px;
+  }
+}
+
+@media only screen and (orientation: portrait) {
+  .tablet .wl-section--wrap__green:before {
+    background-position: 40% 70%;
+    transform-origin: 50% 50%;
+    background-size: 300%;
+  }
+
+  .mobile .wl-section--wrap__green:before {
+    background-position: 40% 70%;
+    transform-origin: 50% 50%;
+    background-size: 500%;
+  }
+
+  .tablet .wl-section--wrap__red:before {
+    background-position: 50% 80%;
+    transform-origin: 50% 50%;
+    background-size: 300%;
+  }
+
+  .mobile .wl-section--wrap__red:before {
+    background-position: 60% 70%;
+    transform-origin: 50% 50%;
+    background-size: 500%;
+  }
+
+  .mobile .wl-section--wrap__red .wl-section {
+    padding-top: 34px;
+    padding-inline-start: 98px;
+    background-position: 0 100%;
+    background-image: url('/images/snippetsMedia/welcome/img/dealer_mobile.png');
+  }
+}
+
+@media only screen and (orientation: landscape) and (max-height: 500px) {
+  .tablet .wl-section--wrap__green .wl-section,
+  .mobile .wl-section--wrap__green .wl-section {
+    padding-inline-start: 28px;
+    padding-top: 28px;
+    background-image: url('/images/snippetsMedia/welcome/img/manWithFruits_mobile.png');
+  }
+
+  .tablet .wl-section--wrap__red .wl-section,
+  .mobile .wl-section--wrap__red .wl-section {
+    padding-top: 20px;
+    padding-inline-start: 50%;
+    background-position: 0 100%;
+    background-image: url('/images/snippetsMedia/welcome/img/dealer_mobile_landscape.png');
+  }
+
+  .tablet .wl-section--title,
+  .mobile .wl-section--title {
+    margin-bottom: 5px;
+  }
+
+  .tablet .wl-section--subTxt,
+  .mobile .wl-section--subTxt {
+    margin-bottom: 5px;
+  }
+
+  .tablet .wl-section--mainTxt,
+  .mobile .wl-section--mainTxt {
+    margin-bottom: 5px;
+  }
+
+  .tablet .wl-section--secondaryTxt,
+  .mobile .wl-section--secondaryTxt {
+    margin-bottom: 5px;
+  }
+
+  .tablet .wl-section--submitBtn,
+  .mobile .wl-section--submitBtn {
+    margin-bottom: 5px;
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        ["banner1", "banner2", "snippet1", "snippet2", "aviator-games"]
+      ]
+    },
+    "components": {
+      "banner1": {
+        "type": "banner",
+        "config": {
+          "height": "350px",
+          "navigation": {
+            "arrows": false
+          },
+          "rotationInterval": 0,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/aviator/1/1280x450_rus.png",
+              "images": [
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/aviator/1/1280x450_rus.png"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "banner2": {
+        "type": "html-snippet",
+        "config": {
+          "id": "aviator-clouds-banner"
+        }
+      },
+      "snippet1": {
+        "type": "html-snippet",
+        "config": {
+          "id": "aviator-demo-play"
+        }
+      },
+      "snippet2": {
+        "type": "html-snippet",
+        "config": {
+          "id": "aviator-how-to-play"
+        }
+      },
+      "aviator-games": {
+        "type": "provider-games",
+        "config": {
+          "provider": "spribe",
+          "excludeGameCodes": ["aviator", "aviator-mobile"],
+          "casinoType": "casino"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["banner1", "snippet1", "snippet2", "aviator-games"]]
+    },
+    "components": {
+      "banner1": {
+        "type": "banner",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "arrows": false
+          },
+          "rotationInterval": 0,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/aviator/1/1280x450_rus.png",
+              "images": [
+                {
+                  "lang": "ru",
+                  "imagePath": "/images/casino/aviator/1/1280x450_rus.png"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "snippet1": {
+        "type": "html-snippet",
+        "config": {
+          "id": "aviator-demo-play"
+        }
+      },
+      "snippet2": {
+        "type": "html-snippet",
+        "config": {
+          "id": "aviator-how-to-play"
+        }
+      },
+      "aviator-games": {
+        "type": "provider-games",
+        "config": {
+          "provider": "spribe",
+          "excludeGameCodes": ["aviator", "aviator-mobile"],
+          "casinoType": "casino"
+        }
+      }
+    }
+  }
+}

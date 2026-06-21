@@ -1,0 +1,15 @@
+.accordionHeader {
+  width: 100%;
+}
+
+.sportName {
+  display: grid;
+}
+
+.sportTitle {
+  outline: none;
+}
+
+.wrapper {
+  gap: var(--b-spacing-s);
+}

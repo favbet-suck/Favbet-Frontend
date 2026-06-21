@@ -1,0 +1,53 @@
+.label {
+  margin-bottom: var(--b-spacing-s);
+  color: var(--input_label_txt);
+}
+
+.formWrapp .phoneButton {
+  width: 125px;
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.helpText {
+  align-items: center;
+  margin-top: var(--b-spacing-xs);
+}
+
+.iconContainer {
+  padding-inline-start: var(--b-spacing-m);
+}
+
+.inputButtonBlock {
+  align-items: flex-start;
+}
+
+.button,
+.codeInputWrap {
+  margin-top: var(--b-spacing-ms);
+}
+
+.inputWrap {
+  margin-top: var(--b-spacing-ms);
+  margin-bottom: var(--b-spacing-m);
+}
+
+.input {
+  letter-spacing: 0.2em;
+}
+
+.verificationIconContainer {
+  margin: 0 var(--b-spacing-s);
+}
+
+.changePhoneIcon {
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.duration {
+  font-variant-numeric: tabular-nums;
+}
+
+.emailButton {
+  width: 125px;
+}

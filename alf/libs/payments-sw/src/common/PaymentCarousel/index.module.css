@@ -1,0 +1,54 @@
+.sliderContainer {
+  width: var(--payment-carousel-slider-container-width-desktop, auto);
+  height: auto;
+  margin: var(--payment-carousel-slider-container-margin-desktop, unset);
+  padding: var(
+    --payment-carousel-slider-container-padding-desktop,
+    var(--b-spacing-s) 0
+  );
+  overflow-x: hidden;
+}
+
+.arrowMargin {
+  margin: 0 var(--b-spacing-l);
+}
+
+.sliderArrow {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  padding: var(--b-spacing-xs);
+  transform: translateY(-50%);
+  cursor: pointer;
+  user-select: none;
+}
+
+.sliderArrowLeft {
+  left: calc(var(--b-spacing-l) * -1);
+}
+
+.sliderArrow path {
+  fill: var(--po_accent_color_2);
+}
+
+.sliderArrowRight {
+  right: calc(var(--b-spacing-l) * -1);
+  left: initial;
+  transform: translateY(-50%) rotate(180deg);
+}
+
+@media (--mobile) {
+
+  .sliderContainer {
+    width: var(--payment-carousel-slider-container-width-mobile, auto);
+    margin: var(--payment-carousel-slider-container-margin-mobile, unset);
+    padding: var(
+      --payment-carousel-slider-container-padding-mobile,
+      var(--b-spacing-m)
+    );
+  }
+
+  .carouselWrapper {
+    margin: 0 calc(var(--b-spacing-m) * -1);
+  }
+}

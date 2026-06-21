@@ -1,0 +1,29 @@
+.container {
+  padding: var(--b-spacing-s) 0;
+  background: var(--line_bg_6);
+}
+
+.container,
+.stats,
+.pointsDetails {
+  width: 100%;
+}
+
+.stats {
+  margin-top: var(--b-spacing-s);
+}
+
+.statsDetails {
+  width: 50%;
+  margin: 0 var(--b-spacing-m);
+}
+
+.percent {
+  margin: 0 var(--b-spacing-m);
+  white-space: nowrap;
+}
+
+.points {
+  margin-top: var(--b-spacing-s);
+  white-space: nowrap;
+}

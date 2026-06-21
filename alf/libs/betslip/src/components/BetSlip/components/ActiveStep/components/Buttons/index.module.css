@@ -1,0 +1,22 @@
+.buttons {
+  width: 100%;
+}
+
+.infoMessage {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  width: 100%;
+}
+
+@media (--desktop) {
+
+  .infoMessage {
+    position: initial;
+    margin-bottom: var(--b-spacing-xs);
+  }
+
+  .acceptCoefButton span {
+    max-width: fit-content;
+  }
+}

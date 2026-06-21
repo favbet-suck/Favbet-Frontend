@@ -1,0 +1,166 @@
+export const PAYMENT_SERVICE_IDS = {
+  TERMINALS: [101],
+  EPAY: [6000],
+  AIR_CASH: [824, 10096, 10274],
+  EASY_PAY: [10313],
+  ABON: [825, 10097, 10273],
+  CORVUS_PAY: [10200, 10000, 10419, 10431, 10556, 10552],
+  POSLOVNICA: [221, 208],
+  PAY_CEK: 10167,
+  GOOGLE_PAY: [10122, 10132, 10582],
+  APPLE_PAY: [10124, 10117, 10623],
+  APPLE_PAY_DIRECT: [10214, 10581],
+  BANK_CARD: [10040],
+  SENSE_BANK: [10362],
+  EPAY_BANK_CARD: [10119, 10120, 10270, 10594, 10624, 10622],
+  NETELLER: [
+    800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814,
+    815, 817, 818, 819, 820, 10213, 10268
+  ],
+  ECO_PAYZ: [9007, 9008, 9009, 10068, 10069, 10070, 10090, 10091],
+  HEXO_PAY: [10063, 10065, 10066],
+  SKRILL: [106, 107, 109, 110, 111, 821, 823],
+  ADV_CASH: [10003, 10004, 10005, 10007],
+  MUCH_BETTER: [10050, 10051, 10052],
+  SAFE_CHARGE: [9014, 9017, 9020, 9019, 9021, 9022],
+  PRAXIS: [10093, 10094, 10095, 10113, 10114, 10115, 10154, 10155, 10199],
+  RAPID_TRANSFER: [10080, 10081, 10082, 10083, 10084, 10085, 10086, 10087],
+  COINSPAID: [10134, 10137, 10138, 10156, 10157, 10158, 10159, 10160, 10181],
+  PAYTM: [10184],
+  UPI: [10189],
+  UPI_P2P: [10185],
+  PHONE_PE_P2P: [10188],
+  IMPS: [10190],
+  E_EX_WALLET: [10201],
+  E_EX_WALLET_CRYPTO: [10237, 10238, 10239],
+  BOLETO: [10196],
+  PIX: [10195],
+  INTER_KASSA: [10194],
+  SPORT_PAY: [10235],
+  PAYMENT_IQ: [10240],
+  AVAZA: [226],
+  CHECKOUT: [827],
+  CRYPTO: [
+    10376, 10374, 10375, 10377, 10373, 10372, 10378, 10379, 10380, 10381, 10382,
+    10383, 10461, 10462, 10463, 10464, 10465, 10466, 10468, 10469, 10470, 10471,
+    10472, 10473, 10475, 10489, 10490, 10487, 10488, 10491, 10492, 10493, 10494,
+    10495, 10496, 10497, 10498, 10499, 10500, 10501, 10502, 10503, 10504, 10505,
+    10506, 10507, 10508, 10509, 10510, 10513, 1129, 1130, 1144, 1131, 1132,
+    1133, 1145, 1146, 1134, 1135, 1136, 1137, 1147, 1138, 1139, 1140, 1141,
+    1142, 1143
+  ],
+  CASHDESK: [4],
+  PAYSENSE: [10428],
+  AVEPAY: [10597],
+  GETAPAY: [10596],
+  GETAPAY_IBAN: [10604],
+  PAYPORT: [10619],
+  MISR_IBAN: [10574],
+  MISR_BANK_CARD: [10575],
+  MISR_PHONE: [10576],
+  UPG: [10569]
+};
+
+export const WITHDRAWAL_REQUIRED_MEMO_TOKENS = [10462, 10475]; // Ripple & Ton
+
+export const FINGERPRINT_REQUIRED_SIDS = [10270, 10313, 10362];
+
+export const V2_TRANSACTION_ENDPOINT_SIDS = [
+  10597, 10596, 10604, 10619, 10624, 10623, 10622
+];
+
+export const CRYPTO_SIDS = [
+  ...PAYMENT_SERVICE_IDS.COINSPAID,
+  ...PAYMENT_SERVICE_IDS.E_EX_WALLET_CRYPTO
+];
+
+export const PAYMENT_TYPES = {
+  DEPOSIT: 'deposit',
+  WITHDRAW: 'withdraw',
+  SELL_CRYPTO: 'sellCrypto',
+  BUY_CRYPTO: 'buyCrypto',
+  DEPOSIT_FIAT: 'depositFiat',
+  WITHDRAW_FIAT: 'withdrawFiat'
+} as const;
+
+export const TAX_BY_PAYMENT_TYPE = {
+  [PAYMENT_TYPES.DEPOSIT]: 'deposit',
+  [PAYMENT_TYPES.WITHDRAW]: 'withdrawal'
+} as const;
+
+export const TAB_VIEW_TYPES = {
+  PRIMARY: 'primary',
+  SECONDARY: 'secondary'
+};
+
+export const PAYMENT_FORM_VIEW_TYPES = {
+  ADD: TAB_VIEW_TYPES.SECONDARY,
+  LIST: TAB_VIEW_TYPES.PRIMARY
+};
+
+export const icons = {
+  SUCCESS: 'general/success'
+};
+
+export const PAYMENT_TOKEN_TYPES = {
+  TOKEN_OBJECT: 'paymentTokenObject'
+};
+
+export const pixKeyTypes = [`CPF`, `EMAIL`, `PHONE`, `EVP`];
+export const CPF_NUMBER = `CPF`;
+
+export const CARD_HASH_SERVICE_KEYS = ['BANK_CARD', 'EPAY_BANK_CARD'];
+export const EXCLUDED_PAYMENTS = ['AVAZA', 'POSLOVNICA'];
+
+export const MODAL_FORM_VIEW_TYPES = {
+  ADD: 'add',
+  INFO: 'info',
+  EDIT: 'edit',
+  DELETE: 'delete',
+  MORE_OPTIONS: 'more_options',
+  CREATE_MICROTRANSACTION: 'create_microtransaction'
+};
+
+export const PAN_TYPE = {
+  PAN: 'pan',
+  PAN_TOKEN: 'pan_token',
+  WALLET: 'wallet'
+} as const;
+
+// https://wiki.betinvest.work/display/MNA/Bank+Card
+// per-bit flags!
+export const PAN_STATUS = {
+  NEW: 1,
+  FIRST_DEPOSIT: 2,
+  VERIFIED_BY_RMT: 4,
+  BLOCKED_BY_RMT: 8,
+  BLOCKED_BY_CLIENT: 16,
+  FIRST_PAYOUT: 32
+} as const;
+
+export const PAN_STATUS_BY_CARD_STATUS = {
+  isNew: 'NEW',
+  isFirstDeposit: 'FIRST_DEPOSIT',
+  isVerified: 'VERIFIED_BY_RMT',
+  isBlockedByRisk: 'BLOCKED_BY_RMT',
+  isBlockedByClient: 'BLOCKED_BY_CLIENT',
+  isFirstPayout: 'FIRST_PAYOUT'
+} as const;
+
+export const SETTINGS_ACTION_TYPES = {
+  DELETE: 'delete',
+  EDIT: 'edit',
+  DONE: 'done',
+  CLOSE: 'close'
+};
+export const MOBILE_MONEY_KYIVSTAR_SERVICE_ID = 10111;
+
+export const CURRENCY_TYPE = {
+  CRYPTO: 'crypto',
+  FIAT: 'fiat'
+};
+
+export const EXCHANGE_DIRECTION = {
+  FIAT_TO_CRYPTO: 'fiat_to_crypto',
+  CRYPTO_TO_FIAT: 'crypto_to_fiat'
+};

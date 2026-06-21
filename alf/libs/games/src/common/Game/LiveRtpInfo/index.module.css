@@ -1,0 +1,21 @@
+.rtpInfoWrapper {
+  position: absolute;
+  z-index: 1;
+  top: var(--b-spacing-s);
+  left: 0;
+}
+
+.rtpInfo {
+  position: relative;
+  height: 20px;
+  padding: var(--b-spacing-xxs) var(--b-spacing-s);
+  overflow: hidden;
+}
+
+.rtpInfoHot {
+  background: var(--tag_bg_7);
+}
+
+.rtpInfoCold {
+  background: var(--tag_bg_11);
+}

@@ -1,0 +1,39 @@
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.root {
+  overflow-x: hidden;
+  gap: var(--b-spacing-s);
+}
+
+.item {
+  flex: 0 0 auto;
+  min-width: 292px;
+  height: 162px;
+  animation: skeletShimmer 2s both infinite linear;
+  border-radius: var(--b-border-radius-skeleton-card, 0);
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 18%,
+      var(--line_skeleton_2) 33%
+    );
+  background-size: 700px 284px;
+}
+
+@media (--desktop) {
+
+  .item {
+    width: 318px;
+    height: 178px;
+  }
+}

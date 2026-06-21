@@ -1,0 +1,24 @@
+.methodSlide {
+  width: 120px;
+  height: 120px;
+  padding: 0 var(--b-spacing-xs) var(--b-spacing-m);
+  border-radius: 10px;
+  background: var(--po_bg_card);
+  box-shadow: var(--b-box-shadow-2);
+}
+
+.methodSlideSelected {
+  border: var(--b-border-width-xs) solid var(--po_accent_color_2);
+}
+
+.methodSlide:hover {
+  cursor: pointer;
+}
+
+.paymentMethodName {
+  padding-top: var(--b-spacing-s);
+}
+
+.methodSlide:hover + .paymentMethodName {
+  color: var(--po_txt_color_1);
+}

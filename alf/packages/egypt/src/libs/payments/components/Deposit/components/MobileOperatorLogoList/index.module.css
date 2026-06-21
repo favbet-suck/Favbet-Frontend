@@ -1,0 +1,7 @@
+.list {
+  width: 100%;
+  max-height: 66px;
+  padding: var(--b-spacing-m);
+  border: var(--b-border-width-xs) solid var(--po_line_1);
+  border-radius: var(--b-border-radius-custom);
+}

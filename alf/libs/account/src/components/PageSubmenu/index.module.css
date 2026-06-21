@@ -1,0 +1,8 @@
+.tabs {
+  padding: 0 var(--b-spacing-m);
+  scrollbar-width: none;
+}
+
+.tabs::-webkit-scrollbar {
+  display: none;
+}

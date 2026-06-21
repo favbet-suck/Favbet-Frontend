@@ -1,0 +1,34 @@
+.header {
+  min-height: 40px;
+  padding: 0 var(--b-spacing-s);
+  background-color: var(--po_bg_color_3);
+}
+
+.title {
+  display: flex;
+  align-items: center;
+}
+
+.vip {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+.chatIcon {
+  opacity: 0.8;
+}
+
+.supportChat {
+  margin-inline-start: auto;
+  cursor: pointer;
+}
+
+html[dir='rtl'] .icon {
+  transform: rotate(180deg);
+}
+
+@media (--desktop) {
+
+  .header {
+    padding: 0 var(--b-spacing-m);
+  }
+}

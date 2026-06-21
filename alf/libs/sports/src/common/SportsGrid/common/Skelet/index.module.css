@@ -1,0 +1,29 @@
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.skelet {
+  animation: skeletShimmer 2s both infinite linear;
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 18%,
+      var(--line_skeleton_2) 33%
+    );
+  background-size: 700px 284px;
+}
+
+.skeletBlock {
+  flex-basis: calc(25% - var(--b-spacing-xxs) * 2);
+  height: 60px;
+  margin: var(--b-spacing-xxs);
+  border-radius: var(--b-border-radius-xs);
+}

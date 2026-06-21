@@ -1,0 +1,14 @@
+.tipWrapper {
+  flex-grow: 1;
+  width: 60vw;
+  height: 100%;
+  margin-top: 0;
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-spacing-xs);
+  background-color: var(--line_bg_1);
+}
+
+.tipDetails {
+  margin-top: var(--b-spacing-s);
+  background-color: var(--outcome_btn_bg);
+}

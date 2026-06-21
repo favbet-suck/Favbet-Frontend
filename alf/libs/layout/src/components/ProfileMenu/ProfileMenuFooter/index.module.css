@@ -1,0 +1,11 @@
+.footerWrapper {
+  width: 100%;
+  padding: var(--b-spacing-ms);
+}
+
+@media (--tablet) {
+
+  .footerWrapper.guest {
+    width: 480px;
+  }
+}

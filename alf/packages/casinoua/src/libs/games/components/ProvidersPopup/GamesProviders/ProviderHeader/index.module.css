@@ -1,0 +1,21 @@
+.wrapper {
+  padding-bottom: var(--b-spacing-mxs);
+}
+
+.line {
+  flex: 1 1 30%;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, #9df69d 0%, #1f2250 15.25%);
+}
+
+.title {
+  padding-inline-end: var(--b-spacing-s);
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    padding-bottom: var(--b-spacing-m);
+  }
+}

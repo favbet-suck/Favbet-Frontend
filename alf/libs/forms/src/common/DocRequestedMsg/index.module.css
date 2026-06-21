@@ -1,0 +1,8 @@
+.message a {
+  color: var(--txt_link);
+  text-decoration: underline;
+}
+
+.message a:hover {
+  text-decoration: none;
+}

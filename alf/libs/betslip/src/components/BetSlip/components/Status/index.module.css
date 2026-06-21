@@ -1,0 +1,42 @@
+.betStatus {
+  z-index: 5;
+  margin-top: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xs) var(--b-border-radius-xs) 0 0;
+}
+
+.betSumRight {
+  margin-inline-start: var(--b-spacing-xxs);
+}
+
+.betSumLeft {
+  margin-inline-end: var(--b-spacing-xxs);
+}
+
+.infoBet {
+  margin: 0 var(--b-spacing-xxs);
+  white-space: nowrap;
+}
+
+.infoTitle {
+  display: block;
+}
+
+.success {
+  background: var(--state_success);
+}
+
+.error {
+  background: var(--state_error);
+}
+
+.info {
+  background-color: var(--notification_bg_color_1);
+}
+
+@media (--desktop) {
+
+  .betStatus {
+    margin-top: 0;
+    border-radius: var(--b-border-width-xs);
+  }
+}

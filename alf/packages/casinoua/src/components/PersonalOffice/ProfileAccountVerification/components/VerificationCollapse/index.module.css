@@ -1,0 +1,16 @@
+.wrapper {
+  width: 100%;
+  gap: 10px;
+}
+
+.titleText {
+  width: 100%;
+}
+
+.titleWrapper {
+  cursor: pointer;
+}
+
+.image {
+  margin-inline-start: var(--b-spacing-m);
+}

@@ -1,0 +1,18 @@
+.info {
+  margin-top: var(--b-spacing-s);
+  margin-bottom: var(--b-spacing-l);
+}
+
+.info svg {
+  width: 16px;
+  height: 16px;
+}
+
+.infoText {
+  margin: 0;
+}
+
+.infoText + .infoText {
+  display: block;
+  margin-top: var(--b-spacing-m);
+}

@@ -1,0 +1,76 @@
+.finished {
+  height: 55px;
+  margin: var(--b-spacing-xs) 0 var(--b-spacing-s) 0;
+}
+
+.dateText {
+  font-weight: var(--b-font-weight-black);
+}
+
+.finishWithBackground {
+  align-items: center;
+  justify-content: center;
+  height: 37px;
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+  background: var(--po_txt_color_1);
+}
+
+.wrapperDate {
+  align-items: center;
+  justify-content: center;
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+  background: var(--po_bg_color_2);
+}
+
+.dateWrapperRecentlyPromo {
+  margin: 0;
+}
+
+.dateWrapperTimer {
+  justify-content: end;
+}
+
+.wrapperRow,
+.dateWrapper,
+.dateWrapperTimer {
+  z-index: 1;
+  width: 100%;
+}
+
+.wrapperRow {
+  align-items: center;
+  gap: var(--b-spacing-s);
+}
+
+.wrapperColumn {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--b-spacing-xs);
+}
+
+.wrapperExtraGap {
+  justify-content: start;
+  height: 100%;
+  gap: var(--b-spacing-s);
+}
+
+@media (--mobile) {
+
+  .wrapperRow {
+    gap: var(--b-spacing-s);
+  }
+}
+
+@media (--mobileS) {
+
+  .periodText {
+    display: none;
+  }
+
+  .dateWrapperTimer {
+    bottom: 30%;
+  }
+}

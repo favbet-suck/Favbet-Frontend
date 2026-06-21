@@ -1,0 +1,4 @@
+.alertWrapper {
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--notification_bg_color_1);
+}

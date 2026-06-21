@@ -1,0 +1,12 @@
+.tagsList {
+  flex-wrap: wrap;
+  gap: var(--b-spacing-s);
+  margin-top: var(--b-spacing-l);
+}
+
+.tag {
+  padding: var(--b-spacing-xxs) var(--b-spacing-s);
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--notification_bg_color_1);
+  cursor: pointer;
+}

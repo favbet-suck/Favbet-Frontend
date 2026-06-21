@@ -1,0 +1,51 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`LanguageSelect disable showFlagIcons from config 1`] = `
+<div>
+  <div
+    class="container general"
+  >
+    <div
+      class="container"
+    >
+      <div
+        class=""
+      >
+        <div
+          class="box root s additional searchInput align_center"
+          data-role=""
+        >
+          <span
+            class="base general f_m left ellipsis l_normal"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`LanguageSelect render Language select 1`] = `
+<div>
+  <div
+    class="container general"
+  >
+    <div
+      class="container"
+    >
+      <div
+        class=""
+      >
+        <div
+          class="box root s additional searchInput align_center"
+          data-role=""
+        >
+          <span
+            class="base general f_m left ellipsis l_normal"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

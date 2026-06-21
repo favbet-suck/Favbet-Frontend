@@ -1,0 +1,21 @@
+.container {
+  width: 100%;
+  max-width: 396px;
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+}
+
+.basesIcon {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.directionName {
+  min-width: 30px;
+}
+
+.statType {
+  padding: 0 var(--b-spacing-s);
+}
+
+.statValue {
+  padding: 0 var(--b-spacing-xs);
+}

@@ -1,0 +1,71 @@
+.market {
+  width: 152px;
+  min-width: 152px;
+  padding: 0 1px;
+}
+
+.emptyMarketContainer {
+  flex: 1;
+}
+
+.market:before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 6px;
+  left: 0;
+  width: 1px;
+  height: 47px;
+  background-color: var(--outcome_btn_border2);
+}
+
+html[dir='rtl'] .market:before {
+  right: 0;
+  left: unset;
+}
+
+@media (--desktop) {
+
+  .market {
+    width: 190px;
+    min-width: 190px;
+    margin-inline-end: 0;
+  }
+}
+
+@media (--sportbookLineS) {
+
+  .market:nth-child(2),
+  .market:nth-child(3) {
+    display: none;
+  }
+}
+
+@media (--sportbookLineM) {
+
+  .market:nth-child(3) {
+    display: none;
+  }
+}
+
+@media (--sportbookLineL) {
+
+  .market:nth-child(2),
+  .market:nth-child(3) {
+    display: none;
+  }
+}
+
+@media (--sportbookLineXL) {
+
+  .market:nth-child(3) {
+    display: none;
+  }
+}
+@media (--mobileS) {
+
+  .market:nth-child(2),
+  .market:nth-child(3) {
+    display: none;
+  }
+}

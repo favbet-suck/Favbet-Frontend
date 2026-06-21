@@ -1,0 +1,14 @@
+.statusItem {
+  box-shadow: var(--b-box-shadow-5);
+}
+
+@media (--desktop) {
+
+  .statusItem {
+    margin: var(--b-spacing-s) var(--b-spacing-xs) 0;
+  }
+
+  .statusItem:not(:first-child) {
+    margin-top: var(--b-spacing-s);
+  }
+}

@@ -1,0 +1,10 @@
+.secureVerificationDescription {
+  max-width: 200px;
+}
+
+@media (--desktop) {
+
+  .secureVerificationDescription {
+    max-width: 160px;
+  }
+}

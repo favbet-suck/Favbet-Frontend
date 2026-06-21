@@ -1,0 +1,159 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "all",
+      "pageTitle": "all",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": [],
+      "seoSnippetId": ""
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "413753f9-1878-4466-aa7c-a2f718923a53",
+          "4548fa81-095a-4d4c-a9d7-e34a8ee9c2ce",
+          "1281d03b-4911-4c45-a67c-fbb303dd73d1"
+        ],
+        [
+          "272306f3-bbfc-4c09-879f-ca6ed8fa2f9b",
+          "65c2c0e5-cbf6-4523-9b3b-846da126a667",
+          "5e0e9d12-c947-4b97-8ba9-2475c73f03cf"
+        ],
+        [
+          "betslip-local-1"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-1"
+      ]
+    },
+    "components": {
+      "4548fa81-095a-4d4c-a9d7-e34a8ee9c2ce": {
+        "type": "sports-book-top-live-events",
+        "config": {
+          "pageSize": 3,
+          "type": "vertical",
+          "isShowMore": true
+        }
+      },
+      "413753f9-1878-4466-aa7c-a2f718923a53": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "272306f3-bbfc-4c09-879f-ca6ed8fa2f9b": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "in-play",
+              "title": "in-play",
+              "link": "/live/all"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "1281d03b-4911-4c45-a67c-fbb303dd73d1": {
+        "type": "live-sports-menu",
+        "config": {
+          "isShowAll": true,
+          "showCategories": false,
+          "sportIds": []
+        }
+      },
+      "65c2c0e5-cbf6-4523-9b3b-846da126a667": {
+        "type": "sports-book-live-all-events",
+        "config": {
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-local-1": {
+        "type": "betslip-local"
+      },
+      "5e0e9d12-c947-4b97-8ba9-2475c73f03cf": {
+        "type": "html-snippet",
+        "config": {
+          "id": "live-information-text",
+          "title": ""
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "sports-book-top-live-events-27",
+          "sports-menu-slider-5",
+          "sports-book-live-all-events-32",
+          "betslip-global-1",
+          "9b095743-ff9a-4206-9ef4-7f9a2b840a80"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-top-live-events-27": {
+        "type": "sports-book-top-live-events",
+        "config": {
+          "pageSize": 3,
+          "type": "horizontal",
+          "isShowMore": false
+        }
+      },
+      "sports-menu-slider-5": {
+        "type": "live-sports-menu-slider",
+        "config": {
+          "isShowAll": true,
+          "showCategories": false,
+          "sportIds": []
+        }
+      },
+      "sports-book-live-all-events-32": {
+        "type": "sports-book-live-all-events",
+        "config": {
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      },
+      "9b095743-ff9a-4206-9ef4-7f9a2b840a80": {
+        "type": "html-snippet",
+        "config": {
+          "id": "live-information-text",
+          "title": ""
+        }
+      }
+    }
+  }
+}

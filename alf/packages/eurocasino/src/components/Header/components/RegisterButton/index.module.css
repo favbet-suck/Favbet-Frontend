@@ -1,0 +1,11 @@
+.registerButton {
+  margin: 0 var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xs);
+}
+
+@media (--desktop) {
+
+  .registerButton {
+    height: 44px !important;
+  }
+}

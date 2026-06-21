@@ -1,0 +1,16 @@
+.navMenu {
+  position: relative;
+  width: 100%;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  overflow-y: auto;
+  background-color: var(--header_bg_color_1);
+}
+
+.instructionsContainerCustom {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  margin-top: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-m);
+  background: linear-gradient(90deg, #ae6bb5 0%, #3a3451 100%);
+}

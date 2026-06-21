@@ -1,0 +1,55 @@
+.wrapper {
+  position: relative;
+}
+
+.couponWrapper {
+  position: absolute;
+  z-index: -1;
+  left: -9999px;
+}
+
+.overlay {
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.general {
+  position: absolute;
+  z-index: 1;
+  top: 25px;
+  right: 0;
+  min-width: 120px;
+  overflow: var(--bets-border-overflow, visible);
+  border-radius: var(--bets-border-radius, auto);
+  background-color: var(--po_bg_color_2);
+  box-shadow: var(--b-box-shadow-5);
+}
+
+.shareButton {
+  color: var(--bets-share-button-color, #05c489);
+  cursor: pointer;
+}
+
+.shareLabel {
+  margin-left: var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .shareButton {
+    margin-inline-end: var(--bets-share-button-margin, 0);
+  }
+
+  .shareButtonIcon {
+    width: var(--bets-share-button-icon-size, 20px);
+    height: var(--bets-share-button-icon-size, 20px);
+  }
+}

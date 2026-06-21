@@ -1,0 +1,58 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/loto/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "lottery-1"
+        ]
+      ]
+    },
+    "components": {
+      "lottery-1": {
+        "type": "casino-game-container",
+        "config": {
+          "gameCode": "international-lottery",
+          "launchGameId": 6,
+          "provider": "international-lotteries",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "lottery-1"
+        ]
+      ]
+    },
+    "components": {
+      "lottery-1": {
+        "type": "casino-game-container",
+        "config": {
+          "gameCode": "international-lottery",
+          "launchGameId": 6,
+          "provider": "international-lotteries",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  }
+}

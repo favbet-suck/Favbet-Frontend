@@ -1,0 +1,3 @@
+.documentsInVerificationMessage span {
+  margin-left: var(--b-spacing-xs);
+}

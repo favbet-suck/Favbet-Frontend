@@ -1,0 +1,14 @@
+.row:first-child {
+  justify-content: space-between;
+}
+
+@media (--desktop) {
+
+  .row:last-child {
+    align-items: center;
+  }
+
+  .row:first-child {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@payments-sw/src/components/Deposit/PaymentForms/PaymentIq PaymentIqDepositForm renders 1`] = `
+<div>
+  <div>
+    <button
+      components="[object Object],[object Object],[object Object]"
+      data-testid="btn"
+      formconfig="[object Object]"
+      formprops="[object Object]"
+      wrapperclassname="wrapperForm"
+    />
+  </div>
+</div>
+`;

@@ -1,0 +1,13 @@
+.labelledLine {
+  display: block;
+  width: 100%;
+  height: var(--b-spacing-m);
+  padding-top: var(--b-spacing-xs);
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+  text-align: center;
+}
+
+.labelledLineText {
+  padding: 0 8px;
+  background: var(--po_bg_body);
+}

@@ -1,0 +1,88 @@
+.searchControlsContent {
+  position: relative;
+  flex-direction: column;
+  padding: 0 var(--b-spacing-m);
+  gap: var(--b-spacing-s) !important;
+}
+
+.searchControlsContent.sports {
+  gap: var(--b-spacing-xs) !important;
+}
+
+/* Offset for the absolutely positioned toggle button (left + width + gap) */
+
+.inputWrapper input {
+  padding-left: calc(var(--b-spacing-xxxl) + var(--b-spacing-mxs)) !important;
+  border-radius: var(--b-border-radius-m);
+}
+
+.inputWrapper > span:first-child {
+  inset-inline-start: calc(
+    var(--b-spacing-xxxl) - var(--b-spacing-m)
+  ) !important;
+}
+
+.toggleButton {
+  flex-grow: 1;
+  align-items: center;
+  width: 100%;
+  height: var(--b-spacing-xl);
+  padding: 0 var(--b-spacing-mxxs) 0 var(--b-spacing-m);
+  border: var(--b-border-width-xs) solid var(--input_border_color_1);
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--input_bg_color_1);
+  cursor: pointer;
+}
+
+.toggleButton span {
+  white-space: nowrap;
+}
+
+.toggleButton .dropdownIcon {
+  transition: transform 0.2s ease-in-out;
+}
+
+.toggleButton.active .dropdownIcon {
+  transform: rotate(180deg);
+}
+
+.toggleButton.type {
+  position: absolute;
+  z-index: 10;
+  top: var(--b-spacing-xs);
+  left: calc(var(--b-spacing-m) + var(--b-spacing-xs));
+  max-width: 94px;
+  height: var(--b-spacing-lg);
+  border: none;
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--body_color_1);
+}
+
+.filtersContainer {
+  width: 100%;
+}
+
+@media (--desktop) {
+
+  .searchControlsContent {
+    flex-direction: row;
+    padding: 0 var(--b-spacing-l);
+    gap: var(--b-spacing-ms) !important;
+  }
+
+  .searchControlsContent.sports {
+    gap: var(--b-spacing-xs) !important;
+  }
+
+  .filtersContainer {
+    width: auto;
+  }
+
+  .toggleButton {
+    width: 164px;
+  }
+
+  .toggleButton.type {
+    left: calc(var(--b-spacing-l) + var(--b-spacing-xs));
+  }
+}

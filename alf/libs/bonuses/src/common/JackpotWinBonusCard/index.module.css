@@ -1,0 +1,24 @@
+.bonusCard {
+  cursor: default;
+}
+
+.labelContainer_available {
+  background: var(--btn_primary_bg_color_5);
+}
+
+.labelContainer_expired {
+  background: var(--bg_color_4);
+}
+
+.labelContainer_accepted {
+  background: var(--btn_primary_bg_color_2);
+}
+
+.labelText_available {
+  color: var(--btn_primary_txt_color_5);
+}
+
+.labelText_accepted,
+.labelText_expired {
+  color: var(--btn_primary_txt_color_2);
+}

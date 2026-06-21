@@ -1,0 +1,47 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-spacing-m);
+}
+
+.label {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.autoAmountWrapper {
+  justify-content: space-between;
+  padding-top: var(--b-spacing-m);
+}
+
+.autoAmountButton {
+  width: 106px;
+  height: 40px;
+  border-color: var(--btn_primary_border_color_2) !important;
+  background-color: var(--btn_primary_bg_color_2);
+  color: var(--btn_primary_txt_color_2) !important;
+  font-size: var(--b-font-size-m);
+}
+
+.mobileOperatorLogoList {
+  display: none;
+}
+
+.customFormWrapper {
+  margin-top: 0 !important;
+}
+
+.customWrapper {
+  margin-bottom: var(--b-spacing-xxxl);
+}
+
+.flag {
+  min-width: 16px;
+  margin-inline-end: var(--b-spacing-s);
+}
+
+@media (--mobile) {
+
+  .autoAmountButton {
+    width: 76px;
+  }
+}

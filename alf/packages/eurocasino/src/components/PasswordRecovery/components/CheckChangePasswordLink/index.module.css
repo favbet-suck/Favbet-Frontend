@@ -1,0 +1,55 @@
+.wrapper {
+  justify-content: center;
+  height: 100%;
+}
+
+.title {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.first {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.spamFolder {
+  margin-top: var(--b-spacing-s);
+}
+
+.icon {
+  width: 120px;
+  height: 120px;
+}
+
+.submitButton {
+  width: 100%;
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    justify-content: flex-start;
+  }
+
+  .title {
+    margin-top: var(--b-spacing-lg);
+  }
+
+  .first {
+    margin-bottom: var(--b-spacing-lg);
+  }
+
+  .second {
+    margin-bottom: var(--b-spacing-s);
+  }
+}
+
+@media (max-width: 375px) {
+
+  .title {
+    margin-top: 0;
+  }
+
+  .first {
+    margin-bottom: var(--b-spacing-m);
+  }
+}

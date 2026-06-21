@@ -1,0 +1,35 @@
+.activeMenuItem {
+  height: 52px;
+  border-radius: var(--b-border-radius-xl);
+  background-color: var(--header_accent_color_2);
+}
+
+.menuItem {
+  margin-inline-start: var(--b-spacing-xs);
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.customWrapper {
+  height: 60px;
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  background-color: var(--nav_bar_bg);
+  box-shadow: none;
+}
+
+.icon {
+  width: 24px;
+}
+
+.itemStyle {
+  font-size: var(--b-font-size-xs);
+  font-weight: var(--b-font-weight-bold);
+  text-align: center;
+}
+
+@supports (padding: env(safe-area-inset-bottom)) {
+
+  .customWrapper {
+    height: calc(60px + env(safe-area-inset-bottom, 16px));
+    padding-bottom: env(safe-area-inset-bottom, 16px);
+  }
+}

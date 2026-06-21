@@ -1,0 +1,50 @@
+.wrapper {
+  align-items: center;
+  width: 40px !important;
+  height: 40px;
+  margin: 0 !important;
+  border-radius: var(--b-border-radius-custom-button);
+}
+
+.wrapper:hover {
+  background: var(--btn_primary_bg_hover_2);
+}
+
+.contentClassName {
+  top: 48px;
+  right: 0;
+  width: 151px;
+  overflow: hidden;
+  border: 1px solid var(--line_color_1);
+  border-radius: var(--b-border-radius-xl);
+}
+
+[dir='rtl'] .contentClassName {
+  right: initial;
+  left: 0;
+}
+
+.customSelectContentStyle {
+  border-radius: 4px;
+  background-color: var(--input_dropdown_bg) !important;
+}
+
+.triggerContent {
+  width: 40px !important;
+  height: 40px;
+}
+
+.triggerContentTitle {
+  color: var(--header_balance_txt) !important;
+  font-weight: var(--b-font-weight-regular) !important;
+}
+
+.contentTitle {
+  color: var(--input_dropdown_txt_1) !important;
+  font-weight: var(--b-font-weight-regular) !important;
+}
+
+.arrowColor {
+  right: var(--b-spacing-xs);
+  color: var(--header_balance_txt) !important;
+}

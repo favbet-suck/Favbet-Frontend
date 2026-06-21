@@ -1,0 +1,41 @@
+.minAmountWrapper {
+  margin: var(--b-spacing-m) 0;
+}
+
+.submitButton {
+  max-width: 448px;
+  margin-top: var(--b-spacing-m);
+}
+
+.amountInputWrapper {
+  max-width: 448px;
+  margin-top: var(--b-spacing-m);
+}
+
+.autoAmountButton {
+  margin-top: var(--b-spacing-m);
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.autoAmountConvertedButton {
+  padding: var(--b-spacing-xxs) var(--b-spacing-s);
+}
+
+.hintClassName {
+  font-size: var(--b-font-size-s);
+}
+
+.customFormWrapper {
+  gap: 0 !important;
+}
+
+.withoutInfoMessage {
+  margin-top: 0 !important;
+}
+
+@media (--mobileTablet) {
+
+  .wrapperForm {
+    width: 100%;
+  }
+}

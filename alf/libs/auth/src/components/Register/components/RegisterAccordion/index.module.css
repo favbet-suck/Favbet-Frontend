@@ -1,0 +1,9 @@
+.accordion {
+  padding: var(--b-spacing-s) 0 var(--b-spacing-m);
+  border-bottom: var(--b-border-width-xs) solid var(--line_color_3);
+  background: transparent;
+}
+
+.accordionBody {
+  padding: var(--b-spacing-s);
+}

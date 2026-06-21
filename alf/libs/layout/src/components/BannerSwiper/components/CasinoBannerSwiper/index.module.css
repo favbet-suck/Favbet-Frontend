@@ -1,0 +1,119 @@
+.swiper {
+  width: 100%;
+  height: auto;
+}
+
+.contentClassOverlay {
+  align-items: end;
+}
+
+.wrapperClassOverlay {
+  position: fixed;
+  z-index: 100;
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.sliderContainer {
+  position: relative;
+  flex-direction: column;
+  width: 100%;
+  padding-bottom: var(--banner-swiper-padding-bottom, 0);
+}
+
+.slider {
+  display: flex;
+  width: 100%;
+  height: auto;
+  padding: var(--b-spacing-mxxs);
+  background-color: var(--banner-swiper-background-color, transparent);
+}
+
+.sliderImage {
+  overflow: hidden;
+  border-radius: var(--banner-swiper-border-radius, var(--b-border-radius-xxl));
+  box-shadow:
+    0px 0px 80px 0px rgba(0, 0, 0, 0.5),
+    8px 0px 32px 0px rgba(0, 0, 0, 0.25);
+}
+
+.slideSkeleton {
+  width: 100%;
+  border-radius: var(--banner-swiper-border-radius, var(--b-border-radius-xxl));
+}
+
+.controllerItem {
+  display: flex;
+  position: absolute;
+  align-items: center;
+  height: 44px;
+  padding: var(--b-spacing-xs);
+  outline: none;
+  cursor: pointer;
+}
+
+.controllerArrow svg path {
+  fill: var(--btn_primary_txt_color_1);
+}
+
+.controllerArrow {
+  top: 50%;
+  margin: 0;
+  transform: translateY(-50%);
+  border: none;
+  cursor: pointer;
+}
+
+.arrowPrevious {
+  z-index: 11;
+  left: 6px;
+  border-radius: 0 var(--b-border-radius-xs) var(--b-border-radius-xs) 0;
+}
+
+.arrowPrevious svg {
+  -webkit-transform: rotate(0deg);
+  transform: rotate(0deg);
+}
+
+.arrowNext {
+  z-index: 11;
+  right: 6px;
+  border-radius: var(--b-border-radius-xs) 0 0 var(--b-border-radius-xs);
+}
+
+.arrowNext svg {
+  -webkit-transform: rotate(180deg);
+  transform: rotate(180deg);
+}
+
+.sliderDots {
+  bottom: calc(-1 * var(--banner-swiper-padding-bottom, 0));
+}
+
+.background {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  max-width: 24px;
+  height: 100%;
+  max-height: 24px;
+  transform: translate(-50%, -50%);
+  border-radius: var(--banner-swiper-border-radius, 0);
+  background-color: var(--btn_primary_border_color_1);
+}
+
+@media (--tablet), (--desktop) {
+
+  .contentClassOverlay {
+    align-items: center;
+  }
+
+  .slider {
+    padding: 0;
+  }
+
+  .sliderContainer {
+    padding: var(--b-spacing-m);
+  }
+}

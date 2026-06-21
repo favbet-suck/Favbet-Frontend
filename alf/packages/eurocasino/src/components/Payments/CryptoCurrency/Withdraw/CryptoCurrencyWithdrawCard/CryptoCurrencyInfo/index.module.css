@@ -1,0 +1,57 @@
+.walletName {
+  width: 175px;
+  min-width: 175px;
+}
+
+.label {
+  color: var(--po_txt_color_3);
+  font-size: var(--b-font-size-m);
+  white-space: nowrap;
+}
+
+.value {
+  color: var(--po_txt_color_1);
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-bold);
+  white-space: nowrap;
+}
+
+.withdrawAmount {
+  flex-direction: column;
+  align-items: flex-end;
+  padding-inline-start: var(--b-spacing-xs);
+}
+
+.withdrawAmountWrapper {
+  flex-direction: column;
+  gap: var(--b-spacing-s);
+  margin-bottom: var(--b-spacing-s);
+}
+
+@media (--tablet), (--desktop) {
+
+  .withdrawAmountWrapper {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 40%;
+  }
+
+  .withdrawAmount {
+    align-items: flex-start;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .label {
+    font-size: var(--b-font-size-s);
+  }
+
+  .value {
+    font-size: var(--b-font-size-s);
+  }
+
+  .withdrawAmount {
+    text-align: right;
+  }
+}

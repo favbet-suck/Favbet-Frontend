@@ -1,0 +1,17 @@
+.container {
+  position: relative;
+  text-align: left;
+}
+
+.content {
+  position: absolute;
+  z-index: 11;
+}
+
+.fullwidth {
+  min-width: 100%;
+}
+
+.fullHeight {
+  height: 100%;
+}

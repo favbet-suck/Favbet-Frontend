@@ -1,0 +1,9 @@
+.wrapper {
+  width: 100%;
+  max-width: 448px;
+}
+
+.title {
+  padding-bottom: var(--b-spacing-m);
+  border-bottom: var(--b-border-width-s) solid var(--po_line_1);
+}

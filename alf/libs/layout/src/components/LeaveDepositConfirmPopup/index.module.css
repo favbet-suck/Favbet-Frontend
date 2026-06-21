@@ -1,0 +1,37 @@
+.overlay {
+  z-index: 22;
+  background: var(--popup_bg);
+}
+
+.container {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  padding: var(
+    --deposit_ftd_container_padding,
+    var(--b-spacing-ms) var(--b-spacing-m)
+  );
+  background: var(--po_bg_body);
+  box-shadow: var(--deposit_ftd_container_shadow, none);
+}
+
+.title {
+  color: var(--deposit_ftd_title_color, var(--po_txt_color_3));
+  text-transform: var(--deposit_ftd_title_transform, uppercase);
+}
+
+@media (--desktop) {
+
+  .container {
+    top: 50%;
+    left: 50%;
+    width: 480px;
+    max-width: var(--deposit_ftd_container_max_width, auto);
+    height: fit-content;
+    transform: translate(-50%, -50%);
+    border-radius: var(
+      --deposit_ftd_container_border_radius,
+      var(--b-border-radius-m)
+    );
+  }
+}

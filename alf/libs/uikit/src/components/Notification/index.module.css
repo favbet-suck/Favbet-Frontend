@@ -1,0 +1,49 @@
+.notification {
+  background: var(--notification_bg_color_1);
+  justify-content: center;
+  width: calc(100% - 40px);
+  max-width: 1366px;
+  position: fixed;
+  top: var(--b-spacing-s);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: var(--notification-z-index, 100);
+  padding: var(--b-spacing-ms);
+  border-radius: var(--notification-wrapper-border-radius, 0);
+}
+
+.message {
+  display: inline-block;
+}
+
+.button {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.closeIcon {
+  position: absolute;
+  right: var(--b-spacing-s);
+  top: var(--b-spacing-s);
+  height: auto;
+  color: var(
+    --notification-close-icon-mobile-color,
+    var(--notification-close-icon-color, var(--btn_close_dark_color))
+  );
+}
+
+@media (min-width: 768px) {
+  .message {
+    max-width: 100%;
+  }
+}
+
+@media (--desktop) {
+  .closeIcon {
+    cursor: pointer;
+    color: var(--txt_color_4);
+  }
+
+  .button {
+    margin-inline-start: var(--b-spacing-m);
+  }
+}

@@ -1,0 +1,19 @@
+.cardImage {
+  width: 120px;
+  height: 120px;
+  background-image: url('./images/card.png');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: contain;
+}
+
+.textInfo {
+  gap: var(--b-spacing-s);
+}
+
+@media (--mobileTablet) {
+
+  .textInfo {
+    gap: var(--b-spacing-xs);
+  }
+}

@@ -1,0 +1,79 @@
+.cookieNotificationWrapper {
+  position: fixed;
+  z-index: 21;
+  bottom: 0;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--b-spacing-m) var(--b-spacing-m) var(--b-spacing-ms);
+  border-radius: var(
+    --b-radius-pop-up-bottom-sheet,
+    6px 6px 0 0
+  ); /* remove when corner radius epic will be merged */
+  background-color: var(--notification_bg_color_1);
+  box-shadow: var(--b-box-shadow-8);
+  color: var(--txt_color_4);
+  font-size: var(--b-font-size-m);
+}
+
+.notificationTitle {
+  padding-bottom: var(--b-spacing-s);
+}
+
+.cookieNotificationDescriptionBlock {
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cookieNotificationButtonsBlock {
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: var(--b-spacing-m);
+}
+
+.allowAllButton {
+  width: calc(50% - var(--b-spacing-xs));
+  margin-inline-start: var(--b-spacing-s);
+  border-radius: var(
+    --b-radius-button,
+    8px
+  ); /* remove when corner radius epic will be merged */
+}
+
+.customizeCookieButton {
+  width: calc(50% - var(--b-spacing-xs));
+  border-radius: var(
+    --b-radius-button,
+    8px
+  ); /* remove when corner radius epic will be merged */
+}
+
+.cookieDeclarationButton {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media (--desktop) {
+
+  .cookieNotificationWrapper {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .cookieNotificationButtonsBlock {
+    margin-top: 0;
+    margin-inline-start: var(--b-spacing-s);
+  }
+
+  .cookieNotificationDescriptionBlock {
+    flex: 1;
+  }
+
+  .allowAllButton {
+    width: unset;
+  }
+
+  .customizeCookieButton {
+    width: unset;
+  }
+}

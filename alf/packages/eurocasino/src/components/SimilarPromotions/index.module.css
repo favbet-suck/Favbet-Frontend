@@ -1,0 +1,29 @@
+.wrapper {
+  width: 100%;
+  margin-top: var(--b-spacing-l);
+  padding: 0 var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-l);
+}
+
+.similarPromosTitle {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.sliderContainer {
+  height: fit-content;
+}
+
+.carouselArrow {
+  display: none;
+}
+
+.sliderArrow {
+  display: none;
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    margin-top: var(--b-spacing-m);
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/live-casino/:categoryId/"
+        },
+        {
+          "path": "/live-casino/:providerId/all/"
+        },
+        {
+          "path": "/live-casino/collections/:collectionId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "banner",
+          "casino-games"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "banner",
+        "config": {
+          "height": "300px",
+          "navigation": {
+            "dots": {
+              "background": false,
+              "position": "outside"
+            },
+            "arrows": true
+          },
+          "rotationInterval": 10,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "name": "Mega Roulette",
+              "source": "Image",
+              "defaultImageLink": "/images/casino/live/banner/1/1920x300_desktop_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/live/banner/1/1920x300_desktop_eng.png"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/images/casino/live/banner/1/1920x300_desktop_ukr.png"
+                }
+              ],
+              "action": "URL",
+              "url": "/live-casino/show-game/pragmaticplaylive/mega-roulette/?playMode=real",
+              "userSegments": [],
+              "from": "2025-11-21T00:00:00.000Z",
+              "to": "2026-01-31T21:59:00.000Z"
+            }
+          ]
+        }
+      },
+      "casino-games": {
+        "type": "casino-games",
+        "config": {
+          "defaultFeed": "main_casino_live_feed",
+          "casinoType": "casinoLive",
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "showRecentlyPlayedCategory": false,
+          "showRecommendedCategory": false,
+          "showProviders": true,
+          "showProvidersTags": false,
+          "showGlobalJackpot": false,
+          "showGameProviders": false,
+          "showAnimation": false,
+          "showTags": false,
+          "showGameNames": true,
+          "showJackpotTickers": false,
+          "showInhouseJackpot": false,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "placeholderImage": "/link/to/game-image-stub.png",
+          "segmentedFeeds": []
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "banner",
+          "casino-games"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "banner",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "dots": false,
+            "arrows": false
+          },
+          "rotationInterval": 10,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/live/banner/1/812x150_mobile_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/live/banner/1/812x150_mobile_eng.png"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/images/casino/live/banner/1/812x150_mobile_ukr.png"
+                }
+              ],
+              "tablet": {
+                "images": [
+                  {
+                    "lang": "uk",
+                    "imagePath": "/images/casino/live/banner/1/1366x150_tablet_ukr.png"
+                  },
+                  {
+                    "lang": "en",
+                    "imagePath": "/images/casino/live/banner/1/1366x150_tablet_eng.png"
+                  }
+                ]
+              },
+              "url": "/live-casino/show-game/pragmaticplaylive/mega-roulette/?playMode=real",
+              "userSegments": [],
+              "from": "2025-11-21T00:00:00.000Z",
+              "to": "2026-01-31T21:59:00.000Z"
+            }
+          ]
+        }
+      },
+      "casino-games": {
+        "type": "casino-games",
+        "config": {
+          "defaultFeed": "main_casino_live_feed",
+          "casinoType": "casinoLive",
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "showRecentlyPlayedCategory": false,
+          "showRecommendedCategory": false,
+          "showProviders": true,
+          "showProvidersTags": false,
+          "showGlobalJackpot": false,
+          "showGameProviders": false,
+          "showAnimation": false,
+          "showTags": false,
+          "showGameNames": true,
+          "showJackpotTickers": false,
+          "showInhouseJackpot": false,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "placeholderImage": "/link/to/game-image-stub.png",
+          "promotionsURL": "/promos1",
+          "tournamentsURL": "",
+          "segmentedFeeds": []
+        }
+      }
+    }
+  }
+}

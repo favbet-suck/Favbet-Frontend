@@ -1,0 +1,26 @@
+.freespinsCountProgressBar {
+  max-width: 300px;
+  --progressBarBody: var(--po_bg_color_2);
+  padding: var(--b-spacing-xs) var(--b-spacing-ms);
+}
+
+@media (--tablet) {
+
+  .freespinsCountProgressBar {
+    padding: var(--b-spacing-xs) 0 0;
+  }
+}
+
+:global(.detailsProgressBar) {
+  --progressBarHeight: 15px;
+}
+
+.progressbarWrapper {
+  width: 100%;
+  margin-top: var(--b-spacing-s);
+  padding-bottom: var(--b-spacing-xs);
+}
+
+.progressTitle {
+  margin-inline-end: var(--b-spacing-xs);
+}

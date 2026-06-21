@@ -1,0 +1,41 @@
+.wrapper {
+  width: 100%;
+}
+
+.lastBonusDetailsItem {
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.bonusDetailsItem {
+  flex: unset !important;
+}
+
+.wagerOnSeparateLine {
+  align-items: center;
+
+  & > span {
+    height: auto;
+  }
+}
+
+.gridDetailsList {
+  flex-wrap: wrap;
+}
+
+.gridDetailsItem {
+  flex: unset !important;
+  width: calc(50% - var(--b-spacing-xs) / 2);
+}
+
+@media (--mobile), (--tablet) {
+
+  .bonusDetailsItemRows {
+    width: 50%;
+  }
+
+  .preparedDetailsList {
+    flex-wrap: wrap;
+    row-gap: var(--b-spacing-s);
+  }
+}

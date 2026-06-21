@@ -1,0 +1,83 @@
+.topMessage {
+  border-radius: var(--b-border-radius-xs);
+  background: var(--betslip_bg_color_2);
+}
+
+.topMessageIcon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.controls {
+  margin-top: auto;
+  padding: var(--b-spacing-s);
+  background-color: var(--betslip_bg_color_2);
+  box-shadow: var(--b-box-shadow-7);
+}
+
+.placeBetButton {
+  margin-top: var(--b-spacing-xs);
+}
+
+.confirmButton {
+  margin-inline-end: var(--b-spacing-xxs);
+}
+
+.cancelButton {
+  margin-inline-start: var(--b-spacing-xxs);
+}
+
+.acceptChange {
+  padding: var(--b-spacing-s);
+}
+
+.placeBetTitlePossible {
+  margin-inline-end: var(--b-spacing-xs);
+  text-transform: none;
+}
+
+.vipBetLabel {
+  margin-top: 0;
+  margin-bottom: var(--b-spacing-m);
+}
+
+.general {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+@media (--desktop) {
+
+  .acceptChange {
+    margin: var(--b-spacing-xs);
+    padding: 0;
+  }
+
+  .general {
+    margin: 0 var(--b-spacing-xs);
+  }
+
+  .cancelButton {
+    margin-top: var(--b-spacing-xs);
+    margin-inline-start: 0;
+  }
+
+  .confirmButton {
+    margin-inline-end: 0;
+  }
+
+  .controls {
+    flex-direction: column;
+    padding: 0;
+    background-color: transparent;
+    box-shadow: none;
+  }
+
+  .steps {
+    padding-inline-start: var(--b-spacing-s);
+  }
+
+  .vipBetLabel {
+    margin-top: var(--b-spacing-m);
+  }
+}

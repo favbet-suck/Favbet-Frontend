@@ -1,0 +1,13 @@
+.text {
+  max-width: 132px;
+  overflow: hidden;
+}
+
+.textTitle {
+  margin-inline-end: var(--b-spacing-xs);
+  white-space: nowrap;
+}
+
+.textValue {
+  white-space: nowrap;
+}

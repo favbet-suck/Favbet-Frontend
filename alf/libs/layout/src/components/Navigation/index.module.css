@@ -1,0 +1,12 @@
+.root {
+  width: 100%;
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.dropdownWrapper {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.hidden {
+  display: none;
+}

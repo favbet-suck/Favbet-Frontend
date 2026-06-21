@@ -1,0 +1,26 @@
+.cashOutInfo {
+  padding: 8px;
+  border-bottom-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  background-color: var(--betslip_accent_color_3);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+
+  &:first-child {
+    border-right: 1px solid var(--betslip_bg_color_4);
+  }
+}
+
+.taxInfo {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--b-spacing-s);
+  padding-top: 6px;
+  border-top: 1px solid var(--betslip_bg_color_4);
+}

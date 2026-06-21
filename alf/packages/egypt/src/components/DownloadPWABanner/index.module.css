@@ -1,0 +1,12 @@
+.instructionsContainerCustom {
+  background: var(--bg_color_6);
+}
+
+.instructionsContentCustom {
+  justify-content: center;
+}
+
+.logoContainerCustom {
+  overflow: hidden;
+  border-radius: 6px;
+}

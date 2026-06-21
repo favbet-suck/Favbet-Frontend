@@ -1,0 +1,8 @@
+.logoWrapper {
+  align-items: center;
+  gap: var(--b-spacing-m);
+
+  > a {
+    margin-top: 6px;
+  }
+}

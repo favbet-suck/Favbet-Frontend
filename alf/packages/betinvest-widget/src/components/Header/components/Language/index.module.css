@@ -1,0 +1,17 @@
+.textClassName {
+  color: var(--txt_color_2);
+}
+
+.dropdownClassName {
+  color: var(--txt_color_2);
+}
+
+.optionsItemClassName {
+  background-color: var(--bg_color_3);
+  color: var(--header_txt_2);
+}
+
+.optionsItemClassName:hover,
+.optionsItemActiveClassName {
+  background-color: var(--bg_color_8);
+}

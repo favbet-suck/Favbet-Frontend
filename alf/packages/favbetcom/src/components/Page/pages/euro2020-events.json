@@ -1,0 +1,166 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "sports.head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "sports-book-search-23",
+          "sports-menu-by-config-1"
+        ],
+        [
+          "sports-book-submenu-1",
+          "sports-book-preMatch-categories-events-3"
+        ],
+        [
+          "betslip-local-1"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-1"
+      ]
+    },
+    "components": {
+      "sports-book-search-23": {
+        "type": "sports-book-search"
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "sports-menu-by-config-1": {
+        "type": "sports-menu-by-config",
+        "config": {
+          "mainTitle": "euro.sportsMenu.mainTitle",
+          "categoryTitle": "euro.sportsMenu.categoryTitle",
+          "sportId": 1,
+          "sportSlug": "soccer",
+          "filterPathname": "/euro2020/filter",
+          "tournaments": [
+            {
+              "name": "euro.sportsMenu.tournament.events",
+              "id": 18528,
+              "countryId": 212
+            },
+            {
+              "name": "euro.sportsMenu.tournament.summaries",
+              "id": 252618,
+              "countryId": 212
+            },
+            {
+              "name": "euro.sportsMenu.tournament.specials",
+              "id": 2099656,
+              "countryId": 212
+            }
+          ]
+        }
+      },
+      "sports-book-preMatch-categories-events-3": {
+        "type": "sports-book-preMatch-filtered-events-by-params",
+        "config": {
+          "paginationType": false,
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "filterPathname": "/euro2020/filter",
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-local-1": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "sports-book-preMatch-categories-events-3",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-preMatch-categories-events-3": {
+        "type": "sports-book-preMatch-filtered-events-by-params",
+        "config": {
+          "paginationType": false,
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "filterPathname": "/euro2020/filter",
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

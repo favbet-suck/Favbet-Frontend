@@ -1,0 +1,51 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`CSSContainer falls back to DEFAULT_COLOR_SCHEME if cookie value not allowed 1`] = `
+<div>
+  <div
+    class="mobile"
+  >
+    <div
+      class="container"
+    >
+      <div>
+        Test
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CSSContainer renders with custom className 1`] = `
+<div>
+  <div
+    class="mobile"
+  >
+    <div
+      class="common"
+    >
+      <div>
+        Test
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CSSContainer renders with default props and matches snapshot 1`] = `
+<div>
+  <div
+    class="mobile"
+  >
+    <div
+      class="container"
+    >
+      <div
+        data-testid="child"
+      >
+        Child
+      </div>
+    </div>
+  </div>
+</div>
+`;

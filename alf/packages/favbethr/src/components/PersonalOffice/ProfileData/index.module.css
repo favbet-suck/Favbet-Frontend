@@ -1,0 +1,52 @@
+.profileData {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+}
+
+.form {
+  flex-direction: column;
+  width: 100%;
+  max-width: 456px;
+}
+
+.fieldWrap,
+.fieldWrap + .fieldWrap,
+.fieldWrapSmallTop + .fieldWrap,
+.datePickerWrapper {
+  margin-top: var(--b-spacing-m);
+}
+
+.fieldWrap:first-child {
+  margin-top: 0;
+}
+
+.fieldWrapSmallTop {
+  margin-top: var(--b-spacing-s);
+}
+
+.saveBtn {
+  bottom: 0;
+  margin-top: var(--b-spacing-m);
+}
+
+.phone::-webkit-outer-spin-button,
+.phone::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+@media (--desktop) {
+
+  .form {
+    min-width: 456px;
+  }
+
+  .saveBtn {
+    position: static;
+  }
+
+  .profileData {
+    align-items: flex-start;
+  }
+}

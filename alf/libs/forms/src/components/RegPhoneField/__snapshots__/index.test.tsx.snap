@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/RegPhoneField should render correctly 1`] = `
+<div>
+  <input
+    defaultcountry=""
+    formprops="[object Object]"
+    name=""
+    phonecodes=""
+  />
+</div>
+`;
+
+exports[`forms/src/components/RegPhoneField should render without phone codes 1`] = `
+<div>
+  <input
+    defaultcountry=""
+    formprops="[object Object]"
+    name=""
+    phonecodes=""
+  />
+</div>
+`;

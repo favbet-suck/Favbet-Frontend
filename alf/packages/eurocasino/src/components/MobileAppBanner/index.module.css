@@ -1,0 +1,11 @@
+.container {
+  background-color: var(--bg_color_5) !important;
+}
+
+.firstTextClassName {
+  font-size: var(--b-font-size-xl) !important;
+}
+
+.secondTextClassName {
+  font-size: var(--b-font-size-s) !important;
+}

@@ -1,0 +1,81 @@
+.wrapper {
+  margin: 0 var(--b-spacing-s);
+}
+
+.menuHeader {
+  margin-bottom: var(--b-spacing-xs);
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-width-s);
+  background: var(--sm_accent_color_1);
+}
+
+.item {
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--sm_bg_color_4);
+}
+
+.itemName {
+  height: 20px;
+}
+
+.activeItemName {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.sportIconWrap {
+  width: 16px;
+  min-width: 16px;
+  height: 16px;
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.flagIconWrap {
+  width: 20px;
+  min-width: 20px;
+  height: 20px;
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.expandIcon {
+  cursor: pointer;
+}
+
+.tournamentsWrapper {
+  overflow: hidden;
+  border-radius: var(--b-border-width-s);
+}
+
+.flag {
+  font-size: 20px;
+}
+
+.tournament {
+  display: flex;
+  position: relative;
+  align-items: center;
+  height: 36px;
+  padding: 0 var(--b-spacing-s);
+  border-bottom: var(--b-border-width-xs) solid var(--sm_line);
+  background: var(--sm_bg_color_1);
+}
+
+.activeTournament:before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 100%;
+  background: var(--sm_accent_color_2);
+}
+
+.tournament:hover,
+.activeTournament {
+  background: var(--sm_bg_color_5);
+}
+
+.eventCount {
+  margin-inline-start: auto;
+}

@@ -1,0 +1,9 @@
+.root {
+  min-height: 22px;
+  border-radius: var(--b-border-width-s);
+  background-color: var(--sm_bg_color_3);
+}
+
+.delIcon {
+  cursor: pointer;
+}

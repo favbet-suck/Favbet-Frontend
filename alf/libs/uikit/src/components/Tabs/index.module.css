@@ -1,0 +1,54 @@
+.tabs {
+  background: var(--po_bg_color_5);
+  overflow-x: auto;
+  width: 100%;
+}
+
+.tab {
+  color: var(--po_menutxt_color_5);
+  padding: 0 var(--b-spacing-m);
+  cursor: pointer;
+  height: 40px;
+}
+
+.tab:after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: transparent;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.tab.active {
+  color: var(--po_menutxt_color_4);
+}
+
+.tab.active:after {
+  background: var(--po_accent_color_1);
+}
+
+.tabText {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.counter {
+  width: 16px;
+  height: 16px;
+  margin-inline-start: var(--b-spacing-xs);
+  background-color: var(--po_accent_color_1);
+  border-radius: var(--b-border-radius-m);
+}
+
+.link {
+  display: flex;
+}
+
+@media (--mobileTablet) {
+  .tab {
+    width: max-content;
+  }
+}

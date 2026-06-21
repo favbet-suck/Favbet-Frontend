@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`libs/bets/src/components/BetDetails2/components/DetailsInfo/components/Cell should render Cell 1`] = `
+<div>
+  <div
+    class="box detailsItem"
+    style="flex-direction: column;"
+  >
+    <span
+      class="base general f_s left"
+      data-role="random-title-data-role"
+    >
+      random-header
+    </span>
+    <div
+      class="box align_center"
+      style="gap: 4px;"
+    >
+      <span
+        class="detailsData base general f_l left"
+        data-role="random-info-data-role"
+      >
+        random-data
+      </span>
+      random-icon
+    </div>
+  </div>
+</div>
+`;

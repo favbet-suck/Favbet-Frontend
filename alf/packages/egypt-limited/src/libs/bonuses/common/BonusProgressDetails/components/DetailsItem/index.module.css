@@ -1,0 +1,15 @@
+.noOpacity {
+  opacity: 1;
+}
+
+.notDisabled {
+  opacity: 1 !important;
+}
+
+.valueWrapper {
+  display: inline-flex;
+}
+
+html[dir='rtl'] .symbol {
+  order: 1;
+}

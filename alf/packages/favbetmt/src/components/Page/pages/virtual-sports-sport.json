@@ -1,0 +1,113 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "sport",
+      "pageTitle": "sport",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnThreeColumnFullHd",
+      "columns": [
+        [
+          "virtual-sports-sub-menu-1"
+        ],
+        [
+          "0971ef27-16d2-42cd-b820-dfe3cb962244"
+        ],
+        [
+          "ab4965b8-d4f4-489f-94fa-b3f307b100fa"
+        ],
+        [
+          "betslip-local-11"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-11"
+      ]
+    },
+    "components": {
+      "virtual-sports-sub-menu-1": {
+        "type": "virtual-sports-sub-menu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "virtualSports",
+              "title": "virtual-lobby",
+              "link": "/virtual-sports"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "0971ef27-16d2-42cd-b820-dfe3cb962244": {
+        "config": {},
+        "type": "virtual-sport-lobby-menu"
+      },
+      "ab4965b8-d4f4-489f-94fa-b3f307b100fa": {
+        "config": {},
+        "type": "virtual-sport-event"
+      },
+      "betslip-local-11": {
+        "type": "betslip-local"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "virtual-sports-sub-menu-1",
+          "0971ef27-16d2-42cd-b820-dfe3cb962244",
+          "cc295844-0377-4439-b024-44ed7bbe2f79",
+          "afdced3b-756d-4041-851b-955a81129708"
+        ]
+      ]
+    },
+    "components": {
+      "virtual-sports-sub-menu-1": {
+        "type": "virtual-sports-sub-menu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "virtualSports",
+              "title": "virtual-lobby",
+              "link": "/virtual-sports"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "0971ef27-16d2-42cd-b820-dfe3cb962244": {
+        "config": {},
+        "type": "virtual-sport-lobby-menu"
+      },
+      "cc295844-0377-4439-b024-44ed7bbe2f79": {
+        "config": {},
+        "type": "virtual-sport-event"
+      },
+      "afdced3b-756d-4041-851b-955a81129708": {
+        "type": "betslip-global"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

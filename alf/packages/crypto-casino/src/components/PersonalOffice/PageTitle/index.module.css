@@ -1,0 +1,21 @@
+.pageTitle {
+  color: var(--po_subheader_txt_color_1) !important;
+  font-size: var(--b-font-size-xl) !important;
+  font-weight: var(--b-font-weight-bold) !important;
+  text-transform: none !important;
+}
+
+.headerClassNames {
+  background-color: unset !important;
+}
+
+@media (--mobile), (--tablet) {
+
+  .headerClassNames {
+    align-items: flex-end;
+    height: 34px;
+    min-height: 34px !important;
+    padding: var(--b-spacing-xxs) var(--b-spacing-m) var(--b-spacing-s)
+      var(--b-spacing-m) !important;
+  }
+}

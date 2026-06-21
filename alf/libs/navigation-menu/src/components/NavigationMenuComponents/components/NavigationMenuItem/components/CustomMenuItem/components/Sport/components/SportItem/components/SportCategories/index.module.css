@@ -1,0 +1,6 @@
+.categoriesWrapper {
+  margin: 0 var(--b-spacing-s);
+  overflow: hidden;
+  border-radius: var(--b-border-radius-ms);
+  background-color: var(--bg_color_9);
+}

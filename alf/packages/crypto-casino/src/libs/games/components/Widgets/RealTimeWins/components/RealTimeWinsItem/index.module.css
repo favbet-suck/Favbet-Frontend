@@ -1,0 +1,51 @@
+:root {
+  --card-width: 101px;
+  --card-gap: var(--b-spacing-s);
+}
+
+.wrapper {
+  flex-shrink: 0;
+  width: var(--card-width);
+  height: 64px;
+  margin-inline-end: var(--card-gap);
+  border-radius: var(--b-border-radius-m);
+  background: var(--bg_color_1);
+  cursor: pointer;
+}
+
+.wrapper:hover {
+  background: var(--btn_primary_bg_hover_2);
+}
+
+.absolute {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.gameItem {
+  width: 100%;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  width: 100%;
+  height: 100%;
+}
+
+.gameImage {
+  border-radius: var(--b-border-radius-m);
+}
+
+.gameName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.content {
+  overflow: hidden;
+}

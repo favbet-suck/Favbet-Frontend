@@ -1,0 +1,24 @@
+.notificationsText {
+  margin: 0;
+}
+
+.notificationsText + .notificationsText {
+  margin-top: var(--b-spacing-m);
+}
+
+.notificationsList {
+  padding: 0;
+  list-style: none;
+}
+
+.notificationItem + .notificationItem {
+  margin-top: var(--b-spacing-m);
+  padding-top: var(--b-spacing-xs);
+}
+
+@media (--desktop) {
+
+  .notificationsContainer {
+    min-width: 456px;
+  }
+}

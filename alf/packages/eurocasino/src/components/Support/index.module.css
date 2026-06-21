@@ -1,0 +1,26 @@
+.wrapper {
+  justify-content: space-between;
+  width: 100%;
+  max-width: 325px;
+  margin-top: auto;
+  padding: var(--b-spacing-l) var(--b-spacing-m);
+  cursor: pointer;
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    bottom: env(safe-area-inset-bottom);
+    max-width: 426px;
+    padding: var(--b-spacing-l) var(--b-spacing-m);
+  }
+}
+
+@media (max-width: 375px) {
+
+  .wrapper {
+    padding: 0 var(--b-spacing-l);
+    padding-top: var(--b-spacing-s);
+    padding-bottom: var(--b-spacing-m);
+  }
+}

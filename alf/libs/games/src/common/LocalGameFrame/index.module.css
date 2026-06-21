@@ -1,0 +1,103 @@
+:root {
+  --jackpotBlockWidth: 224px;
+
+  /* taking some game space to insert a jackpot */
+  --iframeWidthOpenedJackpot: calc(
+    100vw - (100vw - 960px) / 2 - var(--jackpotBlockWidth)
+  );
+  --iframeHeightOpenedJackpot: calc(
+    (100vw - (100vw - 960px) / 2 - var(--jackpotBlockWidth)) / 1.78
+  );
+
+  --iframeWidthClosedJackpot: calc(100vw - (100vw - 960px) / 2);
+  --iframeHeightClosedJackpot: calc((100vw - (100vw - 960px) / 2) / 1.78);
+
+  --iframeWidthOpenedJackpotFullscreen: calc(100vw - var(--jackpotBlockWidth));
+  --iframeHeightOpenedJackpotFullscreen: calc(
+    (100vw - var(--jackpotBlockWidth)) / 1.79
+  );
+
+  --iframeWidthClosedJackpotFullscreen: calc(100vw - 16px);
+  --iframeHeightClosedJackpotFullscreen: calc(((100vw - 16px) / 1.79) - 42px);
+}
+
+.wrapper {
+  justify-content: center;
+  width: 100%;
+}
+
+.wrapperClosedJackpot {
+  height: var(--iframeHeightClosedJackpot);
+  max-height: 720px;
+}
+
+.wrapperOpenedJackpot {
+  height: var(--iframeHeightOpenedJackpot);
+  max-height: 603px;
+}
+
+.iframe {
+  margin: 0;
+  transition: height 0.1s ease-in-out;
+}
+
+.iframeClosedJackpot {
+  width: var(--iframeWidthClosedJackpot);
+  max-width: 1280px;
+  height: var(--iframeHeightClosedJackpot);
+  max-height: 720px;
+}
+
+.iframeOpenedJackpot {
+  width: var(--iframeWidthOpenedJackpot);
+  max-width: 1056px;
+  height: var(--iframeHeightOpenedJackpot);
+  max-height: 603px;
+}
+
+.fullscreenWrapper {
+  width: 100%;
+}
+
+.fullscreenWrapperClosedJackpot {
+  height: var(--iframeHeightOpenedJackpotFullscreen);
+}
+
+.fullscreenIframeJackpot {
+  width: 100vw;
+  height: 100vh;
+}
+
+.loaderWrapper,
+.errorWrapper {
+  width: var(--iframeWidthOpenedJackpot);
+  max-width: 1056px;
+}
+
+.fullscreenLoaderWrapper,
+.fullscreenErrorWrapper {
+  width: var(--iframeWidthOpenedJackpotFullscreen);
+  max-width: 100vw;
+}
+
+.gameContentWrapperClosedJackpot {
+  height: calc(100vh - 60px);
+}
+
+.gameContentWrapperOpenedJackpot {
+  height: var(--iframeHeightOpenedJackpotFullscreen);
+}
+
+@media screen and (max-width: 1023px) {
+
+  .iframe {
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+  }
+}

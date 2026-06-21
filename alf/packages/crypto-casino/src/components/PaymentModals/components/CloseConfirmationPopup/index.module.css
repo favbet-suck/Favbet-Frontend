@@ -1,0 +1,12 @@
+.title {
+  padding: 0 var(--b-spacing-m);
+  font-size: var(--b-font-size-xxl);
+}
+
+@media (--desktop) {
+
+  .title {
+    padding: 0;
+    font-size: var(--b-font-size-l);
+  }
+}

@@ -1,0 +1,37 @@
+.container {
+  align-self: center;
+}
+
+.scoreCell {
+  height: 24px;
+  white-space: nowrap;
+}
+
+.totalScore {
+  min-width: 24px;
+  border-left: var(--b-border-width-xs) solid var(--outcome_btn_border2);
+}
+
+.scoreContainer {
+  z-index: 2;
+  padding: 0 var(--b-spacing-xs);
+  background: var(--line_bg_1);
+}
+
+.scoreContainer.table {
+  padding-top: var(--b-spacing-xxs);
+}
+
+.shortVersionScoreCell {
+  height: 18px;
+}
+
+.emptyHeader {
+  height: 24px;
+  border-bottom: 1px solid var(--outcome_btn_border2);
+  background: var(--line_bg_1);
+}
+
+.scoreCellText.table {
+  opacity: 0.7;
+}

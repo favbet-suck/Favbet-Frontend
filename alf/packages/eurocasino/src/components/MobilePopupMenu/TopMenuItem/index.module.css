@@ -1,0 +1,11 @@
+.itemContainer {
+  width: 100%;
+  height: 80px;
+  padding: var(--b-spacing-s) var(--b-spacing-xs);
+  background-color: var(--bg_color_6);
+}
+
+.itemImg {
+  width: 32px;
+  height: 32px;
+}

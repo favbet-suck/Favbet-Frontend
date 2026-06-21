@@ -1,0 +1,74 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "Politika kolačića",
+      "pageTitle": "Politika kolačića",
+      "pageNameTranslation": "page.name.cookie-declaration",
+      "pageTitleTranslation": "page.title.cookie-declaration",
+      "userGroup": "all",
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "756f214c-ecb5-4c75-86ab-5bee44b9eb14"
+        ]
+      ]
+    },
+    "components": {
+      "756f214c-ecb5-4c75-86ab-5bee44b9eb14": {
+        "target": [
+          "page",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2a01",
+        "category": "General",
+        "title": "HTML Snippet",
+        "type": "html-snippet",
+        "config": {
+          "id": "cookie-declaration",
+          "title": ""
+        },
+        "id": "756f214c-ecb5-4c75-86ab-5bee44b9eb14"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "b8b9d6f2-82e9-4562-a984-de8de1670869"
+        ]
+      ]
+    },
+    "components": {
+      "b8b9d6f2-82e9-4562-a984-de8de1670869": {
+        "target": [
+          "page",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2a01",
+        "category": "General",
+        "title": "HTML Snippet",
+        "type": "html-snippet",
+        "config": {
+          "id": "cookie-declaration",
+          "title": ""
+        },
+        "id": "b8b9d6f2-82e9-4562-a984-de8de1670869"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  }
+}

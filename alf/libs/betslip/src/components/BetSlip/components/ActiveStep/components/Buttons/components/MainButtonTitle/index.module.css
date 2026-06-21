@@ -1,0 +1,4 @@
+.placeBetTitlePossible {
+  margin-inline-end: var(--b-spacing-xs);
+  text-transform: none;
+}

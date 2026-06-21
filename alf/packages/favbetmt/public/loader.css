@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+}
+
+.loaderWrap {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  padding-top: calc(50vh - 25px);
+  box-sizing: border-box;
+}
+
+.loader {
+  animation: scaling 0.7s infinite alternate;
+  text-align: center;
+}
+
+#root:not(:empty) + .loaderWrap {
+  display: none;
+}
+
+@keyframes scaling {
+  from {
+    transform: scale(0.8);
+  }
+  to {
+    transform: scale(1);
+  }
+}

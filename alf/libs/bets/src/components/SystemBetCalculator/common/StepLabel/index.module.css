@@ -1,0 +1,7 @@
+.stepIcon {
+  width: 14px;
+  height: 19px;
+  margin-inline-end: var(--b-spacing-m);
+  border-radius: var(--b-border-width-s);
+  background: var(--accent_color_5);
+}

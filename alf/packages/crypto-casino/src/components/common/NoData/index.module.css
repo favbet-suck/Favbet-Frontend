@@ -1,0 +1,19 @@
+.wrap {
+  padding-bottom: var(--navbar-height);
+}
+
+.noDataHintText {
+  margin: 0;
+  padding: 0 var(--b-spacing-m);
+}
+
+.noDataTitle {
+  font-weight: var(--no-data-title-font-weight, var(--b-font-weight-bold));
+}
+
+@media (--desktop) {
+
+  .wrap {
+    padding-bottom: 0;
+  }
+}

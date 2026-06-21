@@ -1,0 +1,48 @@
+.trigger {
+  border-radius: 6px;
+  color: var(--header_txt_1);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.trigger:hover {
+  color: var(--header_txt_4, var(--header_txt_2));
+
+  svg {
+    color: var(--header_txt_4, var(--header_txt_2));
+  }
+}
+
+.trigger.active {
+  background-color: var(--header_accent_color_1);
+  color: var(--header_txt_2);
+
+  svg {
+    color: var(--header_txt_2);
+  }
+}
+
+.moreMenu {
+  padding: var(--b-spacing-s);
+}
+
+.content {
+  left: calc(0 - var(--b-spacing-l));
+  min-width: 150px;
+  margin-top: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--header_bg_color_1);
+  box-shadow: var(--b-box-shadow-2);
+}
+
+.menuItem {
+  margin: 0;
+}
+
+.menuItem:not(:last-child) {
+  margin: 0 0 var(--b-spacing-m) 0;
+}
+
+:global(.headerColorSchemeSecondary) .content {
+  background-color: var(--header_bg_color_2);
+}

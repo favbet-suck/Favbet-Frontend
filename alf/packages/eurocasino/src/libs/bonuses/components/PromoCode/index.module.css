@@ -1,0 +1,51 @@
+.promocodeWrapper {
+  margin-bottom: var(--b-spacing-m);
+  border: var(--b-border-width-xs) solid var(--accent_color_1);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--bg_color_9);
+}
+
+.promocodeContent {
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  padding: var(--b-spacing-ms);
+  gap: var(--b-spacing-m);
+}
+
+.promocodeBlock {
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-xs);
+}
+
+.formClassName {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.promoCodeInput,
+.promoCodeTitle {
+  width: 100%;
+}
+
+.button {
+  max-width: 50px;
+  height: 48px !important;
+}
+
+.icon {
+  width: 12px;
+}
+
+@media (--tablet), (--mobile) {
+
+  .promocodeContent {
+    flex-direction: column;
+  }
+
+  .promocodeWrapper {
+    margin: 0 0 var(--b-spacing-m) 0;
+  }
+}

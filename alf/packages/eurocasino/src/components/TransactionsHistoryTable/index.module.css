@@ -1,0 +1,106 @@
+.id {
+  min-width: 149px;
+}
+
+.status {
+  min-width: 131px;
+}
+
+.wallet {
+  min-width: 161px;
+}
+
+.amount {
+  min-width: 113px;
+}
+
+.date {
+  min-width: 143px;
+}
+
+.secretCode {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.serviceName {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.showMoreButtonWrapper {
+  min-height: 36px;
+}
+
+.showMoreButton {
+  margin: 0 auto;
+}
+
+.table {
+  margin-top: 0;
+  margin-bottom: var(--b-spacing-m);
+  border-spacing: 0 var(--b-spacing-m);
+  border-collapse: separate;
+}
+
+.tHeadCell {
+  background-color: transparent;
+}
+
+.tHeadCell:last-child {
+  text-align: right;
+}
+
+.tHeadCell:not(:last-child):after {
+  display: none;
+}
+
+.tHeadRow {
+  height: 20px;
+  vertical-align: bottom;
+}
+
+.row {
+  position: relative;
+  background-color: var(--po_bg_body);
+  box-shadow: var(--b-box-shadow-1);
+}
+
+.primary {
+  background-color: var(--po_bg_color_5);
+}
+
+.cell {
+  border-top: 0;
+}
+
+.cell:last-child {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.cell:not(:last-child):after {
+  display: none;
+}
+
+@media (--tablet) {
+
+  .id {
+    min-width: auto;
+  }
+
+  .status {
+    min-width: auto;
+  }
+
+  .wallet {
+    min-width: auto;
+  }
+
+  .amount {
+    min-width: auto;
+  }
+
+  .date {
+    min-width: auto;
+  }
+}

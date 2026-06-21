@@ -1,0 +1,42 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/AmountInputField should render AutoAmountComponent component 1`] = `
+<div>
+  <div
+    class=""
+    direction="column"
+  >
+    <div
+      class=""
+      direction="row"
+    >
+      <div
+        classnames="[object Object]"
+        currency=""
+        error="error"
+        formamount="0"
+        label=""
+      >
+        <input
+          class="hideArrows"
+          data-role="amount-input-field"
+          intent="error"
+          min="0"
+          placeholder=""
+          step="0.01"
+          type="number"
+        />
+      </div>
+    </div>
+    <div
+      amounts="10,20,30"
+      buttonclassname=""
+      class="autoAmount"
+      currency=""
+      initialamount="0"
+      name=""
+      wrapperclassname=""
+    />
+  </div>
+</div>
+`;

@@ -1,0 +1,13 @@
+.overlay {
+  position: fixed;
+  z-index: 10001;
+  top: var(--b-spacing-s);
+  width: calc(100% - (var(--b-spacing-s) * 2));
+  max-width: 1366px;
+  height: fit-content;
+  margin: 0 auto;
+  padding: 0;
+  border-radius: var(--b-border-radius-xs);
+  background: var(--bg_color_4);
+  box-shadow: var(--b-box-shadow-5);
+}

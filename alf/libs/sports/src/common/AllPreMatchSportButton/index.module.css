@@ -1,0 +1,23 @@
+.buttonWrapper {
+  background-color: var(--line_bg_1);
+}
+
+.button {
+  display: flex;
+  max-width: 375px;
+  margin: 0 auto;
+}
+
+.gotoAll {
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.gotoAllIcon {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+[dir='rtl'] .gotoAllIcon {
+  rotate: 180deg;
+}

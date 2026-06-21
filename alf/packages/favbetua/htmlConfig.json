@@ -1,0 +1,31 @@
+{
+  "loaderImage": "data:image/svg+xml;base64,PHN2Zw0KICAgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyINCiAgICB3aWR0aD0iNjQiDQogICAgaGVpZ2h0PSI0OSINCiAgICBmaWxsPSJub25lIg0KICAgIHZpZXdCb3g9IjAgMCA2NCA0OSINCj4NCiAgPHBhdGgNCiAgICAgIGZpbGw9IiNGRjAwNjgiDQogICAgICBkPSJNMzIgNDloMTcuOTgyTDY0IDI0LjQ3NUg0Ni4wMThMMzIgNDl6bS0xNy45ODIgMEgzMkwxNy45ODIgMjQuNDc1SDBMMTQuMDE4IDQ5em0zLjk2NC0yNC41MjVoMjguMDM2TDMyIDAgMTcuOTgyIDI0LjQ3NXoiDQogIC8+DQo8L3N2Zz4=",
+  "newrelic": {
+    "accountID": "1233461",
+    "trustKey": "1233461",
+    "agentID": "1834803030",
+    "licenseKey": "1f1c4c8342",
+    "applicationID":"1834803030"
+  },
+  "googleTag": {
+    "default": {
+      "GTM": "GTM-52655TR"
+    }
+  },
+  "fingerprintjs": {
+    "enabled": true
+  },
+  "colorSchemes": {
+    "light": "#ffffff",
+    "dark": "#090b18"
+  },
+  "darkThemeBackground": "#090b18",
+  "defaultThemeScheme": "#090b18",
+  "fontLink": "/fonts/connectFont.css",
+  "isRobotoIncluded": true,
+  "preLoadAPIs": {
+    "enabled": true,
+    "defaultLanguage": "uk",
+    "paths": ["/casino", "/sports", "/short-register"]
+  }
+}

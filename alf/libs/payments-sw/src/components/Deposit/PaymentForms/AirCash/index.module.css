@@ -1,0 +1,61 @@
+.fieldsWrapper {
+  max-width: 448px;
+}
+
+.submitButton {
+  max-width: 448px;
+  margin-top: var(--b-spacing-m);
+}
+
+.amountInputWrapper {
+  max-width: 448px;
+  margin-top: var(--b-spacing-s);
+}
+
+.autoAmountButton {
+  margin-top: var(--b-spacing-m);
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.autoAmountConvertedButton {
+  padding: var(--b-spacing-xxs) var(--b-spacing-s);
+}
+
+.hintClassName {
+  font-size: var(--b-font-size-s);
+}
+
+.taxWrapper {
+  order: 3;
+  max-width: 448px;
+  margin-top: var(--b-spacing-m);
+}
+
+.taxAmounts {
+  max-width: 448px;
+  margin-top: var(--b-spacing-m);
+}
+
+@media (--mobileTablet) {
+
+  .amountInputWrapper {
+    margin-top: 0;
+  }
+
+  .wrapperFormWithoutToken,
+  .wrapperForm {
+    width: 100%;
+  }
+
+  .wrapperFormWithoutToken {
+    margin-top: 0;
+  }
+
+  .taxAmounts {
+    margin-top: 0;
+  }
+
+  .customServiceWrapper {
+    margin-top: 0 !important;
+  }
+}

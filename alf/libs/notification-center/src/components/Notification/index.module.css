@@ -1,0 +1,60 @@
+.root {
+  display: grid;
+  position: relative;
+  grid-template-columns:
+    [s1] 20px [e1] var(--b-spacing-s) [s2] 1fr [e2] var(--b-spacing-m)
+    20px;
+  padding: var(--b-spacing-xs) var(--b-spacing-xs) var(--b-spacing-m)
+    var(--b-spacing-s);
+  row-gap: var(--b-spacing-s);
+}
+
+.icon {
+  grid-column: s1 / e1;
+  grid-row: 1;
+  align-self: center;
+}
+
+.contentContainer {
+  grid-column: s2 / e2;
+  grid-row: 1;
+}
+
+.moreInfo {
+  grid-column: s2 / -1;
+  grid-row: 2;
+}
+
+.close {
+  position: absolute;
+  top: var(--b-spacing-xs);
+  right: var(--b-spacing-xs);
+  padding: var(--b-spacing-xs);
+  cursor: pointer;
+}
+
+html[dir='rtl'] .close {
+  right: unset;
+  left: var(--b-spacing-xs);
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+@media (--mobile) {
+
+  .root {
+    padding: var(--b-spacing-xs) var(--b-spacing-s) var(--b-spacing-m)
+      var(--b-spacing-m);
+  }
+
+  .close {
+    right: var(--b-spacing-s);
+  }
+
+  html[dir='rtl'] .close {
+    right: unset;
+    left: var(--b-spacing-s);
+  }
+}

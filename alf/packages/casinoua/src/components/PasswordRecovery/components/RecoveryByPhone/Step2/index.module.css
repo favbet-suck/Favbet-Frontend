@@ -1,0 +1,35 @@
+.formBuilder {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-spacing-ms);
+  align-items: center;
+}
+
+.step {
+  width: 100%;
+  margin-top: var(--b-spacing-m);
+}
+
+.helperText {
+  margin: 0;
+  padding: 0;
+}
+
+.phoneInfo {
+  text-align: center;
+}
+
+@media (--mobileTablet) {
+
+  .step {
+    margin-top: 0;
+    margin-bottom: var(--b-spacing-xl);
+  }
+}
+
+@media (--desktop), (--tablet) {
+
+  .formBuilder {
+    gap: var(--b-spacing-ms);
+  }
+}

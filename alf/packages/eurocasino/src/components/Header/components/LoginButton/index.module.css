@@ -1,0 +1,11 @@
+.loginButton {
+  margin: 0 var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xs);
+}
+
+@media (--desktop) {
+
+  .loginButton {
+    height: 44px !important;
+  }
+}

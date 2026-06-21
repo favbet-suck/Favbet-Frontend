@@ -1,0 +1,79 @@
+.wrapper {
+  justify-content: center;
+  height: 100%;
+  gap: var(--b-spacing-lg);
+}
+
+.titleClass {
+  padding: var(--b-spacing-xxs) var(--b-spacing-m) var(--b-spacing-s);
+}
+
+.stopLogo {
+  width: 120px;
+  height: 120px;
+  background: center center / cover no-repeat
+    url('./images/shield_exclamation.svg');
+}
+
+.buttonContainer {
+  width: 100%;
+  max-width: 343px;
+}
+
+@media (--desktop) {
+
+  .bgImages {
+    z-index: 0;
+    top: calc(0px - var(--header-height));
+    height: calc(100% + var(--header-height));
+  }
+
+  .warningBlock {
+    width: 100%;
+    max-width: 1000px;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .infoVerifiedText {
+    font-size: var(--b-font-size-xxxl);
+    font-weight: var(--b-font-weight-semibold);
+  }
+}
+
+@media (--tablet) {
+
+  .textBlock {
+    gap: var(--b-spacing-s);
+  }
+
+  .warningBlock {
+    width: 85%;
+    margin: 0 auto;
+  }
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    padding: 0 var(--b-spacing-m);
+  }
+
+  .warningBlock {
+    width: 100%;
+    padding: 0 var(--b-spacing-xs);
+  }
+
+  .textBlock {
+    gap: 0;
+  }
+}
+
+@media only screen and (orientation: landscape) and (max-height: 500px) {
+
+  .textContainer {
+    justify-content: center;
+    max-width: 100%;
+  }
+}

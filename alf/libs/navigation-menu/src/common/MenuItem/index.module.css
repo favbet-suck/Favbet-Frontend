@@ -1,0 +1,95 @@
+.wrapper {
+  position: relative;
+  flex-shrink: 0;
+  align-items: center;
+  max-width: 100%;
+  height: 44px;
+  padding: 0 var(--b-spacing-mxxs);
+  border-radius: var(--b-border-radius-m);
+  background: var(--po_bg_color_2);
+  cursor: pointer;
+  gap: var(--b-spacing-m);
+}
+
+.active {
+  color: var(--tag_bg_1);
+}
+
+.itemText {
+  max-width: 200px;
+  overflow: hidden;
+  opacity: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 101;
+  align-items: center;
+  transform: translate(var(--b-spacing-xs), -50%);
+  transition-delay: 0.5s;
+  animation: fadeIn 0.3s ease-in-out;
+  color: var(--po_txt_color_1);
+  font-weight: var(--b-font-weight-regular);
+}
+
+.tooltip::before {
+  content: '';
+  display: block;
+  border-top-width: 6px;
+  border-right-width: 6px;
+  border-bottom-width: 6px;
+  border-style: solid;
+  border-color: transparent;
+  border-right-color: var(--header_balance_bg);
+}
+
+.tooltipText {
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  border-radius: var(--b-border-radius-s);
+  background: var(--header_balance_bg);
+}
+
+.rightContent {
+  flex-grow: 1;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--b-spacing-mxxs);
+}
+
+.wrapper,
+.itemText,
+.tooltip {
+  transition:
+    opacity 0.3s ease-in-out,
+    max-width 0.3s ease-in-out;
+}
+
+.menuCollapsed .itemText {
+  max-width: 0;
+  opacity: 0;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    height: 40px;
+    padding: 0 var(--b-spacing-s) 0 var(--b-spacing-mxs);
+  }
+
+  .wrapper:hover {
+    color: var(--tag_bg_1);
+  }
+}
+
+@keyframes fadeIn {
+
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}

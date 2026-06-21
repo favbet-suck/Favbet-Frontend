@@ -1,0 +1,50 @@
+.layout {
+  width: var(--full-screen-left-menu-width);
+  min-width: var(--full-screen-left-menu-width);
+}
+
+.wrapper {
+  position: fixed;
+  z-index: 22;
+  top: 0;
+  left: 0;
+  width: var(--full-screen-left-menu-width);
+  min-width: var(--full-screen-left-menu-width);
+  height: 100vh;
+  padding: var(--header-height) var(--b-spacing-s) var(--b-spacing-l)
+    var(--b-spacing-s);
+  background: var(--casino_menu_bg);
+  gap: var(--b-spacing-s);
+}
+
+.menuWrapper {
+  overflow-y: auto;
+}
+
+.languageContainer {
+  width: 86px;
+  margin: 0 auto;
+  background: var(--input_bg_color_1);
+}
+
+.languageSelect {
+  height: 40px;
+  border: var(--b-border-width-xs) solid var(--input_border_color_1) !important;
+  border-radius: 0;
+}
+
+.languageSelectContent {
+  top: -20px;
+}
+
+.languageSelectContentStyle {
+  border: none;
+}
+
+.languageSelectOption {
+  border: var(--b-border-width-xs) solid var(--input_border_color_1);
+}
+
+.languageSelectOptionActive {
+  background: var(--input_dropdown_bg);
+}

@@ -1,0 +1,38 @@
+.categoryChip {
+  display: flex;
+  align-items: center;
+  height: 60px;
+  padding: var(--b-spacing-m);
+  padding-inline-end: var(--b-spacing-s);
+  border: var(--b-border-width-xs) solid var(--line_color_2);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--bg_color_7);
+  color: var(--bg_color_2);
+  cursor: pointer;
+}
+
+.categoryImgWrapper {
+  width: 20px;
+  height: 20px;
+  min-height: 20px;
+}
+
+.categoryImg {
+  width: 100%;
+  height: auto;
+}
+
+.selectedCategory {
+  border: var(--b-border-width-s) solid var(--accent_color_5);
+  opacity: 1;
+  color: var(--accent_color_5);
+}
+
+.categoryDisabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.categoryName {
+  text-align: left;
+}

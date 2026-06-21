@@ -1,0 +1,41 @@
+.wrapper {
+  height: 45px;
+  min-height: 46px;
+  background-color: var(--line_bg_1);
+  color: var(--line_header_txt);
+  font-size: var(--b-font-size-s);
+}
+
+.wrapper:hover {
+  cursor: pointer;
+}
+
+.controls {
+  min-width: 16px;
+  margin: var(--b-spacing-xs) var(--b-spacing-s) 0 var(--b-spacing-ms);
+  opacity: 0.2;
+  font-size: var(--b-font-size-l);
+}
+
+html[dir='rtl'] .controls {
+  margin: var(--b-spacing-xs) var(--b-spacing-ms) 0 var(--b-spacing-s);
+}
+
+.wrapper:hover .controls {
+  opacity: 1;
+}
+
+.expanded {
+  margin-bottom: 0;
+}
+
+@media (max-width: 1140px) {
+
+  .controls {
+    display: none;
+  }
+}
+
+.borderBottom {
+  border-bottom: var(--b-border-width-s) solid var(--line_border);
+}

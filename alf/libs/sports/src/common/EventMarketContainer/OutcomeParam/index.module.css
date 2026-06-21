@@ -1,0 +1,29 @@
+.outcomeParam {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  color: var(--txt_color_3);
+}
+
+.active .outcomeParam {
+  color: var(--txt_color_4);
+}
+
+.outcomeLetter {
+  margin-inline-end: 2px;
+}
+
+.outcomeParamFull {
+  min-width: 40px;
+}
+
+.outcomeParamShort {
+  min-width: 20px;
+}
+
+@media (--mobileTablet) {
+
+  .outcomeParam {
+    justify-content: flex-start;
+  }
+}

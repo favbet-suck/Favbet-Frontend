@@ -1,0 +1,44 @@
+.wrapper {
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.wrapperJustifyStart {
+  justify-content: flex-start;
+}
+
+.wrapperJustifyStart .button:nth-child(2) {
+  margin-left: 0;
+}
+
+.button {
+  display: block;
+  min-width: auto !important;
+  height: auto;
+  padding: 0 !important;
+}
+
+.button:nth-child(2) {
+  margin-inline-start: var(--b-spacing-s);
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    width: auto;
+  }
+
+  .button {
+    display: inline;
+    margin-inline-start: var(--b-spacing-xs);
+  }
+
+  .button:nth-child(2) {
+    margin-inline-start: var(--b-spacing-xs);
+  }
+
+  .button svg {
+    width: 16px;
+    height: 16px;
+  }
+}

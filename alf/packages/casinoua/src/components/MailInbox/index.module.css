@@ -1,0 +1,15 @@
+.wrapperMailInbox {
+  margin-top: var(--b-spacing-m);
+  row-gap: var(--b-spacing-m);
+}
+
+.emptyIcon {
+  width: auto !important;
+  height: auto !important;
+  margin-bottom: var(--b-spacing-m) !important;
+}
+
+.emptyText {
+  color: var(--po_txt_color_1) !important;
+  font-weight: var(--b-font-weight-bold);
+}

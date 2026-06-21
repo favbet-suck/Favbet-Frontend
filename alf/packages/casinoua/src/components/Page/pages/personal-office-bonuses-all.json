@@ -1,0 +1,145 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": ["user"],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "bonuses-v2-section"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "bonuses-v2-section": {
+        "type": "bonuses-section",
+        "config": {
+          "bonusesComponents": [
+            {
+              "type": "funds-bonuses-list",
+              "config": {
+                "title": "bonusSport"
+              }
+            },
+            {
+              "type": "free-spin-bonuses-list",
+              "config": {
+                "title": "casinoBonuses"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "tablet": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-2"
+        ],
+        [
+          "page-title-1",
+          "bonuses-v2-section"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-2": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "bonuses"
+        }
+      },
+      "bonuses-v2-section": {
+        "type": "bonuses-section",
+        "config": {
+          "bonusesComponents": [
+            {
+              "type": "funds-bonuses-list",
+              "config": {
+                "title": "bonusSport"
+              }
+            },
+            {
+              "type": "free-spin-bonuses-list",
+              "config": {
+                "title": "casinoBonuses"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "bonuses-v2-section"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "bonuses"
+        }
+      },
+      "bonuses-v2-section": {
+        "type": "bonuses-section",
+        "config": {
+          "bonusesComponents": [
+            {
+              "type": "funds-bonuses-list",
+              "config": {
+                "title": "bonusSport"
+              }
+            },
+            {
+              "type": "free-spin-bonuses-list",
+              "config": {
+                "title": "casinoBonuses"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

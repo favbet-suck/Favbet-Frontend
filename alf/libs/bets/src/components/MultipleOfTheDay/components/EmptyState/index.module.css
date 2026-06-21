@@ -1,0 +1,27 @@
+.wrapper {
+  flex: 1;
+  padding: var(--b-spacing-l);
+  background-color: var(--betslip_bg_color_1);
+}
+
+.title,
+.additionalText {
+  text-align: center;
+}
+
+.content {
+  min-height: 85px;
+  margin-top: 0;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    justify-content: center;
+    padding-top: var(--b-spacing-xxl);
+  }
+
+  .content {
+    margin-top: var(--b-spacing-ms);
+  }
+}

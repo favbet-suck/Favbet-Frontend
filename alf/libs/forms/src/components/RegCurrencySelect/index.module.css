@@ -1,0 +1,28 @@
+.header {
+  width: 100%;
+  padding: var(--b-spacing-s) var(--b-spacing-s) 0 0;
+  background: none;
+  box-shadow: none;
+  color: var(--input_txt);
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-regular);
+}
+
+.containerClassName {
+  width: 100%;
+  box-shadow: inset 0 -1px 0 var(--line_color_3);
+}
+
+.bodyClassName {
+  padding: 0 var(--b-spacing-s);
+}
+
+.img {
+  max-width: 52px;
+  max-height: 35px;
+}
+
+.currencyInfo {
+  margin-top: var(--b-spacing-xs);
+  padding: 0 var(--b-spacing-s) 0 0;
+}

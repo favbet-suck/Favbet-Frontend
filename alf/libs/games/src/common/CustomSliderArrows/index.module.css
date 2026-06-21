@@ -1,0 +1,29 @@
+.sliderArrowBlock {
+  white-space: nowrap;
+}
+
+.arrowIconContainer {
+  transition: opacity 0.15s ease;
+  border-radius: 6px;
+  background-color: var(--bg_color_11);
+  box-shadow: 0px 1px 15px 0px #0000551a;
+  cursor: pointer;
+}
+
+.arrowIconContainer.disabled {
+  opacity: 0.3;
+  cursor: default;
+  pointer-events: none;
+}
+
+.arrowIconContainer:active {
+  transition: none;
+  opacity: 0.3;
+}
+
+@media (--mobileTablet) {
+
+  .sliderArrowBlock {
+    display: none;
+  }
+}

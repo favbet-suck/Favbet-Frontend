@@ -1,0 +1,135 @@
+.regalLvl1,
+.regalLvl2,
+.regalLvl3,
+.regalLvl4 {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.regalLvl1AmountCurrency,
+.regalLvl2AmountCurrency,
+.regalLvl3AmountCurrency,
+.regalLvl4AmountCurrency {
+  position: absolute;
+  width: 100%;
+}
+
+.regalLvl1 {
+  width: 243px;
+  height: 52px;
+  background-image: url('./images/lvl1_desktop.png');
+}
+
+.regalLvl1AmountCurrency {
+  padding-left: 50px;
+}
+
+.regalLvl1Text {
+  font-size: var(--b-font-size-xxl);
+}
+
+.regalLvl2 {
+  width: 211px;
+  height: 52px;
+  background-image: url('./images/lvl2_desktop.png');
+}
+
+.regalLvl2AmountCurrency {
+  padding-left: 50px;
+}
+
+.regalLvl2Text {
+  font-size: var(--b-font-size-xxl);
+}
+
+.regalLvl3And4Wrapper {
+  gap: var(--b-spacing-xs);
+}
+
+.regalLvl3 {
+  width: 149px;
+  height: 44px;
+  background-image: url('./images/lvl3_desktop.png');
+}
+
+.regalLvl3AmountCurrency {
+  padding-left: 40px;
+}
+
+.regalLvl3Text {
+  font-size: var(--b-font-size-xl);
+}
+
+.regalLvl4 {
+  width: 149px;
+  height: 44px;
+  background-image: url('./images/lvl4_desktop.png');
+}
+
+.regalLvl4AmountCurrency {
+  padding-left: 43px;
+}
+
+.regalLvl4Text {
+  font-size: var(--b-font-size-xl);
+}
+
+@media (--mobileTablet) {
+
+  .regalLvl1 {
+    width: 192px;
+    height: 42px;
+    background-image: url('./images/lvl1_mobile.png');
+  }
+
+  .regalLvl1AmountCurrency {
+    padding-left: 40px;
+  }
+
+  .regalLvl1Text {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .regalLvl2 {
+    width: 169px;
+    height: 42px;
+    background-image: url('./images/lvl2_mobile.png');
+  }
+
+  .regalLvl2AmountCurrency {
+    padding-left: 40px;
+  }
+
+  .regalLvl2Text {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .regalLvl3 {
+    width: 114px;
+    height: 34px;
+    background-image: url('./images/lvl3_mobile.png');
+  }
+
+  .regalLvl3AmountCurrency {
+    padding-left: 30px;
+  }
+
+  .regalLvl3Text {
+    font-size: var(--b-font-size-m);
+  }
+
+  .regalLvl4 {
+    width: 114px;
+    height: 34px;
+    background-image: url('./images/lvl4_mobile.png');
+  }
+
+  .regalLvl4AmountCurrency {
+    padding-left: 33px;
+  }
+
+  .regalLvl4Text {
+    font-size: var(--b-font-size-m);
+  }
+}

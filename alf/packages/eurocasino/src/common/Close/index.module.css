@@ -1,0 +1,19 @@
+.link {
+  position: absolute;
+  z-index: 1;
+  top: var(--b-spacing-m);
+  right: var(--b-spacing-m);
+  cursor: pointer;
+}
+
+.link:hover {
+  opacity: 1;
+}
+
+@media (--desktop) {
+
+  .link {
+    top: var(--b-spacing-l);
+    right: var(--b-spacing-l);
+  }
+}

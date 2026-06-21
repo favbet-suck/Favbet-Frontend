@@ -1,0 +1,5 @@
+.header {
+  margin-bottom: var(--b-spacing-ms);
+  padding-bottom: var(--b-spacing-s);
+  border-bottom: 1px solid var(--po_line_1);
+}

@@ -1,0 +1,39 @@
+.outcomeContainer {
+  flex: 1;
+  width: 100%;
+  background-color: var(--outcome_btn_bg);
+}
+
+.emptyMarketContainer {
+  flex: 1;
+  width: 46px;
+}
+
+.outcomeContainer.table {
+  width: 50px;
+  min-width: 50px;
+  height: 60px;
+}
+
+.outcomeContainer + .outcomeContainer {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+@media (max-width: 1140px) {
+
+  .outcomeContainer.table + .outcomeContainer.table {
+    margin-inline-start: 0;
+  }
+}
+
+@media (--desktop) {
+
+  .outcomeContainer.table {
+    width: 60px;
+    min-width: 60px;
+  }
+
+  .outcomeContainer.table + .outcomeContainer.table {
+    margin-inline-start: var(--b-spacing-xs);
+  }
+}

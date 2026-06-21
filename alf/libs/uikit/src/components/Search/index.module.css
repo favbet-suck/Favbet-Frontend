@@ -1,0 +1,4 @@
+.results {
+  width: 100%;
+  background-color: var(--search_bg_result_color);
+}

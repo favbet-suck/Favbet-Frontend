@@ -1,0 +1,5 @@
+.form {
+  border: 1px solid var(--po_line_1);
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--po_bg_color_5);
+}

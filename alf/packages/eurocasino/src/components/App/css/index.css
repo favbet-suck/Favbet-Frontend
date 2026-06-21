@@ -1,0 +1,36 @@
+@import '~@namespace/layout/src/components/App/css/index.css' layer(root);
+@import '~@namespace/themes/src/themes/eurocasino_dark.css' layer(root);
+@import './custom_var.css' layer(root);
+
+@layer root {
+
+  * {
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+  }
+
+  :root {
+    --fontFamily: 'Roboto', Arial, Helvetica, sans-serif;
+    --b-font-family-base: 'Roboto', Arial, Helvetica, sans-serif;
+    --header-height: 56px !important;
+    --full-screen-left-menu-width: 108px !important;
+    --oneColumnLayoutWidth: 1440px;
+  }
+
+  @media (width >= 1024px) {
+    /* hack for :root */
+
+    :root {
+      --header-height: 76px !important;
+    }
+  }
+
+  .no-header {
+    --header-height: 0px; /* 0px is important as just '0' doesn't work with calc() */
+  }
+
+  /* for scripts img in root */
+
+  body > img {
+    display: none !important;
+  }
+}

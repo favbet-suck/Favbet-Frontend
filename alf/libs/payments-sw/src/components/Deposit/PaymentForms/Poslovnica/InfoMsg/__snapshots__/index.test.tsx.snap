@@ -1,0 +1,48 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@payments-sw/src/components/InfoMsg should renders 1`] = `
+<div>
+  <div
+    align="center"
+    class="infoWrapper"
+    direction="column"
+  >
+    <div
+      color="po_txt_color_3"
+    >
+      personalOffice.balance.sw.deposit.poslovnica.forms.infoMessage1
+    </div>
+    <div
+      class="rowItem"
+      color="po_txt_color_3"
+    >
+      personalOffice.balance.sw.deposit.poslovnica.forms.infoMessage2
+    </div>
+    <div
+      breed="BU"
+      class="rowItem"
+      color="po_txt_color_1"
+      transform="uppercase"
+    >
+      test@test.com
+    </div>
+    <div
+      class="rowItem"
+      color="po_txt_color_3"
+    >
+      personalOffice.balance.sw.deposit.poslovnica.forms.infoMessage3
+    </div>
+    <a
+      class="link"
+      href="cashdesk_overview_url"
+    >
+      <div
+        color="po_txt_color_1"
+        transform="uppercase"
+      >
+        personalOffice.balance.sw.deposit.poslovnica.forms.infoMessage.link
+      </div>
+    </a>
+  </div>
+</div>
+`;

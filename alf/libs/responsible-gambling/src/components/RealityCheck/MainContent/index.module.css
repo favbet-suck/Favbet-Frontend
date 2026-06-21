@@ -1,0 +1,16 @@
+.info {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.form > *:not(:first-child) {
+  margin-top: var(--b-spacing-ms);
+}
+
+.form:not(.disabled) > *:last-child {
+  margin-top: var(--b-spacing-s);
+}
+
+.disabled label,
+.disabled span {
+  opacity: 0.5;
+}

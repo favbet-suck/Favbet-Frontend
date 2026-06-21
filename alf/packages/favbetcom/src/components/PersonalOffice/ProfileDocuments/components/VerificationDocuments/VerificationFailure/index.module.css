@@ -1,0 +1,9 @@
+.icon {
+  width: 88px;
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.tryAgainButton {
+  flex-grow: 0;
+  margin-top: var(--b-spacing-s);
+}

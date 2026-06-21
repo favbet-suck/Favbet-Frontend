@@ -1,0 +1,49 @@
+.isNotActive {
+  opacity: 0.7;
+}
+
+.cursor {
+  cursor: pointer;
+  user-select: none;
+}
+
+.iconsName {
+  display: block;
+  margin: auto;
+}
+
+.lineViewWrapper {
+  gap: var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .iconsName {
+    display: none;
+  }
+
+  .lineViewWrapper {
+    gap: 0;
+  }
+}
+
+@media (--desktopL) {
+
+  .iconsName {
+    display: block;
+    margin: auto;
+  }
+
+  .active {
+    padding: var(--b-spacing-xxs) var(--b-spacing-s);
+    border: var(--b-border-width-xs) solid var(--sub_menu_active);
+    border-radius: var(
+      --line-view-border-radius-button,
+      var(--b-border-radius-s)
+    );
+  }
+
+  .lineViewWrapper {
+    gap: var(--b-spacing-m);
+  }
+}

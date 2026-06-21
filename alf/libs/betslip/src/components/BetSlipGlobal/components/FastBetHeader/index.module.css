@@ -1,0 +1,32 @@
+.container {
+  height: 40px;
+  padding-inline-start: var(--b-spacing-s);
+  background: var(--betslip_accent_color_4);
+}
+
+.counter {
+  position: absolute;
+  top: 0;
+  left: var(--b-spacing-s);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--betslip_counter_bg);
+  color: var(--betslip_counter_txt);
+  font-size: var(--b-font-size-xxs);
+  text-align: center;
+}
+
+html[dir='rtl'] .counter {
+  right: var(--b-spacing-s);
+  left: unset;
+}
+
+.title {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+.iconContainer {
+  height: 40px;
+  padding: 0 var(--b-spacing-m);
+}

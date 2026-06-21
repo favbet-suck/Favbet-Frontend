@@ -1,0 +1,17 @@
+.dateRangeContainer {
+  gap: var(--b-spacing-s);
+}
+
+.datePickerClassName {
+  width: 100%;
+  min-width: 92px;
+}
+
+.closeIconContainer {
+  margin-inline-start: var(--b-spacing-xs);
+  cursor: pointer;
+}
+
+.separator {
+  margin: 0 var(--b-spacing-xxs);
+}

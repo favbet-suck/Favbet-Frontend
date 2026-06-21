@@ -1,0 +1,78 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "hasCreateWallet": true,
+      "routes": [
+        {
+          "path": "/personal-office/responsible-gambling/self-exclusion/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-back-1",
+          "self-exclusion"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "responsibleGambling.exclusionLimit.title",
+          "backLink": "/personal-office/responsible-gambling"
+        }
+      },
+      "self-exclusion": {
+        "type": "self-exclusion"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-back-1",
+          "self-exclusion"
+        ]
+      ]
+    },
+    "components": {
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "responsibleGambling.exclusionLimit.title",
+          "backLink": "/personal-office/responsible-gambling"
+        }
+      },
+      "self-exclusion": {
+        "type": "self-exclusion"
+      }
+    }
+  }
+}

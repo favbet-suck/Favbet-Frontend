@@ -1,0 +1,136 @@
+.root {
+  background-color: var(--input_dropdown_bg);
+  box-shadow: var(--b-box-shadow-3);
+  overflow-y: auto;
+  border-radius: var(--select-content-border-radius, none);
+  border: var(--select-content-border, none);
+  top: var(--select-content-position-top, none);
+}
+
+.root.secondary {
+  background-color: var(--input_02_dropdown_bg);
+}
+
+.root.additional {
+  background-color: var(--input_dropdown_bg);
+}
+
+.title {
+  font-weight: var(--select-input-option-font-weight);
+  font-family: var(--b-font-family-base);
+  line-height: var(--b-line-height-normal);
+  color: var(--input_dropdown_txt_1);
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  flex-grow: 1;
+}
+
+.hasNtf {
+  color: var(--input_error_txt);
+}
+
+.title.secondary {
+  color: var(--input_02_dropdown_txt_1);
+}
+
+.title.ntf {
+  color: var(--input_error_txt);
+}
+
+.xs .title {
+  font-size: var(--b-font-size-s);
+}
+
+.s .title {
+  font-size: var(--b-font-size-m);
+}
+
+.m .title {
+  font-size: var(--b-font-size-l);
+}
+
+.option {
+  gap: var(--b-spacing-s);
+  padding: 0 var(--select-input-option-padding, var(--b-spacing-s));
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.disabled .title {
+  display: inline-flex;
+  justify-content: space-between;
+  padding-right: var(--b-spacing-xs);
+}
+
+.active .title {
+  font-weight: var(--b-font-weight-bold);
+  color: var(--input_dropdown_txt_2);
+}
+
+.active.secondary .title {
+  color: var(--input_02_dropdown_txt_2);
+}
+
+.selectedItem,
+.option:hover .title {
+  font-weight: var(--select-font-weight-hover, var(--b-font-weight-bold));
+  color: var(--input_dropdown_txt_2);
+}
+
+.selectedItem,
+.option:hover .title.secondary {
+  color: var(--input_02_dropdown_txt_2);
+}
+
+.option:hover .title.additional {
+  color: inherit;
+}
+
+.xs .option {
+  height: 30px;
+}
+
+.s .option {
+  height: var(--select-input-option-height-s, 40px);
+}
+
+.m .option {
+  height: 48px;
+}
+
+.option + .option {
+  border-top: var(--b-border-width-xs) solid var(--input_dropdown_border);
+}
+
+.option.additional + .option {
+  border-top: none;
+}
+
+.option.secondary + .option {
+  border-top: var(--b-border-width-xs) solid var(--input_02_dropdown_border);
+}
+
+.xs {
+  max-height: 210px;
+}
+
+.s {
+  max-height: 280px;
+}
+
+.m {
+  max-height: 336px;
+}
+
+.containerClassName {
+  min-width: 100%;
+  height: 150px;
+  box-shadow: var(--b-box-shadow-3);
+}

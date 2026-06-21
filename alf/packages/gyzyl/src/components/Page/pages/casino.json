@@ -1,0 +1,723 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "casino-gm",
+      "pageTitle": "casino",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userGroup": "all",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "88000498-5f38-4100-afb5-630987ccaffa",
+          "949e32c1-1ed8-4891-bb78-161f5d941d31",
+          "0e7ab39e-763a-49eb-9358-7315519967f1"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "0e7ab39e-763a-49eb-9358-7315519967f1": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-bread-crumbs-microdata",
+        "id": "0e7ab39e-763a-49eb-9358-7315519967f1",
+        "_id": "0e7ab39e-763a-49eb-9358-7315519967f1"
+      },
+      "949e32c1-1ed8-4891-bb78-161f5d941d31": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "_id": "949e32c1-1ed8-4891-bb78-161f5d941d31",
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "casino",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "casino",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/allGamesCasino.png",
+            "lobbyActive": "/minio/games/categories-icons/allGamesCasinoActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favorites.png",
+            "recommended": "/minio/games/categories-icons/default.png",
+            "recommendedActive": "/minio/games/categories-icons/defaultActive.png"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": false,
+          "showRecommendedCategory": true,
+          "positionRecommendedCategory": 1,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": true,
+          "inhouseJackpotImage": "/",
+          "showJackpotTickers": true,
+          "jackpots": [],
+          "showAnimation": false,
+          "showTags": true,
+          "showProvidersTags": true,
+          "showGameNames": false,
+          "categoriesRows": [
+            {
+              "rows": 3,
+              "categoryName": "hot"
+            }
+          ]
+        },
+        "type": "casino-games",
+        "id": "949e32c1-1ed8-4891-bb78-161f5d941d31"
+      },
+      "88000498-5f38-4100-afb5-630987ccaffa": {
+        "target": [
+          "page"
+        ],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "350px",
+          "navigation": {
+            "arrows": false,
+            "dots": {
+              "background": false,
+              "position": "inside"
+            }
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": true,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "a822a9bb-7c10-4e00-934f-20010d1816ab",
+              "name": "Cyberpunk",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/cyberpunk/2mission/1852x350_desktop_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/favbet/cyberpunk/2mission/1852x350_desktop_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/cyberpunk/",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-07-02T23:59:00.000Z"
+            },
+            {
+              "id": "2eb4d7aa-54f7-4c48-a9b7-981965f5ff35",
+              "name": "mma",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/3oaks/mma/1852x350_desktop_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/3oaks/mma/1852x350_desktop_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/more_magic_apple/",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-05-11T23:59:00.000Z"
+            },
+            {
+              "id": "7d17fecf-018a-4f7c-bfc9-187dd3b2a749",
+              "name": "NSD",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/playson/NSD/may/1852x350_desktop_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/playson/NSD/may/1852x350_desktop_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/non_stop_may/",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-05-30T23:59:00.000Z"
+            },
+            {
+              "id": "860514e2-bb36-4deb-bff5-7858c0c83c8e",
+              "name": "BigBang",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/barbarabang/1852x350_desktop_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/barbarabang/1852x350_desktop_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/big_bang/",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-07-02T23:59:00.000Z"
+            },
+            {
+              "id": "9ae9bcd5-536c-4e70-a8ca-34055eb9391b",
+              "name": "Golden era",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/spinomenal/goldenera/1852x350_desktop_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/spinomenal/goldenera/1852x350_desktop_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/golden_era/",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-07-04T23:59:00.000Z"
+            },
+            {
+              "id": "ac12df5c-5177-491a-8aed-0ecd3fefc415",
+              "name": "bmb ",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/3oaks/bmb.may/1852x350_desktop_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/3oaks/bmb.may/1852x350_desktop_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/big_money_bang_may/",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-05-10T23:59:00.000Z"
+            },
+            {
+              "id": "53356820-fc79-441a-9783-04a09fc7d584",
+              "name": "EGT-copy",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/porv/egt/prov/1852x350_desktop_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/porv/egt/prov/1852x350_desktop_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/casino/egt-digital/all/",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-05-09T23:59:00.000Z"
+            },
+            {
+              "id": "3eb12328-b78c-44d6-8d58-506d3c4c473d",
+              "name": "Game promo eng ua-copy(1)",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/swintt/2./1852x350_desktop_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/game.promo/swintt/2./1852x350_desktop_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/casino/show-game/swintt/duolitos-garden/?playMode=real",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-05-17T23:59:00.000Z"
+            },
+            {
+              "id": "aebb396e-02cd-4a6b-86b2-bc9a1ee5261b",
+              "name": "Game promo eng ua-copy",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/spinomenal/game.of.week/28/1852x350_desktop_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/game.promo/spinomenal/game.of.week/28/1852x350_desktop_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/casino/show-game/spinomenal/spear-of-fire/?playMode=real",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-05-07T23:59:00.000Z"
+            },
+            {
+              "id": "18747825-904a-412f-a4d2-b78479d252ea",
+              "name": "MR",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/gamzix/money.roll/1852x350_desktop_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/gamzix/money.roll/1852x350_desktop_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/spring_money_roll/",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-04-28T23:59:00.000Z"
+            },
+            {
+              "id": "bdbfebe0-d4b4-421f-8c45-0090c2bcd9e3",
+              "name": "Game promo ",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/spinomenal/new.games/19/1852x350_desktop_eng@2x.jpg",
+              "images": [],
+              "action": "URL",
+              "url": "/casino/show-game/spinomenal/athenas-glory-the-golden-era/?playMode=real",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-05-07T23:59:00.000Z"
+            },
+            {
+              "id": "08fd56ab-7636-421e-89dd-29bb613f2c67",
+              "name": "Game promo -copy",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/endorphina/g2/1852x350_desktop_eng@2x.jpg",
+              "images": [],
+              "action": "URL",
+              "url": "/casino/show-game/endorphina/joker-ra/?playMode=real",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-05-04T23:59:00.000Z"
+            },
+            {
+              "id": "8e484083-86aa-48aa-a96b-fd65b199953e",
+              "name": "fugaso",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/porv/fugaso/1852x350_desktop_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/porv/fugaso/1852x350_desktop_eng@2x.jpg"
+                }
+              ],
+              "action": "URL",
+              "url": "/casino/fugaso/all/",
+              "userSegments": [],
+              "from": "2022-06-29T15:38:00.000Z",
+              "to": "2023-04-20T23:59:00.000Z"
+            },
+            {
+              "id": "cb4d61ed-1326-441f-a8b1-59d8a58d52a6",
+              "name": "ra",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/game.promo/greentube/ra.deluxe/1852x350_book_of_ra_deluxe@2x.jpg",
+              "images": [],
+              "action": "URL",
+              "url": "/casino/launch-redirect/greentube/?playMode=real&desktopGameCode=book-of-ra-deluxe&mobileGameCode=book-of-ra-deluxe",
+              "userSegments": [],
+              "from": "2022-07-31T19:16:00.000Z",
+              "to": "2023-04-30T23:59:00.000Z"
+            }
+          ]
+        },
+        "id": "88000498-5f38-4100-afb5-630987ccaffa",
+        "_id": "88000498-5f38-4100-afb5-630987ccaffa"
+      },
+      "58042ce6-eb98-4058-897a-a766cbfb7b4d": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "58042ce6-eb98-4058-897a-a766cbfb7b4d",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-in-house-jackpot-in-banner",
+        "id": "58042ce6-eb98-4058-897a-a766cbfb7b4d"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "dfd3542c-20c2-4d80-b02c-ba9551ffa658",
+          "bec4d540-f43e-44c6-950f-20b16bfba52a",
+          "019e91d0-9c76-4483-a33a-53f9bc31135d"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "019e91d0-9c76-4483-a33a-53f9bc31135d": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-bread-crumbs-microdata",
+        "id": "019e91d0-9c76-4483-a33a-53f9bc31135d",
+        "_id": "019e91d0-9c76-4483-a33a-53f9bc31135d"
+      },
+      "bec4d540-f43e-44c6-950f-20b16bfba52a": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "casino",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "casino",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/allGamesCasino.png",
+            "lobbyActive": "/minio/games/categories-icons/allGamesCasinoActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favorites.png",
+            "recommended": "/minio/games/categories-icons/default.png",
+            "recommendedActive": "/minio/games/categories-icons/defaultActive.png"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": false,
+          "showRecommendedCategory": true,
+          "positionRecommendedCategory": 1,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": true,
+          "inhouseJackpotImage": "/minio/jackpot/jackpot-in-house-mobile.png",
+          "showJackpotTickers": true,
+          "jackpots": [
+            {
+              "providerId": "27",
+              "jackpotImage": "/",
+              "jackpotAction": "casino/amusnet-interactive/all/"
+            },
+            {
+              "jackpotAction": "/casino/eqj",
+              "providerId": "27",
+              "jackpotImage": "/minio/jackpot/egypt-quest-logo.png",
+              "jackpotCode": "EQ"
+            }
+          ],
+          "showAnimation": false,
+          "showTags": true,
+          "showProvidersTags": true,
+          "showGameNames": false,
+          "tournamentsURL": "",
+          "categoriesRows": [
+            {
+              "rows": 3,
+              "categoryName": "hot"
+            }
+          ]
+        },
+        "type": "casino-games",
+        "id": "bec4d540-f43e-44c6-950f-20b16bfba52a",
+        "_id": "bec4d540-f43e-44c6-950f-20b16bfba52a"
+      },
+      "dfd3542c-20c2-4d80-b02c-ba9551ffa658": {
+        "target": [
+          "page"
+        ],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "arrows": false,
+            "dots": {
+              "background": false,
+              "position": "inside"
+            }
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": true,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "4c3217a8-8bfa-4579-a416-3b0ded064620",
+              "name": "Cyberpunk",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/favbet/cyberpunk/2mission/812x150_mobile_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/favbet/cyberpunk/2mission/812x150_mobile_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/cyberpunk/",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-07-02T23:59:00.000Z"
+            },
+            {
+              "id": "b729a72b-86ab-4b0f-8625-28327dbe1c37",
+              "name": "mma",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/3oaks/mma/812x150_mobile_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/3oaks/mma/812x150_mobile_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/more_magic_apple/",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-05-11T23:59:00.000Z"
+            },
+            {
+              "id": "78266f8b-6db1-4ea8-b00e-4497ae26e3e7",
+              "name": "NSD",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/playson/NSD/may/812x150_mobile_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/playson/NSD/may/812x150_mobile_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/non_stop_may/",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-05-30T23:59:00.000Z"
+            },
+            {
+              "id": "c8aef46d-6dcb-4e4d-9136-1bff91435ea8",
+              "name": "BigBang",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/barbarabang/812x150_mobile_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/barbarabang/812x150_mobile_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/big_bang/",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-07-02T23:59:00.000Z"
+            },
+            {
+              "id": "ccd5acd2-0157-4a1d-8106-3ea6208816ee",
+              "name": "Golden era",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/spinomenal/goldenera/812x150_mobile_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/spinomenal/goldenera/812x150_mobile_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/golden_era/",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-07-04T23:59:00.000Z"
+            },
+            {
+              "id": "9fcca699-43bb-4145-82c2-d8e66b15fb00",
+              "name": "BMB",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/3oaks/bmb.may/812x150_mobile_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/3oaks/bmb.may/812x150_mobile_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/big_money_bang_may/",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-05-10T23:59:00.000Z"
+            },
+            {
+              "id": "d1e0b3da-a200-46e2-8ff2-d9b23c91391d",
+              "name": "EGT-copy",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/porv/egt/prov/812x150_mobile_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/porv/egt/prov/812x150_mobile_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/casino/egt-digital/all/",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-05-09T23:59:00.000Z"
+            },
+            {
+              "id": "8b130349-cb56-4639-a381-59960f20c457",
+              "name": "Game promo eng ua-copy(1)",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/swintt/2./812x150_mobile_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/game.promo/swintt/2./812x150_mobile_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/casino/show-game/swintt/duolitos-garden/?playMode=real",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-05-17T23:59:00.000Z"
+            },
+            {
+              "id": "abd77b48-49d9-4c19-b850-7247937b3b14",
+              "name": "Game promo eng ua-copy",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/spinomenal/game.of.week/28/812x150_mobile_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/game.promo/spinomenal/game.of.week/28/812x150_mobile_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/casino/show-game/spinomenal/spear-of-fire/?playMode=real",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-05-07T23:59:00.000Z"
+            },
+            {
+              "id": "c46950cb-0573-4434-935d-8508c1625451",
+              "name": "MR",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/promo/gamzix/money.roll/812x150_mobile_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/promo/gamzix/money.roll/812x150_mobile_eng@2x.jpg",
+                  "imagesPerCurrency": []
+                }
+              ],
+              "action": "URL",
+              "url": "/promos/promo/spring_money_roll/",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-04-28T23:59:00.000Z"
+            },
+            {
+              "id": "6d10f479-f78f-405c-8b9d-7d21288b4b16",
+              "name": "Game promo",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/spinomenal/new.games/19/812x150_mobile_eng@2x.jpg",
+              "images": [],
+              "action": "URL",
+              "url": "/casino/show-game/spinomenal/athenas-glory-the-golden-era/?playMode=real",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-05-07T23:59:00.000Z"
+            },
+            {
+              "id": "e505fcd4-2729-47d9-9e0e-e63f9d50486c",
+              "name": "Game promo-copy",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/game.promo/endorphina/g2/812x150_mobile_eng@2x.jpg",
+              "images": [],
+              "action": "URL",
+              "url": "/casino/show-game/endorphina/joker-ra/?playMode=real",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-05-04T23:59:00.000Z"
+            },
+            {
+              "id": "cd8c0271-3466-4abd-ab89-003aaadd0ced",
+              "name": "fugaso",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino.banners/porv/fugaso/812x150_mobile_ukr@2x.jpg",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/minio/casino.banners/porv/fugaso/812x150_mobile_eng@2x.jpg"
+                }
+              ],
+              "action": "URL",
+              "url": "/casino/fugaso/all/",
+              "userSegments": [],
+              "from": "2023-03-05T16:59:00.000Z",
+              "to": "2023-04-20T23:59:00.000Z"
+            },
+            {
+              "id": "751ad82b-85d8-43bc-b7ef-2e7a1fd23447",
+              "name": "ra",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/game.promo/greentube/ra.deluxe/812x150_book_of_ra_deluxero@2x.jpg",
+              "images": [],
+              "action": "URL",
+              "url": "/casino/launch-redirect/greentube/?playMode=real&desktopGameCode=book-of-ra-deluxe&mobileGameCode=book-of-ra-deluxe",
+              "userSegments": [],
+              "from": "2022-07-21T01:21:00.000Z",
+              "to": "2023-04-30T23:59:00.000Z"
+            }
+          ]
+        },
+        "id": "dfd3542c-20c2-4d80-b02c-ba9551ffa658",
+        "_id": "dfd3542c-20c2-4d80-b02c-ba9551ffa658"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  }
+}

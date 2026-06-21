@@ -1,0 +1,52 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "goldenrace.head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "goldenrace-1"
+        ]
+      ]
+    },
+    "components": {
+      "goldenrace-1": {
+        "type": "casino-game-container",
+        "config": {
+          "gameCode": "golden-race-virtual",
+          "launchGameId": 971,
+          "provider": "golden-race",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "goldenrace-1"
+        ]
+      ]
+    },
+    "components": {
+      "goldenrace-1": {
+        "type": "casino-game-container",
+        "config": {
+          "gameCode": "golden-race-virtual",
+          "provider": "golden-race",
+          "launchGameId": 971,
+          "hasDemoSupport": true
+        }
+      }
+    }
+  }
+}

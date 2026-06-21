@@ -1,0 +1,53 @@
+.general {
+  background-color: var(--bg_color_7);
+  box-shadow: var(--b-box-shadow-3);
+  overflow-y: auto;
+}
+
+.option {
+  padding: var(--b-spacing-s);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.title {
+  font-family: var(--b-font-family-base);
+  line-height: var(--b-line-height-normal);
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  flex-grow: 1;
+}
+
+.s .title {
+  font-size: var(--b-font-size-m);
+}
+
+.m .title {
+  font-size: var(--b-font-size-l);
+}
+
+.option:hover .title {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.option + .option {
+  border-top: var(--b-border-width-xs) solid var(--input_dropdown_border);
+}
+
+.s .option {
+  height: 40px;
+}
+
+.m .option {
+  height: 48px;
+}
+
+.s {
+  max-height: 280px;
+}
+
+.m {
+  max-height: 336px;
+}

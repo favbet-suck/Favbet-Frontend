@@ -1,0 +1,8 @@
+.wrapper {
+  width: 220px;
+  height: 100%;
+  margin-inline-start: var(--b-spacing-xs);
+  padding: var(--b-spacing-m);
+  overflow-y: auto;
+  background: var(--bg_color_1);
+}

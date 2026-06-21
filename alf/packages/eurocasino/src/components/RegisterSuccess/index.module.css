@@ -1,0 +1,13 @@
+.stepperWrapperClassName {
+  height: 100%;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 426px;
+  height: 100%;
+}
+
+.loaderWrapper {
+  margin-top: 88px;
+}

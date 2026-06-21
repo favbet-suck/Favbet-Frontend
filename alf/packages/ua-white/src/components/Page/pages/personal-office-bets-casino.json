@@ -1,0 +1,130 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true,
+      "routes": [
+        {
+          "path": "/personal-office/bets/casino/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "bets-casino"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "bets"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "betsSport",
+              "link": "/personal-office/bets/sport"
+            },
+            {
+              "title": "casino",
+              "link": "/personal-office/bets/casino"
+            },
+            {
+              "title": "betsOther",
+              "link": "/personal-office/bets/other"
+            }
+          ]
+        }
+      },
+      "bets-casino": {
+        "type": "bets-casino-history",
+        "config": {
+          "filter": {
+            "limit": 10
+          },
+          "categoryId": "casino",
+          "maxDaysSelectRange": 90
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "bets-casino"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "bets"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "betsSport",
+              "link": "/personal-office/bets/sport"
+            },
+            {
+              "title": "casino",
+              "link": "/personal-office/bets/casino"
+            },
+            {
+              "title": "betsOther",
+              "link": "/personal-office/bets/other"
+            }
+          ]
+        }
+      },
+      "bets-casino": {
+        "type": "bets-casino-history",
+        "config": {
+          "filter": {
+            "limit": 10
+          },
+          "categoryId": "casino",
+          "maxDaysSelectRange": 90
+        }
+      }
+    }
+  }
+}

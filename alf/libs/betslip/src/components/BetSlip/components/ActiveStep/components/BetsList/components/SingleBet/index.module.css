@@ -1,0 +1,128 @@
+.root {
+  min-height: 82px;
+  border-bottom: var(--b-border-width-xs) solid var(--betslip_line_1);
+  border-radius: var(--b-border-radius-betslip-item, 0);
+  background-color: var(--betslip_bg_color_2);
+}
+
+.isBonus {
+  justify-content: center;
+  min-height: 45px;
+}
+
+.betEventName {
+  height: 22px;
+  padding-inline-end: var(--b-spacing-s);
+}
+
+.betName {
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+}
+
+.betNameExtraPaddings {
+  /* 30px by design if no checkbox to have correctly aligned text */
+  padding-inline-start: 30px;
+}
+
+.closeIconWrapper {
+  z-index: 4;
+  cursor: pointer;
+}
+
+.bonusIcon {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.participantText {
+  direction: ltr;
+}
+
+.checkboxWrapper {
+  z-index: 2;
+}
+
+.outcomeCoef {
+  color: var(--betslip_txt_color_2);
+}
+
+.outcomeCoefIcon {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.oddUp {
+  color: var(--state_odd_up);
+}
+
+.oddDown {
+  color: var(--state_odd_down);
+}
+
+.fixButton {
+  margin-top: var(--b-spacing-xxs);
+}
+
+.overlay {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--b-border-radius-betslip-item, 0);
+  opacity: 0.9;
+  background-color: var(--betslip_bg_color_2);
+}
+
+@media (--desktop) {
+
+  .namesContainer {
+    padding-inline-start: var(--b-spacing-s);
+  }
+
+  .betEventName {
+    padding-inline-end: var(--b-spacing-xs);
+  }
+
+  .betName {
+    padding: var(--b-spacing-s);
+  }
+}
+
+@media (--mobile) {
+
+  .closeIconWrapper {
+    top: 4px;
+    align-self: flex-start;
+  }
+}
+
+.overlay.notChoose {
+  z-index: 1;
+}
+
+.error {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  margin-bottom: 0;
+  border-radius: var(--b-border-radius-betslip-error, 0);
+}
+
+.fastBet {
+  min-height: auto;
+  margin-top: var(--b-spacing-xs);
+}
+
+.checkboxWrapper .labelClassName,
+.checkboxWrapper .checkboxClassName {
+  opacity: 0.8;
+  color: var(--betslip_txt_color_5);
+}
+
+.checkedClassName .checkboxClassName,
+.checkedClassName .labelClassName,
+.checkboxWrapper:hover .labelClassName,
+.checkboxWrapper:hover .checkboxClassName {
+  color: var(--betslip_txt_color_5);
+}

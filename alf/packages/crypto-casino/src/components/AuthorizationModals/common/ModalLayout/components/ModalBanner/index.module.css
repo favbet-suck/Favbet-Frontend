@@ -1,0 +1,90 @@
+.mobileBanner {
+  position: relative;
+  width: 100%;
+  padding-bottom: 58.1%;
+}
+
+.mobileBannerImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.textWrapper {
+  display: flex;
+  position: absolute;
+  bottom: var(--b-spacing-ms);
+  left: var(--b-spacing-ms);
+  flex-direction: column;
+}
+
+.text {
+  font-family: var(--fontFamily);
+  font-size: var(--b-font-size-xxl);
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.textGreenHighlight {
+  color: var(--line_color_4);
+}
+
+.signUpFirstRowText {
+  font-size: var(--b-font-size-l);
+}
+
+.textHighlight {
+  color: var(--accent_color_2);
+}
+
+.signUpTextWrapper {
+  display: flex;
+  position: absolute;
+  top: 60%;
+  right: 0;
+  bottom: 4%;
+  left: var(--b-spacing-m);
+  flex-direction: column;
+  align-items: start;
+  margin: 0 auto;
+  transform: translateY(-50%);
+}
+
+.signUpLastRowText {
+  font-size: var(--b-font-size-xxxl);
+}
+
+.clapsLogo {
+  position: absolute;
+  top: var(--b-spacing-l);
+  right: 0;
+  left: var(--b-spacing-l);
+  width: 118px;
+  height: auto;
+  margin: 0 auto;
+}
+
+@media (--desktop) {
+
+  .signUpTextWrapper {
+    top: unset;
+    bottom: var(--b-spacing-l);
+    left: var(--b-spacing-l);
+    transform: translateY(0);
+  }
+
+  .banner {
+    width: 41%;
+  }
+
+  .desktopBanner {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}

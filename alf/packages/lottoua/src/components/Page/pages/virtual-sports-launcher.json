@@ -1,0 +1,113 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnThreeColumnFullHd",
+      "columns": [
+        [
+          "virtual-sports-sub-menu-1"
+        ],
+        [
+          "0971ef27-16d2-42cd-b820-dfe3cb962244"
+        ],
+        [
+          "virtual-sport-launcher"
+        ]
+      ]
+    },
+    "components": {
+      "0971ef27-16d2-42cd-b820-dfe3cb962244": {
+        "config": {
+          "isFrameSport": true,
+          "hideForProviders": [
+            "betradar"
+          ]
+        },
+        "type": "virtual-sport-lobby-menu"
+      },
+      "virtual-sports-sub-menu-1": {
+        "type": "virtual-sports-sub-menu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "virtualSports",
+              "title": "virtual-lobby",
+              "link": "/virtual-sports"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "virtual-sport-launcher": {
+        "type": "virtual-sport-launcher"
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "virtual-sports-sub-menu-1",
+          "0971ef27-16d2-42cd-b820-dfe3cb962244",
+          "virtual-sport-launcher"
+        ]
+      ]
+    },
+    "components": {
+      "0971ef27-16d2-42cd-b820-dfe3cb962244": {
+        "config": {
+          "isFrameSport": true,
+          "hideForProviders": [
+            "betradar"
+          ]
+        },
+        "type": "virtual-sport-lobby-menu"
+      },
+      "virtual-sports-sub-menu-1": {
+        "type": "virtual-sports-sub-menu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "virtualSports",
+              "title": "virtual-lobby",
+              "link": "/virtual-sports"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "virtual-sport-launcher": {
+        "type": "virtual-sport-launcher"
+      }
+    }
+  }
+}

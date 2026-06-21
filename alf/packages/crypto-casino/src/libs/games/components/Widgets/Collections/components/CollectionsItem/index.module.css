@@ -1,0 +1,28 @@
+.wrapper {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 56px;
+  padding: 0 var(--b-spacing-m);
+  overflow: hidden;
+  border: var(--b-border-width-xs) solid transparent;
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--bg_color_8);
+  cursor: pointer;
+}
+
+.image {
+  width: 40px;
+  height: 40px;
+}
+
+.wrapper:hover,
+.wrapperSelected {
+  border: var(--b-border-width-xs) solid var(--accent_color_2);
+}
+
+.text {
+  z-index: 1;
+}

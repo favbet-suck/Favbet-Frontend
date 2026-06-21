@@ -1,0 +1,161 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "in-play",
+      "pageTitle": "in-play",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/live/"
+        },
+        {
+          "path": "/live/:sportName/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [true, false, true],
+      "columns": [
+        [
+          "sports-book-search-1",
+          "sports-book-top-live-events-1",
+          "live-sports-menu-1"
+        ],
+        [
+          "submenu-1",
+          "sports-book-live-events-1",
+          "live-breadcrumbs-microdata"
+        ],
+        ["betslip-local-7"]
+      ],
+      "stickyComponents": ["betslip-local-7"]
+    },
+    "components": {
+      "live-breadcrumbs-microdata": {
+        "type": "live-breadcrumbs-microdata",
+        "config": {}
+      },
+      "sports-book-search-1": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "in-play",
+              "title": "in-play",
+              "link": "/live/all"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "liveCalendar",
+              "title": "liveCalendar",
+              "link": "/live/calendar",
+              "icon": "liveCalendar",
+              "isPrimary": true
+            }
+          ]
+        }
+      },
+      "sports-book-top-live-events-1": {
+        "type": "sports-book-top-live-events",
+        "config": {
+          "pageSize": 3,
+          "type": "vertical",
+          "isShowMore": true
+        }
+      },
+      "live-sports-menu-1": {
+        "type": "live-sports-menu",
+        "config": {
+          "isShowAll": true,
+          "showCategories": false
+        }
+      },
+      "sports-book-live-events-1": {
+        "type": "sports-book-live-events",
+        "config": {
+          "paginationType": false,
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": ["decimal"]
+        }
+      },
+      "betslip-local-7": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "sports-book-top-live-events-2",
+          "live-sports-menu-slider-1",
+          "sports-book-live-events-2",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-top-live-events-2": {
+        "type": "sports-book-top-live-events",
+        "config": {
+          "pageSize": 3,
+          "type": "horizontal",
+          "isShowMore": false
+        }
+      },
+      "live-sports-menu-slider-1": {
+        "type": "live-sports-menu-slider",
+        "config": {
+          "isShowAll": true,
+          "showCategories": false,
+          "sportIds": []
+        }
+      },
+      "sports-book-live-events-2": {
+        "type": "sports-book-live-events",
+        "config": {
+          "sortingView": "dropdown",
+          "paginationType": false,
+          "sortingTypes": [],
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 1,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": ["decimal"]
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

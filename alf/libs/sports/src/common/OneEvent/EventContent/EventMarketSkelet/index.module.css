@@ -1,0 +1,168 @@
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -100vw 0;
+  }
+
+  100% {
+    background-position: 100vw 0;
+  }
+}
+
+.shimer {
+  animation: skeletShimmer 32s both infinite linear;
+  background: linear-gradient(
+    to right,
+    var(--line_skeleton_2) 8%,
+    var(--line_skeleton_1) 26%,
+    var(--line_skeleton_2) 25%
+  );
+  background-size: 100% 100%;
+}
+
+.shimerBig {
+  animation: skeletShimmer 8s both infinite linear;
+}
+
+.shimerMini {
+  animation: skeletShimmer 46s both infinite linear;
+}
+
+.skeletScoreboard {
+  width: 100%;
+  height: 90px;
+  margin-top: 40px;
+  margin-bottom: 33px;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.skeletHeader {
+  width: 100%;
+  height: 44px;
+}
+
+.skeletHeaderTitle {
+  width: 65px;
+  height: 20px;
+  margin-top: var(--b-spacing-s);
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.skeletHeaderLine {
+  width: 100%;
+  height: var(--b-border-width-l);
+  margin-top: var(--b-spacing-xs);
+}
+
+.skeletInfoBlockWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.skeletInfoBlockTitle {
+  width: 80px;
+  height: 17px;
+  margin: 12px auto var(--b-spacing-s);
+}
+
+.skeletEventMarketWrapper {
+  display: flex;
+  width: 100%;
+}
+
+.column {
+  width: 100%;
+  padding: 0 var(--b-spacing-m);
+}
+
+.column:first-child {
+  padding-inline-end: var(--b-spacing-s);
+}
+
+.column:last-child {
+  padding-inline-start: var(--b-spacing-s);
+}
+
+.show {
+  display: none;
+}
+
+.skeletEventMarket {
+  width: 33%;
+  height: 40px;
+  margin: var(--b-spacing-xs) var(--b-spacing-s);
+  overflow: hidden;
+  border-radius: var(--b-border-radius-outcome-button, 0);
+}
+
+.skeletEventMarket:first-child {
+  margin-inline-start: var(--b-spacing-m);
+}
+
+.skeletEventMarket:last-child {
+  margin-inline-end: var(--b-spacing-m);
+}
+
+@media (min-width: 1671px) {
+
+  .skeletInfoBlockWrapper {
+    flex-direction: row;
+  }
+
+  .column {
+    width: 50%;
+  }
+
+  .show {
+    display: block;
+  }
+}
+
+@media (max-width: 1671px) {
+
+  .shimer {
+    animation: skeletShimmer 14s both infinite linear;
+  }
+
+  .shimerBig {
+    animation: skeletShimmer 14s both infinite linear;
+  }
+
+  .shimerMini {
+    animation: skeletShimmer 32s both infinite linear;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .skeletEventMarket {
+    margin: var(--b-spacing-xxs) var(--b-spacing-xs);
+  }
+
+  .skeletEventMarket:first-child {
+    margin-inline-start: var(--b-spacing-s);
+  }
+
+  .skeletEventMarket:last-child {
+    margin-inline-end: var(--b-spacing-s);
+  }
+
+  .shimer {
+    animation: skeletShimmer 8s both infinite linear;
+  }
+
+  .shimerBig {
+    animation: skeletShimmer 4s both infinite linear;
+  }
+
+  .shimerMini {
+    animation: skeletShimmer 20s both infinite linear;
+  }
+}

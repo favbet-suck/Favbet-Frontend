@@ -1,0 +1,1 @@
+export default '<span>Acest site folosește cookie-uri. Prin utilizarea acestui site ești de acord cu folosirea cookie-urilor. Mai multe detalii <a href="/cookie-policy" class="link" target="_blank" rel="noopener noreferrer">aici</a>.</span><style>.link{color: var(--accent_color_5); text-decoration: underline}</style>';

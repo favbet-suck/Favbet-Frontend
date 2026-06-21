@@ -1,0 +1,73 @@
+.itemContainer {
+  width: var(--deposit-bonus-width, 165px);
+  height: var(--deposit-bonus-height, 136px);
+  border: var(--b-border-width-xs) solid var(--bg_color_6);
+  border-radius: var(--b-border-radius-l);
+  background-color: var(--bg_color_6);
+  background-size: cover;
+}
+
+.itemContainer.default {
+  width: var(--deposit-bonus-default-width, 108px);
+}
+
+.itemContainer.active {
+  border: var(--b-border-width-xs) solid var(--accent_color_2);
+}
+
+.bonussystem.active {
+  border: var(--b-border-width-xs) solid
+    var(--deposit-bonus-bonussystem-active-color, #ff8833);
+  box-shadow: var(--deposit-bonus-bonussystem-active-shadow, none);
+}
+
+.bonussystem.activeError {
+  border: var(--b-border-width-xs) solid var(--state_error);
+  box-shadow: var(--deposit-bonus-error-active-shadow, none);
+}
+
+.default.active {
+  border: var(--b-border-width-xs) solid
+    var(--deposit-bonus-default-active-color, #00ff00);
+  box-shadow: var(--deposit-bonus-default-active-shadow, none);
+}
+
+.selectableBonusMinDeposit {
+  color: var(--tag_bg_2);
+  font-weight: var(--b-font-weight-super-bold);
+  line-height: 0.8;
+}
+
+.freespin .selectableBonusMinDeposit {
+  color: var(--accent_color_2);
+}
+
+.hover {
+  cursor: pointer;
+}
+
+.unavailable {
+  opacity: 0.6;
+}
+
+.active .checkbox {
+  border: var(--b-border-width-xs) solid var(--accent_color_2);
+  background-position: center;
+  box-shadow: 0px 0px 7px 0px var(--accent_color_2);
+  color: var(--accent_color_2);
+}
+
+.bonussystem.active .checkbox {
+  border: var(--b-border-width-xs) solid
+    var(--deposit-bonus-bonussystem-active-color, #ff8833);
+  box-shadow: 0px 0px 7px 0px
+    var(--deposit-bonus-bonussystem-active-color, #ff8833);
+  color: var(--deposit-bonus-bonussystem-active-color, #ff8833);
+}
+
+.default.active .checkbox {
+  border: var(--b-border-width-xs) solid
+    var(--deposit-bonus-default-active-color, #00ff00);
+  box-shadow: 0px 0px 7px 0px var(--deposit-bonus-default-active-color, #00ff00);
+  color: var(--deposit-bonus-default-active-color, #00ff00);
+}

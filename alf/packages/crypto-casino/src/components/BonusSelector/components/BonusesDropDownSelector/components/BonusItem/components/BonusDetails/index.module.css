@@ -1,0 +1,62 @@
+.toggleButtonWrapper {
+  padding: var(--b-spacing-mxxs);
+  cursor: pointer;
+}
+
+.detailsModal {
+  position: absolute;
+  z-index: 9998;
+  top: 0;
+  left: 0;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* use --bg_color_3 as rgba in order to have blur */
+    background: rgba(38, 40, 50, 0.83);
+    backdrop-filter: blur(2px);
+  }
+}
+
+.modalContent {
+  z-index: 9999;
+  flex-direction: column;
+  width: 390px;
+  max-width: 90%;
+  padding-bottom: var(--b-spacing-m);
+  border-radius: var(--b-border-radius-xl);
+  background-color: var(--body_color_2);
+}
+
+.modalClose {
+  padding: var(--b-spacing-m);
+  cursor: pointer;
+}
+
+.detailsRow {
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 var(--b-spacing-ms);
+  padding: var(--b-spacing-s) 0;
+
+  &::after {
+    content: '';
+    width: 100%;
+    height: 1px;
+    margin-top: var(--b-spacing-m);
+    background-color: var(--bg_color_9);
+  }
+
+  &:last-child::after {
+    display: none;
+  }
+}

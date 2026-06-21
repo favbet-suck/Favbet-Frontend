@@ -1,0 +1,134 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "guest"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "register"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "register-banner-1"
+        }
+      },
+      "register": {
+        "type": "register",
+        "config": {
+          "isShowStepsLine": true,
+          "isShowStepLineOnSuccess": false,
+          "isWithCloseButton": true,
+          "afterSuccessAction": "autoLogin",
+          "steps": [
+            {
+              "type": "welcome"
+            },
+            {
+              "type": "personal-info",
+              "config": {
+                "minDateOffset": {
+                  "years": 90
+                },
+                "maxDateOffset": {
+                  "years": 18
+                },
+                "phoneMaskAllowedCountries": [
+                  "au"
+                ],
+                "autoSetPhoneIfCountryChanged": true,
+                "disableCountrySelect": false,
+                "defaultCountryCode": "AU",
+                "phoneCodesFallback": [
+                  {
+                    "countryCode": "au",
+                    "iso1Code": "AU",
+                    "gdpr": 0,
+                    "phoneCode": "61",
+                    "countryName": "Австралия"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "secret-question"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isFooterVisible": false
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "register"
+        ]
+      ]
+    },
+    "components": {
+      "register": {
+        "type": "register",
+        "config": {
+          "isShowStepsLine": true,
+          "isShowStepLineOnSuccess": false,
+          "isWithCloseButton": true,
+          "afterSuccessAction": "autoLogin",
+          "steps": [
+            {
+              "type": "welcome"
+            },
+            {
+              "type": "personal-info",
+              "config": {
+                "minDateOffset": {
+                  "years": 90
+                },
+                "maxDateOffset": {
+                  "years": 18
+                },
+                "phoneMaskAllowedCountries": [
+                  "au"
+                ],
+                "autoSetPhoneIfCountryChanged": true,
+                "disableCountrySelect": false,
+                "defaultCountryCode": "AU",
+                "phoneCodesFallback": [
+                  {
+                    "countryCode": "au",
+                    "iso1Code": "AU",
+                    "gdpr": 0,
+                    "phoneCode": "61",
+                    "countryName": "Австралия"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "secret-question"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

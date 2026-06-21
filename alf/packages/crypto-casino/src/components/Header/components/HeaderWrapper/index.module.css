@@ -1,0 +1,24 @@
+.wrapper {
+  padding: 0 var(--b-spacing-m) !important;
+  border-bottom: none !important;
+  background-color: var(--header_bg_color_1) !important;
+}
+
+.rightColClass {
+  gap: var(--b-spacing-xxs) !important;
+}
+
+@media (--desktop), (--tablet) {
+
+  .leftMenuClassName {
+    width: 214px;
+    margin-inline-end: 0;
+  }
+}
+
+@media (--desktop) {
+
+  .rightColClass {
+    gap: var(--b-spacing-s) !important;
+  }
+}

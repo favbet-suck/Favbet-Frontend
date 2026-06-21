@@ -1,0 +1,24 @@
+.wrapper {
+  min-height: 50vh;
+  padding: 64px 16px 47px;
+  background-color: var(--body_color_1);
+}
+
+.text {
+  align-self: center;
+  margin-bottom: calc(0 - var(--b-spacing-xs));
+  color: var(--txt_color_1);
+  font-size: var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: 64px 42px 95px;
+  }
+
+  .text {
+    margin-bottom: var(--b-spacing-xs);
+    font-size: var(--b-spacing-l);
+  }
+}

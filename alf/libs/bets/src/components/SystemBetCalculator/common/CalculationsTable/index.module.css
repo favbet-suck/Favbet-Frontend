@@ -1,0 +1,28 @@
+.headCell {
+  width: 100px;
+  min-width: 100px;
+  text-align: center;
+}
+
+.firstCell {
+  width: 50px;
+  min-width: 50px;
+}
+
+.responsiveCell {
+  width: 100%;
+  min-width: auto;
+}
+
+.tableHead {
+  height: 30px;
+  background-color: var(--bg_color_8);
+}
+
+.info {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.winnings {
+  margin-top: var(--b-spacing-ms);
+}

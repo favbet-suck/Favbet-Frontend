@@ -1,0 +1,26 @@
+.detailsDescription {
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+.detailsDescriptionItem {
+  display: flex;
+  align-items: center;
+  height: 16px;
+}
+
+.noOpacity {
+  opacity: 1;
+}
+
+.detailsDescriptionItem:not(:last-child) {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.detailsDescriptionItemName {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.detailsDescriptionItem.notDisabled {
+  opacity: 1 !important;
+}

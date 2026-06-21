@@ -1,0 +1,21 @@
+.handleComponent {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  z-index: 5;
+  width: 24px;
+  height: 42px;
+  cursor: pointer;
+}
+
+.handleMainComponent {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: var(--b-border-width-s) solid var(--txt_color_6);
+  box-shadow: var(--b-box-shadow-5);
+  background-color: var(--accent_color_1);
+}

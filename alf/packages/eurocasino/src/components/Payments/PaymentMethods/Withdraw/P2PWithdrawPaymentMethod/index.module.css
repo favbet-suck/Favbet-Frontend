@@ -1,0 +1,84 @@
+.wrapper {
+  align-items: center;
+}
+
+.inputClass {
+  padding-inline-start: var(--b-spacing-m);
+  padding-inline-end: var(--b-spacing-l);
+}
+
+.currencyClassName {
+  font-size: var(--b-font-size-xs);
+}
+
+.wrapperForm {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  row-gap: var(--b-spacing-m);
+}
+
+.submitButton {
+  width: 100%;
+  height: 48px;
+}
+
+.autoAmountButton {
+  margin-top: var(--b-spacing-m);
+  margin-inline-end: var(--b-spacing-xs);
+  padding: 0;
+}
+
+.dropDownIcon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.link {
+  text-decoration: underline;
+}
+
+.link:hover {
+  text-decoration: none;
+}
+
+.icon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.triggerStyle {
+  padding-inline-start: var(--b-spacing-m);
+  padding-inline-end: var(--b-spacing-l);
+}
+
+.triggerContent {
+  padding: var(--b-spacing-m);
+  padding-inline-end: var(--b-spacing-l);
+}
+
+.arrow {
+  right: var(--b-spacing-m) !important;
+}
+
+.item {
+  padding: 0 var(--b-spacing-m);
+}
+
+.activeCheck {
+  color: var(--input_dropdown_txt_2) !important;
+  font-weight: var(--b-font-weight-bold);
+}
+
+.labelClass {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.hintClassName {
+  padding: 0 var(--b-spacing-s);
+  color: var(--po_txt_color_3) !important;
+  font-size: var(--b-font-size-xs) !important;
+}
+
+.hintErrorClassName {
+  padding: 0 var(--b-spacing-s);
+  font-size: var(--b-font-size-xs) !important;
+}

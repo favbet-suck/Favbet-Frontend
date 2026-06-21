@@ -1,0 +1,18 @@
+.freespinsCountProgressBar,
+.freespinsCountProgressBarOnDetailsPage {
+  width: 100%;
+  --progressBarBody: var(--po_bg_color_2);
+  margin: var(--b-spacing-xs) 0 0 0;
+}
+
+.freespinsCountProgressBarOnDetailsPage {
+  margin: var(--b-spacing-s) 0 0 0;
+}
+
+.progressBarContainerClassName {
+  height: 6px;
+}
+
+:global(.detailsProgressBar) {
+  --progressBarHeight: 15px;
+}

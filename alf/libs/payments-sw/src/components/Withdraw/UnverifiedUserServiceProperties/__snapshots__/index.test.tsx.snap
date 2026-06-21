@@ -1,0 +1,94 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`payments-sw/src/common/UnverifiedUserServiceProperties should render correct layour 1`] = `
+<div>
+  <mocked
+    class=""
+    direction="column"
+    originalcomponent="Box"
+  >
+    <div
+      originalcomponent="Box"
+    >
+      <div
+        align="center"
+        originalcomponent="Box"
+        right="m"
+        top="m"
+      >
+        <div
+          breed="R"
+          color="po_txt_color_3"
+          originalcomponent="AText"
+        >
+          web.monowallet.withdraw.min
+        </div>
+        <div
+          left="xs"
+          originalcomponent="Box"
+        >
+          <div
+            breed="R"
+            color="po_txt_color_1"
+            originalcomponent="AText"
+          >
+            100 UAH
+          </div>
+        </div>
+      </div>
+      <div
+        align="center"
+        originalcomponent="Box"
+        right="m"
+        top="m"
+      >
+        <div
+          breed="R"
+          color="po_txt_color_3"
+          originalcomponent="AText"
+        >
+          web.monowallet.withdraw.max
+        </div>
+        <div
+          left="xs"
+          originalcomponent="Box"
+        >
+          <div
+            breed="R"
+            color="po_txt_color_1"
+            originalcomponent="AText"
+          >
+            200 UAH
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      align="center"
+      originalcomponent="Box"
+      right="m"
+      top="m"
+    >
+      <div
+        breed="R"
+        color="po_txt_color_3"
+        originalcomponent="AText"
+      >
+        personalOffice.balance.sw.forms.fee
+      </div>
+      <div
+        left="xs"
+        originalcomponent="Box"
+      >
+        <div
+          breed="R"
+          color="po_txt_color_1"
+          originalcomponent="AText"
+        >
+          1.5
+        </div>
+      </div>
+    </div>
+  </mocked>
+</div>
+`;

@@ -1,0 +1,56 @@
+.imageWrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-skeleton-card, 0);
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.show {
+  visibility: visible;
+  width: 100%;
+  min-width: 100%;
+  height: 100%;
+}
+
+.hide {
+  visibility: hidden;
+  width: 0;
+  height: 0;
+}
+
+.buttonWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.buttonBackground {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0.5;
+  background-color: black;
+}
+
+.button {
+  position: relative;
+  z-index: 1;
+  width: auto;
+  padding: 0 var(--b-spacing-m);
+}
+
+.imageText {
+  position: absolute;
+  bottom: var(--b-spacing-m);
+  width: 100%;
+  height: 46px;
+  padding-inline-start: var(--b-spacing-s);
+  background-color: var(--bg_color_1);
+}

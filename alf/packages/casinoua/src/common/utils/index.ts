@@ -1,0 +1,1 @@
+export { useGetCardContentSettings } from './useGetCardContentSettings';

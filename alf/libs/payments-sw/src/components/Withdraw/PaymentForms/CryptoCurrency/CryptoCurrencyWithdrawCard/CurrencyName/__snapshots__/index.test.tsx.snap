@@ -1,0 +1,25 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CurrencyName should render correct layout 1`] = `
+<div>
+  <div
+    class="box nameWrap test-class-name"
+  >
+    <div
+      class="box paymentIcon"
+    >
+      <div
+        alt="BTC"
+        id="BTC"
+      >
+        Mocked payment icon
+      </div>
+    </div>
+    <div
+      class="box nameTxt"
+    >
+      balance.crypto.currency.name.BTC
+    </div>
+  </div>
+</div>
+`;

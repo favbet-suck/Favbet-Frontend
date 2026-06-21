@@ -1,0 +1,115 @@
+.outcome {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--b-border-radius-outcome-button, var(--b-border-width-s));
+  cursor: pointer;
+}
+
+.outcome.table {
+  border-radius: 0;
+  background-color: var(--outcome_btn_bg2);
+}
+
+.locked {
+  cursor: default;
+}
+
+.active,
+.active:hover {
+  background-color: var(--outcome_btn_bg_active);
+  color: var(--outcome_btn_txt_active);
+}
+
+.active.table {
+  background-color: var(--outcome_btn_bg_active);
+}
+
+.outcomeName {
+  overflow: hidden;
+  color: var(--outcome_btn_txt);
+  font-size: var(--b-font-size-s);
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.coef {
+  flex-shrink: 0;
+  color: var(--outcome_btn_txt);
+  font-weight: var(--b-font-weight-line-item, var(--b-font-weight-bold));
+  white-space: nowrap;
+}
+
+.active .outcomeName,
+.active .coef,
+.active:hover .outcomeName {
+  opacity: 1;
+  color: var(--outcome_btn_txt_active);
+}
+
+.up:after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  border-width: 0 12px 12px 0;
+  border-style: solid;
+  border-color: transparent var(--state_odd_up) transparent transparent;
+}
+
+.down:after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  border-width: 0 0 12px 12px;
+  border-style: solid;
+  border-color: transparent transparent var(--state_odd_down) transparent;
+}
+
+.lockedIcon {
+  cursor: default;
+}
+
+.lockedIcon.button {
+  color: var(--outcome_btn_txt_non-active);
+}
+
+.lockedIcon.table {
+  color: var(--outcome_btn_txt_non-active2);
+}
+
+.lineLogo {
+  width: 100%;
+  height: 40px;
+  padding: 0 var(--b-spacing-xs);
+}
+
+@media (--desktop) {
+
+  .locked:hover .outcomeName {
+    color: var(--outcome_btn_txt);
+  }
+
+  .outcome.desktopStyles:not(.locked):hover,
+  .outcome.desktopStyles:not(.locked):focus {
+    background-color: var(--outcome_btn_bg_hover);
+    color: var(--outcome_btn_txt_hover);
+  }
+
+  .outcome.desktopStyles:hover .outcomeName,
+  .outcome.desktopStyles:focus .outcomeName,
+  .outcome.desktopStyles:hover .coef,
+  .outcome.desktopStyles:focus .coef {
+    color: var(--outcome_btn_txt_hover);
+  }
+
+  .outcome.locked.desktopStyles:hover .outcomeName,
+  .outcome.locked.desktopStyles:focus .outcomeName {
+    color: var(--outcome_btn_txt);
+  }
+
+  .active.table:hover {
+    background-color: var(--outcome_btn_bg_hover);
+  }
+}

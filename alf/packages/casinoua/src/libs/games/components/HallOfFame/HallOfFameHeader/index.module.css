@@ -1,0 +1,21 @@
+.month {
+  color: var(--po_txt_color_3);
+}
+
+.monthWrapperActive .month {
+  color: var(--po_txt_color_1);
+}
+
+.monthWrapper:hover {
+  cursor: pointer;
+}
+
+.monthWrapperActive::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: calc(-1 * var(--b-border-width-m));
+  left: 0;
+  height: var(--b-border-width-m);
+  background: var(--custom_bottom_gradient, transparent);
+}

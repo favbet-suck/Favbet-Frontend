@@ -1,0 +1,23 @@
+.title {
+  font-size: var(--b-font-size-xl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.headGroups {
+  padding: 0 var(--b-spacing-m);
+}
+
+@media (max-width: 1140px) {
+
+  .headGroups {
+    padding: 0;
+  }
+}
+
+.container {
+  z-index: 1;
+}
+
+.cybersportContainer {
+  margin-bottom: var(--b-spacing-ms);
+}

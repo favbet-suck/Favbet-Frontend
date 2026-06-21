@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/InfoMessage should render InfoMessage with additional params 1`] = `
+<div>
+  <div
+    class="box infoMessage"
+  >
+    <span
+      class="infoMessageColor base general f_s left l_normal"
+    >
+      Test
+    </span>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/InfoMessage should render InfoMessage with default params 1`] = `
+<div>
+  <div
+    class="box infoMessage"
+  />
+</div>
+`;
+
+exports[`@alf-uikit/src/components/InfoMessage should render InfoMessage with info icon 1`] = `
+<div>
+  <div
+    class="box infoMessage"
+  >
+    <div
+      class="box icon s_s iconWrap infoMessageColor"
+      style="background-color: transparent;"
+    />
+    <span
+      class="infoMessageColor base general f_s left l_normal"
+    >
+      Info
+    </span>
+  </div>
+</div>
+`;

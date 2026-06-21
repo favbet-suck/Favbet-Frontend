@@ -1,0 +1,96 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "search",
+      "pageTitle": "search",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "2df20bca-23f0-4b51-9923-a7a3082712a6"
+        ],
+        [
+          "3e1c1837-5f10-47f0-9c65-a5f3520b1d51",
+          "6dc0957a-610f-4025-bdb3-901573a77bd1"
+        ],
+        [
+          "betslip-local-2"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-2"
+      ]
+    },
+    "components": {
+      "6dc0957a-610f-4025-bdb3-901573a77bd1": {
+        "type": "sports-book-search",
+        "config": {
+          "isPopup": false
+        }
+      },
+      "3e1c1837-5f10-47f0-9c65-a5f3520b1d51": {
+        "type": "search-back-header",
+        "config": {
+          "title": "sports.search.title"
+        }
+      },
+      "2df20bca-23f0-4b51-9923-a7a3082712a6": {
+        "type": "sports-book-top-events-menu",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        }
+      },
+      "betslip-local-2": {
+        "type": "betslip-local"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "3e1c1837-5f10-47f0-9c65-a5f3520b1d51",
+          "6dc0957a-610f-4025-bdb3-901573a77bd1"
+        ]
+      ]
+    },
+    "components": {
+      "6dc0957a-610f-4025-bdb3-901573a77bd1": {
+        "type": "sports-book-search",
+        "config": {
+          "isPopup": false,
+          "isAutofocus": true
+        }
+      },
+      "3e1c1837-5f10-47f0-9c65-a5f3520b1d51": {
+        "type": "search-back-header",
+        "config": {
+          "title": "sports.search.title"
+        }
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

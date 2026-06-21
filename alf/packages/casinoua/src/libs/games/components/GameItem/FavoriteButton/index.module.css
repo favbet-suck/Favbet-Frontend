@@ -1,0 +1,15 @@
+.button {
+  width: 36px;
+  height: 36px;
+  border-radius: 0;
+  opacity: 0.6;
+}
+
+.buttonChecked,
+.button:hover {
+  opacity: 1;
+}
+
+.label {
+  margin-inline-start: var(--b-spacing-s);
+}

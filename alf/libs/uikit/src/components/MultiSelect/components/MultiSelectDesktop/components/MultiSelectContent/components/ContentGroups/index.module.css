@@ -1,0 +1,7 @@
+.groupContent {
+  padding-inline-start: var(--b-font-size-xxxl);
+}
+
+.groupContainer:not(:last-child) {
+  border-bottom: var(--b-border-width-xs) solid var(--input_02_dropdown_border);
+}

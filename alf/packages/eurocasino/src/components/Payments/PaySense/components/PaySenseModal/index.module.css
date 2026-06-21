@@ -1,0 +1,44 @@
+.overlay {
+  position: fixed;
+  z-index: 999999;
+  background: rgba(191, 191, 203, 0.5);
+}
+
+.modal {
+  width: 100%;
+  max-width: 375px;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-m);
+  background: var(--bg_color_1);
+}
+
+.header {
+  height: 40px;
+  background-color: var(--bg_color_6);
+}
+
+.closeIcon {
+  cursor: pointer;
+}
+
+.qrCode {
+  width: 262px;
+  height: 262px;
+  padding: var(--b-spacing-s);
+}
+
+.button {
+  width: 100%;
+}
+
+@media (--mobile) {
+
+  .modal {
+    max-width: none;
+    border-radius: 0;
+  }
+
+  .overlayContent {
+    align-items: flex-end;
+  }
+}

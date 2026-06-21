@@ -1,0 +1,17 @@
+{
+  "name": "@partner/casinoua",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "yarn g:start",
+    "start:vite": "yarn g:start:vite",
+    "build": "yarn g:build",
+    "build:vite": "yarn g:build:vite",
+    "dev-build": "yarn g:dev-build",
+    "serve": "yarn g:serve",
+    "ssr:prod-build": "yarn run -T cross-env NODE_ENV=production SSR_ENABLED=true webpack --mode=production --config webpack.server.js",
+    "ssr:dev-build": "yarn run -T cross-env NODE_ENV=development SSR_ENABLED=true  webpack --mode=development --config webpack.server.js",
+    "ssr:start": "node ./server-build/index.js",
+    "ssr": "yarn dev-build && yarn ssr:dev-build && yarn ssr:start"
+  }
+}

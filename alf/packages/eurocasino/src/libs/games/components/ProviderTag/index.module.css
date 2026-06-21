@@ -1,0 +1,15 @@
+.wrapper {
+  position: absolute;
+  z-index: 1;
+  top: var(--b-spacing-xs);
+  right: 0;
+  min-width: 38px;
+  height: 17px;
+  padding: var(--b-spacing-xxs) 6px;
+  overflow: hidden;
+}
+
+.label {
+  z-index: 1;
+  font-style: italic;
+}

@@ -1,0 +1,57 @@
+.switcher {
+  z-index: 14;
+  height: 100%;
+}
+
+.triggerContent {
+  z-index: 12;
+  border-bottom: none;
+  cursor: pointer;
+}
+
+.triggerContentTitle {
+  width: calc(100% - var(--select-trigger-icon-space, 0));
+  font-size: var(--select-trigger-content-title-size, var(--b-font-size-s));
+}
+
+.item {
+  column-gap: var(--b-spacing-xs);
+}
+
+.item + .item {
+  border-top: var(--b-border-width-xs) solid var(--input_dropdown_border) !important;
+}
+
+@media (--mobile) {
+
+  .triggerContent {
+    background-color: var(--input_bg_color_1) !important;
+  }
+}
+
+@media (--desktop) {
+
+  .switcher {
+    width: 165px;
+  }
+
+  .contentWrap {
+    left: -22px;
+    height: inherit;
+  }
+
+  .triggerContent {
+    background-color: transparent;
+  }
+
+  .contentStyle {
+    width: fit-content;
+  }
+}
+
+@media (--desktopL) {
+
+  .switcher {
+    width: auto;
+  }
+}

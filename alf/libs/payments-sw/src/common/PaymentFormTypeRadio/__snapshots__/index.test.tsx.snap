@@ -1,0 +1,88 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`payments-sw/src/common/PaymentFormTypeRadio should handle data roles 1`] = `
+<div>
+  <mocked
+    class="formTypeSelector"
+    originalcomponent="Box"
+  >
+    <div
+      actiontype="color3"
+      class="formTypeSelectorButton leftButton"
+      data-role="primary-btn-data-role"
+      intent="secondary"
+      originalcomponent="Button"
+    >
+      personalOffice.balance.sw.forms.formTypeSelector.cards
+    </div>
+    <div
+      actiontype="color3"
+      class="formTypeSelectorButton rightButton"
+      data-role="secondary-btn-data-role"
+      iconleft="[object Object]"
+      intent="secondary"
+      originalcomponent="Button"
+    >
+      personalOffice.balance.sw.forms.formTypeSelector.addCard
+    </div>
+  </mocked>
+</div>
+`;
+
+exports[`payments-sw/src/common/PaymentFormTypeRadio should render with props 1`] = `
+<div>
+  <mocked
+    class="formTypeSelector"
+    originalcomponent="Box"
+  >
+    <div
+      actiontype="color3"
+      class="formTypeSelectorButton leftButton"
+      data-role="my-wallets-btn"
+      intent="secondary"
+      originalcomponent="Button"
+    >
+      personalOffice.balance.sw.forms.formTypeSelector.cards
+    </div>
+    <div
+      actiontype="color3"
+      class="formTypeSelectorButton rightButton"
+      data-role="add-new-wallet-btn"
+      iconleft="[object Object]"
+      intent="secondary"
+      originalcomponent="Button"
+    >
+      personalOffice.balance.sw.forms.formTypeSelector.addCard
+    </div>
+  </mocked>
+</div>
+`;
+
+exports[`payments-sw/src/common/PaymentFormTypeRadio should render without props 1`] = `
+<div>
+  <mocked
+    class="formTypeSelector"
+    originalcomponent="Box"
+  >
+    <div
+      actiontype="color3"
+      class="formTypeSelectorButton leftButton"
+      data-role="my-wallets-btn"
+      intent="secondary"
+      originalcomponent="Button"
+    >
+      personalOffice.balance.sw.forms.formTypeSelector.cards
+    </div>
+    <div
+      actiontype="color3"
+      class="formTypeSelectorButton rightButton"
+      data-role="add-new-wallet-btn"
+      iconleft="[object Object]"
+      intent="secondary"
+      originalcomponent="Button"
+    >
+      personalOffice.balance.sw.forms.formTypeSelector.addCard
+    </div>
+  </mocked>
+</div>
+`;

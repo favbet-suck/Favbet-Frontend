@@ -1,0 +1,6 @@
+@media (--mobileTablet) {
+
+  .noBetsFoundWrapper {
+    padding: 0 var(--b-spacing-m);
+  }
+}

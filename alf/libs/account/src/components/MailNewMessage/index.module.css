@@ -1,0 +1,43 @@
+.form {
+  width: 100%;
+  max-width: 456px;
+  margin: var(--message-new-form-margin, 0);
+}
+
+.formField + .formField {
+  margin-top: var(--b-spacing-m);
+}
+
+.textarea {
+  min-height: 240px;
+  resize: vertical;
+}
+
+.submitButton {
+  margin-top: var(--b-spacing-ms);
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-bold);
+}
+
+@media (--desktop) {
+
+  .form {
+    min-width: 456px;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .form {
+    position: relative;
+    min-height: 100%;
+    padding-bottom: 60px;
+  }
+}
+
+@media (--mobile) {
+
+  .textarea {
+    min-height: 120px;
+  }
+}

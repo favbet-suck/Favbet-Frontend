@@ -1,0 +1,3055 @@
+{
+  "otherSettings": {
+    "isNewBonusImagesEnabled": false,
+    "isSeoSnippetHiddenOnMobileGameLaunch": true,
+    "optimove": {
+      "isFixedWebInboxButton": true
+    },
+    "isHashParamsEnabled": true,
+    "areProviderGamesShownOnShowGamePage": true,
+    "allowDynamicAuthRouteReplace": true,
+    "isEnabledRecentlyReload": true,
+    "isNeedShowFilterCounts": false,
+    "notificationConfigs": {
+      "isShortToast": true
+    },
+    "crypto": {
+      "wallets": [
+        {
+          "currency": "USDT",
+          "link": "/casino/usdt",
+          "tagColor": "#00A379"
+        },
+        {
+          "currency": "BTC",
+          "link": "/casino/btc",
+          "tagColor": "#F7931A"
+        },
+        {
+          "currency": "ETH",
+          "link": "/casino/ethereum",
+          "tagColor": "#CFCFCF"
+        },
+        {
+          "currency": "BNB",
+          "link": "/casino/bnb",
+          "tagColor": "#F3BA2F"
+        },
+        {
+          "currency": "USDC",
+          "link": "/casino/usdc",
+          "tagColor": "#2775CA"
+        },
+        {
+          "currency": "TRX",
+          "link": "/casino/tron",
+          "tagColor": "#FF0013"
+        },
+        {
+          "currency": "SOL",
+          "link": "/casino/sol",
+          "tagColor": "#9846FE"
+        },
+        {
+          "currency": "TON",
+          "tagColor": "#0098EA"
+        },
+        {
+          "currency": "XRP",
+          "link": "/casino/xrp",
+          "tagColor": "#D7D7D7"
+        },
+        {
+          "currency": "LTC",
+          "link": "/casino/ltc",
+          "tagColor": "#3288E5"
+        },
+        {
+          "currency": "DOGE",
+          "link": "/casino/doge",
+          "tagColor": "#CFB758"
+        },
+        {
+          "currency": "BCH",
+          "link": "/casino/bch",
+          "tagColor": "#5B978F"
+        },
+        {
+          "currency": "ADA",
+          "link": "/casino/cardano",
+          "tagColor": "#92ACEC"
+        }
+      ],
+      "fiatCurrencies": [
+        {
+          "currency": "USD",
+          "decimal": 2,
+          "name": "United States dollar"
+        },
+        {
+          "currency": "EUR",
+          "decimal": 2,
+          "name": "Euro"
+        },
+        {
+          "currency": "IDR",
+          "decimal": 2,
+          "name": "Indonesian rupiah"
+        },
+        {
+          "currency": "VND",
+          "decimal": 0,
+          "name": "Vietnamese đồng"
+        },
+        {
+          "currency": "MAD",
+          "decimal": 2,
+          "name": "Moroccan dirham"
+        },
+        {
+          "currency": "CUP",
+          "decimal": 2,
+          "name": "Cuban peso"
+        },
+        {
+          "currency": "GBP",
+          "decimal": 2,
+          "name": "Pound sterling"
+        },
+        {
+          "currency": "HUF",
+          "decimal": 2,
+          "name": "Hungarian forint"
+        },
+        {
+          "currency": "ARS",
+          "decimal": 2,
+          "name": "Argentine peso"
+        },
+        {
+          "currency": "TRY",
+          "decimal": 2,
+          "name": "Turkish lira"
+        },
+        {
+          "currency": "CAD",
+          "decimal": 2,
+          "name": "Canadian dollar"
+        },
+        {
+          "currency": "LKR",
+          "decimal": 2,
+          "name": "Sri Lankan rupee"
+        },
+        {
+          "currency": "PKR",
+          "decimal": 2,
+          "name": "Pakistani rupee"
+        },
+        {
+          "currency": "PEN",
+          "decimal": 2,
+          "name": "Peruvian sol"
+        },
+        {
+          "currency": "RSD",
+          "decimal": 2,
+          "name": "Serbian dinar"
+        },
+        {
+          "currency": "AZN",
+          "decimal": 2,
+          "name": "Azerbaijani manat"
+        },
+        {
+          "currency": "MYR",
+          "decimal": 2,
+          "name": "Malaysian ringgit"
+        },
+        {
+          "currency": "CHF",
+          "decimal": 2,
+          "name": "Swiss franc"
+        },
+        {
+          "currency": "PLN",
+          "decimal": 2,
+          "name": "Polish złoty"
+        },
+        {
+          "currency": "BRL",
+          "decimal": 2,
+          "name": "Brazilian real"
+        },
+        {
+          "currency": "BDT",
+          "decimal": 2,
+          "name": "Bangladeshi taka"
+        },
+        {
+          "currency": "THB",
+          "decimal": 2,
+          "name": "Thai baht"
+        },
+        {
+          "currency": "ZAR",
+          "decimal": 2,
+          "name": "South African rand"
+        },
+        {
+          "currency": "KRW",
+          "decimal": 0,
+          "name": "South Korean won"
+        },
+        {
+          "currency": "HRK",
+          "decimal": 2,
+          "name": "Croatian kuna"
+        },
+        {
+          "currency": "NOK",
+          "decimal": 2,
+          "name": "Norwegian krone"
+        },
+        {
+          "currency": "MXN",
+          "decimal": 2,
+          "name": "Mexican peso"
+        },
+        {
+          "currency": "IRR",
+          "decimal": 2,
+          "name": "Iranian rial"
+        },
+        {
+          "currency": "UAH",
+          "decimal": 2,
+          "name": "Ukrainian hryvnia"
+        },
+        {
+          "currency": "ILS",
+          "decimal": 2,
+          "name": "Israeli new shekel"
+        },
+        {
+          "currency": "GHS",
+          "decimal": 2,
+          "name": "Ghanaian cedi"
+        },
+        {
+          "currency": "RON",
+          "decimal": 2,
+          "name": "Romanian leu"
+        },
+        {
+          "currency": "CLP",
+          "decimal": 0,
+          "name": "Chilean peso"
+        },
+        {
+          "currency": "KGS",
+          "decimal": 2,
+          "name": "Kyrgyzstani som"
+        },
+        {
+          "currency": "COP",
+          "decimal": 2,
+          "name": "Colombian peso"
+        },
+        {
+          "currency": "UZS",
+          "decimal": 2,
+          "name": "Uzbekistani sum"
+        },
+        {
+          "currency": "CZK",
+          "decimal": 2,
+          "name": "Czech koruna"
+        },
+        {
+          "currency": "INR",
+          "decimal": 2,
+          "name": "Indian rupee"
+        },
+        {
+          "currency": "NGN",
+          "decimal": 2,
+          "name": "Nigerian naira"
+        },
+        {
+          "currency": "PHP",
+          "decimal": 2,
+          "name": "Philippine peso"
+        },
+        {
+          "currency": "KZT",
+          "decimal": 2,
+          "name": "Kazakhstani tenge"
+        },
+        {
+          "currency": "JPY",
+          "decimal": 0,
+          "name": "Japanese yen"
+        },
+        {
+          "currency": "ISK",
+          "decimal": 0,
+          "name": "Icelandic króna"
+        },
+        {
+          "currency": "NZD",
+          "decimal": 2,
+          "name": "New Zealand dollar"
+        },
+        {
+          "currency": "AUD",
+          "decimal": 2,
+          "name": "Australian dollar"
+        },
+        {
+          "currency": "AED",
+          "decimal": 2,
+          "name": "UAE dirham"
+        },
+        {
+          "currency": "EGP",
+          "decimal": 2,
+          "name": "Egyptian pound"
+        },
+        {
+          "currency": "BGN",
+          "decimal": 2,
+          "name": "Bulgarian lev"
+        },
+        {
+          "currency": "KES",
+          "decimal": 2,
+          "name": "Kenyan shilling"
+        },
+        {
+          "currency": "MDL",
+          "decimal": 2,
+          "name": "Moldovan leu"
+        },
+        {
+          "currency": "UGX",
+          "decimal": 0,
+          "name": "Ugandan shilling"
+        },
+        {
+          "currency": "DKK",
+          "decimal": 2,
+          "name": "Danish krone"
+        },
+        {
+          "currency": "SEK",
+          "decimal": 2,
+          "name": "Swedish krona"
+        },
+        {
+          "currency": "PYG",
+          "decimal": 2,
+          "name": "Paraguayan Guarani"
+        }
+      ],
+      "isNeedLoadRates": true,
+      "filterField": {
+        "options": [
+          {
+            "value": "BTC",
+            "label": "BTC"
+          },
+          {
+            "value": "USDT",
+            "label": "USDT"
+          },
+          {
+            "value": "TRX",
+            "label": "TRX"
+          },
+          {
+            "value": "ETH",
+            "label": "ETH"
+          },
+          {
+            "value": "USDC",
+            "label": "USDC"
+          },
+          {
+            "value": "BNB",
+            "label": "BNB"
+          },
+          {
+            "value": "SOL",
+            "label": "SOL"
+          },
+          {
+            "value": "TON",
+            "label": "TON"
+          },
+          {
+            "value": "BCH",
+            "label": "BCH"
+          },
+          {
+            "value": "ADA",
+            "label": "ADA"
+          },
+          {
+            "value": "TRX",
+            "label": "TRX"
+          },
+          {
+            "value": "LTC",
+            "label": "LTC"
+          }
+        ]
+      },
+      "providers": [
+        {
+          "providerId": "moonpay",
+          "providerTxt": "Moonpay",
+          "icon": "/minio/currencies/providers/moonpay.svg"
+        },
+        {
+          "providerId": "alchemypay",
+          "providerTxt": "Alchemy",
+          "icon": "/minio/currencies/providers/alchemypay.svg"
+        },
+        {
+          "providerId": "banxa",
+          "providerTxt": "Banxa",
+          "icon": "/minio/currencies/providers/banxa.svg"
+        }
+      ]
+    },
+    "showHeaderID": false,
+    "cryptoConvertationEnabled": {
+      "enabled": true
+    },
+    "turnOffCollapsibleFooter": {
+      "sectionForCollapsibleOff": [
+        "footer.navigation.help",
+        "footer.navigation.casino",
+        "footer.navigation.aboutUs"
+      ]
+    },
+    "isNeedAnimationRegBtn": false,
+    "isNotificationCenterEnabled": true,
+    "splitCategories": [
+      {
+        "name": "special",
+        "showListCount": 3
+      },
+      {
+        "name": "network",
+        "showListCount": 1
+      }
+    ],
+    "footer": {
+      "footerMenuConfig": {
+        "config": {
+          "items": [
+            {
+              "items": [
+                {
+                  "id": "f0ddf710-71f4-4816-9416-749c740f9bd6",
+                  "link": "/",
+                  "title": "footer.navigation.help.fairness"
+                },
+                {
+                  "id": "7c3d6c8b-1e40-474c-8ea8-0bc949d08fdf",
+                  "link": "/",
+                  "title": "footer.navigation.help.affiliate"
+                },
+                {
+                  "id": "449d2007-6609-42b0-96cd-41ff19051521",
+                  "link": "/",
+                  "title": "footer.navigation.help.support"
+                },
+                {
+                  "id": "1389f4cb-689c-40c4-afee-c7ed615b1350",
+                  "link": "/",
+                  "title": "footer.navigation.help.helpCenter"
+                },
+                {
+                  "id": "1788f035-90e5-4525-89a9-a81accd1f917",
+                  "link": "/",
+                  "title": "footer.navigation.help.supportedCrypto"
+                }
+              ],
+              "id": "5597268b-b018-4b79-a387-17a05b77a5eb",
+              "title": "footer.navigation.help"
+            },
+            {
+              "items": [
+                {
+                  "id": "39dda483-bcc5-4972-9b0e-b34649913a92",
+                  "link": "/",
+                  "title": "footer.navigation.casino.casinoGames"
+                },
+                {
+                  "id": "1a7f2b3e-0453-4270-9499-dd9e930bef36",
+                  "link": "/",
+                  "title": "footer.navigation.casino.slots"
+                },
+                {
+                  "id": "66a5d28e-e43c-42e7-9ae5-5aff1ce00778",
+                  "link": "/",
+                  "title": "footer.navigation.casino.casinoLive"
+                },
+                {
+                  "id": "f6a74775-c1cb-4156-9495-56356c574bb1",
+                  "link": "/",
+                  "title": "footer.navigation.casino.roulette"
+                },
+                {
+                  "id": "dbe1cb82-ac7f-4826-acac-ccc9f4a41aad",
+                  "title": "footer.navigation.casino.blackjack",
+                  "link": "/"
+                },
+                {
+                  "id": "dbe1cb82-ac7f-4826-a4ac-ccc9f4a41aad",
+                  "title": "footer.navigation.casino.gamesProvider",
+                  "link": "/"
+                }
+              ],
+              "id": "4fda6ae4-435a-46e4-9438-2ba8c9fd0102",
+              "title": "footer.navigation.casino"
+            },
+            {
+              "id": "52572643-36d7-4ad9-984e-5b3338fe8d3c",
+              "items": [
+                {
+                  "id": "13796c62-96d2-4ad2-8508-9e6688f9cb30",
+                  "link": "/blog",
+                  "title": "footer.navigation.aboutUs.blog"
+                },
+                {
+                  "id": "footer.navigation.aboutUs.privacyPolicy",
+                  "link": "/",
+                  "title": "footer.navigation.aboutUs.privacyPolicy"
+                },
+                {
+                  "id": "footer.navigation.aboutUs.licenses",
+                  "link": "/license",
+                  "title": "footer.navigation.aboutUs.licenses"
+                },
+                {
+                  "id": "footer.navigation.aboutUs.amlPolicy",
+                  "link": "/",
+                  "title": "footer.navigation.aboutUs.amlPolicy"
+                },
+                {
+                  "id": "footer.navigation.aboutUs.termsOfService",
+                  "link": "/",
+                  "title": "footer.navigation.aboutUs.termsOfService"
+                },
+                {
+                  "id": "footer.navigation.aboutUs.primedice",
+                  "link": "/",
+                  "title": "footer.navigation.aboutUs.primedice"
+                }
+              ],
+              "link": "",
+              "title": "footer.navigation.aboutUs"
+            }
+          ]
+        }
+      },
+      "footerNetworksList": [
+        "dash",
+        "eos",
+        "doge",
+        "bts",
+        "ethereum",
+        "lite",
+        "tether",
+        "btm"
+      ],
+      "footerProviderComingSoonList": [],
+      "footerPaymentsList": [
+        "/minio/footer/snippets/payments/visamasterpay.svg",
+        "/minio/footer/snippets/payments/gpay.svg",
+        "/minio/footer/snippets/payments/applepay.svg",
+        "/minio/footer/snippets/payments/easypay.svg",
+        "/minio/footer/snippets/payments/city24.svg"
+      ],
+      "reserve": [
+        {
+          "id": "a4565914-8ec8-4a2c-9f76-4ac9848365d9",
+          "link": "/instant-games/",
+          "title": "footer.navigation.instantgames"
+        },
+        {
+          "id": "e961c36b-b894-4e1b-b15f-84b8278f8408",
+          "link": "/about-us",
+          "title": "footer.navigation.aboutUs"
+        },
+        {
+          "id": "4273f8b7-c9dd-49bd-8509-c32a4302218b",
+          "link": "/faq",
+          "title": "footer.navigation.faq"
+        },
+        {
+          "id": "7afdb870-4652-4f9b-aeb1-3c0cc6f3c3a0",
+          "link": "/mobile",
+          "title": "footer.navigation.mobile.apps"
+        },
+        {
+          "items": [
+            {
+              "id": "d2ca4fde-c3af-425f-8755-06d8b6a21711",
+              "link": "/deposits",
+              "title": "footer.navigation.withdrawal"
+            }
+          ],
+          "id": "582ff308-3f27-4f86-9f1d-071e73991154",
+          "title": "footer.navigation.help"
+        }
+      ]
+    },
+    "isNeedPageTitleDesktop": false,
+    "menuMobilePopupConfig": {
+      "popupMenuItemImage": "/minio/navigationmenu/navmenu/user.svg",
+      "popupMenuItemImageActive": "/minio/navigationmenu/navmenu/user_active.svg",
+      "popupMenuItemTitle": "content.navmenu.menu",
+      "menuItems": [
+        {
+          "action": "/instant-games/",
+          "highlightOnPages": ["/instant-games/", "/instant-games/:tag"],
+          "image": "/minio/navigationmenu/navmenu/instantGames.svg",
+          "imageActive": "/minio/navigationmenu/navmenu/instantGames_active.svg",
+          "imageDark": "/minio/navigationmenu/navmenu/instantGames_active.svg",
+          "title": "content.navmenu.instantgames"
+        },
+        {
+          "action": "/promos/tournaments/all/",
+          "highlightOnPages": [
+            "/promos/tournaments/:tag",
+            "/promos/tournament/:tag"
+          ],
+          "imageActive": "/minio/navigationmenu/navmenu/tournaments_active.svg",
+          "image": "/minio/navigationmenu/navmenu/tournaments.svg",
+          "imageDark": "/minio/navigationmenu/navmenu/tournaments_active.svg",
+          "title": "content.navmenu.tournaments",
+          "tagId": "tournamentsLive"
+        }
+      ]
+    },
+    "navMenuPathsAliases": {
+      "/casino": "/"
+    },
+    "desktopNavMenuHighlightOnPages": {
+      "/promos/tournaments/all/": [
+        "/promos/tournaments/:tag",
+        "/promos/tournament/:tag"
+      ],
+      "/promos/promotions/all/": [
+        "/promos/promotions/:tag",
+        "/promos/promo/:tag"
+      ]
+    },
+    "payments": {
+      "isNeedPaymentMethodsCarouselDeposit": true,
+      "isNeedPaymentMethodsCarouselWithdraw": false,
+      "isDepositUnverified": true,
+      "isDepositNeedVerifiedDocuments": false,
+      "isWithdrawUnverified": false,
+      "depositAdditionalKey": "deposit",
+      "withdrawAdditionalKey": "withdraw",
+      "isWithdrawNeedVerifiedDocuments": true,
+      "isExtendedTaxEnabled": true,
+      "isWithdrawalWithCentsAllowed": true,
+      "transactionNotifications": {
+        "enabled": true
+      }
+    },
+    "hiddenLanguageInUrl": "en",
+    "isShowUserFullName": false,
+    "isShowVerificationNotification": false,
+    "isFreeToPlayWithoutVerifiedDocs": true,
+    "openVerificationAfterFillingPersonalData": false,
+    "sports": {
+      "sportRadarWidgetUrl": "https://ws-cdn001.akamaized.net/8492f46711543dff5655eccf19bf969d/widgetloader",
+      "sportRadarUrls": ["akamaized.net", "sportradar.com"],
+      "pandascoreUrls": ["pandascore.co"],
+      "showBreadCrumbs": true,
+      "isShowStatUrl": true,
+      "showPaidVideos": true,
+      "isShowVideo": true,
+      "isShowPandascoreTabs": false,
+      "broadcastProviderPatterns": {
+        "broadcast": {
+          "Sportradar": "4",
+          "Infront": "23"
+        },
+        "eventBroadcastUrl": {
+          "Twitch": "twitch",
+          "YouTube": ["youtube", "youtu.be"]
+        },
+        "eventTv": {
+          "FavTV": true
+        }
+      }
+    },
+    "guestUser": {
+      "showBetSlipRegBtn": true,
+      "showBetSlipLoginBtn": true
+    },
+    "myAccount": {
+      "novaPoshtaApiKey": "",
+      "transactionHistory": {
+        "columns": ["state", "date", "wallet", "amount", "id"]
+      }
+    },
+    "supportParams": {
+      "chat": "livechat",
+      "showSettings": true,
+      "supportMenu": [
+        {
+          "alt": "Chat",
+          "icon": "icons/user_menu/footer/chart"
+        }
+      ]
+    },
+    "userSettings": {
+      "isShowFullNameInUserMenu": false,
+      "isShowLanguageUserSettings": false,
+      "showSettings": true,
+      "showLineSettings": true,
+      "showTimeZoneSelector": true,
+      "showCoefSwitcher": true,
+      "showBankIDForm": true,
+      "showDIIAForm": false,
+      "availableCoefType": ["decimal", "american", "honkong", "fraction"],
+      "defaultLineViewType": "table",
+      "routesWithHiddenVerificationToast": [
+        "/personal-office/deposit/",
+        "/short-register/success/",
+        "/successful-deposit/",
+        "/mandatory-limit/"
+      ],
+      "allowedStatusNotificationTypesForVerificationToast": ["verifiedUser"],
+      "isDisplayWagerBonuses": true,
+      "hideSelfExclusionReason": true
+    },
+    "isPreWagerBonusesEnabled": true,
+    "isPreWagerDepositFundsEnabled": true,
+    "isRefetchDepositBonusesEnabled": true,
+    "routesWithDisabledAutoScroll": [
+      "/",
+      "/casino",
+      "/casino/lobby/:category",
+      "/casino/:category",
+      "/casino/:provider/all",
+      "/live-casino",
+      "/live-casino/:category",
+      "/live-casino/:provider/all",
+      "/instant-games",
+      "/instant-games/:category",
+      "/instant-games/:provider/all"
+    ],
+    "mainLobbyPositions": {
+      "realTimeWins": 0,
+      "dualRedirects": 1,
+      "popularSports": 3
+    },
+    "casinoLobbyPositions": {
+      "realTimeWins": 1,
+      "providers": 2,
+      "themes": 4
+    },
+    "isGoBackInhanced": true,
+    "casinoProvidersWithBackToLobbyOnly": [
+      "10147",
+      "182",
+      "113",
+      "10163",
+      "10142",
+      "10146",
+      "10130",
+      "10231",
+      "10212"
+    ],
+    "pragmaticData": {
+      "defaultCurrency": "UAH",
+      "casinoId": "ppcsk00000006173",
+      "pragmaticWSUrl": "dga.pragmaticplaylive.net",
+      "pragmaticScriptSrc": "https://dga.pragmaticplaylive.net/dgaAPI.js",
+      "pragmaticProviderId": "pragmaticplaylive",
+      "isPragmaticEnabled": true
+    },
+    "casinoProvidersWithScrolling": [
+      "10145",
+      "167",
+      "120",
+      "170",
+      "10141",
+      "10358",
+      "10357",
+      "113"
+    ],
+    "casinoComingSoonProviders": {
+      "casino": [],
+      "casinoLive": [],
+      "instantGames": []
+    },
+    "showWagerSlotsCategory": false,
+    "casinoDynamicCategoriesIds": {
+      "wagerSlots": "wager",
+      "liveRtp": "livertp"
+    },
+    "casinoSettings": {
+      "casino": {
+        "defaultFeed": "casino",
+        "segmentedFeeds": [],
+        "favoritesRequestEntityName": "casino_games",
+        "suggesterServiceEntityName": "all",
+        "pageGeneralRouteName": "games",
+        "serviceName": "casino",
+        "newRelicLogActions": {
+          "GAME_CLICK": "CASINO_GAME_CLICK",
+          "VIEW_ALL": "CASINO_VIEW_ALL"
+        },
+        "recentlyPlayedEntityName": "casino"
+      },
+      "casinoTestProvider": {
+        "defaultFeed": "casino-test-for-auditors",
+        "serviceName": "casinoTestProvider",
+        "pageGeneralRouteName": "casinoTestProvider"
+      }
+    },
+    "casinoShowGameCategory": {
+      "casino": "hot",
+      "casinoLive": "bestgameslive",
+      "instantGames": "hot"
+    },
+    "isCasinoMobileRedirectEnabled": false,
+    "isCasinoPaginationEnabled": true,
+    "paymentServicesDescription": {
+      "10372": {
+        "name": "USDT",
+        "icon": "/minio/currencies/wallets/USDT.svg"
+      },
+      "10373": {
+        "name": "USDC",
+        "icon": "/minio/currencies/wallets/USDC.svg"
+      },
+      "10374": {
+        "name": "BTC",
+        "icon": "/minio/currencies/wallets/BTC.svg"
+      },
+      "10375": {
+        "name": "ETH",
+        "icon": "/minio/currencies/wallets/ETH.svg"
+      },
+      "10376": {
+        "name": "BNB",
+        "icon": "/minio/currencies/wallets/BNB.svg"
+      },
+      "10377": {
+        "name": "TRX",
+        "icon": "/minio/currencies/wallets/TRX.svg"
+      },
+      "10378": {
+        "name": "USDT",
+        "icon": "/minio/currencies/wallets/USDT.svg"
+      },
+      "10379": {
+        "name": "USDC",
+        "icon": "/minio/currencies/wallets/USDC.svg"
+      },
+      "10380": {
+        "name": "BTC",
+        "icon": "/minio/currencies/wallets/BTC.svg"
+      },
+      "10381": {
+        "name": "ETH",
+        "icon": "/minio/currencies/wallets/ETH.svg"
+      },
+      "10382": {
+        "name": "BNB",
+        "icon": "/minio/currencies/wallets/BNB.svg"
+      },
+      "10383": {
+        "name": "TRX",
+        "icon": "/minio/currencies/wallets/TRX.svg"
+      },
+      "10461": {
+        "name": "SOL",
+        "icon": "/minio/currencies/wallets/SOL.svg"
+      },
+      "10462": {
+        "name": "XRP",
+        "icon": "/minio/currencies/wallets/XRP.svg"
+      },
+      "10463": {
+        "name": "LTC",
+        "icon": "/minio/currencies/wallets/LTC.svg"
+      },
+      "10464": {
+        "name": "DOGE",
+        "icon": "/minio/currencies/wallets/DOGE.svg"
+      },
+      "10465": {
+        "name": "BCH",
+        "icon": "/minio/currencies/wallets/BCH.svg"
+      },
+      "10466": {
+        "name": "ADA",
+        "icon": "/minio/currencies/wallets/ADA.svg"
+      },
+      "10468": {
+        "name": "SOL",
+        "icon": "/minio/currencies/wallets/SOL.svg"
+      },
+      "10475": {
+        "name": "TON",
+        "icon": "/minio/currencies/wallets/TON.svg"
+      },
+      "10469": {
+        "name": "XRP",
+        "icon": "/minio/currencies/wallets/XRP.svg"
+      },
+      "10470": {
+        "name": "LTC",
+        "icon": "/minio/currencies/wallets/LTC.svg"
+      },
+      "10471": {
+        "name": "DOGE",
+        "icon": "/minio/currencies/wallets/DOGE.svg"
+      },
+      "10472": {
+        "name": "BCH",
+        "icon": "/minio/currencies/wallets/BCH.svg"
+      },
+      "10473": {
+        "name": "ADA",
+        "icon": "/minio/currencies/wallets/ADA.svg"
+      },
+      "10489": {
+        "name": "BTC",
+        "icon": "/minio/currencies/wallets/BTC.svg"
+      },
+      "10490": {
+        "name": "ETH",
+        "icon": "/minio/currencies/wallets/ETH.svg"
+      },
+      "10487": {
+        "name": "USDT",
+        "icon": "/minio/currencies/wallets/USDT.svg"
+      },
+      "10488": {
+        "name": "USDC",
+        "icon": "/minio/currencies/wallets/USDC.svg"
+      },
+      "10491": {
+        "name": "BNB",
+        "icon": "/minio/currencies/wallets/BNB.svg"
+      },
+      "10492": {
+        "name": "TRX",
+        "icon": "/minio/currencies/wallets/TRX.svg"
+      },
+      "10493": {
+        "name": "SOL",
+        "icon": "/minio/currencies/wallets/SOL.svg"
+      },
+      "10494": {
+        "name": "XRP",
+        "icon": "/minio/currencies/wallets/XRP.svg"
+      },
+      "10495": {
+        "name": "LTC",
+        "icon": "/minio/currencies/wallets/LTC.svg"
+      },
+      "10496": {
+        "name": "DOGE",
+        "icon": "/minio/currencies/wallets/DOGE.svg"
+      },
+      "10497": {
+        "name": "BCH",
+        "icon": "/minio/currencies/wallets/BCH.svg"
+      },
+      "10498": {
+        "name": "ADA",
+        "icon": "/minio/currencies/wallets/ADA.svg"
+      },
+      "10513": {
+        "name": "TON",
+        "icon": "/minio/currencies/wallets/TON.svg"
+      },
+      "1129": {
+        "name": "CAD",
+        "icon": "/minio/currencies/wallets/CAD.svg"
+      },
+      "1130": {
+        "name": "NOK",
+        "icon": "/minio/currencies/wallets/NOK.svg"
+      },
+      "1144": {
+        "name": "NZD",
+        "icon": "/minio/currencies/wallets/NZD.svg"
+      },
+      "1131": {
+        "name": "INR",
+        "icon": "/minio/currencies/wallets/INR.svg"
+      },
+      "1132": {
+        "name": "SEK",
+        "icon": "/minio/currencies/wallets/SEK.svg"
+      },
+      "1145": {
+        "name": "NGN",
+        "icon": "/minio/currencies/wallets/NGN.svg"
+      },
+      "1146": {
+        "name": "ARS",
+        "icon": "/minio/currencies/wallets/ARS.svg"
+      },
+      "1134": {
+        "name": "BRL",
+        "icon": "/minio/currencies/wallets/BRL.svg"
+      },
+      "1135": {
+        "name": "CHF",
+        "icon": "/minio/currencies/wallets/CHF.svg"
+      },
+      "1136": {
+        "name": "MXN",
+        "icon": "/minio/currencies/wallets/MXN.svg"
+      },
+      "1137": {
+        "name": "PEN",
+        "icon": "/minio/currencies/wallets/PEN.svg"
+      },
+      "1147": {
+        "name": "PYG",
+        "icon": "/minio/currencies/wallets/PYG.svg"
+      },
+      "1138": {
+        "name": "USD",
+        "icon": "/minio/currencies/wallets/USD.svg"
+      },
+      "1139": {
+        "name": "DKK",
+        "icon": "/minio/currencies/wallets/DKK.svg"
+      },
+      "1140": {
+        "name": "PLN",
+        "icon": "/minio/currencies/wallets/PLN.svg"
+      },
+      "1141": {
+        "name": "HUF",
+        "icon": "/minio/currencies/wallets/HUF.svg"
+      },
+      "1142": {
+        "name": "GBP",
+        "icon": "/minio/currencies/wallets/GBP.svg"
+      },
+      "1143": {
+        "name": "AUD",
+        "icon": "/minio/currencies/wallets/AUD.svg"
+      },
+      "1133": {
+        "name": "EUR",
+        "icon": "/minio/currencies/wallets/EUR.svg"
+      },
+      "10501": {
+        "name": "BTC",
+        "icon": "/minio/currencies/wallets/BTC.svg"
+      },
+      "10502": {
+        "name": "ETH",
+        "icon": "/minio/currencies/wallets/ETH.svg"
+      },
+      "10499": {
+        "name": "USDT",
+        "icon": "/minio/currencies/wallets/USDT.svg"
+      },
+      "10500": {
+        "name": "USDC",
+        "icon": "/minio/currencies/wallets/USDC.svg"
+      },
+      "10503": {
+        "name": "BNB",
+        "icon": "/minio/currencies/wallets/BNB.svg"
+      },
+      "10504": {
+        "name": "TRX",
+        "icon": "/minio/currencies/wallets/TRX.svg"
+      },
+      "10505": {
+        "name": "SOL",
+        "icon": "/minio/currencies/wallets/SOL.svg"
+      },
+      "10506": {
+        "name": "XRP",
+        "icon": "/minio/currencies/wallets/XRP.svg"
+      },
+      "10507": {
+        "name": "LTC",
+        "icon": "/minio/currencies/wallets/LTC.svg"
+      },
+      "10508": {
+        "name": "DOGE",
+        "icon": "/minio/currencies/wallets/DOGE.svg"
+      },
+      "10509": {
+        "name": "BCH",
+        "icon": "/minio/currencies/wallets/BCH.svg"
+      },
+      "10510": {
+        "name": "ADA",
+        "icon": "/minio/currencies/wallets/ADA.svg"
+      }
+    },
+    "postConversionType": "   ",
+    "backgroundMenuItems": [],
+    "isBonusSliderCRMBonusClickable": false,
+    "recaptchaBackend": {
+      "keys": {
+        "v2": "6Lcs-JUpAAAAADyTPHJkmlPE__RzX-_rx-hAlzTx",
+        "v3": "6Ldm7pUpAAAAAGi3NfTXuDQ5JIQNn3RahRSF9-YE",
+        "ios": "6LdCoJUpAAAAAJk19g-l7iyGjsGOoWlVNUwQElDw",
+        "droid": "6Le0f5QpAAAAACdiHmFFom71C199jTm-mxueymna"
+      },
+      "targets": {
+        "/accounting/api/login": {
+          "enabled": true,
+          "humanScore": 0.5,
+          "mode": "analyze"
+        },
+        "/accounting/api/saveuser": {
+          "enabled": true,
+          "humanScore": 0.5,
+          "mode": "analyze"
+        }
+      }
+    },
+    "isNeedRemoveHiddenLangFromHrefSEO": true,
+    "isAutoClose": false,
+    "socialMediaLink": {
+      "telegram": "https://t.me/casinouanew",
+      "facebook": "https://www.facebook.com/casino.ua.ua",
+      "instagram": "https://www.instagram.com/casino.ua ",
+      "youTube": "https://www.youtube.com/channel/UCBxNOlkfG6cPcaiDd03aqrg"
+    },
+    "showSocialMediaIconsInMobileProfile": false,
+    "telegramChatBotLink": "https://t.me/CasinoUAcasino_bot",
+    "showAppIconsInMobileProfile": false,
+    "maintenanceNotification": {
+      "snippetId": "maintenance-notification-new",
+      "expires": 1,
+      "startDate": 1698570000000,
+      "endDate": 1698634800000,
+      "app": {
+        "title": "flutter.maintenancenotification_title",
+        "message": "flutter.maintenancenotification_message"
+      }
+    },
+    "responsiveImageConfig": {
+      "imageSizes": [
+        128, 256, 384, 500, 640, 750, 828, 1080, 1200, 1400, 1920, 2048, 3840
+      ],
+      "xSizes": [1, 2, 3],
+      "formats": ["webp"],
+      "isEnabled": true,
+      "isDisableOptimizeForWebp": true
+    },
+    "isChangeDefaultFilter": true,
+    "isRegistrationCheckboxAutofill": true,
+    "webimGuestMode": true,
+    "bonuses": {
+      "isShowFundsImages": true,
+      "isShowServices": false,
+      "isShowMaxBonus": true,
+      "allowBonusCheckOnWithdrawalPageOnly": true
+    },
+    "casinoFullScreenProviders": [
+      "183",
+      "119",
+      "27",
+      "48",
+      "42",
+      "10149",
+      "77",
+      "98",
+      "10182",
+      "10130",
+      "112",
+      "139",
+      "10198",
+      "66",
+      "82",
+      "170",
+      "120",
+      "10140",
+      "156",
+      "135",
+      "147",
+      "148",
+      "10231",
+      "10151"
+    ],
+    "isGamesWagerInfoEnabled": true,
+    "wideDepositButton": true,
+    "uaRegulation": {
+      "limits": [
+        {
+          "default": true,
+          "requestValue": 86400,
+          "titleKeyWeb": "web.responsiblegambling.simplifiedinterface.depositlimits.period.day",
+          "titleKey": "native_responsible_gambling_gamingactivity_period_day",
+          "depositLimit": {
+            "defaultValue": 100000,
+            "customValue": {
+              "min": 100,
+              "max": 10000000000
+            },
+            "presets": [
+              {
+                "requestValue": 1000,
+                "displayKey": "1,000 UAH",
+                "displayKeyWeb": "1000 UAH"
+              },
+              {
+                "requestValue": 10000,
+                "displayKey": "10,000 UAH",
+                "displayKeyWeb": "10000 UAH"
+              },
+              {
+                "requestValue": 100000,
+                "displayKey": "100,000 UAH",
+                "displayKeyWeb": "100000 UAH"
+              }
+            ]
+          },
+          "durationLimit": {
+            "defaultValue": 86400,
+            "customValue": {
+              "min": 1,
+              "max": 24
+            },
+            "presets": [
+              {
+                "requestValue": 21600,
+                "displayKey": "native_responsible_gambling_gamingactivity_sessionduration_option_21600",
+                "displayKeyWeb": "web.responsiblegambling.gamingactivity.sessionduration.option.21600"
+              },
+              {
+                "requestValue": 43200,
+                "displayKey": "native_responsible_gambling_gamingactivity_sessionduration_option_43200",
+                "displayKeyWeb": "web.responsiblegambling.gamingactivity.sessionduration.option.43200"
+              },
+              {
+                "requestValue": 86400,
+                "displayKey": "native_responsible_gambling_gamingactivity_sessionduration_option_86400",
+                "displayKeyWeb": "web.responsiblegambling.gamingactivity.sessionduration.option.86400"
+              }
+            ]
+          }
+        },
+        {
+          "default": false,
+          "requestValue": 604800,
+          "titleKeyWeb": "web.responsiblegambling.simplifiedinterface.depositlimits.period.week",
+          "titleKey": "native_responsible_gambling_gamingactivity_period_week",
+          "depositLimit": {
+            "defaultValue": 700000,
+            "customValue": {
+              "min": 100,
+              "max": 10000000000
+            },
+            "presets": [
+              {
+                "requestValue": 7000,
+                "displayKey": "7,000 UAH",
+                "displayKeyWeb": "7000 UAH"
+              },
+              {
+                "requestValue": 70000,
+                "displayKey": "70,000 UAH",
+                "displayKeyWeb": "70000 UAH"
+              },
+              {
+                "requestValue": 700000,
+                "displayKey": "700,000 UAH",
+                "displayKeyWeb": "700000 UAH"
+              }
+            ]
+          },
+          "durationLimit": {
+            "defaultValue": 604800,
+            "customValue": {
+              "min": 1,
+              "max": 168
+            },
+            "presets": [
+              {
+                "requestValue": 151200,
+                "displayKey": "native_responsible_gambling_gamingactivity_sessionduration_option_151200",
+                "displayKeyWeb": "web.responsiblegambling.gamingactivity.sessionduration.option.151200"
+              },
+              {
+                "requestValue": 302400,
+                "displayKey": "native_responsible_gambling_gamingactivity_sessionduration_option_302400",
+                "displayKeyWeb": "web.responsiblegambling.gamingactivity.sessionduration.option.302400"
+              },
+              {
+                "requestValue": 604800,
+                "displayKey": "native_responsible_gambling_gamingactivity_sessionduration_option_604800",
+                "displayKeyWeb": "web.responsiblegambling.gamingactivity.sessionduration.option.604800"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "isNeedSetupDepositLimitCheck": false,
+    "responsibleGamblingErrorCodeLinkToMap": {
+      "ihub_1101": "/personal-office/responsible-gambling/limits/bets",
+      "ihub_1102": "/personal-office/responsible-gambling/limits/loss",
+      "ihub_1104": "/personal-office/tresponsible-gambling"
+    },
+    "responsibleGamblingConfig": {
+      "versionCode": "requiredLimits",
+      "accountsIds": [
+        200136540, 200136543, 200136549, 200136553, 200136557, 200136559,
+        200137919, 200137920, 200137921, 200137923, 200137924, 200137925,
+        200137926, 200137927, 200137928, 200137930, 200138412, 200138414,
+        200138416, 200138420, 200138422, 200138424, 200138426, 200137095,
+        200138419, 200138421, 200138423, 200138425, 200002548, 200137853,
+        200137809, 200137726
+      ]
+    },
+    "isShowFSTextForVerification": false,
+    "isShowFSTextForAppDownloading": true,
+    "showDepositCriticalInfo": true,
+    "showWithdrawalCriticalInfo": true,
+    "routesWithDisabledCriticalNotifications": [
+      "/casino/show-game",
+      "/casino/launch",
+      "/live-casino/show-game",
+      "/live-casino/launch",
+      "/instant-games/show-game",
+      "/instant-games/launch",
+      "/pinnacle",
+      "/virtual-sports/sport/frame",
+      "/tv-bet",
+      "/bet-games",
+      "/twain-sport",
+      "/lottery",
+      "/keno",
+      "/book-of-six",
+      "/lucky-wheel"
+    ],
+    "collapsedSeoSnippet": true,
+    "smarticoWidgetSettings": {
+      "isSmarticoEnabled": true,
+      "smarticoLabelKey": "eadd4e35-20a2-41c7-800b-a69091d47dec-6",
+      "smarticoBrandKey": "b4a5cc82"
+    },
+    "smarticoDeepLinks": {
+      "activities": "dp:gf"
+    },
+    "isDefaultUserNotificationEnabled": false,
+    "authConfig": {
+      "defaultCountry": "TD",
+      "isAuthViaSocialsEnabled": false,
+      "platforms": {
+        "google": {
+          "isOneTapEnabled": false,
+          "isEnabled": false,
+          "clientId": "365860622411-5103pj02kc7f1f5s86nkl0dclc4hnme9.apps.googleusercontent.com"
+        },
+        "facebook": {
+          "isEnabled": false,
+          "clientId": "1033003115586462"
+        }
+      }
+    },
+    "changePhoneNumberSettings": {
+      "isPasswordConfirmRequired": false
+    },
+    "depositBonusConfigByGeo": {
+      "DEFAULT": {
+        "currency": "EUR",
+        "amount": 3000
+      }
+    },
+    "casinoCategoriesConfig": {
+      "casinoCategoriesMessages": {
+        "wagerslots": "web.casinogames.wagerslots.info"
+      },
+      "showMessageOnLobby": false
+    },
+    "lobbyCategories": [
+      "all",
+      "originals",
+      "slots",
+      "livecasino",
+      "gameshow",
+      "buybonus",
+      "new"
+    ],
+    "navigationMenuConfig": {
+      "casinoType": "casino",
+      "topEventsConfig": {
+        "presetsListName": "sports",
+        "slides": [
+          {
+            "presetName": "golden-state-warriors-denver-nuggets",
+            "userSegments": []
+          },
+          {
+            "presetName": "champions-league",
+            "userSegments": []
+          },
+          {
+            "presetName": "europa-league",
+            "userSegments": []
+          },
+          {
+            "presetName": "conference-league",
+            "userSegments": []
+          },
+          {
+            "presetName": "top-5-leagues",
+            "userSegments": []
+          },
+          {
+            "presetName": "nfl",
+            "userSegments": []
+          },
+          {
+            "presetName": "mlb",
+            "userSegments": []
+          },
+          {
+            "presetName": "nba",
+            "userSegments": []
+          },
+          {
+            "presetName": "nhl",
+            "userSegments": []
+          },
+          {
+            "presetName": "atp_vienna",
+            "userSegments": []
+          },
+          {
+            "presetName": "dota2-blastslam",
+            "userSegments": []
+          },
+          {
+            "presetName": "lol-world-championship",
+            "userSegments": []
+          }
+        ]
+      },
+      "mobile": [
+        {
+          "icon": "/minio/navigation-menu/search.svg",
+          "type": "search",
+          "label": "casinogames.search.button.title"
+        },
+        {
+          "id": "casino",
+          "icon": "/minio/navigation-menu/casino.svg",
+          "type": "dropdown",
+          "link": "/casino",
+          "label": "header.navigation.casino",
+          "localStorageStateKey": "navigation-menu-casino-dropdown-state",
+          "items": [
+            [
+              {
+                "icon": "/minio/navigation-menu/favorites.svg",
+                "link": "/casino/favorite",
+                "type": "link",
+                "label": "games.favorite",
+                "isHiddenForUnauthorized": true
+              },
+              {
+                "icon": "/minio/navigation-menu/recently-played.svg",
+                "link": "/casino/recentlyPlayed",
+                "type": "link",
+                "label": "content.games.category.recentlyplayed",
+                "isHiddenForUnauthorized": true
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/new-games.svg",
+                "link": "/casino/newgames",
+                "label": "content.games.category.newgames"
+              },
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/top-slots.svg",
+                "link": "/casino/topslots",
+                "label": "content.games.category.topslots"
+              },
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/crash.svg",
+                "link": "/casino/crash",
+                "label": "content.games.category.crashgames"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/live-casino.svg",
+                "link": "/casino/livecasino",
+                "label": "content.games.category.livecasino"
+              },
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/roulette.svg",
+                "link": "/casino/roulette",
+                "label": "content.games.category.roulette"
+              },
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/blackjack.svg",
+                "link": "/casino/blackjack",
+                "label": "content.games.category.blackjack"
+              },
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/baccarat.svg",
+                "link": "/casino/baccarat",
+                "label": "content.games.category.baccarat"
+              }
+            ],
+            [
+              {
+                "icon": "/minio/navigation-menu/providers.svg",
+                "type": "providers",
+                "label": "casinogames.provider.title"
+              },
+              {
+                "icon": "/minio/navigation-menu/themes.svg",
+                "type": "themes",
+                "label": "casinogames.collections.search.title"
+              }
+            ]
+          ]
+        },
+        {
+          "icon": "/minio/navigation-menu/live-sport.svg",
+          "type": "live-sport",
+          "link": "/live/all",
+          "label": "navigation-menu.live-sport",
+          "localStorageStateKey": "navigation-menu-live-sport-dropdown-state"
+        },
+        {
+          "icon": "/minio/navigation-menu/sport.svg",
+          "type": "sport",
+          "link": "/sports/sport/soccer",
+          "label": "sportsbook.header.navigation.sport",
+          "localStorageStateKey": "navigation-menu-sport-dropdown-state"
+        },
+        {
+          "icon": "/minio/navigation-menu/promotions.svg",
+          "link": "/promos/promotions/all",
+          "type": "link",
+          "label": "web.promotions.navigation-menu.title"
+        },
+        {
+          "icon": "/minio/navigation-menu/tournaments.svg",
+          "link": "/promos/tournaments/all",
+          "type": "link",
+          "label": "web.tournaments.navigation-menu.title"
+        },
+        {
+          "icon": "/minio/navigation-menu/live-support.svg",
+          "type": "live-support",
+          "label": "casinogames.livesupport.title"
+        },
+        {
+          "icon": "/minio/navigation-menu/blog.svg",
+          "link": "/blog",
+          "type": "link",
+          "label": "blog.navigation-menu.title"
+        },
+        {
+          "icon": "/minio/navigation-menu/language.svg",
+          "type": "language"
+        }
+      ],
+      "desktop": [
+        {
+          "icon": "/minio/navigation-menu/search.svg",
+          "type": "search",
+          "label": "casinogames.search.button.title"
+        },
+        {
+          "id": "casino",
+          "icon": "/minio/navigation-menu/casino.svg",
+          "type": "dropdown",
+          "link": "/casino",
+          "label": "header.navigation.casino",
+          "localStorageStateKey": "navigation-menu-casino-dropdown-state",
+          "items": [
+            [
+              {
+                "icon": "/minio/navigation-menu/favorites.svg",
+                "link": "/casino/favorite",
+                "type": "link",
+                "label": "games.favorite",
+                "isHiddenForUnauthorized": true
+              },
+              {
+                "icon": "/minio/navigation-menu/recently-played.svg",
+                "link": "/casino/recentlyPlayed",
+                "type": "link",
+                "label": "content.games.category.recentlyplayed",
+                "isHiddenForUnauthorized": true
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/new-games.svg",
+                "link": "/casino/newgames",
+                "label": "content.games.category.newgames"
+              },
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/top-slots.svg",
+                "link": "/casino/topslots",
+                "label": "content.games.category.topslots"
+              },
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/crash.svg",
+                "link": "/casino/crash",
+                "label": "content.games.category.crashgames"
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/live-casino.svg",
+                "link": "/casino/livecasino",
+                "label": "content.games.category.livecasino"
+              },
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/roulette.svg",
+                "link": "/casino/roulette",
+                "label": "content.games.category.roulette"
+              },
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/blackjack.svg",
+                "link": "/casino/blackjack",
+                "label": "content.games.category.blackjack"
+              },
+              {
+                "type": "link",
+                "icon": "/minio/navigation-menu/baccarat.svg",
+                "link": "/casino/baccarat",
+                "label": "content.games.category.baccarat"
+              }
+            ],
+            [
+              {
+                "icon": "/minio/navigation-menu/providers.svg",
+                "type": "providers",
+                "label": "casinogames.provider.title"
+              },
+              {
+                "icon": "/minio/navigation-menu/themes.svg",
+                "type": "themes",
+                "label": "casinogames.collections.search.title"
+              }
+            ]
+          ]
+        },
+        {
+          "icon": "/minio/navigation-menu/live-sport.svg",
+          "type": "live-sport",
+          "link": "/live/all",
+          "label": "navigation-menu.live-sport",
+          "localStorageStateKey": "navigation-menu-live-sport-dropdown-state"
+        },
+        {
+          "icon": "/minio/navigation-menu/sport.svg",
+          "type": "sport",
+          "link": "/sports/sport/soccer",
+          "label": "sportsbook.header.navigation.sport",
+          "localStorageStateKey": "navigation-menu-sport-dropdown-state"
+        },
+        {
+          "type": "group",
+          "items": [
+            [
+              {
+                "icon": "/minio/navigation-menu/bonus-wheel.svg",
+                "type": "bonus-wheel",
+                "label": "web.wheel.menu.title",
+                "isIconActive": true
+              }
+            ],
+            [
+              {
+                "icon": "/minio/navigation-menu/activities.svg",
+                "type": "activities",
+                "label": "web.smartico.menu.title",
+                "isIconActive": true
+              }
+            ],
+            [
+              {
+                "icon": "/minio/navigation-menu/promotions.svg",
+                "link": "/promos/promotions/all",
+                "type": "link",
+                "label": "web.promotions.navigation-menu.title"
+              }
+            ],
+            [
+              {
+                "icon": "/minio/navigation-menu/tournaments.svg",
+                "link": "/promos/tournaments/all",
+                "type": "link",
+                "label": "web.tournaments.navigation-menu.title"
+              }
+            ]
+          ]
+        },
+        {
+          "icon": "/minio/navigation-menu/blog.svg",
+          "link": "/blog",
+          "type": "link",
+          "label": "blog.navigation-menu.title"
+        },
+        {
+          "icon": "/minio/navigation-menu/live-support.svg",
+          "type": "live-support",
+          "label": "casinogames.livesupport.title"
+        },
+        {
+          "icon": "/minio/navigation-menu/language.svg",
+          "type": "language"
+        }
+      ]
+    },
+    "wheelOfFortune": {
+      "enabled": true,
+      "settings": [
+        {
+          "id": "1",
+          "type": "ads",
+          "value": "6"
+        },
+        {
+          "id": "2",
+          "type": "ads",
+          "value": "6"
+        },
+        {
+          "id": "3",
+          "type": "ads",
+          "value": "6"
+        },
+        {
+          "id": "4",
+          "type": "ads",
+          "value": "6"
+        },
+        {
+          "id": "5",
+          "type": "ads",
+          "value": "6"
+        },
+        {
+          "id": "6",
+          "type": "empty",
+          "value": ""
+        },
+        {
+          "id": "7",
+          "type": "empty",
+          "value": ""
+        },
+        {
+          "id": "8",
+          "type": "empty",
+          "value": ""
+        }
+      ]
+    }
+  },
+  "siteConfig": {
+    "_id": "5f89a6520fedf2002f767dfb",
+    "cashdesks": {
+      "desktop": -160,
+      "mobile": -160
+    },
+    "countries": [],
+    "expirationTime": 30,
+    "languages": ["en", "pt", "es", "hi", "fr", "de"],
+    "currencies": ["USD"],
+    "timeZone": "",
+    "useBrowserLanguage": true,
+    "siteName": "Claps",
+    "socketUrl": "/socket",
+    "bulletUrl": "/bullet",
+    "defaultLanguage": "en",
+    "googleAnalyticsUrl": "/analytics",
+    "siteLogo": "/minio/logos/Vector.svg",
+    "androidLink": "",
+    "favicon": "/favicon.png",
+    "iosLink": "",
+    "partnerId": 30202,
+    "rootDomain": "https://claps.bet",
+    "affiliateLink": [
+      {
+        "_id": "60784f932041c4e62ec17a90",
+        "parameter": "Btag",
+        "cookieName": "b_tag"
+      },
+      {
+        "_id": "60784f932041c43179c17a91",
+        "parameter": "b_tag",
+        "cookieName": "b_tag"
+      },
+      {
+        "_id": "618147b99e23022c9fb0517a",
+        "parameter": "type_r",
+        "cookieName": "type_r"
+      }
+    ],
+    "defaultCountry": null,
+    "logoSmall": "/minio/logos/Vector.svg",
+    "logoSmallScreenSize": 485,
+    "support404page": true,
+    "mobileAppScheme": "",
+    "logoSmallSecondary": "",
+    "siteLogoSecondary": "",
+    "defaultJackpotCurrency": "USD",
+    "prerenderLang": "en",
+    "imagesOptimisation": [],
+    "locales": [
+      {
+        "lang": "en",
+        "locales": ["en"]
+      }
+    ]
+  },
+  "sports": {
+    "betslip": {
+      "showPredefinedAmounts": true,
+      "defaultPredefinedAmounts": [],
+      "isEditableDefaultPredefinedAmounts": false,
+      "isShowCategoryName": false,
+      "isShowTournamentName": false,
+      "shouldCalculateCoef": true,
+      "isConvertOutcomeName": false,
+      "isShowEventGroup": false,
+      "winAmountCalcType": "clean",
+      "presetBetAmountType": "replace",
+      "hasSystemTypes": true,
+      "isShowBetterOddsButton": false,
+      "isNullifyStoreAmount": true,
+      "shouldClearSuccessCoupon": false,
+      "showOneClickBet": true,
+      "isAuthenticationRequired": true,
+      "isNewPresetCoefs": false,
+      "fastBetAmounts": [],
+      "isShowPossibleBets": false,
+      "isShowRetainButton": false,
+      "isBlockedUnverified": false,
+      "isBlockedShortRegister": false,
+      "multiBetslipCount": null,
+      "isShowOneClickBetLayout": true
+    },
+    "mybets": {
+      "enableCashout": true,
+      "isShowCategoryName": true,
+      "isShowTournamentName": true,
+      "isShowOddsType": false,
+      "isConvertOutcomeName": false,
+      "presetBetAmountType": "replace"
+    },
+    "additionalBetslipSettings": {
+      "tabs": ["betslip", "mybets", "multiple-of-the-day"],
+      "defaultTabIndex": 0,
+      "privateTabs": ["mybets"],
+      "footerComponents": []
+    }
+  },
+  "responsibleGambling": {
+    "sessionNoticeDuration": null,
+    "isRealityCheck": true,
+    "isShowReport": true
+  },
+  "bonuses": {
+    "isPrewagerEnabled": false
+  },
+  "virtualSports": {
+    "providers": []
+  },
+  "payments": {
+    "isDepositUnverified": false,
+    "isDepositNeedVerifiedDocuments": true,
+    "isWithdrawUnverified": false,
+    "depositAdditionalMessage": "deposit",
+    "withdrawAdditionalMessage": "withdraw",
+    "supportServiceEmail": "support@claps.com"
+  },
+  "supportSettings": {
+    "isFixedChatButton": true,
+    "liveChat": {
+      "license": "19198207"
+    },
+    "mobileSupportPages": [
+      {
+        "query": {
+          "page-in-modal": "/short-register-modal/"
+        }
+      },
+      {
+        "query": {
+          "page-in-modal": "/forgot-password-modal"
+        }
+      },
+      {
+        "query": {
+          "page-in-modal": "/login-modal/"
+        }
+      },
+      {
+        "query": {
+          "page-in-modal": "/deposit-modal/"
+        }
+      }
+    ]
+  },
+  "routesAsModalOnly": [
+    "/login-modal",
+    "/short-register-modal",
+    "/forgot-password-modal",
+    "/deposit-modal"
+  ],
+  "generalRoutes": {
+    "helpCenter": "/help-center",
+    "instantGames": "/instant-games",
+    "promotions": "/promos",
+    "promotion": "/promos/promo",
+    "casinoTestProvider": "/casino-test-for-auditors",
+    "tournament": "/promos/tournament",
+    "bonus": "/promos/bonus",
+    "deposit": "/deposit-modal",
+    "wallets": "/deposit-modal",
+    "withdraw": "/deposit-modal/?tab=withdraw",
+    "bonusRiskFree": "/promos/promo/freeriskbet",
+    "home": "/",
+    "lobby": "/",
+    "login": "/login-modal",
+    "loginPage": "/login",
+    "register": "/short-register-modal",
+    "registerPage": "/short-register",
+    "games": "/casino",
+    "casinoLive": "/live-casino",
+    "casinoLaunchRedirect": "/launch-redirect",
+    "casinoLaunch": "/casino/launch",
+    "casinoFavorite": "/casino/favorite",
+    "casinoRecentlyPlayed": "/casino/recentlyPlayed",
+    "gamePreview": "/show-game",
+    "gameLauncher": "/launch",
+    "gamesSearch": "/search",
+    "accountVerification": "/personal-office/profile/account-verification",
+    "loadDocumentsSuccess": "/kycaid/success",
+    "verificationDocumentsSuccess": "/kycaid/success",
+    "verificationDocumentsFailure": "/kycaid/error",
+    "profilePage": "/personal-office/profile/data",
+    "privacyPolicy": "/privacy-policy",
+    "termsAndConditions": "/terms-and-conditions",
+    "sportBetsHistory": "/personal-office/bets/sport",
+    "betDetails": "/personal-office/bets/details",
+    "casinoDetails": "/personal-office/bets/casino/details",
+    "forgotPassword": "/forgot-password-modal",
+    "forgotPasswordPage": "/forgot-password",
+    "messagePreview": "/personal-office/messages/view",
+    "messages": "/personal-office/messages",
+    "successfulDeposit": "/successful-deposit",
+    "unsuccessfulDeposit": "/unsuccessful-deposit",
+    "changePhoneNumber": "/personal-office/profile/change-phone",
+    "responsibleGambling": "/personal-office/responsible-gambling",
+    "selfExclusion": "/personal-office/responsible-gambling/self-exclusion",
+    "realityCheck": "/personal-office/responsible-gambling/reality-check",
+    "limits": "/personal-office/responsible-gambling/limits",
+    "kycaidVerification": "/personal-office/kycaid-verification",
+    "responsibleGaming": "/responsible-gambling",
+    "depositResult": "/personal-office/balance/deposit/result",
+    "withdrawResult": "/personal-office/balance/withdraw/result",
+    "casinoBonusList": "/personal-office/bonuses/all",
+    "casinoBonusHistory": "/personal-office/bonuses/all/history",
+    "casinoBonusDetails": "/personal-office/bonuses/casino/details",
+    "riskFreeBonusList": "/personal-office/bonuses/all",
+    "riskFreeBonusHistory": "/personal-office/bonuses/all/history",
+    "riskFreeBonusDetails": "/personal-office/bonuses/riskfree/details",
+    "fundsBonusList": "/personal-office/bonuses/all",
+    "fundsBonusHistory": "/personal-office/bonuses/all/history",
+    "fundsBonusDetails": "/personal-office/bonuses/realmoney/details",
+    "bsBonusDetails": "/personal-office/bonuses/bs/details",
+    "promoCode": "/personal-office/bonuses/promocode",
+    "bonusesV2All": "/personal-office/bonuses/all",
+    "bonusesV2AllHistory": "/personal-office/bonuses/all/history",
+    "bonusWithdrawConfirm": "/personal-office/balance/withdraw/confirm",
+    "unsubscribe": "/unsubscribe",
+    "page404": "/404",
+    "confirmEmail": "/confirm_email",
+    "preMatchLobby": "/sports",
+    "preMatchSport": "/sports/sport",
+    "preMatchCategory": "/sports/category",
+    "preMatchTournament": "/sports/tournament",
+    "preMatchEvent": "/sports/event",
+    "topEvents": "/sports/top",
+    "multipleDay": "/sports/multiple-day",
+    "preMatchFavorites": "/sports/favorites",
+    "preMatchFilter": "/sports/filter",
+    "sportSearch": "/sports/search",
+    "cyberSportCategory": "/e-sports",
+    "cyberSport": "/e-sports/all",
+    "cyberSportTournament": "/e-sports/tournament",
+    "cyberSportFavorites": "/e-sports/favorites",
+    "results": "/results",
+    "liveSport": "/live",
+    "liveSportAll": "/live/all",
+    "liveEvent": "/live/event",
+    "liveFavorites": "/live/favorites",
+    "liveCalendar": "/live/calendar",
+    "offerAgreement": "/terms-of-use",
+    "settings": "/settings",
+    "blog": "/blog"
+  },
+  "cookieNotification": {
+    "snippetId": null
+  },
+  "mobileAppBanner": {
+    "showMobileAppBanner": true,
+    "showOn": "all",
+    "slides": [
+      {
+        "id": "dedc75fd-fb97-4235-af21-592d5d2c7487",
+        "name": "install",
+        "buttonType": "install",
+        "repeatPeriod": "hrs24",
+        "showOn": "listOfPages",
+        "logo": "/minio/logos/logoAppBanner.svg",
+        "firstTextTranslationKey": "mobileappbanner.titlefirst_ua13",
+        "secondTextTranslationKey": "mobileappbanner.titlesecond_ua13",
+        "buttonTranslationKey": "mobileappbanner.installbutton",
+        "userSegments": [],
+        "pageUrls": [
+          {
+            "url": "/banner"
+          },
+          {
+            "url": "/promos/promotions/all"
+          },
+          {
+            "url": "/casino"
+          },
+          {
+            "url": "/"
+          },
+          {
+            "url": "/live-casino"
+          },
+          {
+            "url": "/instant-games"
+          }
+        ]
+      }
+    ]
+  },
+  "userMenu": [
+    {
+      "title": "profile",
+      "link": "/personal-office/profile/data",
+      "icon": "icons/user_menu/profile_desktop",
+      "_id": "6645f36e8b8c441e06b8d1df"
+    },
+    {
+      "title": "balance",
+      "link": "/deposit-modal",
+      "icon": "icons/user_menu/balance",
+      "_id": "6645f36e8b8c441e06b8d1e0"
+    },
+    {
+      "title": "bonuses",
+      "link": "/personal-office/bonuses/all",
+      "icon": "icons/user_menu/bonuses",
+      "countable": false,
+      "counterName": "accountingAndOtherBonusesCount",
+      "_id": "6645f36e8b8c441e06b8d1e1"
+    },
+    {
+      "title": "bets",
+      "link": "/personal-office/bets/casino",
+      "icon": "icons/user_menu/bets",
+      "_id": "6645f36e8b8c441e06b8d1e2"
+    },
+    {
+      "title": "messages",
+      "link": "/personal-office/messages",
+      "icon": "icons/user_menu/messages",
+      "countable": true,
+      "counterName": "messagesCount",
+      "_id": "6645f36e8b8c441e06b8d1e3"
+    },
+    {
+      "title": "responsibleGambling",
+      "link": "/personal-office/responsible-gambling",
+      "icon": "icons/user_menu/responsible",
+      "_id": "6645f36e8b8c441e06b8d1e4"
+    }
+  ],
+  "userSegments": [
+    {
+      "techFields": {
+        "showForLanguages": "allLanguages",
+        "showForCountries": "allCountries",
+        "segmentName": "user"
+      },
+      "userGroup": "user"
+    },
+    {
+      "techFields": {
+        "showForLanguages": "allLanguages",
+        "showForCountries": "allCountries",
+        "segmentName": "guest"
+      },
+      "userGroup": "guest"
+    },
+    {
+      "techFields": {
+        "showForLanguages": "allLanguages",
+        "showForCountries": "allCountries",
+        "segmentName": "logged-out"
+      },
+      "userGroup": "logged-out"
+    }
+  ],
+  "gameTypes": [
+    {
+      "type": "rec_volatility_high",
+      "_id": "64de1cd18c8718d18ee9bb0d"
+    },
+    {
+      "type": "rec_instant_games",
+      "_id": "64de1cd18c8718d18ee9bb0e"
+    },
+    {
+      "type": "rec_buy_bonus",
+      "_id": "64de1cd18c8718d18ee9bb0f"
+    },
+    {
+      "type": "rec_roulette_game",
+      "_id": "64de1cd18c8718d18ee9bb10"
+    },
+    {
+      "type": "rec_megaways",
+      "_id": "64de1cd18c8718d18ee9bb11"
+    },
+    {
+      "type": "rec_table_game",
+      "_id": "64de1cd18c8718d18ee9bb12"
+    }
+  ],
+  "menuTags": [
+    {
+      "tagId": "tournamentsLive",
+      "tagBackground": "#fff",
+      "_id": "65f40723ef3559d911cc3130"
+    },
+    {
+      "tagId": "promotionsGift",
+      "tagBackground": "#fff",
+      "_id": "6655e5fa8b8c441e06bb371e"
+    }
+  ],
+  "promoTags": [
+    {
+      "tagId": "special",
+      "tagBackground": "#7e38f5",
+      "_id": "65a006815b8e58b39d763214"
+    },
+    {
+      "tagId": "network",
+      "tagBackground": "#7e38f5",
+      "_id": "65a006815b8e58b39d763215"
+    },
+    {
+      "tagId": "casino",
+      "tagBackground": "#FF8833",
+      "_id": "65a7c4115b8e58b39d7727a7"
+    },
+    {
+      "tagId": "local",
+      "tagBackground": "#FF8833",
+      "_id": "65e83d24ef3559d911caa376"
+    }
+  ],
+  "geoLocationLanguages": [],
+  "mobileNavigation": {
+    "mobileMenu": "navmenu",
+    "highlightOnPages": [],
+    "showEmail": false,
+    "showBonusWagering": true,
+    "navMenu": [
+      {
+        "image": "/minio/navigationmenu/navmenu/menu.svg",
+        "imageActive": "/minio/navigationmenu/navmenu/menu-active.svg",
+        "title": "content.navmenu.menu",
+        "action": "nav-menu",
+        "highlightOnPages": []
+      },
+      {
+        "image": "/minio/navigationmenu/navmenu/sport.svg",
+        "imageActive": "/minio/navigationmenu/navmenu/sport-active.svg",
+        "title": "content.navmenu.sport",
+        "action": "/sports/",
+        "highlightOnPages": [
+          "/sports/",
+          "/sports/:tag",
+          "/sports/sport/:tag",
+          "/sports/category/:tag/:tag",
+          "/sports/event/:tag/:tag",
+          "/sports/redirect/bet/:tag",
+          "/sports/tournament/:tag/:tag",
+          "/sports/filter/:tag"
+        ]
+      },
+      {
+        "image": "/minio/navigationmenu/navmenu/casino.svg",
+        "imageActive": "/minio/navigationmenu/navmenu/casino-active.svg",
+        "title": "content.navmenu.casino",
+        "action": "/casino",
+        "highlightOnPages": [
+          "/casino",
+          "/casino/:tag/all/",
+          "/casino/show-game/:tag/:tag",
+          "/games/lobby/:tag",
+          "/casino/:tag/:tag",
+          "/casino/:tag"
+        ]
+      },
+      {
+        "image": "/minio/navigationmenu/navmenu/promotion.svg",
+        "imageActive": "/minio/navigationmenu/navmenu/promotion-active.svg",
+        "title": "content.navmenu.promos",
+        "action": "/promos/",
+        "highlightOnPages": [
+          "/promos/promotions/:tag",
+          "/promos/bonuses/:tag",
+          "/promos/promo/:tag",
+          "/promos/tournaments/:tag",
+          "/promos/tournament/:tag"
+        ]
+      }
+    ],
+    "mobileUserMenu": [
+      {
+        "title": "content.usermenu.deposits",
+        "action": "/personal-office/deposit/fiat",
+        "image": "/minio/navigationmenu/profilemenu/deposits.svg",
+        "imageDark": "/minio/navigationmenu/profilemenu/deposits.svg",
+        "countable": false,
+        "wide": false,
+        "userSegments": ["user"],
+        "bottomPopupItems": []
+      },
+      {
+        "title": "content.usermenu.withdrawals",
+        "action": "/personal-office/withdraw/fiat",
+        "image": "/minio/navigationmenu/profilemenu/withdrawals.svg",
+        "imageDark": "/minio/navigationmenu/profilemenu/withdrawals.svg",
+        "countable": false,
+        "wide": false,
+        "userSegments": ["user"],
+        "bottomPopupItems": []
+      },
+      {
+        "title": "content.usermenu.transactionshistory",
+        "action": "/personal-office/transactions-history",
+        "image": "/minio/navigationmenu/profilemenu/transactions-history.svg",
+        "imageDark": "/minio/navigationmenu/profilemenu/transactions-history.svg",
+        "countable": false,
+        "wide": false,
+        "userSegments": ["user"],
+        "bottomPopupItems": []
+      },
+      {
+        "title": "content.usermenu.profile",
+        "action": "/personal-office/profile/data",
+        "image": "/minio/navigationmenu/profilemenu/user.svg",
+        "imageDark": "/minio/navigationmenu/profilemenu/user.svg",
+        "countable": false,
+        "wide": false,
+        "userSegments": ["user"],
+        "bottomPopupItems": []
+      },
+      {
+        "title": "content.usermenu.bonuses",
+        "action": "/personal-office/bonuses/all/",
+        "image": "/minio/navigationmenu/profilemenu/bonus.svg",
+        "imageDark": "/minio/navigationmenu/profilemenu/bonus.svg",
+        "countable": true,
+        "counterName": "accountingAndOtherBonusesCount",
+        "wide": false,
+        "userSegments": ["user"],
+        "bottomPopupItems": []
+      },
+      {
+        "title": "content.usermenu.mybets",
+        "action": "/personal-office/bets/casino/",
+        "image": "/minio/navigationmenu/profilemenu/bets.svg",
+        "imageDark": "/minio/navigationmenu/profilemenu/bets.svg",
+        "countable": false,
+        "wide": false,
+        "userSegments": ["user"],
+        "bottomPopupItems": []
+      },
+      {
+        "title": "content.usermenu.messages",
+        "action": "/personal-office/messages",
+        "image": "/minio/navigationmenu/profilemenu/messages.svg",
+        "imageDark": "/minio/navigationmenu/profilemenu/messages.svg",
+        "countable": true,
+        "counterName": "messagesCount",
+        "wide": false,
+        "userSegments": ["user"],
+        "bottomPopupItems": []
+      },
+      {
+        "title": "content.usermenu.settings",
+        "action": "/settings",
+        "image": "/minio/navigationmenu/profilemenu/settings.svg",
+        "imageDark": "/minio/navigationmenu/profilemenu/settings.svg",
+        "countable": false,
+        "wide": false,
+        "userSegments": [],
+        "bottomPopupItems": []
+      },
+      {
+        "title": "content.usermenu.support",
+        "action": "openChat",
+        "image": "/minio/navigationmenu/profilemenu/support24-7.svg",
+        "imageDark": "/minio/navigationmenu/profilemenu/support24-7.svg",
+        "countable": false,
+        "wide": false,
+        "userSegments": [],
+        "bottomPopupItems": []
+      },
+      {
+        "title": "content.usermenu.logout",
+        "action": "logout",
+        "image": "/minio/navigationmenu/profilemenu/logout.svg",
+        "imageDark": "/minio/navigationmenu/profilemenu/logout.svg",
+        "countable": false,
+        "wide": false,
+        "userSegments": ["user"],
+        "bottomPopupItems": []
+      }
+    ],
+    "menuItemImage": "/minio/navigationmenu/navmenu/user.svg",
+    "menuItemImageActive": "/minio/navigationmenu/navmenu/user-active.svg",
+    "menuItemTitle": "content.navmenu.account",
+    "menuItemImageOpen": "/minio/navigationmenu/navmenu/user-active.svg"
+  },
+  "footer": {
+    "components": [
+      ["56113492-9c22-44a2-88af-d6a565d13b17"],
+      [
+        "f87ab55c-4fb5-44e1-b0d6-a2c3d78d29ed",
+        "086758c8-0aaf-4b29-9dba-ca872c7bf557"
+      ],
+      [
+        "3a0a0d07-88f5-4c9c-9d02-7f557803ed9f",
+        "77134ba4-f992-4e58-9428-222747fc5aa9"
+      ],
+      [
+        "aaa9c3a1-721f-42d6-bdca-90a434b6f43a",
+        "9e53e363-7587-4cf2-949d-589a67d54a31"
+      ]
+    ]
+  },
+  "header": {
+    "guestMode": [
+      ["ac535410-2d39-448f-9292-e990b2af6c50"],
+      ["b82da8f2-93c9-4823-94dc-741ef6eb68e12"],
+      [
+        "3e25f1a0-50df-4ffc-b8ab-ecd65f572039",
+        "92974f3c-8f29-4b88-942b-7d39715099c6"
+      ]
+    ],
+    "userMode": [
+      ["ac535410-2d39-448f-9292-e990b2af6c50"],
+      ["b82da8f2-93c9-4823-94dc-741ef6eb68e12"],
+      [
+        "f8ccacf7-55fa-400b-bd21-728b147cd840",
+        "0da5b806-e70d-4ab3-a815-687088f29394",
+        "4838835c-702f-4a01-95bf-0c20c3e37edc",
+        "notificationCenter1"
+      ]
+    ]
+  },
+  "components": {
+    "notificationCenter1": {
+      "id": "notificationCenter1",
+      "type": "notificationCenter"
+    },
+    "ac535410-2d39-448f-9292-e990b2af6c50": {
+      "target": ["footer", "header"],
+      "category": "General",
+      "title": "Logo",
+      "type": "logo",
+      "config": {},
+      "id": "ac535410-2d39-448f-9292-e990b2af6c50"
+    },
+    "b82da8f2-93c9-4823-94dc-741ef6eb68e12": {
+      "target": ["header"],
+      "category": "General",
+      "title": "Navigation",
+      "config": {
+        "items": [
+          {
+            "link": "/casino",
+            "title": "header.navigation.casino",
+            "id": "6f69680e-81dc-4ed1-abb7-76563143fe43",
+            "logoUrl": null,
+            "tag": "casino",
+            "userSegments": []
+          },
+          {
+            "id": "3cebeecd-06ec-4144-bcbb-156c7e0efad1",
+            "link": "/promos",
+            "title": "header.navigation.promos",
+            "userSegments": [],
+            "tag": "promo"
+          }
+        ]
+      },
+      "type": "navigation",
+      "id": "b82da8f2-93c9-4823-94dc-741ef6eb68e12"
+    },
+    "f8ccacf7-55fa-400b-bd21-728b147cd840": {
+      "target": ["header"],
+      "category": "General",
+      "title": "Deposit Button",
+      "config": {},
+      "type": "depositButton",
+      "users": ["user"],
+      "id": "f8ccacf7-55fa-400b-bd21-728b147cd840"
+    },
+    "0da5b806-e70d-4ab3-a815-687088f29394": {
+      "target": ["page", "header"],
+      "category": "General",
+      "config": {
+        "nameType": "none",
+        "userIconName": "user",
+        "userIconVipName": "vipUserIcon",
+        "view": "none",
+        "direction": "column",
+        "showBalance": true,
+        "showDepositButton": false,
+        "showSupportLink": false,
+        "showIcons": true
+      },
+      "title": "Custom",
+      "type": "userBlock",
+      "id": "0da5b806-e70d-4ab3-a815-687088f29394"
+    },
+    "682716e9-ae7a-4fe9-8236-533271d3fdf3": {
+      "target": ["footer", "header"],
+      "category": "General",
+      "title": "Logo",
+      "type": "logo",
+      "config": {},
+      "id": "682716e9-ae7a-4fe9-8236-533271d3fdf3"
+    },
+    "3e25f1a0-50df-4ffc-b8ab-ecd65f572039": {
+      "target": ["header"],
+      "category": "General",
+      "title": "Login Button",
+      "config": {},
+      "type": "loginButton",
+      "users": ["guest"],
+      "id": "3e25f1a0-50df-4ffc-b8ab-ecd65f572039"
+    },
+    "92974f3c-8f29-4b88-942b-7d39715099c6": {
+      "target": ["header"],
+      "category": "General",
+      "title": "Registration Button",
+      "config": {},
+      "type": "registerButton",
+      "users": ["guest"],
+      "id": "92974f3c-8f29-4b88-942b-7d39715099c6"
+    },
+    "4838835c-702f-4a01-95bf-0c20c3e37edc": {
+      "target": ["footer", "header"],
+      "category": "General",
+      "title": "Language",
+      "type": "language",
+      "config": {
+        "showFlagIcons": true
+      },
+      "id": "4838835c-702f-4a01-95bf-0c20c3e37edc"
+    },
+    "f87ab55c-4fb5-44e1-b0d6-a2c3d78d29ed": {
+      "_id": "64db846f402ee72af385e980",
+      "category": "General",
+      "title": "Footer Menu",
+      "type": "footer-menu",
+      "target": ["footer"],
+      "id": "f87ab55c-4fb5-44e1-b0d6-a2c3d78d29ed",
+      "config": {
+        "items": [
+          {
+            "id": "52572643-36d7-4ad9-984e-5b3338fe8d3c",
+            "items": [
+              {
+                "id": "e961c36b-b894-4e1b-b15f-84b8278f8408",
+                "link": "/about-us",
+                "title": "footer.navigation.aboutUs"
+              },
+              {
+                "id": "13796c62-96d2-4ad2-8508-9e6688f9cb30",
+                "link": "/offer_agreement",
+                "title": "footer.navigation.offer.agreement"
+              }
+            ],
+            "link": "",
+            "title": "footer.navigation.aboutUs"
+          },
+          {
+            "items": [
+              {
+                "id": "854482d6-6151-4fcf-a49f-e6a89f006b89",
+                "link": "/casino/",
+                "title": "footer.navigation.casino"
+              },
+              {
+                "id": "f0ddf710-71f4-4816-9416-749c740f9bd6",
+                "link": "/live-casino/",
+                "title": "footer.navigation.casinolive"
+              },
+              {
+                "id": "7c3d6c8b-1e40-474c-8ea8-0bc949d08fdf",
+                "link": "/casino/slots/",
+                "title": "footer.navigation.slots"
+              },
+              {
+                "id": "1389f4cb-689c-40c4-afee-c7ed615b1350",
+                "link": "/live-casino/blackjack/",
+                "title": "footer.navigation.casino.tablegames"
+              },
+              {
+                "id": "1788f035-90e5-4525-89a9-a81accd1f917",
+                "link": "/promos",
+                "title": "header.navigation.promos"
+              },
+              {
+                "id": "6e0562c9-60dd-4631-8600-7b06ef21f4d5",
+                "link": "/casino/roulettes/",
+                "title": "footer.navigation.ruletka"
+              }
+            ],
+            "id": "5597268b-b018-4b79-a387-17a05b77a5eb",
+            "title": "footer.navigation.sections"
+          },
+          {
+            "items": [
+              {
+                "id": "4273f8b7-c9dd-49bd-8509-c32a4302218b",
+                "link": "/faq",
+                "title": "footer.navigation.faq"
+              },
+              {
+                "id": "d2ca4fde-c3af-425f-8755-06d8b6a21711",
+                "link": "/deposits",
+                "title": "footer.navigation.withdrawal"
+              }
+            ],
+            "id": "582ff308-3f27-4f86-9f1d-071e73991154",
+            "title": "footer.navigation.help"
+          },
+          {
+            "items": [
+              {
+                "id": "39dda483-bcc5-4972-9b0e-b34649913a92",
+                "link": "/rules",
+                "title": "footer.navigation.organizerrules"
+              },
+              {
+                "id": "1a7f2b3e-0453-4270-9499-dd9e930bef36",
+                "link": "/license",
+                "title": "footer.navigation.license"
+              },
+              {
+                "id": "66a5d28e-e43c-42e7-9ae5-5aff1ce00778",
+                "link": "/privacy_policy",
+                "title": "footer.navigation.privacypolicy"
+              },
+              {
+                "id": "f6a74775-c1cb-4156-9495-56356c574bb1",
+                "link": "/responsible-gambling",
+                "title": "footer.navigation.responsiblegaming"
+              },
+              {
+                "id": "dbe1cb82-ac7f-4826-acac-ccc9f4a41aad",
+                "title": "footer.navigation.bonus_policy",
+                "link": "/bonus_policy"
+              }
+            ],
+            "id": "4fda6ae4-435a-46e4-9438-2ba8c9fd0102",
+            "title": "footer.navigation.rules"
+          }
+        ]
+      }
+    },
+    "3a0a0d07-88f5-4c9c-9d02-7f557803ed9f": {
+      "_id": "64db846f402ee72af385e97c",
+      "category": "General",
+      "title": "HTML Snippet",
+      "type": "html-snippet",
+      "target": ["page", "footer"],
+      "config": {
+        "id": "FOOTER_PROVIDERS",
+        "title": ""
+      },
+      "id": "3a0a0d07-88f5-4c9c-9d02-7f557803ed9f"
+    },
+    "086758c8-0aaf-4b29-9dba-ca872c7bf557": {
+      "_id": "64db846f402ee72af385e97c",
+      "category": "General",
+      "title": "HTML Snippet",
+      "type": "html-snippet",
+      "target": ["page", "footer"],
+      "config": {
+        "id": "FOOTER_RIGHT_NAV",
+        "title": ""
+      },
+      "id": "086758c8-0aaf-4b29-9dba-ca872c7bf557"
+    },
+    "aaa9c3a1-721f-42d6-bdca-90a434b6f43a": {
+      "_id": "64db846f402ee72af385e97c",
+      "category": "General",
+      "title": "HTML Snippet",
+      "type": "html-snippet",
+      "target": ["page", "footer"],
+      "config": {
+        "id": "FOOTER_INFO",
+        "title": ""
+      },
+      "id": "aaa9c3a1-721f-42d6-bdca-90a434b6f43a"
+    },
+    "9e53e363-7587-4cf2-949d-589a67d54a31": {
+      "_id": "64db846f402ee72af385e97c",
+      "category": "General",
+      "title": "HTML Snippet",
+      "type": "html-snippet",
+      "target": ["page", "footer"],
+      "config": {
+        "id": "footer-app-icon-default",
+        "title": ""
+      },
+      "id": "9e53e363-7587-4cf2-949d-589a67d54a31"
+    },
+    "77134ba4-f992-4e58-9428-222747fc5aa9": {
+      "_id": "65311f071026b5ff3bbc61fa",
+      "category": "General",
+      "title": "Footer Clock",
+      "target": ["footer"],
+      "config": {},
+      "type": "footer-clock",
+      "id": "77134ba4-f992-4e58-9428-222747fc5aa9"
+    },
+    "56113492-9c22-44a2-88af-d6a565d13b17": {
+      "_id": "64db846f402ee72af385ea3b",
+      "category": "General",
+      "config": {
+        "customButton": "/minio/footer/customTop.svg"
+      },
+      "target": ["nativeScreen", "page", "header", "footer"],
+      "title": "Custom",
+      "type": "back-to-top",
+      "id": "56113492-9c22-44a2-88af-d6a565d13b17"
+    }
+  },
+  "footerMobile": {
+    "components": [
+      ["3bdbf724-2572-4413-94b9-adc061d2ac5f"],
+      ["019ce0b1-7ad2-47d1-84c8-860c5ce234e1"],
+      ["cfd0ec34-d91f-4fe7-b8bd-ecf4a2da9601"],
+      ["a294c5e2-1e33-48f7-849d-d8ad8307416c"],
+      [
+        "45e230c8-fd32-4724-9ee1-839e3fedda72",
+        "c11fb614-0620-4d72-ad90-2a1f776d653c"
+      ],
+      [
+        "34232c0d-bfa2-44d8-9d57-76fbcb0876d2",
+        "f96547c0-7f01-4344-bdb7-c23c7d32fc2e"
+      ]
+    ]
+  },
+  "componentsMobile": {
+    "f3218de3-6ff3-4356-be59-459cd64e0c1d": {
+      "_id": "64db846f402ee72af385ea3b",
+      "category": "General",
+      "config": {
+        "mainMenuItems": {
+          "sports": {
+            "title": "burgerMenu.sports.title",
+            "link": "/sports",
+            "isLink": false,
+            "isShowPinned": false,
+            "searchLink": "/sports/search",
+            "subMenu": [
+              {
+                "id": "lobby",
+                "title": "burgerMenu.sports.submenu.lobby",
+                "link": "/sports/"
+              },
+              {
+                "id": "results",
+                "title": "burgerMenu.sports.submenu.results",
+                "link": "/results/"
+              }
+            ]
+          },
+          "live": {
+            "title": "burgerMenu.live.title",
+            "link": "/live",
+            "isLink": false,
+            "isShowAll": true,
+            "isDisplayLiveCalendar": false,
+            "subMenu": [
+              {
+                "id": "liveCalendar",
+                "title": "live.calendar.liveCalendarTitle",
+                "link": "/live/calendar"
+              }
+            ]
+          },
+          "casino": {
+            "title": "burgerMenu.casino.title",
+            "link": "/casino",
+            "defaultFeed": "casino",
+            "showFavoritesCategory": true,
+            "showRecommendedCategory": true,
+            "isLink": false
+          },
+          "casinoLive": {
+            "title": "burgerMenu.casinoLive.title",
+            "link": "/live-casino",
+            "isLink": false,
+            "defaultFeed": "live_casino",
+            "showFavoritesCategory": true,
+            "showRecommendedCategory": true,
+            "subMenu": [
+              {
+                "id": "lobby",
+                "title": "games.lobby"
+              }
+            ]
+          },
+          "instantGames": {
+            "link": "/instant-games",
+            "title": "burgermenu.instantgames",
+            "isLink": false,
+            "showFavoritesCategory": true,
+            "showRecommendedCategory": true,
+            "subMenu": []
+          },
+          "cybersport": {
+            "title": "burgerMenu.cybersports.title",
+            "link": "/e-sports",
+            "isLink": false,
+            "isShowPinned": false,
+            "subMenu": [
+              {
+                "id": "results",
+                "title": "burgerMenu.cybersport.submenu.all",
+                "link": "/e-sports/all"
+              }
+            ]
+          },
+          "promo": {
+            "title": "burgerMenu.promo.title",
+            "link": "/promos/promotions/all",
+            "isLink": true,
+            "subMenu": []
+          }
+        }
+      },
+      "target": ["nativeScreen", "page", "header", "footer"],
+      "title": "Custom",
+      "type": "burger",
+      "id": "f3218de3-6ff3-4356-be59-459cd64e0c1d"
+    },
+    "5b793cd9-a7af-422a-a97c-9979a49f35f8": {
+      "_id": "64db846f402ee72af385e97f",
+      "category": "General",
+      "title": "Logo",
+      "type": "logo",
+      "target": ["footer", "header"],
+      "config": {},
+      "id": "5b793cd9-a7af-422a-a97c-9979a49f35f8"
+    },
+    "61a02991-7ed7-4148-9818-8ee6ae828ab4": {
+      "_id": "64db846f402ee72af385e97f",
+      "category": "General",
+      "title": "Logo",
+      "type": "logo",
+      "target": ["footer", "header"],
+      "config": {},
+      "id": "61a02991-7ed7-4148-9818-8ee6ae828ab4"
+    },
+    "47857c75-b39d-43a7-9788-352a7be7b805": {
+      "_id": "64db8470402ee72af385ea4d",
+      "category": "General",
+      "title": "Login Button",
+      "target": ["header"],
+      "config": {},
+      "type": "loginButton",
+      "users": ["guest"],
+      "id": "47857c75-b39d-43a7-9788-352a7be7b805"
+    },
+    "019ce0b1-7ad2-47d1-84c8-860c5ce234e1": {
+      "_id": "64db846f402ee72af385e981",
+      "category": "General",
+      "title": "Language",
+      "type": "language",
+      "target": ["footer", "header"],
+      "config": {
+        "showFlagIcons": false,
+        "isHeader": true,
+        "isFooter": false
+      },
+      "id": "019ce0b1-7ad2-47d1-84c8-860c5ce234e1"
+    },
+    "f54aa5eb-3758-4f20-b7cf-2cb7cda6fa50": {
+      "_id": "64db8470402ee72af385ea4e",
+      "category": "General",
+      "title": "Deposit Button",
+      "target": ["header"],
+      "config": {},
+      "type": "depositButton",
+      "users": ["user"],
+      "id": "f54aa5eb-3758-4f20-b7cf-2cb7cda6fa50"
+    },
+    "3bdbf724-2572-4413-94b9-adc061d2ac5f": {
+      "_id": "64db846f402ee72af385ea3b",
+      "category": "General",
+      "config": {
+        "customButton": "/minio/footer/customTop.svg"
+      },
+      "target": ["nativeScreen", "page", "header", "footer"],
+      "title": "Custom",
+      "type": "back-to-top",
+      "id": "3bdbf724-2572-4413-94b9-adc061d2ac5f"
+    },
+    "cfd0ec34-d91f-4fe7-b8bd-ecf4a2da9601": {
+      "_id": "64db846f402ee72af385e980",
+      "category": "General",
+      "title": "Footer Menu",
+      "type": "footer-menu",
+      "target": ["footer"],
+      "id": "cfd0ec34-d91f-4fe7-b8bd-ecf4a2da9601",
+      "config": {
+        "items": [
+          {
+            "id": "52572643-36d7-4ad9-984e-5b3338fe8d3c",
+            "items": [
+              {
+                "id": "e961c36b-b894-4e1b-b15f-84b8278f8408",
+                "link": "/about-us",
+                "title": "footer.navigation.aboutUs"
+              },
+              {
+                "id": "13796c62-96d2-4ad2-8508-9e6688f9cb30",
+                "link": "/offer_agreement",
+                "title": "footer.navigation.offer.agreement"
+              }
+            ],
+            "link": "",
+            "title": "footer.navigation.aboutUs"
+          },
+          {
+            "items": [
+              {
+                "id": "854482d6-6151-4fcf-a49f-e6a89f006b89",
+                "link": "/casino/",
+                "title": "footer.navigation.casino"
+              },
+              {
+                "id": "f0ddf710-71f4-4816-9416-749c740f9bd6",
+                "link": "/live-casino/",
+                "title": "footer.navigation.casinolive"
+              },
+              {
+                "id": "7c3d6c8b-1e40-474c-8ea8-0bc949d08fdf",
+                "link": "/casino/slots/",
+                "title": "footer.navigation.slots"
+              },
+              {
+                "id": "449d2007-6609-42b0-96cd-41ff19051521",
+                "link": "/casino/roulettes/",
+                "title": "footer.navigation.ruletka"
+              },
+              {
+                "id": "1389f4cb-689c-40c4-afee-c7ed615b1350",
+                "link": "/casino/tablegames/",
+                "title": "footer.navigation.casino.tablegames"
+              },
+              {
+                "id": "0df02768-c250-4f0a-bfc3-270392ab4fe8",
+                "title": "header.navigation.promos",
+                "link": "/promos"
+              }
+            ],
+            "id": "5597268b-b018-4b79-a387-17a05b77a5eb",
+            "title": "footer.navigation.sections"
+          },
+          {
+            "items": [
+              {
+                "id": "4273f8b7-c9dd-49bd-8509-c32a4302218b",
+                "link": "/faq",
+                "title": "footer.navigation.faq"
+              },
+              {
+                "id": "d2ca4fde-c3af-425f-8755-06d8b6a21711",
+                "link": "/deposits",
+                "title": "footer.navigation.withdrawal"
+              }
+            ],
+            "id": "582ff308-3f27-4f86-9f1d-071e73991154",
+            "title": "footer.navigation.help"
+          },
+          {
+            "items": [
+              {
+                "id": "39dda483-bcc5-4972-9b0e-b34649913a92",
+                "link": "/rules",
+                "title": "footer.navigation.organizerrules"
+              },
+              {
+                "id": "1a7f2b3e-0453-4270-9499-dd9e930bef36",
+                "link": "/license",
+                "title": "footer.navigation.license"
+              },
+              {
+                "id": "66a5d28e-e43c-42e7-9ae5-5aff1ce00778",
+                "link": "/privacy_policy",
+                "title": "footer.navigation.privacypolicy"
+              },
+              {
+                "id": "f6a74775-c1cb-4156-9495-56356c574bb1",
+                "link": "/responsible-gambling",
+                "title": "footer.navigation.responsiblegaming"
+              },
+              {
+                "id": "76363bc3-b0da-4646-a3b1-5dfbcb29dd4e",
+                "link": "/bonus_policy",
+                "title": "footer.navigation.bonus_policy"
+              }
+            ],
+            "id": "4fda6ae4-435a-46e4-9438-2ba8c9fd0102",
+            "title": "footer.navigation.rules"
+          }
+        ]
+      }
+    },
+    "45e230c8-fd32-4724-9ee1-839e3fedda72": {
+      "_id": "64db846f402ee72af385e97c",
+      "category": "General",
+      "title": "HTML Snippet",
+      "type": "html-snippet",
+      "target": ["page", "footer"],
+      "config": {
+        "id": "FOOTER_PROVIDERS_MOBILE",
+        "title": ""
+      },
+      "id": "45e230c8-fd32-4724-9ee1-839e3fedda72"
+    },
+    "a294c5e2-1e33-48f7-849d-d8ad8307416c": {
+      "_id": "64db846f402ee72af385e97c",
+      "category": "General",
+      "title": "HTML Snippet",
+      "type": "html-snippet",
+      "target": ["page", "footer"],
+      "config": {
+        "id": "FOOTER_RIGHT_NAV_MOBILE",
+        "title": ""
+      },
+      "id": "a294c5e2-1e33-48f7-849d-d8ad8307416c"
+    },
+    "c11fb614-0620-4d72-ad90-2a1f776d653c": {
+      "_id": "65311f071026b5ff3bbc61fa",
+      "category": "General",
+      "title": "Footer Clock",
+      "target": ["footer"],
+      "config": {},
+      "type": "footer-clock",
+      "id": "c11fb614-0620-4d72-ad90-2a1f776d653c"
+    },
+    "34232c0d-bfa2-44d8-9d57-76fbcb0876d2": {
+      "_id": "64db846f402ee72af385e97c",
+      "category": "General",
+      "title": "HTML Snippet",
+      "type": "html-snippet",
+      "target": ["page", "footer"],
+      "config": {
+        "id": "FOOTER_INFO_MOBILE",
+        "title": ""
+      },
+      "id": "34232c0d-bfa2-44d8-9d57-76fbcb0876d2"
+    },
+    "f96547c0-7f01-4344-bdb7-c23c7d32fc2e": {
+      "_id": "64db846f402ee72af385e97c",
+      "category": "General",
+      "title": "HTML Snippet",
+      "type": "html-snippet",
+      "target": ["page", "footer"],
+      "config": {
+        "id": "footer-app-icon-default-mobile",
+        "title": ""
+      },
+      "id": "f96547c0-7f01-4344-bdb7-c23c7d32fc2e"
+    }
+  },
+  "defaultUserNotification": {},
+  "gamesServices": [
+    {
+      "serviceName": "casino",
+      "favoritesRequestEntityName": "casino_games",
+      "suggesterServiceEntityName": "all",
+      "lobbyRouteName": "games",
+      "defaultFeed": "casino",
+      "_id": "65783a554b6947e3cab7cf7e",
+      "segmentedFeeds": []
+    }
+  ],
+  "gameTags": [
+    {
+      "tagId": "noBG",
+      "_id": "657af4a92d8940046d2483f0"
+    },
+    {
+      "tagId": "cusBG",
+      "tagBackground": "#3336FF",
+      "_id": "657af4a92d8940046d2483f1"
+    }
+  ]
+}

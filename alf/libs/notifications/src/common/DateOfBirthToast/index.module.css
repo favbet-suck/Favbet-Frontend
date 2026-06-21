@@ -1,0 +1,17 @@
+.fixed {
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  left: 50%;
+  width: 100%;
+  transform: translateX(-50%);
+}
+
+@media (--desktop) {
+
+  .fixed {
+    top: var(--b-spacing-lg);
+    width: 100%;
+    max-width: 996px;
+  }
+}

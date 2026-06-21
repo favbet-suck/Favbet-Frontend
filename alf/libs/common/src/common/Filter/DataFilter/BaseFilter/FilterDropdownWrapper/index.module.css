@@ -1,0 +1,19 @@
+.filterGroup {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.filterGroupInline {
+  flex-basis: 152px;
+  flex-grow: 1;
+  max-width: 200px;
+}
+
+.filterGroupInline:not(:last-child) {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.dateFilter {
+  flex-basis: 200px;
+  flex-grow: 0;
+  max-width: 300px;
+}

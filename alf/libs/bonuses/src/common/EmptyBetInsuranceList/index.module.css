@@ -1,0 +1,46 @@
+.wrap {
+  width: 100%;
+  margin-top: var(--b-spacing-xxl);
+}
+
+.icon {
+  display: block;
+  width: 60px;
+  height: 60px;
+  margin-bottom: var(--b-spacing-l);
+}
+
+.text {
+  max-width: 248px;
+  text-align: center;
+}
+
+.betInsuranceWrapper {
+  width: 100%;
+}
+
+.betInsuranceDescription {
+  max-width: 818px;
+}
+
+.betInsuranceIcon {
+  display: block;
+  width: 80px;
+  height: 80px;
+  margin-bottom: var(--b-spacing-l);
+}
+
+.betInsuranceText {
+  margin: 0 0 var(--b-spacing-m) 0;
+}
+
+.infoText {
+  text-align: justify;
+}
+
+.link {
+  margin-inline-start: var(--b-spacing-xs);
+  font-size: var(--b-font-size-s);
+  text-decoration: underline;
+  text-decoration-color: var(--accent_color_4);
+}

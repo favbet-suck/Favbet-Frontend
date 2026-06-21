@@ -1,0 +1,15 @@
+.makePhotoInfo,
+.buttonUploadImage {
+  margin: var(--b-spacing-s) 0;
+}
+
+.icon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .wrap {
+    max-width: 489px;
+  }
+}

@@ -1,0 +1,69 @@
+.ro-footer--license-container {
+  display: flex;
+  justify-content: center;
+  background-color: rgba(12, 68, 136, 0.5);
+  width: 100vw;
+}
+
+.ro-footer--license-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 0;
+  max-width: 1180px;
+  width: 95%;
+}
+
+@media (max-width: 1023px) {
+  .ro-footer--license-inner {
+    flex-direction: column;
+  }
+
+  .ro-footer--license-inner > div {
+    margin: 10px 0;
+    flex: 1;
+  }
+
+  .ro-footer--license__info {
+    order: 1;
+  }
+
+  .ro-footer--license__text {
+    text-align: center;
+    order: 2;
+  }
+
+  .ro-footer--license__payments {
+    order: 3;
+  }
+}
+
+.ro-footer--license__info {
+  display: flex;
+}
+
+.ro-footer--license__payments {
+  display: flex;
+}
+
+.ro-footer--license__payments > div {
+  margin-inline-end: 20px;
+}
+
+.ro-footer--license__info > a {
+  display: block;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  margin-inline-end: 20px;
+}
+
+.ro-footer--license__info > a > img {
+  width: 100%;
+  height: 100%;
+}
+
+.ro-footer--license__text {
+  color: #7085ae;
+  font-size: 14px;
+}

@@ -1,0 +1,34 @@
+.countdownTimerWrapper {
+  width: 100%;
+}
+
+.timerItemsWrapper {
+  font-size: var(--b-font-size-s);
+}
+
+.timerItemWrapper {
+  flex-direction: row;
+  align-items: flex-end;
+}
+
+.timerItemTime {
+  width: auto;
+  height: auto;
+  margin-bottom: 0;
+  background-color: transparent;
+  color: var(--po_txt_color_1);
+  font-size: var(--b-font-size-s);
+  font-weight: var(--b-font-weight-regular);
+  line-height: 100%;
+  text-transform: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.timerItemTitle {
+  font-size: var(--b-font-size-s);
+  line-height: 100%;
+}
+
+.separator {
+  padding: 0 3px;
+}

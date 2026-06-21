@@ -1,0 +1,68 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "casino-play"
+        ]
+      ]
+    },
+    "components": {
+      "casino-play": {
+        "type": "casino-play",
+        "config": {
+          "placeholderImage": "/game-images/zaglushka_300x300.png",
+          "suggestedGames": {
+            "defaultTag": [
+              "hot"
+            ],
+            "boundaryAmount": 20,
+            "gamesAmount": 6
+          },
+          "hasControls": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "headerColorScheme": "secondary"
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "casino-play"
+        ]
+      ]
+    },
+    "components": {
+      "casino-play": {
+        "type": "casino-play",
+        "config": {
+          "isPromoLink": false,
+          "promoLink": "",
+          "placeholderImage": "/game-images/zaglushka_300x300.png",
+          "suggestedGames": {
+            "defaultTag": [
+              "hot"
+            ],
+            "boundaryAmount": 20,
+            "gamesAmount": 3
+          },
+          "hasControls": true
+        }
+      }
+    }
+  }
+}

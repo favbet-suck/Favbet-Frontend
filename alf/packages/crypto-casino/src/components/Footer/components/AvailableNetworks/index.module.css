@@ -1,0 +1,72 @@
+.wrapperNetworksIcon {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: var(--b-spacing-m);
+}
+
+.wrapper {
+  height: 100%;
+  padding: var(--b-spacing-m);
+  gap: var(--b-spacing-m);
+}
+
+.title {
+  font-weight: var(--b-font-weight-black);
+}
+
+.expandButton {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.expandIcon {
+  width: 40px;
+  height: 40px;
+}
+
+.iconLink,
+.fiatIconWrapper,
+.cryptoIconWrapper {
+  border-radius: 50%;
+}
+
+.fiatIconWrapper {
+  width: 40px;
+  height: 40px;
+  background-color: #20222b;
+}
+
+.cryptoIconWrapper {
+  width: 40px;
+  height: 40px;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding: unset;
+  }
+
+  .expandIcon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .wrapperNetworksIcon {
+    max-width: 180px;
+  }
+
+  .fiatIconWrapper,
+  .cryptoIconWrapper {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media (hover: hover) {
+
+  .expandButton:hover {
+    opacity: 0.9;
+  }
+}

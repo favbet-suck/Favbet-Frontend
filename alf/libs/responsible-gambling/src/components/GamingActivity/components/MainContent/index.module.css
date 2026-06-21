@@ -1,0 +1,27 @@
+.wrapper {
+  width: 100%;
+  max-width: 448px;
+  padding: var(--b-spacing-m);
+}
+
+.customInfo {
+  border: 1px solid var(--po_line_1);
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--po_bg_color_5);
+}
+
+.fromDateInfo {
+  align-items: center;
+  width: 100%;
+  max-width: 100%;
+  padding: 8px 16px;
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--notification_bg_color_1);
+}
+
+.currency {
+  position: absolute;
+  right: 8px;
+  color: var(--input_txt_placeholder) !important;
+  font-weight: 400;
+}

@@ -1,0 +1,32 @@
+.formTypeSelector {
+  max-width: 448px;
+  padding: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-m);
+  background: var(--sc_bg_container);
+}
+
+.formTypeSelectorButton {
+  flex-basis: 50%;
+  height: 32px;
+  border-color: transparent !important;
+  color: var(--sc_txt_item_default) !important;
+}
+
+.active {
+  background: var(--sc_bg_item) !important;
+  box-shadow: var(--b-box-shadow-9);
+  color: var(--sc_txt_item_selected) !important;
+}
+
+.active:hover {
+  color: var(--sc_txt_item_selected) !important;
+}
+
+@media (--mobileTablet) {
+
+  .formTypeSelectorButton {
+    flex-grow: 1;
+    width: auto;
+    max-width: 50%;
+  }
+}

@@ -1,0 +1,18 @@
+.cookieItemWrapper {
+  position: relative;
+  margin-bottom: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--po_bg_color_5);
+}
+
+.cookieItem {
+  padding: var(--b-spacing-s);
+}
+
+.descriptionWrapper {
+  padding: var(--b-spacing-s) var(--b-spacing-s) 0 var(--b-spacing-s);
+}
+
+.icon {
+  margin-top: var(--b-spacing-xxs);
+}

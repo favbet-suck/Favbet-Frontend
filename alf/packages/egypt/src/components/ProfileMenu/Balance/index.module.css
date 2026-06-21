@@ -1,0 +1,13 @@
+.container {
+  margin: var(--b-spacing-m);
+}
+
+.wrapper {
+  margin: var(--b-spacing-s) 0;
+}
+
+.wrapperDrawer {
+  margin: 0 0 var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-m);
+  border-bottom: var(--b-border-width-s) solid var(--line_bg_1);
+}

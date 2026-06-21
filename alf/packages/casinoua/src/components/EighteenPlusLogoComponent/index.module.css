@@ -1,0 +1,21 @@
+.eighteenPlusLogo {
+  position: absolute;
+  /* because of the Close btn padding */
+  top: calc(var(--b-spacing-ms) + var(--b-spacing-s));
+  left: calc(var(--b-spacing-l) + var(--b-spacing-s));
+}
+
+@media (--tablet) {
+
+  .eighteenPlusLogo {
+    left: calc(var(--b-spacing-m) + var(--b-spacing-s));
+  }
+}
+
+@media (--mobile) {
+
+  .eighteenPlusLogo {
+    top: var(--b-spacing-m);
+    left: calc(var(--b-spacing-m) + var(--b-spacing-s));
+  }
+}

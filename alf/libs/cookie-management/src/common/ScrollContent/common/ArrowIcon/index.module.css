@@ -1,0 +1,16 @@
+.arrowIconBlock {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: 0;
+  cursor: pointer;
+}
+
+.s {
+  padding: var(--b-spacing-m);
+}
+
+.xs {
+  padding: var(--b-spacing-s);
+}

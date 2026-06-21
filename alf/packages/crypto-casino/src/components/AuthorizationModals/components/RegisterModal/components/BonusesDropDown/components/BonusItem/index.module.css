@@ -1,0 +1,32 @@
+.item {
+  position: relative;
+  width: 100%;
+  padding: var(--b-spacing-mxxs) var(--b-spacing-s);
+  gap: var(--b-spacing-s);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+.active::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  border-radius: var(--b-border-radius-ms);
+  background-color: rgba(48, 51, 66, 1);
+  pointer-events: none;
+  inset: var(--b-spacing-xs);
+}
+
+.radioWrapper {
+  position: absolute;
+  top: 50%;
+  right: var(--b-spacing-m);
+  transform: translateY(-50%);
+}
+
+.radioWrapper .radio::before {
+  border-color: var(--accent_color_2);
+}

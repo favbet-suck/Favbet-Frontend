@@ -1,0 +1,36 @@
+.statusBar {
+  flex-wrap: wrap;
+  padding-bottom: var(--b-spacing-s);
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.statusType {
+  margin: 0 var(--b-spacing-xs);
+}
+
+.not_verified,
+.verifiedWithAdditionalInfo,
+.notentered {
+  color: var(--state_info);
+}
+
+.verified {
+  color: var(--state_success);
+}
+
+.repeatedVerificationRequired {
+  color: var(--po_txt_color_3);
+}
+
+.pending {
+  color: var(--state_warning);
+}
+
+.issue_with_skks,
+.additional_information {
+  color: var(--state_error);
+}
+
+.repeatedVerificationWrapper {
+  align-items: center;
+}

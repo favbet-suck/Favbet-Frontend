@@ -1,0 +1,19 @@
+.betSlipEmpty {
+  z-index: 3;
+  padding: var(--b-spacing-s) var(--b-spacing-ms) var(--b-spacing-m)
+    var(--b-spacing-ms);
+}
+
+.betSlipEmptyIcon {
+  width: 80px;
+  height: 80px;
+  margin-top: var(--b-spacing-l);
+}
+
+.betSlipEmptyText {
+  margin-top: var(--b-spacing-s);
+}
+
+.additionalBetSlipEmptyText {
+  margin-top: var(--b-spacing-m);
+}

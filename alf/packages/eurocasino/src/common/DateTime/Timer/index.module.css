@@ -1,0 +1,49 @@
+.wrapperRow {
+  justify-content: flex-end;
+  width: 100%;
+  height: auto;
+  padding: 0 var(--b-spacing-m);
+}
+
+.wrapperColumn {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0 var(--b-spacing-s);
+  gap: var(--b-spacing-xs);
+}
+
+.wrapperExtraGap {
+  gap: var(--b-spacing-s);
+  height: 100%;
+}
+
+.wrapperWidgetGap {
+  gap: var(--b-spacing-s);
+}
+
+.timerBackground {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--po_txt_color_1);
+  font-size: var(--b-font-size-l);
+  white-space: nowrap;
+}
+
+.timerWrapper {
+  gap: var(--b-spacing-xs);
+}
+
+.timerExtraSpaceWrapper {
+  gap: var(--b-spacing-xs);
+}
+
+.timerTitle {
+  width: 100%;
+}

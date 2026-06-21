@@ -1,0 +1,32 @@
+import { CRYPTO_CURRENCIES } from '../../constants/cryptoCurrencies';
+
+export const icons = {
+  4: 'payments/icons/terminal',
+  827: 'payments/icons/visa_mastercard',
+  10167: 'payments/PayCek',
+  10096: 'payments/icons/aircash',
+  824: 'payments/icons/aircash',
+  821: 'payments/icons/skrill',
+  10097: 'payments/icons/abon',
+  825: 'payments/icons/abon',
+  10000: 'payments/icons/corvus',
+  10200: 'payments/icons/corvus',
+  10213: 'payments/icons/neteller',
+  221: 'payments/icons/deposit',
+  208: 'payments/icons/deposit',
+  608: 'payments/icons/Bitcoin',
+  deposit: 'payments/icons/deposit',
+  [CRYPTO_CURRENCIES.RIPPLE]: 'payments/icons/xrp',
+  [CRYPTO_CURRENCIES.TETHER_ERC]: 'payments/icons/usdt',
+  [CRYPTO_CURRENCIES.TETHER_TRX]: 'payments/icons/usdt',
+  [CRYPTO_CURRENCIES.ETHERIUM]: 'payments/icons/eth',
+  [CRYPTO_CURRENCIES.BITCOIN]: 'payments/icons/btc_logo',
+  [CRYPTO_CURRENCIES.TRON]: 'payments/icons/tron',
+  [CRYPTO_CURRENCIES.LITECOIN]: 'payments/icons/ltc',
+  [CRYPTO_CURRENCIES.BITCOIN_CASH]: 'payments/icons/bch',
+  [CRYPTO_CURRENCIES.BINANCECOIN]: 'payments/icons/bnb',
+  [CRYPTO_CURRENCIES.CARDANO]: 'payments/icons/ada',
+  [CRYPTO_CURRENCIES.DOGECOIN]: 'payments/icons/doge',
+  [CRYPTO_CURRENCIES.USDCOIN]: 'payments/icons/usdc',
+  [CRYPTO_CURRENCIES.BINANCEUSD]: 'payments/icons/busd'
+};

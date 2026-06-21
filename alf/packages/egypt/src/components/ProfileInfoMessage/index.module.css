@@ -1,0 +1,13 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  width: 100%;
+  max-width: 448px;
+  padding-bottom: var(--b-spacing-m);
+  border-bottom: var(--b-border-width-s) solid var(--po_line_1);
+}
+
+.title {
+  padding-bottom: var(--b-spacing-m);
+  border-bottom: var(--b-border-width-s) solid var(--po_line_1);
+}

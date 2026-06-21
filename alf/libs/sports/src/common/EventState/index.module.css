@@ -1,0 +1,31 @@
+.live {
+  background: var(--timer_bg_2);
+}
+
+.time {
+  background: var(--timer_bg_3);
+  color: var(--timer_txt_3);
+}
+
+.live.table,
+.time.table {
+  margin-inline-end: var(--b-spacing-xs);
+  padding: 0;
+  background: none;
+  white-space: nowrap;
+}
+
+.time.table {
+  color: var(--line_txt_4);
+}
+
+.live.table > span,
+.time.table > span {
+  display: inline-flex;
+  align-items: center;
+}
+
+.live.table > span {
+  color: var(--line_txt_1);
+  font-weight: var(--b-font-weight-bold);
+}

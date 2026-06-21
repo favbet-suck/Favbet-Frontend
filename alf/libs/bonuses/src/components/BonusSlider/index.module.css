@@ -1,0 +1,213 @@
+.bonusSlider {
+  padding-inline-end: var(--b-spacing-s);
+  overflow-x: auto;
+  gap: var(--b-spacing-s);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.bonusSlider::-webkit-scrollbar {
+  display: none;
+}
+
+.itemContainer {
+  display: flex;
+  box-sizing: initial;
+  justify-content: space-between;
+  width: 220px;
+  min-width: 220px;
+  height: 128px;
+  border: var(--b-border-width-xs) solid var(--po_line_1);
+  border-radius: var(--b-border-radius-m);
+  outline: var(--b-border-radius-xs) solid transparent;
+  background: var(--po_bg_card_2);
+  cursor: pointer;
+}
+
+.textWrapper {
+  display: flex;
+  height: 100%;
+}
+
+.itemContainer:not(:last-child) {
+  margin-right: var(--b-spacing-s);
+}
+
+.accent10 {
+  background: var(--bonus_accent_10)
+    linear-gradient(71.3deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.accent20 {
+  background: var(--bonus_accent_20)
+    linear-gradient(71.3deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.accent30 {
+  background: var(--bonus_accent_30)
+    linear-gradient(71.3deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.accent40 {
+  background: var(--bonus_accent_40)
+    linear-gradient(71.3deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.accent50 {
+  background: var(--bonus_accent_50)
+    linear-gradient(71.3deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.accent60 {
+  background: var(--bonus_accent_60)
+    linear-gradient(71.3deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.text {
+  position: absolute;
+  z-index: 1;
+  bottom: var(--b-spacing-xs);
+  left: var(--b-spacing-xs);
+  width: fit-content;
+  max-width: calc(100% - var(--b-spacing-s));
+  padding: var(--b-spacing-xs);
+  overflow: hidden;
+  border-radius: var(--b-border-radius-xs);
+}
+
+.activeBonus {
+  border: var(--b-border-width-xs) solid var(--po_accent_color_3);
+}
+
+.text.accent10 {
+  background: var(--bonus_accent_10);
+}
+
+.text.accent20 {
+  background: var(--bonus_accent_20);
+}
+
+.text.accent30 {
+  background: var(--bonus_accent_30);
+}
+
+.text.accent40 {
+  background: var(--bonus_accent_40);
+}
+
+.text.accent50 {
+  background: var(--bonus_accent_50);
+}
+
+.text.accent60 {
+  background: var(--bonus_accent_60);
+}
+
+.activeBonus .text.accent10 {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 38, 126, 0.9) 86.9%,
+    rgba(255, 38, 126, 0) 100%
+  );
+}
+
+.activeBonus .text.accent20 {
+  background: linear-gradient(
+    90deg,
+    rgba(229, 0, 168, 0.9) 86.9%,
+    rgba(229, 0, 168, 0) 100%
+  );
+}
+
+.activeBonus .text.accent30 {
+  background: linear-gradient(
+    90deg,
+    rgba(204, 11, 218, 0.9) 86.9%,
+    rgba(204, 11, 218, 0) 100%
+  );
+}
+
+.activeBonus .text.accent40 {
+  background: linear-gradient(
+    90deg,
+    rgba(144, 0, 240, 0.9) 86.9%,
+    rgba(144, 0, 240, 0) 100%
+  );
+}
+
+.activeBonus .text.accent50 {
+  background: linear-gradient(
+    90deg,
+    rgba(35, 48, 231, 0.9) 86.9%,
+    rgba(35, 48, 231, 0) 100%
+  );
+}
+
+.activeBonus .text.accent60 {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 96, 240, 0.9) 86.9%,
+    rgba(0, 96, 240, 0) 100%
+  );
+}
+
+.textTitle {
+  margin-inline-end: var(--b-spacing-xs);
+  white-space: nowrap;
+}
+
+.title,
+.titleDefault {
+  display: -webkit-box;
+  height: fit-content;
+  padding: var(--b-spacing-xs) var(--b-spacing-xs) 0 var(--b-spacing-s);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
+  -webkit-box-orient: vertical;
+}
+
+.titleDefault {
+  height: auto;
+}
+
+.background {
+  position: absolute;
+  top: -1px;
+  width: 100%;
+  height: 100%;
+  max-height: 52px;
+}
+
+.image {
+  height: 128px;
+}
+
+.slider {
+  height: auto;
+}
+
+@media (--desktop) {
+
+  .itemContainer {
+    transition-duration: 0.3s;
+  }
+
+  .itemContainer:hover {
+    border: var(--b-border-width-xs) solid var(--po_accent_color_3);
+  }
+
+  .image {
+    transition: scale 0.2s ease-in-out;
+  }
+
+  .itemContainer:hover .image {
+    scale: 1.03;
+  }
+
+  .itemContainer:active .image {
+    scale: 1;
+    transition-duration: 0.1s;
+  }
+}

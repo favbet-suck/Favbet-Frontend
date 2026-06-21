@@ -1,0 +1,162 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "bets-sport"
+        ]
+      ]
+    },
+    "components": {
+      "bets-sport": {
+        "type": "bets-sport-history",
+        "config": {
+          "enableCashout": true,
+          "amountFilter": [
+            {
+              "value": "<=10",
+              "label": "<10"
+            },
+            {
+              "value": ">=10",
+              "label": ">10"
+            },
+            {
+              "value": ">=50",
+              "label": ">50"
+            },
+            {
+              "value": ">=100",
+              "label": ">100"
+            },
+            {
+              "value": "<500",
+              "label": "<500"
+            },
+            {
+              "value": "<1000",
+              "label": "<1000"
+            }
+          ],
+          "payoutFilter": [
+            {
+              "value": "<=10",
+              "label": "<10"
+            },
+            {
+              "value": ">=10",
+              "label": ">10"
+            },
+            {
+              "value": ">=50",
+              "label": ">50"
+            },
+            {
+              "value": ">=100",
+              "label": ">100"
+            },
+            {
+              "value": "<500",
+              "label": "<500"
+            },
+            {
+              "value": "<1000",
+              "label": "<1000"
+            }
+          ],
+          "services": [
+            "preMatch",
+            "live",
+            "mixed"
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "bets-sport"
+        ]
+      ]
+    },
+    "components": {
+      "bets-sport": {
+        "type": "bets-sport-history",
+        "config": {
+          "enableCashout": true,
+          "amountFilter": [
+            {
+              "value": "<=10",
+              "label": "<10"
+            },
+            {
+              "value": ">=10",
+              "label": ">10"
+            },
+            {
+              "value": ">=50",
+              "label": ">50"
+            },
+            {
+              "value": ">=100",
+              "label": ">100"
+            },
+            {
+              "value": "<500",
+              "label": "<500"
+            },
+            {
+              "value": "<1000",
+              "label": "<1000"
+            }
+          ],
+          "payoutFilter": [
+            {
+              "value": "<=10",
+              "label": "<10"
+            },
+            {
+              "value": ">=10",
+              "label": ">10"
+            },
+            {
+              "value": ">=50",
+              "label": ">50"
+            },
+            {
+              "value": ">=100",
+              "label": ">100"
+            },
+            {
+              "value": "<500",
+              "label": "<500"
+            },
+            {
+              "value": "<1000",
+              "label": "<1000"
+            }
+          ],
+          "services": [
+            "preMatch",
+            "live",
+            "mixed"
+          ]
+        }
+      }
+    }
+  }
+}

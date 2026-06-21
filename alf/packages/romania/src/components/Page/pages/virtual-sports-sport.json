@@ -1,0 +1,117 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "routes": [
+        {
+          "path": "/virtual-sports/sport/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnThreeColumnFullHd",
+      "columns": [
+        [
+          "virtual-sports-sub-menu-1"
+        ],
+        [
+          "lobbymenu-1"
+        ],
+        [
+          "virtual-sport-event-1"
+        ],
+        [
+          "betslip-local-1"
+        ]
+      ]
+    },
+    "components": {
+      "virtual-sports-sub-menu-1": {
+        "type": "virtual-sports-sub-menu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "virtualSports",
+              "title": "virtual-lobby",
+              "link": "/virtual-sports"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "lobbymenu-1": {
+        "type": "virtual-sport-lobby-menu",
+        "config": {}
+      },
+      "virtual-sport-event-1": {
+        "type": "virtual-sport-event"
+      },
+      "betslip-local-1": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "virtual-sports-sub-menu-1",
+          "virtual-sport-lobby-menu-1",
+          "virtual-sport-event-1",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "virtual-sports-sub-menu-1": {
+        "type": "virtual-sports-sub-menu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "virtualSports",
+              "title": "virtual-lobby",
+              "link": "/virtual-sports"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "virtual-sport-lobby-menu-1": {
+        "config": {},
+        "type": "virtual-sport-lobby-menu"
+      },
+      "virtual-sport-event-1": {
+        "type": "virtual-sport-event"
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

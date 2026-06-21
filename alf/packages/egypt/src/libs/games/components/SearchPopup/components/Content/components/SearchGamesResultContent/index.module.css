@@ -1,0 +1,32 @@
+.sectionWrapper {
+  flex-direction: column;
+  width: 100%;
+}
+
+.sectionClassName {
+  gap: 0 !important;
+  margin-bottom: calc(var(--b-spacing-s) * -1);
+}
+
+.gamesListClassName {
+  padding-top: var(--b-spacing-m);
+}
+
+.headerTitleWrapperClassName {
+  margin: var(--b-spacing-m) 0 0 0;
+}
+
+.emptyState {
+  margin: var(--b-spacing-m) 0 var(--b-spacing-ms) 0;
+}
+
+@media (--desktop) {
+
+  .headerTitleWrapperClassName {
+    margin: var(--b-spacing-ms) 0 var(--b-spacing-s) 0;
+  }
+
+  .emptyState {
+    margin: var(--b-spacing-ms) 0;
+  }
+}

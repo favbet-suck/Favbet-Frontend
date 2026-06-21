@@ -1,0 +1,35 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`CheckboxLabel should render correct layout 1`] = `
+<div>
+  <span
+    class="base general f_m left"
+  >
+    register.steps.welcome.confirmRulesAgreements
+    <span
+      class="link base general f_m left l_normal"
+      data-role="register-link-agreement"
+      target="_blank"
+      to="/offer_agreement"
+    >
+      register.steps.welcome.confirmRulesAgreement_1
+    </span>
+    <span
+      class="link base general f_m left l_normal"
+      data-role="register-link-conditions"
+      target="_blank"
+      to="/terms_and_conditions"
+    >
+      register.steps.welcome.confirmRulesAgreement_2
+    </span>
+    <span
+      class="link base general f_m left l_normal"
+      data-role="register-link-policy"
+      target="_blank"
+      to="/privacy_policy"
+    >
+      register.steps.welcome.confirmRulesAgreement_3
+    </span>
+  </span>
+</div>
+`;

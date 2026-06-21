@@ -1,0 +1,49 @@
+{
+    "general": {
+        "pageConfig": {
+            "isHeaderVisible": false,
+            "isFooterVisible": false,
+            "isNavMenuVisible": false
+        }
+    },
+    "desktop": {
+        "pageConfig": {},
+        "layout": {
+            "type": "oneColumnFullWidth",
+            "columns": [
+                [
+                    "redirect-1"
+                ]
+            ]
+        },
+        "components": {
+            "redirect-1": {
+                "type": "redirect",
+                "config": {
+                    "link": "/help",
+                    "redirectLink": "/help/kwizbot"
+                }
+            }
+        }
+    },
+    "mobile": {
+        "pageConfig": {},
+        "layout": {
+            "type": "oneColumnFullWidth",
+            "columns": [
+                [
+                    "redirect-3"
+                ]
+            ]
+        },
+        "components": {
+            "redirect-3": {
+                "type": "redirect",
+                "config": {
+                    "link": "/help",
+                    "redirectLink": "/help/kwizbot"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,43 @@
+.overlay {
+  z-index: 1000;
+  background-color: var(--popup_bg);
+}
+
+.root {
+  position: fixed;
+  z-index: 1;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-m);
+  box-shadow: var(--b-box-shadow-5);
+}
+
+.header {
+  min-height: 40px;
+  background-color: var(--po_bg_color_1);
+}
+
+.content {
+  background-color: var(--po_bg_body);
+}
+
+.description {
+  white-space: pre-line;
+}
+
+@media not (--mobile) {
+
+  .root {
+    top: 50%;
+    left: 50%;
+    width: 488px;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@media (--mobile) {
+
+  .root {
+    bottom: 0;
+    width: 100%;
+  }
+}

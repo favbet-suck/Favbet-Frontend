@@ -1,0 +1,50 @@
+.overlay {
+  position: fixed;
+  z-index: 999999;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #bfbfcb80;
+}
+
+.modal {
+  width: 100%;
+  max-width: 400px;
+  overflow: hidden;
+  background: var(--po_bg_body);
+}
+
+.header {
+  height: 40px;
+  background-color: var(--bg_color_6);
+}
+
+.closeIcon {
+  cursor: pointer;
+}
+
+.shieldExclamationImage {
+  width: 64px;
+  height: 64px;
+}
+
+.body {
+  gap: var(--b-spacing-m);
+}
+
+.button {
+  width: 100%;
+}
+
+@media (--mobile) {
+
+  .overlayContent {
+    align-items: flex-end;
+  }
+
+  .modal {
+    max-width: none;
+    border-radius: 0;
+  }
+}

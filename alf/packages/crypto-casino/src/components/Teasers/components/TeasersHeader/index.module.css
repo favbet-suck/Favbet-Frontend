@@ -1,0 +1,8 @@
+.header {
+  margin-right: var(--b-spacing-xxl);
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.allButton {
+  padding: 0 var(--b-spacing-m);
+}

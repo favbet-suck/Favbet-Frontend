@@ -1,0 +1,138 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "profile-documents-1"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": false,
+          "showSupportLink": false
+        }
+      },
+      "profile-documents-1": {
+        "type": "profile-documents",
+        "config": {
+          "minDateOffset": {
+            "years": 90
+          },
+          "maxDateOffset": 0,
+          "documentDateValidationMap": {
+            "3": {
+              "minOffset": 0,
+              "maxOffset": {
+                "year": -15
+              }
+            }
+          }
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "wallets",
+              "link": "/personal-office/balance/wallets"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/deposits-history"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/withdrawals-history"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-3",
+          "page-submenu-3",
+          "profile-documents-3"
+        ]
+      ]
+    },
+    "components": {
+      "profile-documents-3": {
+        "type": "profile-documents",
+        "config": {
+          "minDateOffset": {
+            "years": 90
+          },
+          "maxDateOffset": 0,
+          "documentDateValidationMap": {
+            "3": {
+              "minOffset": 0,
+              "maxOffset": {
+                "year": -15
+              }
+            }
+          }
+        }
+      },
+      "page-title-3": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-3": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "wallets",
+              "link": "/personal-office/balance/wallets"
+            },
+            {
+              "title": "deposits",
+              "link": "/personal-office/balance/deposits-history"
+            },
+            {
+              "title": "withdrawals",
+              "link": "/personal-office/balance/withdrawals-history"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

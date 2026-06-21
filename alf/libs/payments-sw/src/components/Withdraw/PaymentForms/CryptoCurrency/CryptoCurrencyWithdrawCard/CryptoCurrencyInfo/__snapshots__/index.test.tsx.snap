@@ -1,0 +1,111 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`CryptoCurrencyInfo should render correct desktop layout 1`] = `
+<div>
+  <div
+    class="box justify_between"
+    style="padding: 16px 16px 8px;"
+  >
+    <div
+      class="walletName"
+      symbol="BTC"
+    >
+      mocked CurrencyName
+    </div>
+    <div
+      class="box withdrawAmountWrapper"
+    >
+      <div
+        class="box withdrawAmount"
+        style="flex-direction: column;"
+      >
+        <div
+          class="box label"
+        >
+          balance.crypto.currency.info.minAmount:
+        </div>
+        <div
+          class="box value"
+        >
+          0.001 USD
+        </div>
+      </div>
+      <div
+        class="box withdrawAmount"
+        style="flex-direction: column;"
+      >
+        <div
+          class="box label"
+        >
+          balance.crypto.currency.info.maxAmount:
+        </div>
+        <div
+          class="box value"
+        >
+          10 USD
+        </div>
+      </div>
+    </div>
+    <div
+      class="box justify_center align_center"
+    >
+      <div
+        color="po_txt_color_1"
+        name="icons/general/nav/arrow-down"
+      >
+        mocked Icon
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`CryptoCurrencyInfo should render correct mobile layout 1`] = `
+<div>
+  <div
+    class="box justify_between"
+    style="padding: 8px;"
+  >
+    <div
+      class="walletName"
+      symbol="BTC"
+    >
+      mocked CurrencyName
+    </div>
+    <div
+      class="box withdrawAmountWrapper"
+    >
+      <div
+        class="box withdrawAmount"
+        style="flex-direction: column;"
+      >
+        <div
+          class="box label"
+        >
+          balance.crypto.currency.info.minAmount:
+        </div>
+        <div
+          class="box value"
+        >
+          0.001 USD
+        </div>
+      </div>
+      <div
+        class="box withdrawAmount"
+        style="flex-direction: column;"
+      >
+        <div
+          class="box label"
+        >
+          balance.crypto.currency.info.maxAmount:
+        </div>
+        <div
+          class="box value"
+        >
+          10 USD
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

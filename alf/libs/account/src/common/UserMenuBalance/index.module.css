@@ -1,0 +1,8 @@
+.textTitle {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.textTitle.userMenuTitle {
+  margin-bottom: 0;
+  margin-inline-end: var(--b-spacing-xs);
+}

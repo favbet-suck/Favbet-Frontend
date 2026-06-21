@@ -1,0 +1,8 @@
+.link {
+  margin-inline-start: var(--b-spacing-xs);
+  margin-inline-end: var(--b-spacing-xs);
+  color: var(--txt_color_3);
+  font-weight: var(--b-font-weight-bold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

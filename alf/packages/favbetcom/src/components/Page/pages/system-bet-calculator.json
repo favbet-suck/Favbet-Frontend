@@ -1,0 +1,84 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title",
+      "routes": [
+        {
+          "path": "/calculator/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "sports-book-submenu",
+          "system-bet-calculator"
+        ]
+      ]
+    },
+    "contextTypes": [],
+    "wrappers": [],
+    "components": {
+      "sports-book-submenu": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "system-bet-calculator",
+              "title": "system-bet-calculator",
+              "link": "/calculator"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "system-bet-calculator": {
+        "type": "system-bet-calculator",
+        "config": {
+          "minSystemSize": 2,
+          "maxSystemSize": 20
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isFixedContentVisible": true
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "system-bet-calculator"
+        ]
+      ]
+    },
+    "contextTypes": [],
+    "wrappers": [],
+    "components": {
+      "system-bet-calculator": {
+        "type": "system-bet-calculator",
+        "config": {
+          "minSystemSize": 2,
+          "maxSystemSize": 20
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "event",
+      "pageTitle": "event",
+      "pageNameTranslation": "sports-event.title",
+      "pageTitleTranslation": "sports-event.title",
+      "userSegments": [],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/sports/event/:sportName/:eventId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [false, false, true],
+      "columns": [
+        ["casino-categories-sidebar"],
+        [
+          "prematch-breadcrumbs-microdata",
+          "208920e9-4b3c-44cd-a8ba-f4a9e3f8b301",
+          "d6133258-bc08-46d5-a57e-7d6009c45d7a"
+        ],
+        ["betslip-local-2"]
+      ],
+      "stickyComponents": ["betslip-local-2"]
+    },
+    "components": {
+      "casino-categories-sidebar": {
+        "_id": "casino-categories-sidebar",
+        "category": "General",
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "casino-categories-sidebar",
+        "id": "casino-categories-sidebar"
+      },
+      "208920e9-4b3c-44cd-a8ba-f4a9e3f8b301": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "d6133258-bc08-46d5-a57e-7d6009c45d7a": {
+        "type": "preMatch-one-event",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [180, 360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": ["decimal"]
+        }
+      },
+      "betslip-local-2": {
+        "type": "betslip-local"
+      },
+      "prematch-breadcrumbs-microdata": {
+        "type": "prematch-breadcrumbs-microdata"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "01bafdf0-778c-4059-86d4-bad6fb516188",
+          "c65a0e6a-cb72-4386-9602-75e074946e82",
+          "prematch-breadcrumbs-microdata"
+        ]
+      ]
+    },
+    "components": {
+      "01bafdf0-778c-4059-86d4-bad6fb516188": {
+        "type": "preMatch-one-event",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [180, 360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": ["decimal"]
+        }
+      },
+      "c65a0e6a-cb72-4386-9602-75e074946e82": {
+        "type": "betslip-global"
+      },
+      "prematch-breadcrumbs-microdata": {
+        "type": "prematch-breadcrumbs-microdata"
+      }
+    }
+  }
+}

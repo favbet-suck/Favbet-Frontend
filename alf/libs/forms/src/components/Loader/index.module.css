@@ -1,0 +1,35 @@
+@keyframes rotateClockwise {
+
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotateCounterClockwise {
+
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.wrapper {
+  width: 100%;
+}
+
+.spinner path:first-child {
+  transform-origin: center;
+  animation: rotateClockwise 2s linear infinite;
+}
+
+.spinner path:last-child {
+  transform-origin: center;
+  animation: rotateCounterClockwise 2s linear infinite;
+}

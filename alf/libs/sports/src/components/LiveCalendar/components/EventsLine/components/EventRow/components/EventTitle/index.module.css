@@ -1,0 +1,19 @@
+.sportIcon {
+  min-width: 12px;
+}
+
+.sportName {
+  margin-inline-start: var(--b-spacing-xs);
+  white-space: nowrap;
+}
+
+.tournament {
+  margin-inline-start: var(--b-spacing-s);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.container {
+  background: var(--line_bg_1);
+}

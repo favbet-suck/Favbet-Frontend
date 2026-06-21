@@ -1,0 +1,106 @@
+.general {
+  background-color: var(--bg_color_7);
+  width: 750px;
+}
+
+.date {
+  background-color: var(--bg_color_1);
+}
+
+.time {
+  background-color: var(--color_12);
+  transform: skew(-30deg);
+  margin-inline-start: calc(0 - var(--b-spacing-s));
+}
+
+.timeText {
+  transform: skew(30deg);
+}
+
+.outcome {
+  background-color: var(--bg_color_5);
+  border-radius: var(--b-border-radius-xs);
+}
+
+.delimeter {
+  background-color: var(--bg_color_1);
+  width: 1px;
+}
+
+.more {
+  border: var(--b-border-width-l) solid var(--bg_color_1);
+  border-radius: var(--b-border-radius-xs);
+}
+
+.general3 {
+  background: var(--color_15);
+}
+
+.avatar3 {
+  background: var(--color_2);
+  height: 100px;
+  width: 96px;
+}
+
+.general2 {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  background: var(--color_15);
+}
+
+.avatar2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--b-font-family-base);
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--color_1);
+  background: var(--color_2);
+  height: 100px;
+  width: 96px;
+  flex-shrink: 0;
+}
+
+.text {
+  font-family: var(--b-font-family-base);
+  font-size: 14px;
+  line-height: 14px;
+  font-weight: 500;
+  color: var(--color_1);
+  margin-inline-start: 8px;
+  margin-top: 8px;
+}
+
+.formContainer {
+  display: flex;
+  align-items: flex-end;
+  flex-grow: 1;
+  margin-inline-start: 16px;
+}
+
+.form {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.button {
+  letter-spacing: 0.8px;
+  margin-inline-start: 8px;
+  font-size: 10px;
+  line-height: 8px;
+  font-weight: 500;
+}
+
+.buttonText {
+  font-family: var(--b-font-family-base);
+  letter-spacing: 0.8px;
+}
+
+.input {
+  outline: none;
+  border: 1px solid var(--input_border_color_1);
+}

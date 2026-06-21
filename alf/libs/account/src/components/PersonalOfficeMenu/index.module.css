@@ -1,0 +1,30 @@
+.general {
+  height: 100%;
+  background-color: var(--po_bg_color_2);
+}
+
+.info {
+  height: 80px;
+  background-color: var(--po_bg_color_1);
+}
+
+.menu {
+  background: var(--po_bg_color_2);
+}
+
+.depBtn {
+  width: 200px;
+}
+
+.icon {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.sectionVip {
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xs);
+}
+
+.vipUsername {
+  margin-inline-start: var(--b-spacing-xs);
+}

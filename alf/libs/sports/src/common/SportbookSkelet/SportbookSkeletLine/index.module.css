@@ -1,0 +1,203 @@
+@keyframes skeletShimmer {
+
+  0% {
+    background-position: -468px 0;
+  }
+
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.subHeader {
+  display: flex;
+  width: 100%;
+  height: 21px;
+}
+
+.rectangleLeft {
+  width: 40px;
+  height: 20px;
+  background-color: var(--line_skeleton_1);
+}
+
+.rectangleRight {
+  width: 40px;
+  height: 20px;
+  background-color: var(--line_skeleton_2);
+}
+
+.eventDataWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  height: 48px;
+  border-bottom: 1px solid var(--line_skeleton_2);
+}
+
+.eventDataRectangle {
+  width: 56px;
+  height: 40px;
+  margin-inline-end: var(--b-spacing-s);
+  animation-name: skeletShimmer;
+  animation-duration: 2s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  border-radius: var(--b-border-radius-xs);
+  background: var(--line_skeleton_2)
+    linear-gradient(
+      to right,
+      var(--line_skeleton_2) 8%,
+      var(--line_skeleton_1) 18%,
+      var(--line_skeleton_2) 33%
+    );
+  background-size: 800px 104px;
+  animation-fill-mode: forwards;
+}
+
+.eventDataLeft {
+  display: flex;
+  position: relative;
+}
+
+.eventDataRectangleLeft {
+  margin-inline-start: 32px;
+  margin-inline-end: 0;
+}
+
+.eventDataRectangleLeft:before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 204px;
+  width: 1px;
+  height: 30px;
+  transform: translateY(-50%);
+  background-color: var(--line_skeleton_2);
+}
+
+.eventDataCenter {
+  display: flex;
+  position: relative;
+  margin-inline-start: 66px;
+}
+
+.eventDataRectangleCenter {
+  margin-inline-end: 32px;
+}
+
+.eventDataRight {
+  display: flex;
+  margin-inline-start: 66px;
+}
+
+.eventDataRectangleCenter:before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 72px;
+  width: 1px;
+  height: 30px;
+  transform: translateY(-50%);
+  background-color: var(--line_skeleton_2);
+}
+
+.eventDataRectangleClear {
+  margin-inline-start: 8px;
+  border: 1px solid var(--line_skeleton_2);
+  background: transparent;
+}
+
+@media (--sportbookLineS) {
+
+  .eventDataRight,
+  .eventDataCenter,
+  .eventDataRectangleLeft {
+    display: none;
+  }
+}
+
+@media (--sportbookLineM) {
+
+  .eventDataRight,
+  .eventDataRectangleCenter {
+    display: none;
+  }
+}
+
+@media (--sportbookLineL) {
+
+  .eventDataLeft,
+  .eventDataRectangleCenter:before {
+    display: none;
+  }
+
+  .eventDataRight {
+    margin-inline-start: 5px;
+  }
+
+  .eventDataRectangleCenter {
+    margin-inline-end: 16px;
+  }
+
+  .eventDataRectangleClear {
+    margin-inline-start: 12px;
+  }
+}
+
+@media (--sportbookLineXL) {
+
+  .eventDataCenter {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1140px) {
+
+  .eventDataRight {
+    margin-inline-start: -3px;
+  }
+
+  .eventDataRectangleCenter {
+    margin-inline-end: 5px;
+  }
+}
+
+@media (max-width: 1140px) {
+
+  .eventDataRectangleClear {
+    display: none;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .eventDataRectangle {
+    width: 50px;
+  }
+
+  .eventDataRectangleCenter {
+    margin-inline-end: 20px;
+  }
+
+  .eventDataRectangleCenter:before {
+    left: 60px;
+  }
+
+  .eventDataRectangleLeft:before {
+    left: 175px;
+  }
+
+  .eventDataRectangleLeft {
+    margin-inline-start: 10px;
+  }
+
+  .eventDataCenter {
+    margin-inline-start: 60px;
+  }
+
+  .eventDataRight {
+    margin-inline-start: 52px;
+  }
+}

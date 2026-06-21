@@ -1,0 +1,64 @@
+.general {
+  margin-inline-start: auto;
+}
+
+@media (--desktop) {
+
+  .general {
+    margin-bottom: var(--b-spacing-m);
+  }
+}
+
+.currency {
+  position: absolute;
+  top: 0;
+  right: var(--b-spacing-s);
+  height: 100%;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+html[dir='rtl'] .currency {
+  right: unset;
+  left: var(--b-spacing-s);
+}
+
+.inputWrapper.betSumInput .input.withoutValue {
+  padding-inline-start: var(--b-spacing-s);
+}
+
+.input.withValue {
+  padding-inline-end: calc(var(--b-spacing-l) + var(--b-spacing-xs));
+}
+
+.input.withCurrencySymbol {
+  padding-inline-end: calc(var(--b-spacing-m) + var(--b-spacing-xs));
+}
+
+.maxBetButton {
+  padding-inline-start: var(--b-spacing-s);
+  padding-inline-end: var(--b-spacing-s);
+}
+
+.inputWrapper {
+  flex-shrink: 0;
+  width: 150px;
+}
+
+.info {
+  margin-top: var(--b-spacing-xs);
+}
+
+.inputError {
+  padding-top: var(--b-spacing-xs);
+}
+
+.totalOddsContainer {
+  height: 40px;
+}
+
+.convertedAmount {
+  padding-top: var(--b-spacing-xs);
+  padding-inline-start: var(--b-spacing-xs);
+}

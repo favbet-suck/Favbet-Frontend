@@ -1,0 +1,8 @@
+.teaser {
+  border-radius: var(--b-border-radius-xs);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+  box-shadow: var(--b-box-shadow-1);
+  cursor: pointer;
+}

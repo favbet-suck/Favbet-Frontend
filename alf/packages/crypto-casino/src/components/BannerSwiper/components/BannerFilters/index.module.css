@@ -1,0 +1,10 @@
+.wrapper {
+  width: 100vw;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    width: 100%;
+  }
+}

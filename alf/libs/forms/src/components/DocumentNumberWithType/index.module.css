@@ -1,0 +1,22 @@
+.fieldWrap {
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.documentContainer {
+  flex-direction: column;
+}
+
+.marginTop {
+  margin-top: var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .documentContainer {
+    flex-direction: row;
+  }
+
+  .marginTop {
+    margin-top: 0;
+  }
+}

@@ -1,0 +1,10 @@
+.wageredPercent {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  min-width: 14px;
+  height: 12px;
+  padding: var(--b-spacing-xxxs) var(--b-spacing-xxs);
+  border-radius: 10px;
+  background: var(--notification_casino);
+}

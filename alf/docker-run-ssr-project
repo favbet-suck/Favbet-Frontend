@@ -1,0 +1,12 @@
+# -- service --
+FROM node:18.18-alpine3.18
+ARG PROJECT_NAME
+RUN mkdir -p /var/virtual/alf
+WORKDIR /var/virtual/alf
+COPY /packages/${PROJECT_NAME}/build ./build
+COPY /packages/${PROJECT_NAME}/node_modules ./node_modules
+COPY /packages/${PROJECT_NAME}/server-build ./server-build
+COPY /packages/${PROJECT_NAME}/.env* ./
+STOPSIGNAL SIGTERM
+EXPOSE 3000
+CMD [ "node", "server-build/index.js" ]

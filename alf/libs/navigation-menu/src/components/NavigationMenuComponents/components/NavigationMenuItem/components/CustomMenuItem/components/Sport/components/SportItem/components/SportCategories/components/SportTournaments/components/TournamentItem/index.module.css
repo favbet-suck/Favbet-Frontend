@@ -1,0 +1,21 @@
+.tournamentItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 36px;
+  padding-bottom: var(--b-spacing-s);
+  padding-left: var(--b-spacing-l);
+  cursor: pointer;
+  gap: var(--b-spacing-s);
+
+  &:hover,
+  &:hover .checkbox,
+  &.activeTournament,
+  &.activeTournament .checkbox {
+    color: var(--accent_color_2);
+  }
+}
+
+.checkbox {
+  margin: 0 var(--b-spacing-xxs);
+}

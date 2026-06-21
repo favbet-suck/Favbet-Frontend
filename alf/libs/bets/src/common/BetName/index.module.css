@@ -1,0 +1,16 @@
+.general {
+  min-width: 0;
+  padding: var(--b-spacing-xxs) var(--b-spacing-s);
+  background-color: var(--betslip_accent_color_3);
+}
+
+.nameContainer {
+  max-width: 192px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.titleLive {
+  padding-inline-end: var(--b-spacing-s);
+}

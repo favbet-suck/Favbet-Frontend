@@ -1,0 +1,40 @@
+.wrapper {
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+
+.inputWrapper {
+  min-width: 80px;
+  max-width: 160px;
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.inputWrapper .input {
+  height: 32px;
+}
+
+.emailLabel {
+  margin-bottom: var(--b-spacing-xs);
+  font-size: var(--b-font-size-s);
+}
+
+.passwordLabel {
+  font-size: var(--b-font-size-s);
+  text-align: right;
+}
+
+form .passwordLabel {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.submit {
+  width: 108px;
+  margin-top: calc(var(--b-spacing-xxs) + var(--b-spacing-m));
+}
+
+.link {
+  padding: 0;
+  font-size: var(--b-font-size-s);
+  font-weight: var(--b-font-weight-regular);
+  line-height: 0;
+}

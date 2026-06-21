@@ -1,0 +1,25 @@
+.chat {
+  position: fixed;
+  z-index: 101;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: var(--bg_color_6);
+  box-shadow: var(--b-box-shadow-8);
+}
+
+@media (--tablet), (--desktop) {
+
+  .chat {
+    right: var(--b-spacing-s);
+    width: 360px;
+    height: 600px;
+  }
+}
+
+@media only screen and (orientation: landscape) and (max-height: 500px) {
+
+  .chat {
+    height: calc(100% - var(--header-height));
+  }
+}

@@ -1,0 +1,11 @@
+.icon {
+  flex-shrink: 0;
+}
+
+.content {
+  margin-inline-end: var(--b-spacing-ms);
+}
+
+.button {
+  margin-top: 10px;
+}

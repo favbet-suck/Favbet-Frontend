@@ -1,0 +1,141 @@
+.filters {
+  padding: var(--b-spacing-mxxs) var(--b-spacing-m) 0;
+  background-color: var(--body_color_1);
+}
+
+.categoriesSliderWrapper {
+  padding: var(--b-spacing-s) var(--b-spacing-m) 0;
+  background-color: var(--body_color_1);
+}
+
+.mobileButton {
+  flex: 1;
+}
+
+.filterDropdownButton {
+  flex: 1;
+}
+
+.fullWidthButton {
+  width: 100%;
+}
+
+.mobileSmallButton {
+  max-width: 34px;
+  padding: 0;
+}
+
+.mobileSmallButton .mobileButtonContent {
+  text-align: center;
+}
+
+.mobileButtonRewrite:hover {
+  background: var(--casino_menu_bg) !important;
+  /* TODO: find better solution */
+}
+
+html body .filters .mobileButtonRewrite {
+  border: none;
+  border-radius: 0;
+  background: var(--bg_color_6);
+  color: var(--sm_txt_color_2);
+}
+
+html body .filters .mobileButtonRewrite svg {
+  color: var(--casino_menu_link_default);
+}
+
+html body .filters .mobileButtonRewrite.mobileButtonRewriteActive {
+  border: var(--b-border-width-xs) solid var(--sm_accent_color_2);
+  background-color: var(--sm_bg_color_3);
+  color: var(--sm_accent_color_2);
+}
+
+html body .filters .mobileButtonRewrite.mobileButtonRewriteActive:hover {
+  border: var(--b-border-width-xs) solid var(--sm_accent_color_2);
+}
+
+.mobileButtonContent {
+  display: -webkit-box;
+  width: 100%;
+  overflow: hidden;
+  color: var(--casino_menu_link_default);
+  font-size: var(--b-font-size-s);
+  font-weight: var(--b-font-weight-bold);
+  text-align: left;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+html
+  body
+  .filters
+  .mobileButtonRewrite.mobileButtonRewriteActive
+  .mobileButtonContent,
+html body .filters .mobileButtonRewrite.mobileButtonRewriteActive svg {
+  color: var(--sm_accent_color_2);
+}
+
+.mobileSticky .filters {
+  padding-top: var(--b-spacing-xs);
+}
+
+.stickyDoubleHeader {
+  top: calc(var(--header-height) + 60px);
+}
+
+.stickyDoubleHeaderExtraSpace {
+  top: calc(var(--header-height) + 84px);
+}
+
+.filterWrapper {
+  min-height: 94px;
+}
+
+@media (--desktop) {
+
+  .filters {
+    padding: var(--b-spacing-mxxs) var(--b-spacing-l) 0;
+  }
+
+  .categoriesSliderWrapper {
+    padding: var(--b-spacing-s) var(--b-spacing-l) 0;
+  }
+
+  .filterDropdownButton {
+    width: 100%;
+    max-width: 20%;
+  }
+
+  .desktopSticky {
+    position: fixed;
+    z-index: 11;
+    top: var(--header-height);
+    right: 0;
+    left: var(--full-screen-left-menu-width);
+    padding: 0 0 var(--b-spacing-m);
+    /* same transition speed as in MobileAppBanner .container for smoother transition */
+    transition: top 1s;
+
+    .categoriesSliderWrapper {
+      padding-bottom: var(--b-spacing-s);
+    }
+  }
+}
+
+@media (--mobileTablet) {
+
+  .mobileSticky {
+    position: fixed;
+    z-index: 11;
+    top: var(--header-height);
+    left: 0;
+    width: 100%;
+    /* same transition speed as in MobileAppBanner .container for smoother transition */
+    transition: top 1s;
+
+    .categoriesSliderWrapper {
+      padding-bottom: var(--b-spacing-s);
+    }
+  }
+}

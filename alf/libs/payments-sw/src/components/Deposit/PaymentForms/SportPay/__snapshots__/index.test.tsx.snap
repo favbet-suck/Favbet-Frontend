@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@payments-sw/src/components/Deposit/PaymentForms/SportPay CommonForm renders 1`] = `
+<div>
+  <div>
+    <button
+      data-testid="type-switcher"
+      formview="primary"
+    />
+    <div
+      data-testid="SELECT"
+      formconfig="[object Object]"
+      formprops="[object Object]"
+      wrapperclassname="wrapperForm"
+    />
+    <button
+      data-testid="btn"
+    >
+      Submit
+    </button>
+  </div>
+</div>
+`;

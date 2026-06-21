@@ -1,0 +1,64 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@alf-uikit/src/components/EmptyState should render EmptyState with additional params 1`] = `
+<div>
+  <div
+    class="box wrapper"
+    data-role="empty-state-wrapper"
+  >
+    <div
+      class="box empty justify_center align_center"
+      style="flex-direction: column;"
+    >
+      <img
+        alt="test"
+        class="image"
+        src="test"
+      />
+      <span
+        class="text base general f_m left bold uppercase l_normal"
+      >
+        test
+      </span>
+      <a
+        class="homeLink text"
+        href="test"
+      >
+        test
+      </a>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/EmptyState should render EmptyState with default params 1`] = `
+<div>
+  <div
+    class="box wrapper"
+    data-role="empty-state-wrapper"
+  >
+    <div
+      class="box empty justify_center align_center"
+      style="flex-direction: column;"
+    >
+      <img
+        alt=""
+        class="image"
+        height="64px"
+        src="function _default() {
+  return 'svg';
+}"
+        width="64px"
+      />
+      <span
+        class="text base general f_m left bold uppercase l_normal"
+      />
+      <span
+        class="subText base general f_m left l_normal"
+      >
+        test
+      </span>
+    </div>
+  </div>
+</div>
+`;

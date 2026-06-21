@@ -1,0 +1,714 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "sport",
+      "pageTitle": "sport",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/sports/sport/"
+        },
+        {
+          "path": "/sports/sport/:sportName/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columns": [
+        [
+          "4f16ef6b-f0ee-4ebb-827e-4ec8feb34ba7",
+          "e35b6cd1-a91f-43c5-a5c6-04346d4d2b84",
+          "f5d00de8-664f-42cf-8c7e-43edafc96908",
+          "0b0a2725-adf2-4a5c-bf96-9311b5b73521"
+        ],
+        [
+          "331c1326-349f-4e0a-9e15-989c3cd82b2d",
+          "4d05bbb8-ffe0-41b4-8c98-09fd3933f547",
+          "29addfcc-99c5-4c45-8073-a55bbbc032c3",
+          "66794782-e443-45c7-b9bc-7cb6e589df01",
+          "8eeaf1a2-c593-4229-b8b7-4f84bad44c1a",
+          "top-events-microdata"
+        ],
+        [
+          "531ac5bc-071c-43ef-88cf-6609b55e5658"
+        ]
+      ],
+      "stickyComponents": [
+        "331c1326-349f-4e0a-9e15-989c3cd82b2d",
+        "4f16ef6b-f0ee-4ebb-827e-4ec8feb34ba7",
+        "531ac5bc-071c-43ef-88cf-6609b55e5658"
+      ],
+      "columnsWithIndependentScroll": [
+        true,
+        false,
+        true
+      ]
+    },
+    "components": {
+      "top-events-microdata": {
+        "config": {},
+        "type": "top-events-microdata",
+        "id": "top-events-microdata"
+      },
+      "4f16ef6b-f0ee-4ebb-827e-4ec8feb34ba7": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "sports-book-search",
+        "id": "4f16ef6b-f0ee-4ebb-827e-4ec8feb34ba7"
+      },
+      "f5d00de8-664f-42cf-8c7e-43edafc96908": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {
+          "showCategories": true
+        },
+        "title": "Custom",
+        "type": "preMatch-filter-menu",
+        "id": "f5d00de8-664f-42cf-8c7e-43edafc96908"
+      },
+      "331c1326-349f-4e0a-9e15-989c3cd82b2d": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            },
+            {
+              "id": "vatsko-new",
+              "title": "vatsko-new",
+              "link": "/vatsko-new"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "submenu",
+        "id": "331c1326-349f-4e0a-9e15-989c3cd82b2d"
+      },
+      "66794782-e443-45c7-b9bc-7cb6e589df01": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "live-events-button",
+        "id": "66794782-e443-45c7-b9bc-7cb6e589df01"
+      },
+      "8eeaf1a2-c593-4229-b8b7-4f84bad44c1a": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              180,
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "startingSoon"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        },
+        "title": "Custom",
+        "type": "sports-book-preMatch-events",
+        "id": "8eeaf1a2-c593-4229-b8b7-4f84bad44c1a"
+      },
+      "531ac5bc-071c-43ef-88cf-6609b55e5658": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "title": "Custom",
+        "type": "betslip-local",
+        "id": "531ac5bc-071c-43ef-88cf-6609b55e5658"
+      },
+      "29addfcc-99c5-4c45-8073-a55bbbc032c3": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        },
+        "title": "Custom",
+        "type": "sports-book-popular-bets-events",
+        "id": "29addfcc-99c5-4c45-8073-a55bbbc032c3"
+      },
+      "4d05bbb8-ffe0-41b4-8c98-09fd3933f547": {
+        "target": [
+          "page"
+        ],
+        "_id": "603915a19763290025776aa3",
+        "category": "Sports",
+        "title": "Teasers",
+        "type": "teasers",
+        "config": {
+          "rotationDelay": 5,
+          "pauseRotationOnFocus": false,
+          "height": "200px",
+          "slides": [
+            {
+              "id": "367b7268-fc3f-4b14-ae71-9d463ba6a0d8",
+              "source": "Teaser",
+              "teaserName": "oleksandriya-zorya",
+              "userSegments": []
+            },
+            {
+              "id": "675d2c47-27ce-4818-aded-db983cc08e21",
+              "source": "Teaser",
+              "teaserName": "obolon-metalist",
+              "userSegments": []
+            },
+            {
+              "id": "7027723b-6130-436d-bc9f-1eb1696f1a27",
+              "source": "Teaser",
+              "teaserName": "osasuna-elche",
+              "userSegments": []
+            },
+            {
+              "id": "d85a1268-6b80-40d8-94cc-e05df897e8f6",
+              "source": "Teaser",
+              "teaserName": "atalanta-venezia",
+              "userSegments": []
+            },
+            {
+              "id": "c71099a9-11ad-4ce1-b290-56ba1587fc5f",
+              "source": "Teaser",
+              "teaserName": "newcastle-norwich",
+              "userSegments": []
+            },
+            {
+              "id": "9381363f-f7fa-4083-8b31-eb2aa9b6e4f6",
+              "source": "Teaser",
+              "teaserName": "salernitana-juventus",
+              "userSegments": []
+            },
+            {
+              "id": "c417f3f7-7f04-4ca4-b1e6-3cc1e9514784",
+              "source": "Teaser",
+              "teaserName": "ukraine-macedonia",
+              "userSegments": []
+            },
+            {
+              "id": "b3bf2507-e8ea-4771-98d5-c38ad4dd5a45",
+              "source": "Teaser",
+              "teaserName": "miami-denver",
+              "userSegments": []
+            },
+            {
+              "id": "28e69c3d-8c8e-4101-9cad-6e7fcd19cc6e",
+              "source": "Teaser",
+              "teaserName": "montreal-vancouver",
+              "userSegments": []
+            },
+            {
+              "id": "636933b6-1700-4070-8503-56e1cf228970",
+              "source": "Teaser",
+              "teaserName": "utah-portland",
+              "userSegments": []
+            },
+            {
+              "id": "3e9a5068-fd98-41a5-9256-3433823d9c62",
+              "source": "Teaser",
+              "teaserName": "leeds-crystal_palace",
+              "userSegments": []
+            },
+            {
+              "id": "302a6ba1-6fa7-4eb3-bc93-08c92b5f4080",
+              "source": "Teaser",
+              "teaserName": "fiorentina-sampdoria",
+              "userSegments": []
+            },
+            {
+              "id": "cc12c1d5-1589-4ed1-956b-6f20d0c4a204",
+              "source": "Teaser",
+              "teaserName": "florida-washington",
+              "userSegments": []
+            },
+            {
+              "id": "2138f4f4-3e0a-4933-9331-e880db00d33a",
+              "source": "Teaser",
+              "teaserName": "st.louis-tampa_bay",
+              "userSegments": []
+            },
+            {
+              "id": "0faf6383-4907-49b9-aa1c-3f495291e446",
+              "source": "HTML snippet",
+              "snippetId": "gta_teaser",
+              "from": "2021-09-16T11:29:00.000Z",
+              "to": "2021-12-03T10:00:00.000Z",
+              "userSegments": []
+            },
+            {
+              "id": "cadffbf4-da04-4dac-bc05-7da9ac815ed7",
+              "source": "HTML snippet",
+              "snippetId": "cashback_cl_el",
+              "from": "2021-09-25T11:33:00.000Z",
+              "to": "2021-12-08T00:59:00.000Z",
+              "userSegments": []
+            },
+            {
+              "id": "f5417bfe-03e9-4e7a-86d2-329d92785d4f",
+              "source": "HTML snippet",
+              "snippetId": "grand_holidays",
+              "from": "2021-10-07T11:00:00.000Z",
+              "to": "2022-01-08T21:59:00.000Z",
+              "userSegments": []
+            }
+          ]
+        },
+        "id": "4d05bbb8-ffe0-41b4-8c98-09fd3933f547"
+      },
+      "0b0a2725-adf2-4a5c-bf96-9311b5b73521": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "603915a19763290025776aa0",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "prematch-breadcrumbs-microdata",
+        "id": "0b0a2725-adf2-4a5c-bf96-9311b5b73521"
+      },
+      "e35b6cd1-a91f-43c5-a5c6-04346d4d2b84": {
+        "target": [
+          "page"
+        ],
+        "_id": "60894551012e130024e2f305",
+        "category": "Sports",
+        "title": "Presets",
+        "config": {
+          "slides": [
+            {
+              "id": "2e981d45-f7ad-4c62-ad45-b5553df4bcad",
+              "presetName": "alians-obolon",
+              "userSegments": []
+            },
+            {
+              "id": "2c5cff3c-de60-4049-b5f6-d4a5a183c571",
+              "presetName": "tenerife-girona",
+              "userSegments": []
+            },
+            {
+              "id": "a1e8cc5c-9de3-4aa1-ab8a-d87d376f0f1d",
+              "presetName": "drift",
+              "userSegments": [
+                "presets for ukraine"
+              ]
+            },
+            {
+              "id": "9f9f6ef3-2961-4ba3-aa97-aee79372ef1f",
+              "presetName": "czech-ukraine",
+              "userSegments": [
+                "presets for ukraine"
+              ]
+            },
+            {
+              "id": "eb2aae0e-a9e7-4f17-ae23-7c5ee79ba1c8",
+              "presetName": "usyk",
+              "userSegments": []
+            },
+            {
+              "id": "20226ab0-08c9-4768-a9c0-cbdd5bf9f8cb",
+              "presetName": "barcelona",
+              "userSegments": []
+            },
+            {
+              "id": "d00aa169-82a6-4ef0-97d7-7d4da5574cde",
+              "presetName": "shakhtar-dynamo",
+              "userSegments": [
+                "presets for ukraine"
+              ]
+            },
+            {
+              "id": "d586463e-960f-42c1-bd56-927680bcec63",
+              "presetName": "ukrbasket",
+              "userSegments": [
+                "presets for ukraine"
+              ]
+            },
+            {
+              "id": "95a67c5e-dc46-442d-ab89-3605f21326bd",
+              "presetName": "leicester-mancity",
+              "userSegments": []
+            },
+            {
+              "id": "ae98e732-3e2d-49c4-88a4-2774df385566",
+              "presetName": "shakhtar",
+              "userSegments": [
+                "presets for ukraine"
+              ]
+            },
+            {
+              "id": "879cd44c-7956-4892-85e4-821b00eccdd3",
+              "presetName": "liverpool",
+              "userSegments": []
+            },
+            {
+              "id": "140be582-91ae-4e4d-be82-1845f70a91da",
+              "presetName": "dynamo-benfica",
+              "userSegments": [
+                "presets for ukraine"
+              ]
+            },
+            {
+              "id": "ef2c339b-e18f-4bfd-be0b-bf470e325e65",
+              "presetName": "barcelona-bayern",
+              "userSegments": []
+            },
+            {
+              "id": "1d8c5685-78c4-4aff-8916-f64dd60d9969",
+              "presetName": "zorya",
+              "userSegments": [
+                "presets for ukraine"
+              ]
+            },
+            {
+              "id": "a67b6374-d5ca-4c1c-b72d-d075ba444561",
+              "presetName": "inter-real",
+              "userSegments": []
+            },
+            {
+              "id": "be2a392f-9c2f-4b00-a4bc-ca1374dfd08b",
+              "presetName": "svitolina-fernandez",
+              "userSegments": []
+            },
+            {
+              "id": "49220e51-ad13-4792-8610-31e6bda806ee",
+              "presetName": "nations",
+              "userSegments": []
+            },
+            {
+              "id": "f4722df4-8b6b-42e9-a672-52cb61b66f37",
+              "presetName": "world-cup-2022",
+              "userSegments": []
+            },
+            {
+              "id": "c9874efa-fa55-4e23-8fe9-e0f6305bda20",
+              "presetName": "championsleague",
+              "userSegments": []
+            },
+            {
+              "id": "82e36e09-c4bc-478e-930b-8d8fcafad9a9",
+              "presetName": "championsleaguespecials",
+              "userSegments": []
+            },
+            {
+              "id": "46724fa2-112a-4225-8e17-4bd05742e6d6",
+              "presetName": "europeliga",
+              "userSegments": []
+            },
+            {
+              "id": "d6efb087-b706-405b-9d8f-9dcb3fbb480d",
+              "presetName": "conference",
+              "userSegments": []
+            },
+            {
+              "id": "87b86208-7539-4aa9-8709-1319678bae9a",
+              "presetName": "donbass",
+              "userSegments": [
+                "presets for ukraine"
+              ]
+            },
+            {
+              "id": "d1976083-1e83-4cb8-a648-5b602bbc7350",
+              "presetName": "milan-inter",
+              "userSegments": []
+            },
+            {
+              "id": "1d930341-4389-4c42-b4d8-8a684ae2e655",
+              "presetName": "upl",
+              "userSegments": [
+                "presets for ukraine"
+              ]
+            },
+            {
+              "id": "d9d2f25b-4870-4d9f-9013-46a1a4856b6b",
+              "presetName": "england",
+              "userSegments": []
+            },
+            {
+              "id": "248b56d9-92fe-4ce3-acaa-6225a0cf9f7c",
+              "presetName": "italy",
+              "userSegments": []
+            },
+            {
+              "id": "cdc81f55-bc61-4051-bd93-9f297b75affa",
+              "presetName": "spain",
+              "userSegments": []
+            },
+            {
+              "id": "d81f6d87-30fe-4bc5-8d39-a3170158c1b1",
+              "presetName": "ukrcup",
+              "userSegments": [
+                "presets for ukraine"
+              ]
+            },
+            {
+              "id": "a9b386a0-d84b-4be1-8ca5-e2c0be99b3c8",
+              "presetName": "eflcup",
+              "userSegments": []
+            },
+            {
+              "id": "8609136b-8ad6-43e7-b5e7-477415c50421",
+              "presetName": "france",
+              "userSegments": []
+            },
+            {
+              "id": "421b2611-4922-4971-86ad-1bd100153210",
+              "presetName": "wwfc",
+              "userSegments": [
+                "presets for ukraine"
+              ]
+            },
+            {
+              "id": "10a0adbe-af71-4558-bb74-0f0bcaa5ac5b",
+              "presetName": "nba",
+              "userSegments": []
+            },
+            {
+              "id": "24aca6f6-3e37-4cab-a40a-16dc31e3fe83",
+              "presetName": "nhl",
+              "userSegments": []
+            },
+            {
+              "id": "83761583-4098-4150-ab35-39f6e664adb1",
+              "presetName": "dota2",
+              "userSegments": []
+            },
+            {
+              "id": "e10f464b-94d6-4b01-9b26-4de4994102ed",
+              "presetName": "counterstrike",
+              "userSegments": []
+            },
+            {
+              "id": "f4283c46-63cd-43df-84d4-a6b5038e9764",
+              "presetName": "formula-1",
+              "userSegments": []
+            },
+            {
+              "id": "2b7462b3-b8ff-4630-a70b-207a72416eaa",
+              "presetName": "dancing",
+              "userSegments": [
+                "presets for ukraine"
+              ]
+            },
+            {
+              "id": "e30f20f5-aae8-4778-83db-7834dd20cb85",
+              "presetName": "tennis",
+              "userSegments": []
+            },
+            {
+              "id": "bcf9db97-0cb2-452d-8aca-13db3b794747",
+              "presetName": "preset-tennis-usopen",
+              "userSegments": []
+            },
+            {
+              "id": "350c1731-0e50-47d0-b9e1-d0b5c65e2713",
+              "presetName": "euroleague",
+              "userSegments": []
+            },
+            {
+              "id": "a875ca5a-cc95-4ed0-a52b-1edccd3ee09f",
+              "presetName": "biathlon",
+              "userSegments": []
+            }
+          ]
+        },
+        "type": "presets",
+        "id": "e35b6cd1-a91f-43c5-a5c6-04346d4d2b84"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "3c35946f-4c98-4072-9931-9f694f390dc6",
+          "11134743-71aa-4ee5-97d0-933c3731ea91",
+          "138b8e19-2b0d-42b9-a6db-dde80ec53b70",
+          "924c12ea-1c93-42d9-97ec-2edf3d9c7a80",
+          "854d39a4-9d49-403f-ab1d-90165a20d711",
+          "72ce6750-0695-4d25-afbc-d1c5dfd674d8"
+        ]
+      ]
+    },
+    "components": {
+      "3c35946f-4c98-4072-9931-9f694f390dc6": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {
+          "forActiveSport": true,
+          "showPinIcon": true
+        },
+        "title": "Custom",
+        "type": "back-header",
+        "id": "3c35946f-4c98-4072-9931-9f694f390dc6"
+      },
+      "11134743-71aa-4ee5-97d0-933c3731ea91": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "sports-book-cards-popular-bets-events",
+        "id": "11134743-71aa-4ee5-97d0-933c3731ea91"
+      },
+      "138b8e19-2b0d-42b9-a6db-dde80ec53b70": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "live-events-button",
+        "id": "138b8e19-2b0d-42b9-a6db-dde80ec53b70"
+      },
+      "924c12ea-1c93-42d9-97ec-2edf3d9c7a80": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              180,
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "startingSoon"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": [
+            "decimal"
+          ]
+        },
+        "title": "Custom",
+        "type": "sports-book-preMatch-events",
+        "id": "924c12ea-1c93-42d9-97ec-2edf3d9c7a80"
+      },
+      "854d39a4-9d49-403f-ab1d-90165a20d711": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "preMatch-sports-categories-menu",
+        "id": "854d39a4-9d49-403f-ab1d-90165a20d711"
+      },
+      "72ce6750-0695-4d25-afbc-d1c5dfd674d8": {
+        "target": [
+          "page",
+          "header"
+        ],
+        "category": "General",
+        "title": "Custom",
+        "type": "betslip-global",
+        "id": "72ce6750-0695-4d25-afbc-d1c5dfd674d8"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

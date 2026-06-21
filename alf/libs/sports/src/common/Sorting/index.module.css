@@ -1,0 +1,41 @@
+.sorting {
+  display: flex;
+  align-items: center;
+}
+
+.sortOption {
+  width: 18px;
+  height: 12px;
+  margin-inline-end: 12px;
+  fill: var(--line_header_txt);
+  cursor: pointer;
+}
+
+.sortOption svg {
+  width: 18px;
+  height: 12px;
+}
+
+.sortOption svg path {
+  fill: var(--txt_color_6);
+}
+
+.sortOption:hover svg path {
+  fill: var(--bg_color_4);
+}
+
+.sortOption:last-child {
+  margin: 0;
+}
+
+.lineSelect select {
+  padding: var(--b-spacing-xs) var(--b-spacing-ms) var(--b-spacing-xs)
+    var(--b-spacing-s);
+}
+
+@media (--mobileTablet) {
+
+  .sorting {
+    padding: 0 10px;
+  }
+}

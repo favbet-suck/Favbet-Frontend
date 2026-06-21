@@ -1,0 +1,6 @@
+@media (--mobileTablet) {
+
+  .betDetailsWrapper {
+    padding: var(--b-spacing-s) var(--b-spacing-m) !important;
+  }
+}

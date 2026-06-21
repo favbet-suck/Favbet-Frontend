@@ -1,0 +1,209 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "event",
+      "pageTitle": "event",
+      "pageNameTranslation": "page.name.event",
+      "pageTitleTranslation": "page.title.event",
+      "userSegments": [],
+      "metaDescription": "page.meta.event",
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/live/event/:sportName/:eventId/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columnsWithIndependentScroll": [
+        true,
+        false,
+        true
+      ],
+      "columns": [
+        [
+          "7ded9f08-537b-4279-8ed0-b07b7aa50d36",
+          "f75ed598-c2ee-474b-ac87-02d7bf8f7581",
+          "2f818756-cdca-41a9-a949-a04531c0afcb"
+        ],
+        [
+          "76749af7-7074-45bf-896b-808facc8c80e",
+          "5b49a57b-d914-4c2f-82a9-0832ab0d6e99",
+          "64538540-cea4-4383-ab4b-cd845f377b33",
+          "live-breadcrumbs-microdata"
+        ],
+        [
+          "betslip-local-6"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-6"
+      ]
+    },
+    "components": {
+      "live-breadcrumbs-microdata": {
+        "type": "live-breadcrumbs-microdata",
+        "config": {}
+      },
+      "f75ed598-c2ee-474b-ac87-02d7bf8f7581": {
+        "type": "sports-book-top-live-events",
+        "config": {
+          "pageSize": 3,
+          "type": "vertical",
+          "isShowScoreboard": false,
+          "isShowMore": true
+        }
+      },
+      "7ded9f08-537b-4279-8ed0-b07b7aa50d36": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "76749af7-7074-45bf-896b-808facc8c80e": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "in-play",
+              "title": "in-play",
+              "link": "/live/all"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "liveCalendar",
+              "title": "liveCalendar",
+              "link": "/live/calendar",
+              "icon": "liveCalendar",
+              "isPrimary": true
+            }
+          ]
+        }
+      },
+      "2f818756-cdca-41a9-a949-a04531c0afcb": {
+        "type": "live-sports-menu",
+        "config": {
+          "showCategories": false,
+          "isShowAll": true
+        }
+      },
+      "5b49a57b-d914-4c2f-82a9-0832ab0d6e99": {
+        "type": "live-one-event",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              180,
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "betslip-local-6": {
+        "type": "betslip-local"
+      },
+      "64538540-cea4-4383-ab4b-cd845f377b33": {
+        "type": "html-snippet",
+        "config": {
+          "id": "live-information-text",
+          "title": ""
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "8a5b387d-7192-469f-a38d-af3976eaeecd",
+          "ed78fe80-8060-4ad1-aeaa-9b9042edf199",
+          "7ddd42e1-eb34-47ce-9977-91384a3d0ca6"
+        ]
+      ]
+    },
+    "components": {
+      "8a5b387d-7192-469f-a38d-af3976eaeecd": {
+        "type": "live-one-event",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "isShowScoreboard": false,
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              180,
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "all"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "ed78fe80-8060-4ad1-aeaa-9b9042edf199": {
+        "type": "betslip-global"
+      },
+      "7ddd42e1-eb34-47ce-9977-91384a3d0ca6": {
+        "type": "html-snippet",
+        "config": {
+          "id": "live-information-text",
+          "title": ""
+        }
+      }
+    }
+  }
+}

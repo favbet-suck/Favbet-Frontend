@@ -1,0 +1,22 @@
+.general {
+  width: 100%;
+  height: 195px;
+  padding: var(--b-spacing-s) var(--b-spacing-s) 0;
+  background: var(--bg_color_7);
+}
+
+.wrapper {
+  box-shadow: none;
+}
+
+.teaser {
+  display: flex;
+  flex-direction: column;
+  width: 318px;
+  height: 178px;
+  overflow: hidden;
+}
+
+.skeletWrapper {
+  padding: var(--b-spacing-s);
+}

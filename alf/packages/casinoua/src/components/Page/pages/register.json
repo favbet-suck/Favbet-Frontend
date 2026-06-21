@@ -1,0 +1,109 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "guest",
+        "logged-out"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false,
+      "isNavMenuVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "register"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "banner-default"
+        }
+      },
+      "register": {
+        "type": "register",
+        "config": {
+          "isShowStepLine": false,
+          "isSubHeaderShown": false,
+          "isShowSupport": true,
+          "isNeedHandleLeave": false,
+          "isWithCloseButton": true,
+          "steps": [
+            {
+              "type": "single",
+              "config": {
+                "phoneMaskAllowedCountries": ["ua"],
+                "disableCountrySelect": false,
+                "defaultCountryCode": "UA",
+                "phoneCodesFallback": [
+                  {
+                    "countryCode": "ua",
+                    "iso1Code": "UA",
+                    "gdpr": 0,
+                    "phoneCode": "380",
+                    "countryName": "Ukraine"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [["banner", "register"]]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "mob-banner-default"
+        }
+      },
+      "register": {
+        "type": "register",
+        "config": {
+          "isShowStepLine": false,
+          "isSubHeaderShown": false,
+          "isShowSupport": true,
+          "isNeedHandleLeave": false,
+          "isWithCloseButton": true,
+          "steps": [
+            {
+              "type": "single",
+              "config": {
+                "phoneMaskAllowedCountries": [
+                  "ua"
+                ],
+                "disableCountrySelect": false,
+                "defaultCountryCode": "UA",
+                "phoneCodesFallback": [
+                  {
+                    "countryCode": "ua",
+                    "iso1Code": "UA",
+                    "gdpr": 0,
+                    "phoneCode": "380",
+                    "countryName": "Ukraine"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

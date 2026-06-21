@@ -1,0 +1,44 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "mandatoryLimitGameRestrictions.head.title",
+      "isHeaderVisible": true,
+      "isFooterVisible": false,
+      "isNavMenuVisible": true
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "mandatory-limit-game-restrictions"
+        ]
+      ]
+    },
+    "components": {
+      "mandatory-limit-game-restrictions": {
+        "type": "mandatory-limit-game-restrictions",
+        "config": {}
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullWidth",
+      "columns": [
+        [
+          "mandatory-limit-game-restrictions"
+        ]
+      ]
+    },
+    "components": {
+      "mandatory-limit-game-restrictions": {
+        "type": "mandatory-limit-game-restrictions",
+        "config": {}
+      }
+    }
+  }
+}
+

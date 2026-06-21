@@ -1,0 +1,22 @@
+.container {
+  padding: 0;
+}
+
+.filterWrapper {
+  padding: 0 var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .container {
+    width: 100%;
+    height: 100%;
+    padding: var(--b-spacing-ms);
+    border-top: 1px solid var(--po_line_1);
+    background: var(--po_bg_body);
+  }
+
+  .filterWrapper {
+    padding: 0;
+  }
+}

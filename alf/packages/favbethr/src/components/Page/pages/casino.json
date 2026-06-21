@@ -1,0 +1,436 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "casino-gm",
+      "pageTitle": "Casino",
+      "pageTitleTranslation": "page.name.casino",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/casino/",
+          "end": true
+        },
+        {
+          "path": "/casino/:categoryId/",
+          "end": true
+        },
+        {
+          "path": "/casino/:providerId/all/",
+          "end": true
+        },
+        {
+          "path": "/casino/collections/:collectionId/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn70_30OneColumnFullHd",
+      "columns": [
+        [
+          "a0767da6-cee1-44fe-bbfc-7659e1e1c3c1"
+        ],
+        [
+          "97e77bd8-3503-4aea-be0c-3a182ee9cf29"
+        ],
+        [
+          "949e32c1-1ed8-4891-bb78-161f5d941d31"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "949e32c1-1ed8-4891-bb78-161f5d941d31": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "_id": "949e32c1-1ed8-4891-bb78-161f5d941d31",
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "casino",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "casino",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/allGamesCasino.png",
+            "lobbyActive": "/minio/games/categories-icons/allGamesCasinoActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favorites.png",
+            "recentlyPlayed": "/",
+            "recentlyPlayedActive": "/"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "/",
+          "showRecommendedCategory": false,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": true,
+          "showJackpotTickers": true,
+          "jackpots": [
+            {
+              "providerId": "27",
+              "jackpotImage": "/",
+              "jackpotAction": "/casino/amusnet-interactive/all/"
+            },
+            {
+              "jackpotAction": "/casino/eqjackpot",
+              "providerId": "27",
+              "jackpotCode": "EQ",
+              "jackpotImage": "/minio/jackpot/egypt-quest-logo.png"
+            }
+          ],
+          "showAnimation": false,
+          "showTags": true,
+          "showProvidersTags": true,
+          "showGameNames": false,
+          "promotionsURL": "/promocije/promocija/all",
+          "tournamentsURL": "",
+          "categoriesRows": [
+            {
+              "rows": 3,
+              "categoryName": "hot"
+            }
+          ]
+        },
+        "type": "casino-games",
+        "id": "949e32c1-1ed8-4891-bb78-161f5d941d31"
+      },
+      "a0767da6-cee1-44fe-bbfc-7659e1e1c3c1": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "category": "General",
+        "config": {
+          "height": "350px",
+          "navigation": {
+            "arrows": true,
+            "dots": {
+              "background": false,
+              "position": "outside"
+            }
+          },
+          "rotationInterval": 10,
+          "pauseRotationOnFocus": false,
+          "rotation": "pages",
+          "showOnlyFirstSlide": false,
+          "slides": [
+            {
+              "id": "a1a77405-6ecf-444d-b2ed-7a5ccd896d72",
+              "name": "JetX",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/promo/JetX/1920x350_desktop@2x (4).jpg",
+              "action": "URL",
+              "url": "/casino/show-game/Smartsoft/jetx/?playMode=real",
+              "userSegments": [],
+              "from": "2023-07-18T00:50:00.000Z",
+              "to": "2023-09-30T23:59:00.000Z"
+            },
+            {
+              "id": "2da0bfc7-61d9-4c95-aa28-71b69794827f",
+              "name": "Automat Klub",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/promo/automat-klub/1852x350.jpg",
+              "action": "URL",
+              "url": "https://akfavbet.hr/?utm_source=webpage&utm_medium=banner&utm_campaign=akfavbet_brand_image ",
+              "userSegments": [],
+              "from": null,
+              "to": "2023-07-09T03:33:00.000Z"
+            },
+            {
+              "id": "aa8af641-5854-4544-a9c6-4a7ee2da6f33",
+              "name": "Lidija Bacyc",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/promo/LidijaBacyc/1852x350_desktop_cr@2x.jpg",
+              "action": "URL",
+              "url": "/casino/show-game/chilli-games/lille-funguard/?playMode=real",
+              "userSegments": [],
+              "from": "2023-05-19T00:01:00.000Z",
+              "to": "2023-07-31T21:59:00.000Z"
+            },
+            {
+              "id": "1",
+              "name": "Pragm Tour",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/promo/PragmaticPlatAll/aug2023/1920x350_desktop@2x (6).jpg",
+              "images": [],
+              "action": "URL",
+              "url": "/promocije/promocija/heatwave_reel_rally/",
+              "userSegments": [],
+              "from": "2023-08-22T08:00:00.000Z",
+              "to": "2023-08-28T22:05:00.000Z"
+            },
+            {
+              "id": "0a0c1b73-49d7-4982-9cf9-31c374db9bab",
+              "name": "Evo - netw",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/promo/evo.play/SEPTNETWORK/1920x350_desktop@2x.jpg",
+              "action": "URL",
+              "url": "/promocije/promocija/moon_star/",
+              "userSegments": [],
+              "from": "2023-09-05T01:18:00.000Z",
+              "to": "2023-09-14T23:18:00.000Z"
+            },
+            {
+              "id": "98a8ed35-9420-4fca-9b9c-d06deda60bb1",
+              "name": "Aviator",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/Aviator/AviatorNovi.png",
+              "action": "URL",
+              "url": "/aviator/",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            },
+            {
+              "id": "87a5126d-1b95-42e8-b25b-0ea4da237fcc",
+              "name": "Fazi",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/promo/fazi/faziSEPT/1920x350_desktop@2x (7).jpg",
+              "action": "URL",
+              "url": "/casino/fazi/all/",
+              "userSegments": [],
+              "from": "2023-08-01T00:34:00.000Z",
+              "to": "2023-09-14T23:54:00.000Z"
+            },
+            {
+              "id": "3",
+              "name": "Nove igre",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/newgame/1852x350_desktop_hrv@2x.jpg",
+              "images": [],
+              "action": "URL",
+              "url": "/casino/new/",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "banner",
+        "id": "a0767da6-cee1-44fe-bbfc-7659e1e1c3c1",
+        "_id": "a0767da6-cee1-44fe-bbfc-7659e1e1c3c1"
+      },
+      "97e77bd8-3503-4aea-be0c-3a182ee9cf29": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "97e77bd8-3503-4aea-be0c-3a182ee9cf29",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-in-house-jackpot-in-banner",
+        "id": "97e77bd8-3503-4aea-be0c-3a182ee9cf29"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "60c2b5fd-a208-42be-9b7a-56c321bb82a8",
+          "bec4d540-f43e-44c6-950f-20b16bfba52a"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "bec4d540-f43e-44c6-950f-20b16bfba52a": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "casino",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "casino",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/allGamesCasino.png",
+            "lobbyActive": "/minio/games/categories-icons/allGamesCasinoActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favorites.png",
+            "recentlyPlayed": "/",
+            "recentlyPlayedActive": "/"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "/",
+          "showRecommendedCategory": false,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": true,
+          "inhouseJackpotImage": "/minio/jackpot/jackpot-in-house-mobile.png",
+          "showJackpotTickers": true,
+          "jackpots": [
+            {
+              "providerId": "27",
+              "jackpotImage": "/",
+              "jackpotAction": "/casino/amusnet-interactive/all/"
+            },
+            {
+              "providerId": "27",
+              "jackpotCode": "EQ",
+              "jackpotAction": "/casino/eqjackpot",
+              "jackpotImage": "/minio/jackpot/egypt-quest-logo.png"
+            }
+          ],
+          "showAnimation": false,
+          "showTags": true,
+          "showProvidersTags": false,
+          "showGameNames": false,
+          "promotionsURL": "/promocije/promocija/all",
+          "categoriesRows": [
+            {
+              "rows": 4,
+              "categoryName": "hot"
+            }
+          ]
+        },
+        "type": "casino-games",
+        "id": "bec4d540-f43e-44c6-950f-20b16bfba52a",
+        "_id": "bec4d540-f43e-44c6-950f-20b16bfba52a"
+      },
+      "60c2b5fd-a208-42be-9b7a-56c321bb82a8": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "category": "General",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "arrows": false,
+            "dots": false
+          },
+          "rotationInterval": 10,
+          "pauseRotationOnFocus": false,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "758e81d0-6d08-425f-99fb-9947d21ef425",
+              "name": "CT - July",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/promo/evo.play/SEPTEMBER/812x150_mobile@2x.jpg",
+              "action": "URL",
+              "url": "/promocije/promocija/happy_gamers/",
+              "userSegments": [],
+              "from": "2023-08-28T04:02:00.000Z",
+              "to": "2023-09-04T21:59:00.000Z"
+            },
+            {
+              "id": "1",
+              "name": "JetX",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/promo/JetX/812x150_mobile@2x.jpg",
+              "images": [],
+              "action": "URL",
+              "url": "/casino/show-game/Smartsoft/jetx/?playMode=real",
+              "userSegments": [],
+              "from": "2023-07-18T04:58:00.000Z",
+              "to": "2023-09-30T22:59:00.000Z"
+            },
+            {
+              "id": "85c983f5-0acb-4265-8a00-a55709ace31f",
+              "name": "Automat Klub",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/promo/automat-klub/812x150.jpg",
+              "action": "URL",
+              "url": "https://akfavbet.hr/?utm_source=webpage&utm_medium=banner&utm_campaign=akfavbet_brand_image ",
+              "userSegments": [],
+              "from": null,
+              "to": "2023-07-09T00:34:00.000Z"
+            },
+            {
+              "id": "a283887f-a8c4-4cf8-906b-36e84dcee650",
+              "name": "Evo - netw",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/promo/evo.play/SEPTNETWORK/812x150_mobile@2x.jpg",
+              "action": "URL",
+              "url": "/promocije/promocija/moon_star/",
+              "userSegments": [],
+              "from": "2023-09-05T01:40:00.000Z",
+              "to": "2023-09-14T22:59:00.000Z"
+            },
+            {
+              "id": "e9aac09f-5e59-4221-85c8-b8c076ea6f36",
+              "name": "Aviator",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/Aviator/812x150_mobile_hr@2x.jpg",
+              "action": "URL",
+              "url": "/aviator/",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            },
+            {
+              "id": "3",
+              "name": "Nove igre",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/newgame/812x150_mobile_hrv@2x.jpg",
+              "images": [],
+              "action": "URL",
+              "url": "/promocije/novi-web-novi-bonusi",
+              "userSegments": [],
+              "from": null,
+              "to": null
+            },
+            {
+              "id": "a33bf048-f59a-41bd-b168-f08d582e23ed",
+              "name": "Fazi",
+              "source": "Image",
+              "defaultImageLink": "/minio/casino/banners/promo/fazi/faziSEPT/812x150_mobile@2x (8).jpg",
+              "action": "URL",
+              "url": "/casino/fazi/all/",
+              "userSegments": [],
+              "from": "2023-09-01T00:01:00.000Z",
+              "to": "2023-09-14T23:59:00.000Z"
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "banner",
+        "id": "60c2b5fd-a208-42be-9b7a-56c321bb82a8",
+        "_id": "60c2b5fd-a208-42be-9b7a-56c321bb82a8"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+.wrapper {
+  width: 100%;
+  margin-top: 0;
+  padding: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--sc_bg_container) !important;
+}
+
+.popupWrapper {
+  width: calc(100% - var(--b-spacing-m));
+  margin-top: var(--b-spacing-m);
+}
+
+.button {
+  width: calc(50% - var(--b-spacing-xs));
+  border: transparent;
+  border-radius: var(--b-border-radius-m);
+  color: var(--sc_txt_item_default) !important;
+}
+
+.button.active,
+.button.active:hover {
+  border: transparent;
+  background: var(--sc_bg_item) !important;
+  box-shadow: var(--b-box-shadow-9);
+  color: var(--sc_txt_item_selected) !important;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    margin-top: var(--b-spacing-s);
+  }
+}

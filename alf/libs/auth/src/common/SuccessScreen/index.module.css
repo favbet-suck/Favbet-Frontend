@@ -1,0 +1,48 @@
+.container {
+  width: 100%;
+  max-width: 426px;
+}
+
+.icon {
+  width: 92px;
+  height: 92px;
+}
+
+.title {
+  margin-top: var(--b-font-size-xxxl);
+}
+
+.success {
+  margin-bottom: var(--b-spacing-ms);
+  color: var(--txt_color_3);
+}
+
+.message {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.buttonGroup {
+  width: 100%;
+}
+
+.submitButton {
+  width: 100%;
+  font-size: var(--b-font-size-xl);
+}
+
+.homeLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  margin: var(--b-font-size-xl) auto 0 auto;
+  color: var(--po_txt_color_1);
+  text-transform: uppercase;
+}
+
+@media (--mobileTablet) {
+
+  .container {
+    margin-bottom: 90px;
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "transactions-history"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "sw-deposit",
+              "link": "/personal-office/transactions-history/history-deposits"
+            },
+            {
+              "title": "sw-withdraw",
+              "link": "/personal-office/transactions-history/history-withdrawals"
+            }
+          ]
+        }
+      },
+      "transactions-history": {
+        "type": "transactions-history",
+        "config": {
+          "type": "withdraw",
+          "transactionHistory": {
+            "columns": [
+              "status",
+              "date",
+              "wallet",
+              "details",
+              "amount",
+              "id",
+              "receipt"
+            ],
+            "filterFields": [
+              "status",
+              "dateOptionId",
+              "amount"
+            ]
+          },
+          "dataFields": ["status", "amount", "date", "id"],
+          "dateFilterDefaultValue": {
+            "startDate": {
+              "days": 7
+            },
+            "endDate": {
+              "days": 1
+            }
+          },
+          "receiptIconsOptions": {
+            "receiptIconColor": "po_txt_color_3",
+            "wrapperClassName": "wrapperJustifyStart"
+          },
+          "isNeedDoneTime": false,
+          "isDateWithLine": true,
+          "fontStatusConfig": {
+            "fontStatusSize": "m"
+          }
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "transactions-history"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "balance"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "sw-deposit",
+              "link": "/personal-office/transactions-history/history-deposits"
+            },
+            {
+              "title": "sw-withdraw",
+              "link": "/personal-office/transactions-history/history-withdrawals"
+            }
+          ]
+        }
+      },
+      "transactions-history": {
+        "type": "transactions-history",
+        "config": {
+          "type": "withdraw",
+          "transactionHistory": {
+            "columns": [
+              "status",
+              "date",
+              "wallet",
+              "details",
+              "amount",
+              "id",
+              "receipt"
+            ],
+            "filterFields": [
+              "status",
+              "dateOptionId",
+              "amount"
+            ]
+          },
+          "dataFields": ["status", "amount", "date", "id"],
+          "dateFilterDefaultValue": {
+            "startDate": {
+              "days": 7
+            },
+            "endDate": {
+              "days": 1
+            }
+          },
+          "receiptIconsOptions": {
+            "receiptIconColor": "po_txt_color_3"
+          },
+          "isNeedDoneTime": false,
+          "isDateWithLine": true,
+          "fontStatusConfig": {
+            "fontStatusSize": "s",
+            "fontStatusWeight": "B"
+          }
+        }
+      }
+    }
+  }
+}

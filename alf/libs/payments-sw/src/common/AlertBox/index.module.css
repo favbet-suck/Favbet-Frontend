@@ -1,0 +1,6 @@
+.wrapper {
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--txt_color_7);
+  box-shadow: var(--b-box-shadow-5);
+}

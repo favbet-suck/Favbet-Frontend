@@ -1,0 +1,31 @@
+.cardImages {
+  width: 600px;
+  padding: 20%;
+  background-image: url('./images/cardDesktop.png');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: contain;
+}
+
+.prompt {
+  position: absolute;
+  top: 102px;
+  right: -71px;
+  width: 164px;
+  font-size: var(--b-font-size-m);
+}
+
+@media (--mobileTablet) {
+
+  .prompt {
+    top: 0;
+    right: -36px;
+    width: 160px;
+  }
+
+  .cardImages {
+    width: 300px;
+    padding: 40%;
+    background-image: url('./images/cardMobile.png');
+  }
+}

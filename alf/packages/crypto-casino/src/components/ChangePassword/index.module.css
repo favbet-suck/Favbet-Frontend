@@ -1,0 +1,36 @@
+.form {
+  margin: 0 auto;
+}
+
+.fieldWrap {
+  margin-top: var(--b-spacing-s);
+}
+
+.rulesListWrapper {
+  position: relative;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  transform: translate(0px, 0px);
+}
+
+.rulesListContent {
+  margin-top: var(--b-spacing-m);
+  padding: 0;
+  background-color: transparent;
+
+  &::before {
+    display: none;
+  }
+}
+
+@media (--desktop) {
+
+  .fieldWrap {
+    margin-top: var(--b-spacing-ms);
+  }
+
+  .fieldWrap:first-child {
+    margin-top: 0;
+  }
+}

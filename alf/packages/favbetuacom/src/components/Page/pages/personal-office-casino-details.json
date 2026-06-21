@@ -1,0 +1,72 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-back-1",
+          "casino-details"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "casino-details": {
+        "type": "casino-details",
+        "config": {}
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "personalOffice.bets.betsSport.betDetails.betDetail"
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-back-1",
+          "casino-details"
+        ]
+      ]
+    },
+    "components": {
+      "casino-details": {
+        "type": "casino-details",
+        "config": {}
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "personalOffice.bets.betsSport.betDetails.betDetail"
+        }
+      }
+    }
+  }
+}

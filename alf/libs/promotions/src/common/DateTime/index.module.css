@@ -1,0 +1,19 @@
+.finishedIcon {
+  margin-right: var(--b-spacing-s);
+}
+
+.dateWrapper {
+  margin: var(--b-spacing-s) 0;
+}
+
+.dateWrapperRecentlyPromo {
+  margin: 0;
+}
+
+.dateInnerWrapper {
+  align-items: center;
+}
+
+.dateInnerWrapper.bonuses {
+  align-items: flex-start;
+}

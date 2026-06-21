@@ -1,0 +1,65 @@
+.data {
+  height: 100%;
+  overflow: hidden;
+  cursor: pointer;
+  user-select: none;
+}
+
+.userInfoWrapper {
+  overflow: hidden;
+}
+
+.login {
+  width: 80px;
+  max-width: 80px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.balance {
+  margin-inline-end: var(--b-spacing-xs);
+  white-space: nowrap;
+}
+
+.balanceWrapper {
+  color: var(--header_txt_1);
+}
+
+.icon {
+  margin-left: var(--b-spacing-xs);
+  cursor: pointer;
+}
+
+html[dir='rtl'] .icon {
+  margin-right: var(--b-spacing-xs);
+  margin-left: 0;
+}
+
+/*.opened {*/
+/*  transform: rotate(180deg);*/
+/*}*/
+
+@media (--mobileTablet) {
+
+  .userIcon path:first-child {
+    fill: var(--accent_color_5);
+  }
+}
+
+.wrapperClassName {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.secondary {
+  display: none;
+}
+
+:global(.headerColorSchemeSecondary) .primary {
+  display: none;
+}
+
+:global(.headerColorSchemeSecondary) .secondary {
+  display: flex;
+}

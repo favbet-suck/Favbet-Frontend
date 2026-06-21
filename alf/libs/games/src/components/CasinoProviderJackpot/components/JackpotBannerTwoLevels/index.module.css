@@ -1,0 +1,40 @@
+.jackpots2LevelsContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 270px);
+  gap: 18px;
+  justify-content: center;
+  font-size: var(--b-font-size-xxxl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+@media (width <= 1500px) {
+
+  .jackpots2LevelsContainer {
+    grid-template-columns: repeat(2, 200px);
+    font-size: var(--b-font-size-xl);
+  }
+}
+
+@media (width <= 1190px) {
+
+  .jackpots2LevelsContainer {
+    grid-template-columns: repeat(2, 170px);
+  }
+}
+
+@media (width <= 940px) {
+
+  .jackpots2LevelsContainer {
+    grid-template-columns: repeat(2, 140px);
+    font-size: var(--b-font-size-m);
+  }
+}
+
+@media (width <= 500px) {
+
+  .jackpots2LevelsContainer {
+    grid-template-columns: repeat(1, 160px);
+    font-size: var(--b-font-size-l);
+    gap: var(--b-spacing-m);
+  }
+}

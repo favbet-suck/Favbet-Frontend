@@ -1,0 +1,5 @@
+.link {
+  color: var(--txt_link);
+  font-size: var(--b-font-size-m);
+  text-transform: none !important;
+}

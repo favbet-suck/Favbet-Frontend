@@ -1,0 +1,42 @@
+.jackpotToggleBlockWrapper {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  width: 16px;
+  height: 100%;
+  background: var(--bg_color_1);
+}
+
+.jackpotToggleTextIconWrapper {
+  align-self: flex-start;
+}
+
+.jackpotToggleTextIconWrapper:hover {
+  opacity: 1;
+  cursor: pointer;
+}
+
+.jackpotToggleBlockWrapperOpen {
+  /* game iframe wrapper block width + padding between iframe and jackpot block to display it on jackpot block */
+  right: calc((16px + var(--b-spacing-xs)) * -1);
+}
+
+.jackpotToggleBlockWrapperClosed {
+  /* game iframe wrapper block width */
+  right: -16px;
+}
+
+.jackpotToggleIconOpen {
+  transform: rotate(90deg);
+}
+
+.jackpotToggleIconClosed {
+  transform: rotate(-90deg);
+}
+
+.jackpotToggleText {
+  padding-bottom: var(--b-spacing-xs);
+  transform: rotate(180deg);
+  white-space: pre;
+  writing-mode: vertical-rl;
+}

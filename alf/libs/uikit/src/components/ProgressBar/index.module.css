@@ -1,0 +1,30 @@
+.container,
+.progressBarContainer {
+  width: 100%;
+}
+
+html[dir='rtl'] .container {
+  transform: rotate(180deg);
+}
+
+.progressBarContainer,
+.progressBar {
+  border-radius: var(--b-border-radius-s);
+}
+
+.progressBarContainer {
+  height: 8px;
+  position: relative;
+}
+
+.progressBar {
+  width: 0;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.reversed {
+  transform: rotate(180deg);
+}

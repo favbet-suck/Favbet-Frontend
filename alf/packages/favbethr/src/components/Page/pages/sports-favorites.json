@@ -1,0 +1,260 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "Sports Favorites",
+      "pageTitle": "Sports Favorites",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [
+        "user"
+      ],
+      "canonicalTag": [],
+      "routes": [
+        {
+          "path": "/sports/favorites/"
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "sports-book-search-01",
+          "sports-book-top-events-menu-01",
+          "preMatch-sports-menu-01"
+        ],
+        [
+          "submenu-01",
+          "sports-book-teasers-01",
+          "sports-book-preMatch-favorite-events-01",
+          "live-favorites-button-01"
+        ],
+        [
+          "betslip-local-01"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-01"
+      ]
+    },
+    "components": {
+      "sports-book-search-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "sports-book-search",
+        "id": "sports-book-search-01"
+      },
+      "sports-book-top-events-menu-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        },
+        "title": "Custom",
+        "type": "sports-book-top-events-menu",
+        "id": "sports-book-top-events-menu-01"
+      },
+      "preMatch-sports-menu-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "showCategories": true
+        },
+        "title": "Custom",
+        "type": "preMatch-sports-menu",
+        "id": "preMatch-sports-menu-01"
+      },
+      "submenu-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/nacini-placanja"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/cesto-postavljena-pitanja"
+            }
+          ]
+        },
+        "title": "Custom",
+        "type": "submenu",
+        "id": "submenu-01"
+      },
+      "sports-book-teasers-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "sportIds": []
+        },
+        "title": "Custom",
+        "type": "sports-book-teasers",
+        "id": "sports-book-teasers-01"
+      },
+      "sports-book-preMatch-favorite-events-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        },
+        "title": "Custom",
+        "type": "sports-book-preMatch-favorite-events",
+        "id": "sports-book-preMatch-favorite-events-01"
+      },
+      "live-favorites-button-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "live-favorites-button",
+        "id": "live-favorites-button-01"
+      },
+      "betslip-local-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "title": "Custom",
+        "type": "betslip-local",
+        "id": "betslip-local-01"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "sports-book-preMatch-favorite-events-01",
+          "live-favorites-button-01",
+          "betslip-global-01"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-preMatch-favorite-events-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        },
+        "title": "Custom",
+        "type": "sports-book-preMatch-favorite-events",
+        "id": "sports-book-preMatch-favorite-events-01"
+      },
+      "live-favorites-button-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "live-favorites-button",
+        "id": "live-favorites-button-01"
+      },
+      "betslip-global-01": {
+        "target": [
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "5f6b12d20304f900245f2ac0",
+        "category": "General",
+        "title": "Custom",
+        "type": "betslip-global",
+        "id": "betslip-global-01"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

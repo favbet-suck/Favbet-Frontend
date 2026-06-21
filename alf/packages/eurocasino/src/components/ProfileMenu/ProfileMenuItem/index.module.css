@@ -1,0 +1,15 @@
+.itemContainer {
+  width: 100%;
+  height: 84px;
+  border-radius: var(--b-border-radius-xs);
+  background: var(--po_bg_card_3);
+}
+
+.supportUnLoginedButton {
+  margin-top: var(--b-spacing-s);
+}
+
+.supportUnLoginedButtonImage {
+  width: 24px;
+  height: 24px;
+}

@@ -1,0 +1,73 @@
+.takePartBtnWrapper {
+  width: 240px;
+}
+
+.button {
+  width: 100%;
+}
+
+.leaderboardWrapper {
+  width: 260px;
+}
+
+.leaderboardPlace {
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: 30px;
+}
+
+.leaderboardItem {
+  grid-column-gap: var(--b-spacing-xs);
+  grid-template-columns: 24px 47px 55px 1fr;
+  padding: 0;
+  color: var(--txt_color_1);
+  font-size: var(--b-font-size-m);
+
+  span {
+    font-size: var(--b-font-size-s);
+  }
+}
+
+.leaderboardPlaceYou {
+  border-radius: var(--b-border-radius-s);
+  border-color: var(--bg_color_6);
+  background-color: var(--bg_color_6);
+  color: var(--accent_color_2);
+}
+
+.leaderboardPrize {
+  justify-content: center;
+  margin-inline-end: 0;
+}
+
+.you {
+  justify-content: center;
+}
+
+.qualificationProgressWrapper {
+  align-items: flex-start;
+  width: 220px;
+  text-transform: none;
+}
+
+.progressBarContainer {
+  height: 4px;
+}
+
+@media (--tabletS), (--mobile) {
+
+  .qualificationProgressWrapper,
+  .leaderboardWrapper {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+@media (--tabletS), (--mobile) {
+
+  .takePartBtnWrapper {
+    width: 100%;
+    max-width: 330px;
+  }
+}

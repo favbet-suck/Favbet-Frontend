@@ -1,0 +1,11 @@
+.container {
+  max-width: 650px;
+}
+
+.message {
+  margin-bottom: var(--b-spacing-s);
+}
+
+.tailMessage {
+  margin-top: var(--b-spacing-s);
+}

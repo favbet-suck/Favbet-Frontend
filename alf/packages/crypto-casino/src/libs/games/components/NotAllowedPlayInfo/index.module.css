@@ -1,0 +1,146 @@
+.wrapper {
+  justify-content: center;
+  height: 100%;
+}
+
+.bgImages {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.bgNoVerifiedImages {
+  background-image: url('./images/noVerifiedDesktop.png');
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+}
+
+.bgLudomanImages {
+  background-image: url('./images/ludomanDesktop.png');
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+}
+
+.textBlock {
+  gap: var(--b-spacing-m);
+}
+
+.infoText {
+  font-size: 64px;
+}
+
+.infoVerifiedText {
+  font-size: var(--b-font-size-xxxxl);
+}
+
+.stopLogo {
+  width: 132px;
+  height: 132px;
+  background-image: url('./images/stop.svg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+.buttonContainer {
+  width: 100%;
+  max-width: 343px;
+}
+
+.warningNoVerified {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    gap: var(--b-spacing-ms);
+  }
+
+  .bgImages {
+    z-index: -1;
+    top: calc(0px - var(--header-height));
+    height: calc(100% + var(--header-height));
+  }
+
+  .warningBlock {
+    width: 100%;
+    max-width: 1000px;
+  }
+
+  .headerContainer {
+    width: calc(100vw - (100vw - 960px) / 2);
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .bgNoVerifiedImages {
+    background-image: url('./images/noVerifiedMobile.png');
+    background-position: center bottom;
+  }
+
+  .wrapper {
+    gap: var(--b-spacing-m);
+  }
+
+  .infoText {
+    font-size: var(--b-font-size-xxxl);
+  }
+
+  .infoVerifiedText {
+    font-size: var(--b-font-size-xxxl);
+  }
+
+  .textContainer {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+@media (--tablet) {
+
+  .bgLudomanImages {
+    background-image: url('./images/ludomanTablet.png');
+  }
+
+  .textBlock {
+    gap: var(--b-spacing-s);
+  }
+
+  .warningBlock {
+    width: 85%;
+    margin: 0 auto;
+  }
+}
+
+@media (--mobile) {
+
+  .bgLudomanImages {
+    background-image: url('./images/ludomanMobile.png');
+  }
+
+  .warningBlock {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .textBlock {
+    gap: 0;
+  }
+}
+
+@media only screen and (orientation: landscape) and (max-height: 500px) {
+
+  .textContainer {
+    justify-content: center;
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,48 @@
+.providersSectionsWrapper {
+  height: 100%;
+  overflow-y: auto;
+  scrollbar-width: none; /* hide scroll bar for Firefox */
+}
+
+.providersWrapper {
+  display: grid;
+  grid-gap: var(--b-spacing-m);
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+}
+
+.comingSoonProvidersWrapper {
+  width: 100%;
+}
+
+.providersSectionsWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 1450px) {
+
+  .providersWrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 1150px) {
+
+  .providersWrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+
+  .providersWrapper {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+@media (--mobileTablet) {
+
+  .providersSectionsWrapper {
+    margin-bottom: 36px;
+  }
+}

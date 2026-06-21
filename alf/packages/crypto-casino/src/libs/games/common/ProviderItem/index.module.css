@@ -1,0 +1,37 @@
+.tag {
+  top: 0;
+  left: 0;
+  border-radius: var(--b-border-radius-m) 0 0 0;
+}
+
+.providerImage {
+  max-width: 100px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.providerItem {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  height: 56px;
+  border-radius: var(--b-border-radius-m);
+  background-color: var(--bg_color_8);
+}
+
+@media (--desktop) {
+
+  .providerItem {
+    cursor: pointer;
+  }
+
+  .providerItem:hover:before {
+    content: '';
+    position: absolute;
+    width: calc(100% - 2px);
+    height: 54px;
+    border: var(--b-border-width-xs) solid var(--accent_color_2);
+    border-radius: var(--b-border-radius-m);
+  }
+}

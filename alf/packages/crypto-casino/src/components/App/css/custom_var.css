@@ -1,0 +1,176 @@
+.crypto_casino {
+  --collection-card-bg-image: url('/public/images/collections/collectionCardBgLight.svg');
+  --collection-card-bg-image-dark: url('/public/images/collections/collectionCardBgDark.svg');
+  --widget-tournament-bg-desktop: url('/public/images/widgets-tournament-background/bg-desktop.svg');
+  --widget-tournament-bg-mobile: url('/public/images/widgets-tournament-background/bg-mobile.svg');
+
+  --b-border-radius-custom: 6px !important;
+  --data-picker-border-radius-custom: 6px !important;
+
+  --b-border-radius-custom-button: 6px !important;
+
+  --b-border-radius-ms: 6px;
+
+  --b-border-radius-3xl: 20px;
+
+  --custom_bottom_gradient: radial-gradient(
+    50% 50% at 50% 50%,
+    rgb(225, 236, 236) 0%,
+    rgba(51, 255, 255, 0) 100%
+  ) !important;
+
+  --b-font-weight-semibold: 500 !important;
+
+  --b-spacing-custom: 6px;
+
+  --po_userId_color: var(--po_txt_color_3);
+  --navbar-height: calc(var(--isNavBarEnabled) * 60px);
+
+  --input-active-border-width: var(--b-border-width-xs);
+  --input-s-spasing: var(--b-spacing-m);
+  --input-m-font-size: var(--b-font-size-m);
+  --input-carpet-color: var(--input_border_focus_1);
+  --input-icon-color: var(--input_txt_placeholder);
+  --input-icon-spasing-s: var(--b-spacing-s);
+
+  --phone-search-active-border-width: var(--b-border-width-xs);
+
+  --input-hint-spacing: var(--b-spacing-s);
+  --input-hint-absolute: -18px;
+
+  --button-line-height: none !important;
+  --button-letter-spacing: 0.5px;
+
+  --button-m-font-size: var(--b-font-size-s);
+
+  --a-text-weight-xbold: 900;
+
+  --date-picker-modal-shadow: 0px 24px 250px 0px rgba(229, 255, 58, 0.5);
+  --date-picker-modal-overlay: rgba(0, 0, 0, 0.4);
+  --date-picker-modal-overlay-background-filter: 2px;
+  --date_picker_title_font_size: 26px;
+
+  --checkbox-width-s: 16px;
+  --checkbox-height-s: 16px;
+
+  --select-input-option-padding: var(--b-spacing-m);
+  --border-textarea-width: var(--b-border-width-xs);
+  --border-phone-search-width: var(
+    --phone-search-active-border-width,
+    var(--b-border-width-s)
+  );
+  --border-phone-search-code-width-focus: 0;
+  --b-border-radius-phone-search: 0;
+  --bets-history-header-mobile-margin: var(--b-spacing-s) 0;
+  --bets-history-header-mobile-padding: 0;
+  --settings-padding: var(--b-spacing-ms) var(--b-spacing-m);
+  --personal-office-columns-gap: var(--b-spacing-m);
+  --button-border-radius-partner: var(--b-border-radius-custom-button);
+  --personal-office-wrapper-border-width: 0;
+  --transaction-result-iframe-min-height: max(
+    calc(100vh - var(--header-height) - 80px),
+    700px
+  );
+  --transaction-result-iframe-margin-top: 0;
+  --transaction-result-iframe-color-scheme: normal;
+  --message-new-form-margin: 0 auto;
+  --global-error-wrapper-margin: 0;
+  --select-font-weight-hover: var(--b-font-weight-regular);
+  --alert-notification-border-radius: var(--b-border-radius-m);
+  --alert-notification-wrapper-padding: var(--b-spacing-s);
+  --alert-notification-icon-margin-right: var(--b-spacing-s);
+  --notification-wrapper-border-radius: var(--b-border-radius-m);
+  --notification-close-icon-color: var(--txt_color_1);
+  --verified-user-tost-color-text: var(--txt_color_1);
+  --verified-user-tost-background-color: var(--state_success);
+  --no-data-img-width: auto;
+  --no-data-img-height: auto;
+  --no-data-img-margin-bottom: var(--b-spacing-m);
+  --no-data-img-text-max-width: 320px;
+  --no-data-img-text-margin-top: var(--b-spacing-s);
+  --no-data-img-text-color: var(--po_txt_color_1);
+  --no-data-img-text-font-weight: var(--b-font-weight-black);
+  --select-trigger-border-radius: var(--b-border-radius-s);
+  --select-trigger-active: 1px solid var(--input_border_focus_1);
+  --select-content-border-radius: var(--b-border-radius-s);
+  --select-content-border: 1px solid var(--line_color_1);
+  --select-content-position-top: var(--b-spacing-xs);
+  --logo-desktop-tablet-max-height: 64px;
+  --logo-mobile-max-height: 64px;
+  --logo-mobile-s-max-height: 64px;
+  --personal-office-columns-padding: var(--b-spacing-ms) var(--b-spacing-m);
+  --personal-office-wrapper-padding-desktop: 0;
+  --personal-office-wrapper-padding-mobile: var(--b-spacing-m);
+
+  --no-data-title-font-weight: var(--b-font-weight-black);
+
+  --guest-content-header-title-weight: var(--b-font-weight-black);
+  --password-recovery-button-cancel-margin-top: var(--b-spacing-m);
+
+  --notifications-empty-text-color: var(--txt_color_1);
+  --notifications-empty-title-font-size: var(--b-font-size-xl);
+  --notifications-empty-title-font-weight: var(--b-font-weight-black);
+
+  --bonus-popup-background: rgba(0, 0, 0, 0.6);
+  --bonus-popup-padding: var(--b-spacing-l) var(--b-spacing-ms);
+  --bonus-popup-radius: var(--b-border-radius-m);
+  --bonus-popup-shadow: 0px 24px 250px 0px rgba(229, 255, 58, 0.5);
+  --bonus-popup-image-size: 80px;
+  --bonus-popup-button-margin: 0;
+
+  --confirm-modal-gap: var(--b-spacing-xs);
+  --confirm-modal-shadow: 0px 24px 250px 0px rgba(229, 255, 58, 0.5);
+  --confirm-modal-mobile-radius: var(--b-border-radius-m);
+
+  --email-confirm-padding: var(--b-spacing-xxl) var(--b-spacing-l);
+
+  --promo-categories-margin: 0 var(--b-spacing-m);
+  --promo-categories-text-padding: var(--b-spacing-m);
+
+  --promo-empty-padding: var(--b-spacing-ms);
+
+  --bottom-popup-shadow: 0px 24px 250px 0px rgba(229, 255, 58, 0.5);
+  --bottom-popup-border-radius: var(--b-border-radius-l)
+    var(--b-border-radius-l) 0 0;
+
+  --partner_toggle_checked_background: var(--accent_color_1);
+  --partner_toggle_width: 50px;
+
+  --sportsbook-filters-empty-state-image-size: 120px;
+
+  --mobile-toast-width: auto;
+  --mobile-toast-spacing: var(--b-spacing-s);
+  --border-primary: 1px solid;
+
+  --notification-z-index: 1001;
+
+  --input-spacing-partner: var(--b-spacing-mxxs);
+  --input-clear-button-width: var(--b-spacing-mxxs);
+  --input-clear-button-height: var(--b-spacing-mxxs);
+  --input-clear-button-color: var(--input_txt);
+  --input-clear-button-margin-inline-end: var(--b-spacing-m);
+
+  --bg_color_9: #272833;
+
+  --sc_button_border: 1px solid var(--sc_bg_item);
+
+  --sports-result-bg: var(--body_color_2);
+  --deposit_modal_bg_color: var(--bg_color_1);
+  --z-index-support-button: 1000;
+
+  --fixed-buttons-padding-mobile: var(--b-spacing-m);
+
+  --bonus-gradient-color-1: rgba(103, 80, 164, 0.4);
+  --bonus-gradient-color-2: rgba(0, 133, 255, 0.4);
+  --bonus-gradient-color-3: rgba(83, 194, 108, 0.2);
+  --bonus-gradient-color-4: rgba(83, 194, 108, 0);
+}
+
+@supports (padding: env(safe-area-inset-bottom)) {
+
+  .crypto_casino {
+    --navbar-height: calc(
+      var(--isNavBarEnabled) * calc(60px + env(safe-area-inset-bottom, 16px))
+    );
+  }
+}

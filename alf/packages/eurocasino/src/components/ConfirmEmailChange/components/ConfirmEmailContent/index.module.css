@@ -1,0 +1,10 @@
+.wrapper {
+  margin-top: 50px;
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    margin-top: 212px;
+  }
+}

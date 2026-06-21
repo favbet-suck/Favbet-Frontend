@@ -1,0 +1,40 @@
+.buttonContainer {
+  flex: 100%;
+}
+
+.firstButtonContainer {
+  padding-inline-end: var(--b-spacing-xxs);
+}
+
+.secondButtonContainer {
+  padding-inline-start: var(--b-spacing-xxs);
+}
+
+.column {
+  flex-direction: column;
+}
+
+.placeBetTitlePossible {
+  margin-inline-end: var(--b-spacing-xs);
+  text-transform: none;
+}
+
+@media (--desktop) {
+
+  .firstButtonContainer,
+  .secondButtonContainer {
+    padding: 0;
+  }
+
+  .secondButtonContainer {
+    margin-top: var(--b-spacing-xs);
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+
+  .buttonContainer {
+    flex: 100%;
+  }
+}

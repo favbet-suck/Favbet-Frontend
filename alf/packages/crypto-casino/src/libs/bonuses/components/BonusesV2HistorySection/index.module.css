@@ -1,0 +1,12 @@
+.wrapper {
+  width: 100%;
+  height: 100%;
+  padding-top: var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    padding-top: 0;
+  }
+}

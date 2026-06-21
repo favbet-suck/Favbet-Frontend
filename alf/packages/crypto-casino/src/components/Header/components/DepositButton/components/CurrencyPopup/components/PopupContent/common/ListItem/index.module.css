@@ -1,0 +1,24 @@
+.itemWrapper {
+  align-items: center;
+  height: 44px;
+  padding: var(--b-spacing-s);
+}
+
+.activeCurrency {
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--po_bg_card);
+}
+
+.img {
+  min-width: 24px;
+  min-height: 24px;
+}
+
+@media (--desktop) {
+
+  .itemWrapper:hover {
+    border-radius: var(--b-border-radius-s);
+    background-color: var(--po_bg_card);
+    cursor: pointer;
+  }
+}

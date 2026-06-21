@@ -1,0 +1,32 @@
+.dotsMenu {
+  display: flex;
+  position: absolute;
+  z-index: 10;
+  right: var(--b-spacing-s);
+  bottom: var(--b-spacing-s);
+  flex-wrap: wrap;
+  max-width: 100%;
+  overflow: auto;
+  border-radius: 4px 4px 0 0;
+  outline: none;
+}
+
+.dot {
+  flex-shrink: 0;
+  width: 4px;
+  height: 4px;
+  transition: padding 0.5s ease;
+  border-radius: 15px;
+  opacity: 0.7;
+  background-color: var(--line_accent_color_1);
+}
+
+.dotWrapper {
+  padding: var(--b-spacing-xxs);
+  cursor: pointer;
+}
+
+.dotActive {
+  padding: 0 var(--b-spacing-s);
+  opacity: 1;
+}

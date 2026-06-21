@@ -1,0 +1,22 @@
+.loader {
+  animation: spin 2s linear infinite;
+  fill: var(--accent_color_2);
+}
+
+.menuItem {
+  padding-left: var(--b-spacing-m) !important;
+
+  &:hover {
+
+    .loader {
+      fill: var(--po_menutxt_color_2);
+    }
+  }
+}
+
+@keyframes spin {
+
+  100% {
+    transform: rotate(360deg);
+  }
+}

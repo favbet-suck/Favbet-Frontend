@@ -1,0 +1,18 @@
+.formContainerClassName {
+  padding: var(--b-spacing-s);
+  background: var(--bg_color_6);
+}
+
+.containerClassName {
+  gap: var(--b-spacing-s);
+}
+
+.datePickerWrapperClassName {
+  margin-top: 0;
+}
+
+.formClassName {
+  gap: var(--b-spacing-m);
+  display: flex;
+  flex-direction: column;
+}

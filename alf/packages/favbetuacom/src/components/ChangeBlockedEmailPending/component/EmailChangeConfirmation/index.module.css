@@ -1,0 +1,10 @@
+.wrapper {
+  margin-top: var(--b-spacing-l);
+}
+
+@media (--desktop) {
+
+  .wrapper {
+    margin-top: 187px;
+  }
+}

@@ -1,0 +1,9 @@
+.link {
+  transition: color 0.2s ease;
+  color: #bcbcbc;
+  font-size: var(--b-font-size-m);
+}
+
+.link:hover {
+  color: var(--footer_txt_2);
+}

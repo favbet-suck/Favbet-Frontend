@@ -1,0 +1,15 @@
+.itemContainer {
+  width: 100%;
+  padding: var(--b-spacing-m) var(--b-spacing-s);
+  border-radius: 6px;
+  background-color: var(--po_bg_card_3);
+}
+
+.itemImg {
+  width: 24px;
+  height: 24px;
+}
+
+.activeItemContainer {
+  background-color: var(--accent_color_3);
+}

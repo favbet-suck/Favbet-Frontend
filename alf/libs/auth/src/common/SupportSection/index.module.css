@@ -1,0 +1,24 @@
+.supportContainer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+@media (--tablet) {
+
+  .supportContainer {
+    justify-content: flex-end;
+  }
+
+  .supportContainerWithHeedHelp {
+    right: var(--b-spacing-ms);
+  }
+}
+
+@media (--desktop) {
+
+  .supportContainer {
+    right: 0;
+    width: auto;
+  }
+}

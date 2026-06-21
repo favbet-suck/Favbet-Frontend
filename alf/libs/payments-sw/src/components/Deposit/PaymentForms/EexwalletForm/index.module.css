@@ -1,0 +1,49 @@
+.wrapper {
+  max-width: 448px;
+}
+
+.btn {
+  display: inline-flex;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: var(--b-spacing-s);
+  border: none;
+  border-radius: var(--b-border-radius-xs);
+  outline: none;
+  font-size: var(--b-font-size-m);
+  font-weight: var(--b-font-weight-bold);
+  line-height: var(--b-line-height-normal);
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.redirectBtn {
+  height: 40px;
+  margin-top: var(--b-spacing-m);
+  background-color: var(--btn_primary_bg_color_1);
+  color: var(--btn_primary_txt_color_1);
+}
+
+.redirectBtn:hover {
+  background: var(--btn_primary_bg_hover_1);
+  color: var(--btn_primary_txt_hover_1);
+}
+
+.list {
+  padding-inline-start: var(--b-spacing-ms);
+}
+
+.listItem {
+  display: list-item;
+}
+
+.link {
+  padding: 0 var(--b-spacing-xs);
+}
+
+.lightTxtLink {
+  color: #0085ff !important;
+}

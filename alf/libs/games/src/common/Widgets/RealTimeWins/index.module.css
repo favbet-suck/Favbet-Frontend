@@ -1,0 +1,14 @@
+.realTimeWinsTitleWrapper {
+  padding-bottom: var(--b-spacing-s);
+}
+
+.displayNone {
+  display: none;
+}
+
+@media (--mobile) {
+
+  .realTimeWinsWrapper {
+    overflow-x: hidden;
+  }
+}

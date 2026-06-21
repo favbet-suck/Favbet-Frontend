@@ -1,0 +1,8 @@
+.rootSlider {
+  position: relative;
+  width: 100%;
+}
+
+.container {
+  width: calc(100% - 30px);
+}

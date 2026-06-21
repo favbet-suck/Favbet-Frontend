@@ -1,0 +1,10 @@
+.controls {
+  flex-direction: column;
+  width: 100%;
+}
+
+.control {
+  width: 100%;
+  color: var(--btn_secondary_color_4);
+  white-space: nowrap;
+}

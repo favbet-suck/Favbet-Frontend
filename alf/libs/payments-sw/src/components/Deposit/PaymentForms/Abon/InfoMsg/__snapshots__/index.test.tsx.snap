@@ -1,0 +1,32 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@payments-sw/src/components/InfoMsg should renders InfoMsg 1`] = `
+<div>
+  <div
+    direction="column"
+  >
+    <div
+      icon="info"
+    >
+      personalOffice.balance.sw.deposit.abon.forms.attentionMessage
+    </div>
+    <div
+      class="infoWrapper"
+    >
+      <div
+        color="po_txt_color_1"
+      >
+        personalOffice.balance.sw.deposit.abon.forms.additionalAttentionMessage
+        <a
+          class="infoLink link"
+          href="deposit_info"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          personalOffice.balance.sw.deposit.abon.forms.info.link
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,9 @@
+.wrapper {
+  width: 100%;
+  max-width: 448px;
+}
+
+.acceptButton {
+  margin-top: var(--b-spacing-ms);
+  margin-bottom: var(--b-spacing-s);
+}

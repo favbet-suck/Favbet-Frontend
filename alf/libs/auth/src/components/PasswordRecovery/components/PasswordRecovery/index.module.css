@@ -1,0 +1,10 @@
+.wrapper {
+  padding-top: var(--b-spacing-xxl);
+}
+
+.cancelBtn {
+  margin-top: var(
+    --password-recovery-button-cancel-margin-top,
+    var(--b-spacing-ms)
+  );
+}

@@ -1,0 +1,105 @@
+.formWrap {
+  width: 100%;
+  max-width: 456px;
+}
+
+.statusBar {
+  flex-grow: 1;
+  margin-bottom: var(--b-spacing-m);
+}
+
+.unVerified {
+  color: var(--state_info);
+  font-weight: bold;
+}
+
+.verified {
+  color: var(--state_success);
+  font-weight: bold;
+}
+
+.notEntered {
+  color: var(--state_info);
+  font-weight: bold;
+}
+
+.fieldWrap {
+  margin-top: 20px;
+}
+
+.saveBtn {
+  margin-top: var(--b-spacing-m);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.formWrapper {
+  max-width: 456px;
+}
+
+.list {
+  padding: 0;
+}
+
+.form {
+  margin-top: 40px;
+}
+
+.status {
+  display: flex;
+}
+
+.statusType {
+  margin-inline-start: 3px;
+}
+
+.shortRegistrationInfo {
+  display: flex;
+  flex: 1 1 100%;
+  flex-direction: column;
+}
+
+.shortRegistrationText {
+  color: var(--txt_color_2);
+  font-size: 14px;
+  text-align: justify;
+}
+
+.link {
+  margin-inline-start: 4px;
+  color: var(--txt_color_2);
+}
+
+.firstCheckboxWrapper {
+  align-items: flex-start;
+  margin-top: var(--b-spacing-m);
+}
+
+.secondCheckboxWrapper {
+  align-items: flex-start;
+  margin-top: var(--b-spacing-s);
+}
+
+.statusContentIcon {
+  width: 100px;
+  height: 100px;
+}
+
+.statusContentWrapper {
+  margin-top: 108px;
+}
+
+@media (--desktop) {
+
+  .formWrap {
+    min-width: 456px;
+  }
+
+  .statusContentWrapper {
+    margin-top: 94px;
+  }
+
+  .infoMessageContainer {
+    max-width: 345px;
+  }
+}

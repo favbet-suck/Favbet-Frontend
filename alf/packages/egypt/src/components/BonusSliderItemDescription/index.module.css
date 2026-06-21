@@ -1,0 +1,19 @@
+.descriptionWrapper {
+  height: 100%;
+}
+
+.bonusDescriptionValue2 {
+  margin-top: auto;
+}
+
+.title {
+  display: -webkit-box;
+  flex-shrink: 0;
+  max-width: 100%;
+  overflow: hidden;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+}

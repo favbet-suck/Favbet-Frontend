@@ -1,0 +1,106 @@
+{
+    "general": {
+        "pageConfig": {
+            "pageName": "unsuccessful-deposit",
+            "pageTitle": "unsuccessful-deposit",
+            "pageTitleTranslation": "page.title.unsuccessful-deposit",
+            "userSegments": [
+                "user"
+            ],
+            "metaDescription": null,
+            "canonicalTag": [],
+            "routes": [
+                {
+                "path": "/unsuccessful-deposit/",
+                "end": true
+                }
+            ]
+        }
+    },
+    "desktop": {
+        "layout": {
+            "type": "oneColumnFullWidth",
+            "columns": [
+                [
+                    "d9a4968d-79ca-49bd-9b40-b53afe07f549123",
+                    "123370a8b99-947b-4eb4-b8f3-8fea42e343b21234"
+                ]
+            ]
+        },
+        "components": {
+            "d9a4968d-79ca-49bd-9b40-b53afe07f549123": {
+                "target": [
+                    "nativeScreen",
+                    "page",
+                    "header",
+                    "footer"
+                ],
+                "category": "General",
+                "config": {
+                    "snippetId": "Unsuccess_deposit"
+                },
+                "title": "Custom",
+                "type": "unsuccessful-deposit",
+                "id": "d9a4968d-79ca-49bd-9b40-b53afe07f549123"
+            },
+            "123370a8b99-947b-4eb4-b8f3-8fea42e343b21234": {
+                "type": "deposit-log-component",
+                "target": [
+                    "page",
+                    "footer"
+                ],
+                "config": {
+                    "isSuccessPage": false
+                },
+                "id": "123370a8b99-947b-4eb4-b8f3-8fea42e343b21234"
+            }
+        },
+        "pageConfig": {
+            "isHeaderVisible": false,
+            "isFooterVisible": false
+        }
+    },
+    "mobile": {
+        "layout": {
+            "type": "oneColumn",
+            "columns": [
+                [
+                    "73cc79bb-9b55-41f7-ba31-d49ee7e86608123",
+                    "123370a8b99-947b-4eb4-b8f3-8fea42e343b21234"
+                ]
+            ]
+        },
+        "components": {
+            "73cc79bb-9b55-41f7-ba31-d49ee7e86608123": {
+                "target": [
+                    "nativeScreen",
+                    "page",
+                    "header",
+                    "footer"
+                ],
+                "category": "General",
+                "config": {
+                    "snippetId": "Unsuccess_deposit"
+                },
+                "title": "Custom",
+                "type": "unsuccessful-deposit",
+                "id": "73cc79bb-9b55-41f7-ba31-d49ee7e86608123"
+            },
+            "123370a8b99-947b-4eb4-b8f3-8fea42e343b21234": {
+                "type": "deposit-log-component",
+                "target": [
+                    "page",
+                    "footer"
+                ],
+                "config": {
+                    "isSuccessPage": false
+                },
+                "id": "123370a8b99-947b-4eb4-b8f3-8fea42e343b21234"
+            }
+        },
+        "pageConfig": {
+            "isHeaderVisible": false,
+            "isFooterVisible": false
+        }
+    }
+}

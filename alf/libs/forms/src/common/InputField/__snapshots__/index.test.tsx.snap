@@ -1,0 +1,65 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/common/InputField should call onClean method with default value 1`] = `
+<div>
+  <div
+    class="controller"
+    classnames="[object Object]"
+    error=""
+    hint=""
+    id="test"
+    label=""
+    postinputlabel=""
+  >
+    <div
+      name="test"
+      rules="[object Object]"
+    >
+      <input
+        aria-invalid="false"
+        class="inputField"
+        iconsize="s"
+        id="test"
+        intent="default"
+        labelclassname=""
+        placeholder=""
+        postinputlabel=""
+        type="text"
+        wrapperclassname=""
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`forms/src/common/InputField should call onClean method with value=123 1`] = `
+<div>
+  <div
+    class="controller"
+    classnames="[object Object]"
+    error=""
+    hint=""
+    id="test"
+    label=""
+    postinputlabel=""
+  >
+    <div
+      name="test"
+      rules="[object Object]"
+    >
+      <input
+        aria-invalid="false"
+        class="inputField"
+        iconsize="s"
+        id="test"
+        intent="default"
+        labelclassname=""
+        placeholder=""
+        postinputlabel=""
+        type="text"
+        wrapperclassname=""
+      />
+    </div>
+  </div>
+</div>
+`;

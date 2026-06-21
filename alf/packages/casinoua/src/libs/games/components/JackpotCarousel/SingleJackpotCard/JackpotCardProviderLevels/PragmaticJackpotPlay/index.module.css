@@ -1,0 +1,139 @@
+.jpPlayLvl1,
+.jpPlayLvl2,
+.jpPlayLvl3,
+.jpPlayLvl4 {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.jpPlayLvl1AmountCurrency,
+.jpPlayLvl2AmountCurrency,
+.jpPlayLvl3AmountCurrency,
+.jpPlayLvl4AmountCurrency {
+  position: absolute;
+  width: 100%;
+}
+
+.jpPlayLvl1 {
+  width: 234px;
+  height: 52px;
+  background-image: url('./images/lvl1_desktop.png');
+}
+
+.jpPlayLvl1AmountCurrency {
+  padding-left: 40px;
+}
+
+.jpPlayLvl1Text {
+  font-size: var(--b-font-size-xxl);
+}
+
+.jpPlayLvl2 {
+  width: 234px;
+  height: 52px;
+  background-image: url('./images/lvl2_desktop.png');
+}
+
+.jpPlayLvl2AmountCurrency {
+  padding-left: 40px;
+}
+
+.jpPlayLvl2Text {
+  font-size: var(--b-font-size-xxl);
+}
+
+.jpPlayLvl3And4Wrapper {
+  gap: var(--b-spacing-xs);
+}
+
+.jpPlayLvl3 {
+  width: 153px;
+  height: 34px;
+  background-image: url('./images/lvl3_desktop.png');
+}
+
+.jpPlayLvl3AmountCurrency {
+  padding-left: 30px;
+  gap: var(--b-spacing-s);
+}
+
+.jpPlayLvl3Text {
+  font-size: var(--b-font-size-l);
+}
+
+.jpPlayLvl4 {
+  width: 152px;
+  height: 34px;
+  background-image: url('./images/lvl4_desktop.png');
+}
+
+.jpPlayLvl4AmountCurrency {
+  padding-left: 30px;
+  gap: var(--b-spacing-s);
+}
+
+.jpPlayLvl4Text {
+  font-size: var(--b-font-size-l);
+}
+
+@media (--mobileTablet) {
+
+  .jpPlayLvl1 {
+    width: 192px;
+    height: 40px;
+    background-image: url('./images/lvl1_mobile.png');
+  }
+
+  .jpPlayLvl1AmountCurrency {
+    padding-left: 30px;
+  }
+
+  .jpPlayLvl1Text {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .jpPlayLvl2 {
+    width: 190px;
+    height: 42px;
+    background-image: url('./images/lvl2_mobile.png');
+  }
+
+  .jpPlayLvl2AmountCurrency {
+    padding-left: 30px;
+  }
+
+  .jpPlayLvl2Text {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .jpPlayLvl3 {
+    width: 126px;
+    height: 28px;
+    background-image: url('./images/lvl3_mobile.png');
+  }
+
+  .jpPlayLvl3AmountCurrency {
+    padding-left: 25px;
+    gap: var(--b-spacing-xs);
+  }
+
+  .jpPlayLvl3Text {
+    font-size: var(--b-font-size-m);
+  }
+
+  .jpPlayLvl4 {
+    width: 125px;
+    height: 28px;
+    background-image: url('./images/lvl4_mobile.png');
+  }
+
+  .jpPlayLvl4AmountCurrency {
+    padding-left: 25px;
+    gap: var(--b-spacing-xs);
+  }
+
+  .jpPlayLvl4Text {
+    font-size: var(--b-font-size-m);
+  }
+}

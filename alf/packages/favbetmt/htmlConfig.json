@@ -1,0 +1,18 @@
+{
+  "loaderImage": "data:image/svg+xml;base64,PHN2Zw0KICAgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyINCiAgICB3aWR0aD0iNjQiDQogICAgaGVpZ2h0PSI0OSINCiAgICBmaWxsPSJub25lIg0KICAgIHZpZXdCb3g9IjAgMCA2NCA0OSINCj4NCiAgPHBhdGgNCiAgICAgIGZpbGw9IiNGRjAwNjgiDQogICAgICBkPSJNMzIgNDloMTcuOTgyTDY0IDI0LjQ3NUg0Ni4wMThMMzIgNDl6bS0xNy45ODIgMEgzMkwxNy45ODIgMjQuNDc1SDBMMTQuMDE4IDQ5em0zLjk2NC0yNC41MjVoMjguMDM2TDMyIDAgMTcuOTgyIDI0LjQ3NXoiDQogIC8+DQo8L3N2Zz4=",
+  "newrelic": {
+    "accountID": "1233461",
+    "trustKey": "1233461",
+    "agentID": "1834951306",
+    "licenseKey": "1f1c4c8342",
+    "applicationID":"1834951306"
+  },
+  "enableCookieManagement": true,
+  "colorSchemes": {
+    "light": "#ffffff",
+    "dark": "#191a23"
+  },
+  "lightThemeBackground": "#ffffff",
+  "darkThemeBackground": "#191a23",
+  "defaultThemeScheme": "#ffffff"
+}

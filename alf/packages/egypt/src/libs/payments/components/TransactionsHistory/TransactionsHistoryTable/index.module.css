@@ -1,0 +1,54 @@
+.showMoreButtonWrapper {
+  min-height: 36px;
+}
+
+.showMoreButton {
+  margin: 0 auto;
+}
+
+.table {
+  margin-top: 20px;
+  margin-bottom: var(--b-spacing-m);
+  border-spacing: 0 var(--b-spacing-m);
+  border-collapse: separate;
+}
+
+.tHeadRow {
+  height: 28px;
+}
+
+.tHeadCell {
+  background-color: transparent;
+}
+
+.tHeadCell:not(:last-child):after {
+  display: none;
+}
+
+.tHeadCell:last-child {
+  text-align: right;
+}
+
+.row {
+  position: relative;
+  height: 52px;
+  background-color: var(--po_bg_card);
+}
+
+.cell {
+  font-size: var(--b-font-size-m);
+}
+
+.cell:not(.clearAftere):not(:last-child):after {
+  display: none;
+}
+
+.row .cell:first-child {
+  border-top-left-radius: var(--b-border-radius-s);
+  border-bottom-left-radius: var(--b-border-radius-s);
+}
+
+.row .cell:last-child {
+  border-top-right-radius: var(--b-border-radius-s);
+  border-bottom-right-radius: var(--b-border-radius-s);
+}

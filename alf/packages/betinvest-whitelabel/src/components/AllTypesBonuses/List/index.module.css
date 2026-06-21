@@ -1,0 +1,27 @@
+.allTypesBonusesListContent {
+  display: grid;
+  grid-auto-rows: 224px;
+  grid-template-columns: repeat(auto-fill, 100%);
+  align-content: center;
+  justify-content: center;
+  gap: var(--b-spacing-m);
+}
+
+@media (--tablet) {
+
+  .allTypesBonusesListContent {
+    grid-template-columns: repeat(auto-fill, 340px);
+  }
+}
+
+@media (--desktop) {
+
+  .allTypesBonusesListContent {
+    grid-template-columns: repeat(auto-fill, 350px);
+    justify-content: start;
+  }
+
+  .allTypesBonusesList {
+    padding: 0;
+  }
+}

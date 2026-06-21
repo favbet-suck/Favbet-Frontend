@@ -1,0 +1,23 @@
+@media (--desktop) {
+
+  .container {
+    min-height: 100vh;
+  }
+}
+
+.lineContainer {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.skelet {
+  margin-bottom: var(--b-spacing-l);
+}
+
+.link {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+.emptyStateText {
+  max-width: 300px;
+  text-align: center;
+}

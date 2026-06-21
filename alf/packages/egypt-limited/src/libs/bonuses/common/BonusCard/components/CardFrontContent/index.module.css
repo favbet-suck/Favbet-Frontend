@@ -1,0 +1,83 @@
+.frontContent {
+  width: 100%;
+  height: 100%;
+}
+
+.frontContentTopInfo {
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.statusTag {
+  position: absolute;
+  z-index: 1;
+  top: var(--b-spacing-m);
+  left: 0;
+}
+
+html[dir='rtl'] .statusTag {
+  right: 0;
+  left: unset;
+}
+
+.infoButton {
+  position: absolute;
+  z-index: 1;
+  top: var(--b-spacing-m);
+  right: var(--b-spacing-m);
+  height: 24px;
+  padding: 0;
+}
+
+html[dir='rtl'] .infoButton {
+  right: unset;
+  left: var(--b-spacing-m);
+}
+
+.frontContentBottomInfo {
+  align-self: flex-end;
+  width: 100%;
+  padding: var(--b-spacing-m);
+  cursor: pointer;
+}
+
+.frontContentBottomInfoContent {
+  z-index: 3;
+}
+
+.contentBottomInfoBg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0.9;
+  background: var(--po_bg_card);
+}
+
+.detailsLink {
+  cursor: pointer;
+}
+
+.expireTimeWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.timeWrapper {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  margin-bottom: var(--b-spacing-xs);
+}
+
+html[dir='rtl'] .arrowIconWrapper {
+  transform: scaleX(-1);
+}
+
+html[dir='rtl'] .timeWrapper {
+  right: unset;
+  left: 0;
+}

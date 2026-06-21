@@ -1,0 +1,126 @@
+.searchPopupWrapper {
+  margin: var(--b-spacing-m) 0 var(--b-spacing-m) 0;
+}
+
+.searchInput {
+  border-radius: var(--b-border-radius-xl);
+}
+
+.emptyState {
+  margin: var(--b-spacing-m) 0 var(--b-spacing-ms) 0;
+}
+
+.providersSectionsWrapper {
+  height: 100%;
+  padding-top: var(--b-spacing-m);
+  overflow-y: auto;
+  scrollbar-width: none; /* hide scroll bar for Firefox */
+}
+
+.providersWrapper {
+  display: grid;
+  grid-gap: var(--b-spacing-s);
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(auto-fill, 56px);
+  width: 100%;
+  margin-bottom: var(--b-spacing-s);
+}
+
+.comingSoonProvidersWrapper {
+  width: 100%;
+}
+
+.providersSectionsWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.providerContainer {
+  width: 100%;
+  height: 56px;
+  padding: var(--b-spacing-s);
+  border: var(--b-border-width-xs) solid var(--bg_color_8);
+  border-radius: var(--b-border-radius-xl);
+  background-color: var(--bg_color_8);
+  color: var(--bg_color_2);
+  text-align: center;
+  cursor: pointer;
+}
+
+.providerContainer:hover::before {
+  width: 100%;
+  border-radius: var(--b-border-radius-xl);
+}
+
+.providerContainer:hover,
+.selectedProvider {
+  border: var(--b-border-width-xs) solid var(--accent_color_2);
+  color: var(--accent_color_3);
+}
+
+.comingSoonProviderContainer {
+  pointer-events: none;
+}
+
+.providerImage {
+  max-width: 100px;
+}
+
+.comingSoonProviderImage {
+  opacity: 0.5;
+}
+
+.title {
+  margin-bottom: var(--b-spacing-s);
+}
+
+@media (--desktop) {
+
+  .searchPopupWrapper {
+    margin: var(--b-spacing-ms) 0 0 0;
+  }
+
+  .emptyState {
+    margin: var(--b-spacing-ms) 0;
+  }
+
+  .providersSectionsWrapper {
+    margin-top: var(--b-spacing-ms);
+    padding-top: 0;
+  }
+
+  .title {
+    margin-bottom: var(--b-spacing-m);
+  }
+
+  .providersWrapper {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 1500px) {
+
+  .providersWrapper {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+@media (max-width: 1300px) {
+
+  .providersWrapper {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+@media (--tablet) {
+
+  .providersWrapper {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (--mobile) {
+
+  .providersWrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

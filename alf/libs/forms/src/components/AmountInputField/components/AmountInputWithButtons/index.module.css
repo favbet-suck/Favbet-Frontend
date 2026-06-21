@@ -1,0 +1,89 @@
+.amountInput::-webkit-outer-spin-button,
+.amountInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.wrap {
+  border: 1px solid var(--input_border_color_1);
+  border-radius: var(--b-border-radius-s);
+  background: var(--input_bg_color_1);
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.error,
+.amountInput.error {
+  border-color: var(--input_border_error_1);
+  color: var(--input_border_error_1);
+  -webkit-text-fill-color: var(--input_border_error_1);
+}
+
+.warning {
+  border-color: var(--state_warning);
+}
+
+.errorBorder {
+  background: var(--input_border_error_1);
+}
+
+.inputWrapper {
+  flex-grow: 1;
+  width: auto;
+}
+
+.button {
+  width: 48px;
+  height: 48px;
+}
+
+.button:hover {
+  cursor: pointer;
+}
+
+.buttonDisabled {
+  opacity: 0.5;
+  cursor: default;
+  pointer-events: none;
+}
+
+.right {
+  border-right: 1px solid var(--input_border_color_1);
+}
+
+.left {
+  border-left: 1px solid var(--input_border_color_1);
+}
+
+.bottomBorder {
+  bottom: -1px;
+}
+
+.inputFakeValueWrapper {
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+  padding: var(--input-spacing-partner, var(--b-spacing-s));
+  text-align: center;
+  pointer-events: none;
+  user-select: none;
+  inset: 0;
+}
+
+.inputFakeValue {
+  visibility: hidden;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.suffix {
+  display: flex;
+  align-items: flex-end;
+  height: 100%;
+  /* Centered input value compensation, phantom value moves further toward input's edges */
+  transform: translateX(var(--b-spacing-m));
+  line-height: 1;
+  word-break: keep-all;
+}

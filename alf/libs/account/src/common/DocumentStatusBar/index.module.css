@@ -1,0 +1,27 @@
+.statusBar {
+  margin-bottom: 0;
+  padding-bottom: var(--b-spacing-s);
+  border-bottom: var(--b-border-width-xs) solid var(--po_line_1);
+}
+
+.statusType {
+  margin-inline-start: var(--b-spacing-xs);
+}
+
+.not_verified,
+.notentered {
+  color: var(--state_info);
+}
+
+.verified {
+  color: var(--state_success);
+}
+
+.pending {
+  color: var(--state_warning);
+}
+
+.issue_with_skks,
+.additional_information {
+  color: var(--state_error);
+}

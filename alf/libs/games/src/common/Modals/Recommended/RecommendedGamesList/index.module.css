@@ -1,0 +1,27 @@
+:root {
+  --recommended-card-width: 137px;
+}
+
+.gameListRecommendedWrapper {
+  margin: auto;
+}
+
+.recommendedModalGamesList4x4 {
+  display: grid;
+  grid-template-columns: repeat(2, var(--recommended-card-width));
+  grid-template-rows: var(--recommended-card-width) auto;
+  margin: 0;
+  column-gap: var(--b-spacing-s);
+  row-gap: var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  :root {
+    --recommended-card-width: 192px;
+  }
+
+  .recommendedModalGamesList4x4 {
+    row-gap: var(--b-spacing-s);
+  }
+}

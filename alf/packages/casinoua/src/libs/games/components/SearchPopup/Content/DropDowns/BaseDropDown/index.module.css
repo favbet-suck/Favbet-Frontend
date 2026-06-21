@@ -1,0 +1,60 @@
+.baseDropDownWrapper {
+  flex-grow: 1;
+  min-width: 160px;
+}
+
+.dropDownHeader {
+  width: 100%;
+  height: 40px;
+  padding: var(--b-spacing-m);
+  background-color: var(--bg_color_6);
+  cursor: pointer;
+}
+
+.dropDownHeaderSelectedText {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.expandedContentWrapper {
+  position: absolute;
+  z-index: 30;
+  top: 0;
+  right: 0;
+  width: 532px;
+  min-height: 585px;
+  border: var(--b-border-width-xs) solid var(--accent_color_5);
+  border-radius: var(--b-border-radius-l);
+  background-color: var(--popup_body_bg);
+}
+
+.expandedContentWrapper .dropDownHeader {
+  border-radius: var(--b-border-radius-l);
+  background-color: var(--popup_body_bg);
+}
+
+.footerMessage {
+  padding: var(--b-spacing-m) 0;
+}
+
+.expandedContent,
+.buttonsWrapper {
+  width: 100%;
+}
+
+.expandedContent {
+  padding-inline-start: var(--b-spacing-m);
+  padding-inline-end: var(--b-spacing-m);
+}
+
+.content {
+  width: 100%;
+  height: 440px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.dropDownButton {
+  width: 49%;
+}

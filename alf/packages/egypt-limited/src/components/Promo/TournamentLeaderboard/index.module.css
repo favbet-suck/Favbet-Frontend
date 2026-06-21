@@ -1,0 +1,34 @@
+.wrapper {
+  width: 100%;
+  margin: var(--b-spacing-l) 0 var(--b-spacing-m);
+}
+
+.sectionTitle {
+  font-size: var(--b-font-size-xxl);
+}
+
+.sectionContent {
+  width: 100%;
+}
+
+.sectionTitleWrapper {
+  max-width: 100%;
+}
+
+.takePartButtonWrapper {
+  width: 100%;
+}
+
+.takePartButton {
+  max-width: 300px;
+}
+
+.qualificationProgressWrapper {
+  grid-column: 1 / -1;
+  justify-content: flex-end;
+  height: 50px;
+}
+
+.qualification {
+  font-weight: 700;
+}

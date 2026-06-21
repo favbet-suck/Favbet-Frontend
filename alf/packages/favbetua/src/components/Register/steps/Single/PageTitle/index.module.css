@@ -1,0 +1,13 @@
+.container {
+  width: 100%;
+  margin-bottom: var(--b-spacing-l);
+  text-transform: uppercase;
+}
+
+.title {
+  font-weight: var(--b-font-weight-bold);
+}
+
+.icon {
+  margin: 0 10px;
+}

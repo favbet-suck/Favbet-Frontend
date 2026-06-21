@@ -1,0 +1,45 @@
+.link {
+  border-color: var(--txt_color_4);
+  color: var(--txt_color_4);
+}
+
+.notification {
+  top: auto;
+  bottom: 0;
+  width: 100%;
+  max-width: none;
+  padding: 16px;
+}
+
+.general {
+  padding: var(--b-spacing-m) var(--b-spacing-ms);
+}
+
+@media (--desktop) {
+
+  .general {
+    padding: var(--b-spacing-m);
+  }
+}
+
+@media (--mobile), (--tabletS) {
+
+  .wrapper {
+    flex-direction: column;
+  }
+
+  .text {
+    text-align: center;
+  }
+
+  .link {
+    width: 100%;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .notification.navMenuEnabled {
+    bottom: 56px !important;
+  }
+}

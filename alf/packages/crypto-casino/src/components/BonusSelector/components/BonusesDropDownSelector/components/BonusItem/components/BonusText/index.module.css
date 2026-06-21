@@ -1,0 +1,20 @@
+.itemText {
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: center;
+  padding: var(--b-spacing-xs) 0;
+}
+
+.titleWrapper {
+  flex-direction: column;
+  justify-content: center;
+  min-height: 20px;
+
+  &.inHeader {
+    min-height: 25px;
+  }
+}
+
+.itemTitle {
+  font-weight: var(--b-font-weight-extrabold);
+}

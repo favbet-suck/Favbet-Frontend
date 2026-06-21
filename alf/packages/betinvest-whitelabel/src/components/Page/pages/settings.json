@@ -1,0 +1,82 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "settings",
+      "pageTitle": "settings",
+      "pageTitleTranslation": "seo.settings.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["redirect"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "redirect": {
+        "_id": "redirect",
+        "category": "General",
+        "config": {
+          "link": "/settings",
+          "redirectLink": "/"
+        },
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "redirect",
+        "id": "redirect"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": false,
+      "isNavMenuVisible": true
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [["page-title", "settings"]],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "settings": {
+        "_id": "settings",
+        "category": "General",
+        "config": {
+          "isShowLanguage": true,
+          "isShowThemes": false,
+          "isShowTimeZone": true,
+          "isShowOdds": true,
+          "isShowLineView": true,
+          "isCustomLanguageSelect": false,
+          "hasDesktopSelect": true,
+          "selectContentSize": "s",
+          "lineViewButtonSize": "l",
+          "arrowSize": "s"
+        },
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "settings",
+        "id": "settings"
+      },
+      "page-title": {
+        "_id": "page-title",
+        "category": "General",
+        "config": {
+          "title": "settings"
+        },
+        "target": ["nativeScreen", "page", "header", "footer"],
+        "title": "Custom",
+        "type": "page-title",
+        "id": "page-title"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": false,
+      "isNavMenuVisible": true
+    }
+  }
+}

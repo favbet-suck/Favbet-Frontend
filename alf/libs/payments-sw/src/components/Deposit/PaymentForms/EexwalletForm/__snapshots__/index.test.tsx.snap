@@ -1,0 +1,68 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@payments-sw/src/components/Deposit/PaymentForms/Eexwallet EexwalletForm renders 1`] = `
+<div>
+  <div>
+    <div>
+      <div
+        color="po_txt_color_1"
+      >
+        personalOffice.balance.sw.deposit.exwallet.forms.instructions
+        <a
+          class="link lightTxtLink"
+          color="txt_link"
+          href="https://t.me/eexwallet_bot"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          Telegram Bot Eexwallet
+        </a>
+        personalOffice.balance.sw.deposit.exwallet.forms.instructions0
+      </div>
+      <div>
+        <div>
+          <div
+            color="po_txt_color_1"
+          >
+            personalOffice.balance.sw.deposit.exwallet.forms.instructions1
+          </div>
+        </div>
+        <div>
+          <div
+            color="po_txt_color_1"
+          >
+            personalOffice.balance.sw.deposit.exwallet.forms.instructions2
+          </div>
+        </div>
+        <div>
+          <div
+            color="po_txt_color_1"
+          >
+            personalOffice.balance.sw.deposit.exwallet.forms.instructions3
+          </div>
+        </div>
+        <div>
+          <div
+            color="po_txt_color_1"
+          >
+            personalOffice.balance.sw.deposit.exwallet.forms.instructions4
+          </div>
+        </div>
+      </div>
+      <div
+        color="po_txt_color_1"
+      >
+        personalOffice.balance.sw.deposit.exwallet.forms.instructions5
+      </div>
+      <a
+        class="btn,redirectBtn"
+        href="https://example.com/redirect/111"
+        rel="noopener noreferrer"
+        target="_blank"
+      >
+        personalOffice.balance.sw.deposit.exwallet.forms.btn
+      </a>
+    </div>
+  </div>
+</div>
+`;

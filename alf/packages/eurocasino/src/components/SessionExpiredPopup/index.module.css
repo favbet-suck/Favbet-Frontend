@@ -1,0 +1,87 @@
+.overlay {
+  position: fixed;
+  z-index: 1000;
+  width: 100vw;
+  height: 100vh;
+  background: #0d0d0d;
+}
+
+.bgImage {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+}
+
+.contentWrapper {
+  justify-content: end;
+  width: 100%;
+  height: 100%;
+  padding: 0 var(--b-spacing-m);
+}
+
+.button {
+  width: 100%;
+  max-width: 190px;
+}
+
+.title {
+  font-size: var(--b-font-size-xl);
+}
+
+.description {
+  font-size: var(--b-font-size-xl);
+}
+
+.rayDecor {
+  width: 214px;
+  height: 303px;
+}
+
+@media (--desktop) {
+
+  .contentWrapper {
+    justify-content: center;
+    margin-top: 0;
+    padding: 0;
+  }
+
+  .title {
+    font-size: var(--b-font-size-xxxxl);
+  }
+
+  .description {
+    font-size: var(--b-font-size-xxxl);
+  }
+
+  .button {
+    max-width: 250px;
+  }
+
+  .rayDecor {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 360px;
+    height: 509px;
+  }
+}
+
+@media (--desktopL) {
+
+  .rayDecor {
+    width: 436px;
+    height: 616px;
+  }
+}
+
+@media (--desktopXL) {
+
+  .rayDecor {
+    width: 484px;
+    height: 685px;
+  }
+}

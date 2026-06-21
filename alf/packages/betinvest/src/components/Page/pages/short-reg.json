@@ -1,0 +1,66 @@
+{
+  "general": {
+    "pageConfig": {
+      "userGroup": "guest",
+      "userSegments": [
+        "guest"
+      ],
+      "pageTitleTranslation": "head.title",
+      "isHeaderVisible": false,
+      "isFooterVisible": false
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn50_50_fixed",
+      "columns": [
+        [
+          "banner"
+        ],
+        [
+          "short-reg"
+        ]
+      ]
+    },
+    "components": {
+      "banner": {
+        "type": "html-snippet",
+        "config": {
+          "id": "short-reg-banner"
+        }
+      },
+      "short-reg": {
+        "type": "short-reg",
+        "config": {
+          "defaultCountryCode": "UA",
+          "snippetId": "short-reg-title",
+          "phoneMaskAllowedCountries": [
+            "ua"
+          ]
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "short-reg"
+        ]
+      ]
+    },
+    "components": {
+      "short-reg": {
+        "type": "short-reg",
+        "config": {
+          "defaultCountryCode": "UA",
+          "snippetId": "short-reg-title",
+          "phoneMaskAllowedCountries": [
+            "ua"
+          ]
+        }
+      }
+    }
+  }
+}

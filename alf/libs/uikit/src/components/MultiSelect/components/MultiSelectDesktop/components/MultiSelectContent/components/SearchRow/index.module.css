@@ -1,0 +1,38 @@
+.root {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background-color: var(--input_dropdown_bg);
+  border-radius: 0 0
+    var(--select-trigger-border-radius, var(--b-border-radius-m))
+    var(--select-trigger-border-radius, var(--b-border-radius-m));
+  border: var(--input-active-border-width, var(--b-border-width-s)) solid
+    var(--input_border_color_1);
+  border-top: none;
+  border-bottom: var(--input-active-border-width, var(--b-border-width-s)) solid
+    var(--input_02_border_focus_1);
+}
+
+.xs {
+  height: 30px;
+}
+
+.s {
+  height: 40px;
+}
+
+.m {
+  height: 48px;
+}
+
+.icon {
+  flex: 0 0 auto;
+}
+
+.input {
+  &,
+  &:focus {
+    border: none;
+    background-color: transparent;
+  }
+}

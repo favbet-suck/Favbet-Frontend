@@ -1,0 +1,1 @@
+export { isCardHolderNameRequired } from './isCardHolderNameRequired';

@@ -1,0 +1,8 @@
+.eventDate {
+  background-color: var(--timer_bg_1);
+}
+
+.eventTime {
+  border-radius: var(--b-border-radius-betslip-bet-event-time, 0);
+  background-color: var(--timer_bg_3);
+}

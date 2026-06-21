@@ -1,0 +1,24 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/Menu/components/Item should render Item with params 1`] = `
+<div>
+  <li
+    class="box"
+    style="flex-direction: column;"
+  >
+    <a
+      href="test"
+    >
+      <div
+        class="box icon s_xs icon"
+        style="background-color: transparent;"
+      />
+      <span
+        class="title base general f_m left l_normal"
+      >
+        Test Item
+      </span>
+    </a>
+  </li>
+</div>
+`;

@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/AlertNotification should render AlertNotification with default params 1`] = `
+<div>
+  <div
+    class="box wrapper info justify_between"
+    data-role="alert-notification-info"
+  >
+    <div
+      class="box align_center"
+    >
+      <div
+        class="box icon s_s typeIcon"
+        style="background-color: transparent;"
+      />
+      <span
+        class="base general f_s left l_normal"
+      />
+    </div>
+    <div
+      class="box icon s_xs closeIcon"
+      style="background-color: transparent;"
+    />
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/AlertNotification should render AlertNotification with onMouseEnter and onMouseLeave 1`] = `
+<div>
+  <div
+    class="box wrapper info justify_between"
+    data-role="alert-notification-info"
+  >
+    <div
+      class="box align_center"
+    >
+      svg
+      <span
+        class="base general f_s left l_normal"
+      >
+        Alert message
+      </span>
+    </div>
+    svg
+  </div>
+</div>
+`;

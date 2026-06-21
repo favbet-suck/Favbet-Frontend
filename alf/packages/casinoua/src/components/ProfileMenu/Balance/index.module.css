@@ -1,0 +1,18 @@
+.bonusBalanceBlock {
+  padding-inline-start: var(--b-spacing-m);
+  border-left: 1px solid #343761;
+}
+
+.general {
+  padding-bottom: var(--b-spacing-m);
+  border-bottom: 1px solid #343761;
+}
+
+.baseBalanceBlock {
+  align-items: center;
+  padding-inline-end: var(--b-spacing-m);
+}
+
+.baseBalanceBlockWithBonusMoney {
+  align-items: flex-end;
+}

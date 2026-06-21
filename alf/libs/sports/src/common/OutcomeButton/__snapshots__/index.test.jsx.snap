@@ -1,0 +1,78 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@alf-uikit/src/components/OutcomeButton should render OutcomeButton with additional params 1`] = `
+<div>
+  <div
+    class="box outcome button active locked desktopStyles justify_center align_center"
+    data-role="outcome-btn-button-active"
+    style="padding: 0px;"
+  >
+    <div
+      class="box lineLogo justify_center align_center"
+      data-role="logo-icon"
+    >
+      <img
+        alt="outcome icon"
+        class="button"
+        src="/images/sports/lineLogo/lineLogobutton.svg"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/OutcomeButton should render OutcomeButton with default params 1`] = `
+<div>
+  <div
+    class="box outcome button someChange justify_between align_center"
+    data-role="outcome-btn-button-41"
+    style="padding: 0px 8px;"
+  >
+    <div
+      class="box"
+      style="margin-inline-end: 4px;"
+    >
+      <span
+        class="outcomeName base general f_xs left l_normal"
+      >
+        test
+      </span>
+    </div>
+    <div
+      class="box align_center"
+    >
+      <span
+        class="coef base general f_m right"
+        data-role="outcome-btn-41-coef"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@alf-uikit/src/components/OutcomeButton should render OutcomeButton with isShowOutcome false 1`] = `
+<div>
+  <div
+    class="box outcome button locked justify_between align_center"
+    data-role="outcome-btn-button"
+    style="padding: 0px 8px;"
+  >
+    <div
+      class="box"
+      style="margin-inline-end: 4px;"
+    >
+      <span
+        class="outcomeName base general f_xs left l_normal"
+      >
+        test
+      </span>
+    </div>
+    <mocked
+      class="lockedIcon button"
+      data-role="lock-icon"
+      name="icons/odd/lock"
+      originalcomponent="Icon"
+    />
+  </div>
+</div>
+`;

@@ -1,0 +1,58 @@
+.activeTab:after {
+  display: none;
+}
+
+.wrapper {
+  padding: var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-m);
+  background: var(--sc_bg_container);
+}
+
+.tab {
+  flex-basis: 50%;
+  border-radius: var(--b-border-radius-m);
+  color: var(--sc_txt_item_default);
+  text-transform: uppercase;
+}
+
+.tabContent {
+  width: 100%;
+  margin-top: var(--b-spacing-ms);
+}
+
+.activeTab {
+  background-color: var(--sc_bg_item);
+  box-shadow: var(--b-box-shadow-9);
+}
+
+.activeTab span {
+  color: var(--sc_txt_item_selected);
+}
+
+.floatingRight {
+  display: flex;
+  position: absolute;
+  z-index: 100;
+  top: -68px;
+  align-items: center;
+  max-width: initial;
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--tag_bg_4);
+  font-size: 20px;
+}
+
+.content {
+  padding-inline-end: var(--b-spacing-ms);
+  font-size: var(--b-font-size-s);
+}
+
+.icon {
+  flex-shrink: 0;
+}
+
+@media (--desktop) {
+
+  .floatingRight {
+    max-width: 426px;
+  }
+}

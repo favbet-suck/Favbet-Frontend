@@ -1,0 +1,25 @@
+.cell {
+  width: 100px;
+  min-width: 100px;
+  text-align: center;
+}
+
+.firstCell {
+  width: 50px;
+  min-width: 50px;
+  text-align: center;
+}
+
+.responsiveCell {
+  width: 100%;
+  min-width: auto;
+  text-align: center;
+}
+
+.row {
+  height: 30px;
+}
+
+.row:nth-child(2n + 1) {
+  background: var(--body_color_2);
+}

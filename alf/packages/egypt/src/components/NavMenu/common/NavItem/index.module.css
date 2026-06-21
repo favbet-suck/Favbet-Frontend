@@ -1,0 +1,62 @@
+.blockItem {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: flex-start;
+  height: 40px;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+  overflow: hidden;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.categoryImg {
+  width: 100%;
+  height: auto;
+}
+
+.blockImage svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+.blockImage svg path {
+  fill: currentColor;
+}
+
+.blockItemActive {
+  color: var(--casino_menu_link_active);
+}
+
+.categoryImgWrapper {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.isOpen .categoryImgWrapper {
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.blockItemTitle {
+  display: none;
+  visibility: hidden;
+  width: 0;
+  height: 0;
+  font-weight: var(--b-font-weight-regular);
+}
+
+.isOpen .blockItemTitle {
+  display: inline-block;
+  visibility: visible;
+  width: auto;
+  height: auto;
+}
+
+@media (--desktop) {
+
+  .blockItem:hover {
+    color: var(--casino_menu_link_active);
+  }
+}

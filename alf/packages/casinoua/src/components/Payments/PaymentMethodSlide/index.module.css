@@ -1,0 +1,43 @@
+.methodSlide {
+  width: 111px;
+  min-width: 111px;
+  height: 50px;
+  border-radius: 4px;
+  background: var(--po_bg_menu_1);
+  box-shadow: var(--b-box-shadow-2);
+}
+
+.methodSlide:last-child {
+  margin-inline-end: 0 !important;
+}
+
+.methodSlideSelected {
+  top: 0;
+}
+
+.slideIcon {
+  height: 35px !important;
+}
+
+.methodSlide:hover {
+  cursor: pointer;
+}
+
+.paymentMethodName {
+  padding-top: var(--b-spacing-s);
+}
+
+.methodSlide:hover + .paymentMethodName {
+  color: var(--po_txt_color_1);
+}
+
+@media (--mobile) {
+
+  .methodSlide {
+    width: calc((100% - 16px) / 3);
+  }
+
+  .methodSlideWide {
+    width: calc((100% - 16px) / 3 - 15%);
+  }
+}

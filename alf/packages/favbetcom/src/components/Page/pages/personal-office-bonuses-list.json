@@ -1,0 +1,126 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "showDepositButtonIfCannotDeposit": true,
+      "routes": [
+        {
+          "path": "/personal-office/bonuses/list/",
+          "end": true
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "bonuses-list-1"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "bonuses"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "web.personaloffice.bonuses.header.bonuses",
+              "link": "/personal-office/bonuses/list",
+              "countable": true,
+              "counterName": "allTypesBonusesCount"
+            },
+            {
+              "title": "promoCode",
+              "link": "/personal-office/bonuses/promocode",
+              "countable": false
+            },
+            {
+              "title": "jackpotBonuses",
+              "link": "/personal-office/bonuses/jackpot",
+              "countable": true,
+              "counterName": "jackpotWinsCount"
+            }
+          ]
+        }
+      },
+      "bonuses-list-1": {
+        "type": "all-types-bonuses-list"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-title-1",
+          "page-submenu-1",
+          "bonuses-list-2"
+        ]
+      ]
+    },
+    "components": {
+      "page-title-1": {
+        "type": "page-title",
+        "config": {
+          "title": "bonuses"
+        }
+      },
+      "page-submenu-1": {
+        "type": "page-submenu",
+        "config": {
+          "officeMenu": [
+            {
+              "title": "web.personaloffice.bonuses.header.bonuses",
+              "link": "/personal-office/bonuses/list",
+              "countable": true,
+              "counterName": "allTypesBonusesCount"
+            },
+            {
+              "title": "promoCode",
+              "link": "/personal-office/bonuses/promocode",
+              "countable": false
+            },
+            {
+              "title": "jackpotBonuses",
+              "link": "/personal-office/bonuses/jackpot",
+              "countable": true,
+              "counterName": "jackpotWinsCount"
+            }
+          ]
+        }
+      },
+      "bonuses-list-2": {
+        "type": "all-types-bonuses-list"
+      }
+    }
+  }
+}

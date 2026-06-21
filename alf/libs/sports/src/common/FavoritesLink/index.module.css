@@ -1,0 +1,59 @@
+.icon svg {
+  color: var(--state_favorite);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 36px;
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--sm_bg_color_2);
+  color: var(--sm_txt_color_1);
+  cursor: pointer;
+}
+
+.item + .item {
+  margin-top: var(--b-spacing-xs);
+}
+
+.active {
+  background-color: var(--sm_bg_color_4);
+  color: var(--sm_txt_color_2);
+}
+
+.item:not(.active):hover {
+  background-color: var(--sm_bg_color_4);
+  color: var(--sm_txt_color_2);
+}
+
+.container {
+  align-items: center;
+  width: 100%;
+}
+
+.title {
+  flex-grow: 1;
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.count {
+  width: 24px;
+  height: 17px;
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--sm_accent_color_3);
+  color: var(--sm_txt_color_1);
+  font-size: var(--b-font-size-xs);
+}
+
+.decorationText {
+  text-transform: var(--sports_menu_text_transform, uppercase);
+}
+
+@media (--desktop) {
+
+  .title {
+    margin-inline-start: var(--b-spacing-m);
+  }
+}

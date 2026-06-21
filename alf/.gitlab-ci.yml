@@ -1,0 +1,204 @@
+stages:
+  - test
+  - test_lhci
+  - aws_dev_deploy
+  - deploy_docs
+  - deploy_uikit
+  - build_prod
+  - deploy_prod
+
+variables:
+  GIT_SSL_NO_VERIFY: 'true'
+  npm_registry_prod: 'http://nexusrepo.favorit/repository/npm/'
+  npm_registry_dev: 'http://nexusrepo.favorit/repository/npm/'
+  no_proxy: 'nexusrepo.favorit,jenkins.favorit,jenkins.betinvest.work,gitlab.favorit,gitlab.betinvest.work'
+
+.aws_dev_deploy: &aws_dev_deploy
+  stage: aws_dev_deploy
+  tags:
+    - de2gl08p_shell
+  script:
+    - curl -X POST --user gitlab.jenkins.nexus:${JENKINS_TOKEN} --data ProjectName=$PROJECT_NAME --data Tag=$CI_COMMIT_SHORT_SHA --data Namespace=$NAMESPACE https://jenkins.betinvest.work/job/ALF/job/aws_alfDevDeploy/buildWithParameters
+  when: manual
+
+.template_dev_build: &template_dev_build
+  tags:
+    - deploy-dev
+  before_script:
+    - docker login -u gitlab-ci-token -p $CI_BUILD_TOKEN $CI_REGISTRY
+    - yarn config set npmRegistryServer $npm_registry_dev
+    - yarn
+
+.template_prod_build: &template_prod_build
+  tags:
+    - de2gl08p_shell
+  before_script:
+    - docker login -u gitlab-ci-token -p $CI_BUILD_TOKEN $CI_REGISTRY
+    - yarn config set npmRegistryServer $npm_registry_prod
+    - yarn
+
+test_lhci:
+  stage: test_lhci
+  tags:
+    - nodejs
+  image: cypress/browsers:node16.14.2-slim-chrome103-ff102
+  before_script:
+    - node -v
+    - yarn config set npmRegistryServer $npm_registry_prod
+    - yarn
+  script:
+    - npm install && npm install -g @lhci/cli@0.8.2
+    - CI=false
+    - lhci collect --additive --config=.mobile-lighthouserc.js
+    - lhci collect --additive --config=.desktop-lighthouserc.js
+    - lhci assert
+    - lhci upload
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule" && $CI_SCHEDULE == "lhci"
+      when: always
+      allow_failure: false
+
+test_lint:
+  stage: test
+  image: node:18.14-alpine3.16
+  tags:
+    - aws-shared-autoscaler
+  before_script:
+    - yarn config set npmRegistryServer $npm_registry_prod
+    - yarn
+  script:
+    - yarn lint-ci
+    - yarn lint-css
+    - yarn test-ci
+  rules:
+    - if: $CI_SCHEDULE != "lhci"
+
+build_docker_goodwinam:
+  stage: build_prod
+  <<: *template_prod_build
+  script:
+    - ci/build_am2
+  when: manual
+
+deploy:goodwinam-prev:prod:
+  stage: deploy_prod
+  tags:
+    - deploy-staging
+  script:
+    - ci/deploy_am2_prev
+  when: manual
+
+deploy:goodwinam-:prod:
+  stage: deploy_prod
+  tags:
+    - deploy-staging
+  script:
+    - ci/deploy_am2_prod
+  when: manual
+
+build_docker_vulkan:
+  stage: build_prod
+  <<: *template_prod_build
+  script:
+    - ci/build_vulkan
+  when: manual
+
+deploy:vulkan-prev:prod:
+  stage: deploy_prod
+  tags:
+    - deploy-staging
+  script:
+    - ci/deploy_vulkan_prev
+  when: manual
+
+deploy:vulkan:prod:
+  stage: deploy_prod
+  tags:
+    - deploy-staging
+  script:
+    - ci/deploy_vulkan_prod
+  when: manual
+
+#------- DEPLOY TO AWS DEV
+crypto-casino:aws:deploy:dev:
+  <<: *aws_dev_deploy
+  variables:
+    PROJECT_NAME: crypto-casino
+    NAMESPACE: alf-cc2
+
+favbetcom-de1:aws:deploy:dev:
+  <<: *aws_dev_deploy
+  variables:
+    PROJECT_NAME: favbetcom
+    NAMESPACE: alf-de1
+
+favbetcom-de2:aws:deploy:dev:
+  <<: *aws_dev_deploy
+  variables:
+    PROJECT_NAME: favbetcom
+    NAMESPACE: alf-de2
+
+favbetcom-sw1:aws:deploy:dev:
+  <<: *aws_dev_deploy
+  variables:
+    PROJECT_NAME: favbetcom
+    NAMESPACE: alf-sw1-sw
+
+favbetcom-sw1a:aws:deploy:dev:
+  <<: *aws_dev_deploy
+  variables:
+    PROJECT_NAME: favbetcom
+    NAMESPACE: alf-sw1a-sw
+
+favbetcom-wa1:aws:deploy:dev:
+  <<: *aws_dev_deploy
+  variables:
+    PROJECT_NAME: favbetcom
+    NAMESPACE: alf-wa1
+
+favbethr:aws:deploy:dev:
+  <<: *aws_dev_deploy
+  variables:
+    PROJECT_NAME: favbethr
+    NAMESPACE: alf-hr2
+
+romania:aws:deploy:dev:
+  <<: *aws_dev_deploy
+  variables:
+    PROJECT_NAME: romania
+    NAMESPACE: alf-ro2
+
+gyzyl-tm1:aws:deploy:dev:
+  <<: *aws_dev_deploy
+  variables:
+    PROJECT_NAME: gyzyl
+    NAMESPACE: alf-tm1
+
+gyzyl-tm2:aws:deploy:dev:
+  <<: *aws_dev_deploy
+  variables:
+    PROJECT_NAME: gyzyl
+    NAMESPACE: alf-tm2
+
+favbetcom-sb1:aws:deploy:dev:
+  <<: *aws_dev_deploy
+  variables:
+    PROJECT_NAME: favbetcom
+    NAMESPACE: alf-sb1    
+#-------
+
+deploy:uikit:dev:
+  stage: deploy_uikit
+  tags:
+    - deploy-dev
+  script:
+    - curl -X POST --user gitlab.jenkins.nexus:${JENKINS_TOKEN} --data TAG=$CI_COMMIT_SHORT_SHA https://jenkins.betinvest.work/job/ALF/job/aws_uikitDeploy/buildWithParameters
+  when: manual
+
+deploy:docs:dev:
+  stage: deploy_docs
+  tags:
+    - deploy-dev
+  script:
+    - curl -X POST --user gitlab.jenkins.nexus:${JENKINS_TOKEN} --data TAG=$CI_COMMIT_SHORT_SHA https://jenkins.betinvest.work/job/ALF/job/aws_docsDeploy/buildWithParameters
+  when: manual

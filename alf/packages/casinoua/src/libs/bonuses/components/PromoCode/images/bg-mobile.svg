@@ -1,0 +1,15 @@
+<svg width="358" height="174" viewBox="0 0 358 174" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_14148_276796)">
+<rect width="358" height="174" fill="#000036"/>
+<ellipse cx="178.5" cy="15" rx="321.5" ry="173" fill="url(#paint0_radial_14148_276796)"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_14148_276796" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(178.5 15) rotate(90) scale(173 321.5)">
+<stop stop-color="#33FFFF" stop-opacity="0.39"/>
+<stop offset="1" stop-color="#1F9999" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="clip0_14148_276796">
+<rect width="358" height="174" fill="white"/>
+</clipPath>
+</defs>
+</svg>

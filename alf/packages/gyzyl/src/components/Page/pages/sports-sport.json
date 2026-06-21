@@ -1,0 +1,223 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "sport",
+      "pageTitle": "sport",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHd",
+      "columns": [
+        [
+          "4f16ef6b-f0ee-4ebb-827e-4ec8feb34ba7",
+          "sports-book-top-events-menu-1",
+          "f5d00de8-664f-42cf-8c7e-43edafc96908"
+        ],
+        [
+          "331c1326-349f-4e0a-9e15-989c3cd82b2d",
+          "sports-book-teasers-1",
+          "29addfcc-99c5-4c45-8073-a55bbbc032c3",
+          "66794782-e443-45c7-b9bc-7cb6e589df01",
+          "8eeaf1a2-c593-4229-b8b7-4f84bad44c1a"
+        ],
+        [
+          "betslip-local-9"
+        ]
+      ],
+      "stickyComponents": [
+        "betslip-local-9"
+      ]
+    },
+    "components": {
+      "sports-book-top-events-menu-1": {
+        "type": "sports-book-top-events-menu",
+        "config": {
+          "isShowImages": true,
+          "sportIds": []
+        }
+      },
+      "sports-book-teasers-1": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": []
+        }
+      },
+      "4f16ef6b-f0ee-4ebb-827e-4ec8feb34ba7": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "331c1326-349f-4e0a-9e15-989c3cd82b2d": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "sports",
+              "title": "sports",
+              "link": "/sports/sport"
+            },
+            {
+              "id": "results",
+              "title": "results",
+              "link": "/results"
+            }
+          ],
+          "secondMenu": []
+        }
+      },
+      "f5d00de8-664f-42cf-8c7e-43edafc96908": {
+        "type": "preMatch-filter-menu",
+        "config": {
+          "showCategories": true
+        }
+      },
+      "29addfcc-99c5-4c45-8073-a55bbbc032c3": {
+        "type": "sports-book-popular-bets-events",
+        "config": {
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "8eeaf1a2-c593-4229-b8b7-4f84bad44c1a": {
+        "type": "sports-book-preMatch-events",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              180,
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "today"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "66794782-e443-45c7-b9bc-7cb6e589df01": {
+        "type": "live-events-button",
+        "config": {}
+      },
+      "betslip-local-9": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "3c35946f-4c98-4072-9931-9f694f390dc6",
+          "sports-book-teasers-3",
+          "11134743-71aa-4ee5-97d0-933c3731ea91",
+          "138b8e19-2b0d-42b9-a6db-dde80ec53b70",
+          "924c12ea-1c93-42d9-97ec-2edf3d9c7a80",
+          "854d39a4-9d49-403f-ab1d-90165a20d711",
+          "72ce6750-0695-4d25-afbc-d1c5dfd674d8"
+        ]
+      ]
+    },
+    "components": {
+      "sports-book-teasers-3": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": []
+        }
+      },
+      "3c35946f-4c98-4072-9931-9f694f390dc6": {
+        "type": "back-header",
+        "config": {
+          "forActiveSport": true
+        }
+      },
+      "854d39a4-9d49-403f-ab1d-90165a20d711": {
+        "type": "preMatch-sports-categories-menu",
+        "config": {}
+      },
+      "11134743-71aa-4ee5-97d0-933c3731ea91": {
+        "type": "sports-book-cards-popular-bets-events",
+        "config": {}
+      },
+      "924c12ea-1c93-42d9-97ec-2edf3d9c7a80": {
+        "type": "sports-book-preMatch-events",
+        "config": {
+          "paginationType": "showMore",
+          "sortingView": "dropdown",
+          "sortingTypes": [],
+          "filters": {
+            "hours": [
+              180,
+              360,
+              720
+            ],
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "today"
+          },
+          "isShowEventGroup": false,
+          "activeHeadGroupsAmount": 3,
+          "isHeadGroupsSortingEnabled": true,
+          "initialEventsLimit": 3,
+          "moreEventsLimit": 6,
+          "oddFormats": [
+            "decimal"
+          ]
+        }
+      },
+      "138b8e19-2b0d-42b9-a6db-dde80ec53b70": {
+        "type": "live-events-button",
+        "config": {}
+      },
+      "72ce6750-0695-4d25-afbc-d1c5dfd674d8": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

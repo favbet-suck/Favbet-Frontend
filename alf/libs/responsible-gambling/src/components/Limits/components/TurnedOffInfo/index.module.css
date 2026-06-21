@@ -1,0 +1,16 @@
+.info {
+  align-self: flex-start;
+  background-color: var(--notification_bg_color_1);
+}
+
+.iconWrap {
+  flex-shrink: 0;
+  margin-inline-end: var(--b-spacing-s);
+}
+
+@media (--mobile) {
+
+  .iconWrap {
+    display: none;
+  }
+}

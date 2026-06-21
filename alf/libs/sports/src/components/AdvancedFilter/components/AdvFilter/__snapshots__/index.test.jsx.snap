@@ -1,0 +1,125 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`AdvFilter should render AdvFilter 1`] = `
+<div>
+  <div
+    class="box root"
+    style="flex-direction: column; padding: 24px 16px 16px 16px;"
+  >
+    <div
+      class="box align_center"
+      style="gap: 8px;"
+    >
+      <div
+        class="box"
+      >
+        <div
+          class="box icon s_s "
+          style="background-color: transparent;"
+        />
+      </div>
+      <span
+        class="base general f_xl left bold uppercase l_normal"
+      >
+        sportsBook.sportsMenu.advFilter.title
+      </span>
+      <div
+        class="box closeIconWrapper"
+      >
+        <div
+          class="box icon s_s "
+          style="background-color: transparent;"
+        />
+      </div>
+    </div>
+    <div
+      class="box sportItemSelector"
+      style="gap: 16px; flex-direction: column;"
+    >
+      <div
+        class="box"
+        style="gap: 8px; flex-direction: column;"
+      >
+        <div
+          class="general"
+        >
+          <div
+            class="container"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="box root s searchInput selectRow align_center"
+                data-role=""
+              >
+                <span
+                  class="base general f_m left ellipsis l_normal"
+                >
+                  sportsBook.sportsMenu.advFilter.sport
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="root"
+      >
+        <div
+          class="container"
+        >
+          <div
+            class=""
+          >
+            <div
+              class="box root primary s default disabled align_center"
+              data-role=""
+            >
+              <span
+                class="base general f_m left ellipsis l_normal"
+              >
+                sportsBook.sportsMenu.advFilter.category
+              </span>
+              <div
+                class="box icon s_s icon primary"
+                style="background-color: transparent;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="root"
+      >
+        <div
+          class="container"
+        >
+          <div
+            class=""
+          >
+            <div
+              class="box root primary s default disabled align_center"
+              data-role=""
+            >
+              <span
+                class="base general f_m left ellipsis l_normal"
+              >
+                sportsBook.sportsMenu.advFilter.tournaments
+              </span>
+              <div
+                class="box icon s_s icon primary"
+                style="background-color: transparent;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="box chips align_start"
+      style="gap: 8px; flex-direction: column;"
+    />
+  </div>
+</div>
+`;

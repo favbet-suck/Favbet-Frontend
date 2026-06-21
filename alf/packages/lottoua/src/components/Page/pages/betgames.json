@@ -1,0 +1,51 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [],
+      "pageTitleTranslation": "head.title"
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "bet-games-1"
+        ]
+      ]
+    },
+    "components": {
+      "bet-games-1": {
+        "type": "casino-game-container",
+        "config": {
+          "gameCode": "bet-games-lobby-betgames",
+          "launchGameId": 6981,
+          "provider": "betgames",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "bet-games-1"
+        ]
+      ]
+    },
+    "components": {
+      "bet-games-1": {
+        "type": "casino-game-container",
+        "config": {
+          "gameCode": "bet-games-lobby-betgames",
+          "launchGameId": 6981,
+          "provider": "betgames",
+          "hasDemoSupport": true
+        }
+      }
+    }
+  }
+}

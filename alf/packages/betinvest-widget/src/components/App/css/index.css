@@ -1,0 +1,14 @@
+@import '~@namespace/layout/src/components/App/css/index.css' layer(root);
+@import '~@namespace/themes/src/themes/betinvest_light.css' layer(root);
+@import '~@namespace/themes/src/themes/multi_themes.css' layer(root);
+@import './LMTWidget.css' layer(root);
+
+@layer root {
+  @media (width >= 1024px) {
+    /* hack for :root */
+
+    :root {
+      --header-height: 0 !important;
+    }
+  }
+}

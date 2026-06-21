@@ -1,0 +1,46 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`@pankeeper/src/components/PanKeeperForm/CardDescription CardDescription should render "save" button 1`] = `
+<div>
+  <div
+    align="end"
+    direction="row"
+    margin="m 0"
+  >
+    <div
+      classnames="[object Object]"
+      hint="balance.pankeeper.card.description.hint"
+      icon="[object Object]"
+      label="panKeeper.card.label.description"
+      placeholder="panKeeper.card.placeholder.description"
+      value=""
+    />
+    <mocked
+      class="saveButton"
+      originalcomponent="Button"
+      role="button"
+    >
+      panKeeper.button.save.cardDescription
+    </mocked>
+  </div>
+</div>
+`;
+
+exports[`@pankeeper/src/components/PanKeeperForm/CardDescription CardDescription: should be rendered 1`] = `
+<div>
+  <div
+    align="end"
+    direction="row"
+    margin="m 0"
+  >
+    <div
+      classnames="[object Object]"
+      hint="balance.pankeeper.card.description.hint"
+      icon="[object Object]"
+      label="panKeeper.card.label.description"
+      placeholder="panKeeper.card.placeholder.description"
+      value=""
+    />
+  </div>
+</div>
+`;

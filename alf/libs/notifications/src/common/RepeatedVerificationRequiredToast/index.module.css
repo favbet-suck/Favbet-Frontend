@@ -1,0 +1,36 @@
+.verificationStatusNotification {
+  background: var(--notification_bg_color_1);
+  color: #fff;
+}
+
+.verificationStatusNotification svg {
+  color: #fff !important;
+}
+
+.button {
+  margin-inline-start: var(--b-spacing-m);
+}
+
+@media (--tablet), (--mobile) {
+
+  .verificationStatusNotification {
+    top: unset;
+    bottom: 0 !important;
+    width: 100%;
+    padding-inline-start: 30px;
+    padding-inline-end: 30px;
+  }
+
+  .verificationStatusNotification.navMenuEnabled {
+    bottom: 56px !important;
+  }
+
+  .wrapper {
+    flex-direction: column;
+  }
+
+  .button {
+    margin-top: var(--b-spacing-m);
+    margin-inline-start: 0;
+  }
+}

@@ -1,0 +1,77 @@
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-spacing-ms);
+  height: 100%;
+}
+
+.amountContainer .amountInput {
+  font-size: var(--b-font-size-xxxl);
+  font-weight: var(--b-font-weight-bold);
+}
+
+.amountInputWrapper .amountInput::placeholder {
+  font-size: var(--b-font-size-xxxl);
+}
+
+.stickyFooter {
+  position: sticky;
+  z-index: 5;
+  bottom: 0;
+  width: 100%;
+  margin-top: auto;
+  padding-top: var(--b-spacing-s);
+  padding-bottom: var(--b-spacing-ms);
+  background-color: var(--bg_color_1);
+}
+
+.amountContainer {
+  flex: 1;
+  gap: var(--b-spacing-s);
+}
+
+.depositBonusValueText {
+  font-weight: var(--b-font-weight-black);
+}
+
+@media (--desktop) {
+
+  .stickyFooter {
+    padding-top: var(--b-spacing-ms);
+    padding-bottom: var(--b-spacing-m);
+  }
+}
+
+.infoMessageWrapper {
+  border: none;
+  background-color: var(--po_bg_color_2);
+}
+
+.infoMessageText {
+  color: var(--input_help_txt) !important;
+}
+
+.amountInputWrapper {
+  border-radius: var(--b-border-radius-m);
+}
+
+.inputButton {
+  width: 40px;
+  height: 40px;
+  margin: var(--b-spacing-xs);
+  border: none;
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--body_color_1);
+}
+
+@media (--mobileTablet) {
+
+  .depositText {
+    font-size: var(--b-font-size-xl);
+  }
+
+  .depositBonusValueText {
+    font-size: var(--b-font-size-s);
+    font-weight: var(--b-font-weight-bold);
+  }
+}

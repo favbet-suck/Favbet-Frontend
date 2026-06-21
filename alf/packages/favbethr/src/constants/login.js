@@ -1,0 +1,4 @@
+export const LOGIN_ERRORS = {
+  FIRST_LOGIN: 1417,
+  SETUP_USERNAME: 1423
+};

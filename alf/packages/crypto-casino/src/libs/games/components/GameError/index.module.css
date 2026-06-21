@@ -1,0 +1,31 @@
+.wrapper {
+  padding: var(--b-spacing-l);
+}
+
+.text {
+  margin-top: var(--b-spacing-ms);
+  font-size: var(--b-font-size-l);
+}
+
+.subText {
+  margin-top: var(--b-spacing-xs);
+}
+
+.buttonLinkWrapper {
+  margin-top: var(--b-spacing-ms);
+}
+
+.image {
+  width: 120px;
+}
+
+@media (--mobile) {
+
+  .image {
+    width: 250px;
+  }
+
+  .buttonLinkWrapper {
+    margin-top: var(--b-spacing-m);
+  }
+}

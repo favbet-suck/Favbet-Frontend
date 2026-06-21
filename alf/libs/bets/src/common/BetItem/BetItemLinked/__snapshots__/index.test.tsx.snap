@@ -1,0 +1,91 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`libs/bets/src/common/BetItem/BetItemLinked should render for "isBonus" false 1`] = `
+<div>
+  <div>
+    <div>
+      <div>
+        <div>
+          <div
+            data-testid="bet-name"
+          />
+          <div
+            data-testid="bet-event-time"
+          />
+        </div>
+        <div
+          data-testid="status-icon"
+        />
+      </div>
+      <div>
+        <div>
+          <div
+            data-testid="sport-icon"
+          />
+          <div>
+            <div>
+              <div>
+                 / 
+              </div>
+            </div>
+            <div>
+               
+            </div>
+          </div>
+        </div>
+        <div>
+          <div
+            data-testid="dead-heat-display"
+          />
+          <div />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`libs/bets/src/common/BetItem/BetItemLinked should render for "isBonus" true 1`] = `
+<div>
+  <div>
+    <div>
+      <div>
+        <div>
+          <div
+            data-testid="bet-name"
+          />
+          <div
+            data-testid="bet-event-time"
+          />
+        </div>
+        <div
+          data-testid="status-icon"
+        />
+      </div>
+      <div>
+        <div>
+          <div
+            data-testid="sport-icon"
+          />
+          <div>
+            <div>
+              <div>
+                 / 
+              </div>
+            </div>
+            <div>
+               
+            </div>
+          </div>
+        </div>
+        <div>
+          <div
+            data-testid="dead-heat-display"
+          />
+          <div />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

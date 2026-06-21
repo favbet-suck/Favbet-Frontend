@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`forms/src/components/RegCountrySelect should render correctly 1`] = `
+<div>
+  <select
+    arrowsize="xs"
+    contentsize="s"
+    data-role="reg-country-select"
+    name=""
+    options="[object Object]"
+    selecttype="search_select"
+  />
+</div>
+`;

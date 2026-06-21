@@ -1,0 +1,24 @@
+@keyframes liveTagAnimation {
+
+  0% {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+.liveTagWrapper {
+  height: 14px;
+  animation: liveTagAnimation 1.9s ease-in-out infinite alternate;
+  border-radius: var(--b-border-radius-l);
+  background: var(--tag_bg_4);
+}
+
+.tagEllipse {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--header_balance_txt);
+}

@@ -1,0 +1,19 @@
+.gameItem {
+  position: relative;
+  border-radius: var(--b-border-radius-xl);
+}
+
+.content {
+  z-index: 1;
+}
+
+.wrapper .content {
+  visibility: hidden;
+}
+
+@media (--desktop) {
+
+  .wrapper:hover .content {
+    visibility: visible;
+  }
+}

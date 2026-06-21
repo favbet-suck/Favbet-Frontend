@@ -1,0 +1,36 @@
+.promotionsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  justify-items: center;
+}
+
+.titleClass {
+  margin-bottom: var(--b-spacing-m);
+}
+
+.wrapper {
+  margin: 0;
+  padding: var(--b-spacing-m);
+  overflow-x: hidden;
+}
+
+.contentWrapper {
+  width: 100%;
+  gap: var(--b-spacing-l);
+}
+
+@media (--desktop), (--tablet) {
+
+  .wrapper {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: var(--b-spacing-s) var(--b-spacing-l);
+    padding-bottom: var(--b-spacing-m);
+  }
+
+  .contentWrapper {
+    gap: var(--b-spacing-xl);
+  }
+}

@@ -1,0 +1,32 @@
+.header {
+  height: 40px;
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  border-radius: var(--sports-menu-border-radius, var(--b-border-radius-xs));
+  color: var(--sm_title_txt);
+}
+
+.headerLive {
+  padding: var(--b-spacing-s);
+}
+
+.titleWrapper {
+  text-wrap: nowrap;
+}
+
+.sportNameSecondHalf {
+  padding: var(--b-spacing-xs);
+  padding-inline-start: var(--b-spacing-s);
+  border-radius: var(--sports-menu-border-radius, var(--b-border-radius-xs));
+  background: var(--btn_crossection_accent_color);
+  text-wrap: nowrap;
+}
+
+.secondHalfIcon {
+  width: 8px;
+  height: 8px;
+  margin-inline-start: var(--b-spacing-s);
+}
+
+.decorationText {
+  text-transform: var(--sports_menu_text_transform, uppercase);
+}

@@ -1,0 +1,25 @@
+/*general media rules*/
+
+@custom-media --mobile (width < 480px);
+@custom-media --mobileS (width < 375px);
+
+@custom-media --tablet (480px <= width < 1024px);
+@custom-media --tabletS (480px <= width < 768px);
+@custom-media --tabletM (768px <= width < 1024px);
+
+@custom-media --mobileTablet (width < 1024px);
+
+@custom-media --desktop (width >= 1024px);
+@custom-media --desktopL (width >= 1366px);
+@custom-media --desktopXL (width >= 1920px);
+
+/*bonuses card media rules*/
+
+@custom-media --desktopBonuses (width >= 1152px);
+
+/*sportbook line media rules*/
+
+@custom-media --sportbookLineS (320px <= width <= 579px);
+@custom-media --sportbookLineM (580px <= width <= 759px);
+@custom-media --sportbookLineL (1024px <= width <= 1365.9px);
+@custom-media --sportbookLineXL (1366px <= width <= 1590px);

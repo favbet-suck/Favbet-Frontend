@@ -1,0 +1,12 @@
+.wrapper {
+  height: auto;
+  overflow-x: auto;
+  width: 100%;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.wrapper::-webkit-scrollbar,
+.wrapper::-webkit-scrollbar-thumb {
+  display: none;
+}

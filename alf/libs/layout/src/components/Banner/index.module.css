@@ -1,0 +1,53 @@
+.slide {
+  object-fit: cover;
+  height: 100%;
+}
+
+.link {
+  height: 100%;
+}
+
+.slidesRotationSlideWrapper {
+  height: 100%;
+}
+
+.slidesRotationCarouselWrapper {
+  padding: var(--b-spacing-xs) 0 var(--b-spacing-xs) var(--b-spacing-xs);
+}
+
+.slidesRotationCarouselWrapperOneSlide {
+  padding-inline-end: var(--b-spacing-xs);
+}
+
+.sliderSlideSkeleton {
+  width: 100%;
+}
+
+.contentClassOverlay {
+  align-items: end;
+}
+
+.wrapperClassOverlay {
+  position: fixed;
+  z-index: 100;
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.dotsPadding {
+  padding-bottom: var(--b-spacing-ms);
+}
+
+@media (--desktop) {
+
+  .contentClassOverlay {
+    align-items: center;
+  }
+}
+
+@media (--tablet) {
+
+  .contentClassOverlay {
+    align-items: center;
+  }
+}

@@ -1,0 +1,17 @@
+.container {
+  height: calc(40px - var(--b-border-width-s));
+  border-bottom: var(--b-border-width-s) solid var(--line_border);
+  background-color: var(--line_bg_1);
+}
+
+.back {
+  cursor: pointer;
+}
+
+.title {
+  max-width: calc(100% - var(--b-spacing-l));
+}
+
+html[dir='rtl'] .icon {
+  transform: rotate(180deg);
+}

@@ -1,0 +1,17 @@
+.games {
+  position: relative;
+  max-width: 100vw;
+  min-height: 50vh;
+  padding-top: var(--b-spacing-s);
+  padding-bottom: var(--b-spacing-l);
+  background-color: var(--body_color_1);
+}
+
+.games .content {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.games .content.filters {
+  padding-top: var(--b-spacing-m);
+}

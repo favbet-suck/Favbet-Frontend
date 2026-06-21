@@ -1,0 +1,46 @@
+.seoSnippet {
+  position: relative;
+  padding-block: var(--b-spacing-m);
+}
+
+.wrapper {
+  height: 170px;
+}
+
+.expanded {
+  height: auto;
+  padding-bottom: var(--b-spacing-lg);
+}
+
+.fader {
+  display: flex;
+  position: absolute;
+  align-items: flex-end;
+  justify-content: center;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #14141a 100%);
+  inset: 0;
+}
+
+.fader.disabled {
+  background: transparent;
+}
+
+.content {
+  max-height: none;
+  overflow-y: hidden;
+}
+
+@media (--mobile) {
+
+  .wrapper {
+    height: 282px;
+  }
+
+  .expanded {
+    height: auto;
+  }
+
+  .fader {
+    padding-bottom: var(--b-spacing-ms);
+  }
+}

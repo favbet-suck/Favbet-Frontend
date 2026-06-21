@@ -1,0 +1,53 @@
+.takePartBtnWrapper {
+  width: 130px;
+  overflow: hidden;
+}
+
+.detailsButton {
+  width: 100%;
+}
+
+@media (--desktop) {
+
+  .leaderboardWrapper {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+@media (--tabletM) {
+
+  .leaderboardWrapper {
+    width: 100%;
+    max-width: 230px;
+  }
+}
+
+@media (--tabletS), (--mobile) {
+
+  .takePartBtnWrapper {
+    width: 100%;
+    margin: var(--b-spacing-s) 0 0;
+  }
+
+  .leaderboardWrapper {
+    width: 100%;
+    margin: var(--b-spacing-s) 0 0;
+  }
+}
+
+@media (--tabletS) {
+
+  .takePartBtnWrapper,
+  .leaderboardWrapper {
+    max-width: 342px;
+  }
+}
+
+@media (--mobile) {
+
+  .takePartBtnWrapper,
+  .leaderboardWrapper {
+    max-width: 324px;
+  }
+}

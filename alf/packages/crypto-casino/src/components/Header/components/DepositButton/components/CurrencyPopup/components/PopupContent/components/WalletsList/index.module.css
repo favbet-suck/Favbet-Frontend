@@ -1,0 +1,17 @@
+.list {
+  height: calc(100% - 80px);
+  padding: var(--b-spacing-s);
+  overflow-y: auto;
+  gap: var(--b-spacing-xs);
+}
+
+.emptyList {
+  justify-content: center;
+}
+
+@media (--desktop) {
+
+  .list {
+    height: 300px;
+  }
+}

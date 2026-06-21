@@ -1,0 +1,30 @@
+.content {
+  align-items: center;
+}
+
+.icon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.image {
+  width: 110px;
+  height: 110px;
+  margin: calc(var(--b-spacing-xs) * -1);
+}
+
+.contentWrapper {
+  padding-top: var(--b-spacing-m);
+}
+
+@media (--tablet), (--desktop) {
+
+  .contentWrapper {
+    width: 340px;
+    margin: 0 auto;
+  }
+
+  .image {
+    width: 120px;
+    height: 120px;
+  }
+}

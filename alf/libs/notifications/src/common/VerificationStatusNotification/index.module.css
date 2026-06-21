@@ -1,0 +1,36 @@
+.mobileNotification {
+  z-index: 20;
+  top: unset;
+  bottom: var(--b-spacing-s);
+  width: calc(100% - 16px);
+  padding: var(--b-spacing-ms) var(--b-spacing-m);
+  background-color: var(--bg_color_6);
+  box-shadow: var(--b-box-shadow-5);
+}
+
+.mobileNotification.navMenuEnabled {
+  bottom: 62px;
+}
+
+.withBetslip {
+  bottom: 36px;
+}
+
+.withBetslip.navMenuEnabled {
+  bottom: 92px;
+}
+
+.general {
+  padding: var(--b-spacing-m) var(--b-spacing-ms);
+}
+
+.closeIcon {
+  color: var(--notification-close-icon-color, var(--txt_color_3));
+}
+
+@media (--desktop) {
+
+  .closeIcon {
+    color: var(--notification-close-icon-color, var(--txt_color_4));
+  }
+}

@@ -1,0 +1,20 @@
+.wrapper {
+  width: 100%;
+}
+
+.percentTitle {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.percentWrapper {
+  display: inline-flex;
+}
+
+.outputText {
+  display: inline-flex;
+  direction: ltr;
+}
+
+html[dir='rtl'] .percent {
+  order: 1;
+}

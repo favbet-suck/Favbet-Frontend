@@ -1,0 +1,14 @@
+.labelClassName {
+  display: none;
+  margin-top: var(--b-spacing-ms);
+  text-align: center;
+}
+
+.captchaClassName {
+  margin-top: 0 !important;
+  margin-bottom: var(--b-spacing-s) !important;
+}
+
+.infoMessageWrapperClassName {
+  margin-top: var(--b-spacing-s);
+}

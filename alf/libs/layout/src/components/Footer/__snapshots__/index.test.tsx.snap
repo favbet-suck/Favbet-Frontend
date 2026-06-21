@@ -1,0 +1,65 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Footer omits Select when not tester 1`] = `
+<div>
+  <div
+    class="container"
+    data-direction="column"
+    data-flexshrink="0"
+    data-justify="center"
+    data-role="page-footer-container"
+    data-testid="page-footer-container"
+  >
+    <div
+      class="components "
+      data-align="center"
+      data-direction="column"
+      data-role="footer-rows-wrapper"
+      data-testid="footer-rows-wrapper"
+    >
+      <div
+        class="row "
+        data-role="footer-row"
+        data-testid="footer-row"
+      >
+        <div
+          data-props="{"id":"comp-a","config":{},"isFooter":true,"isCustomFooter":false}"
+          data-testid="default-component"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Footer renders in custom footer mode and uses mobile components 1`] = `
+<div>
+  <div
+    class="container customFooter customFooter"
+    data-direction="column"
+    data-flexshrink="0"
+    data-justify="center"
+    data-role="page-footer-container"
+    data-testid="page-footer-container"
+  >
+    <div
+      class="components cmp"
+      data-align="center"
+      data-direction="column"
+      data-role="footer-rows-wrapper"
+      data-testid="footer-rows-wrapper"
+    >
+      <div
+        class="row rowCls"
+        data-role="footer-row"
+        data-testid="footer-row"
+      >
+        <div
+          data-props="{"id":"mc-1","config":{"id":"FOOTER_RIGHT_NAV"},"isFooter":true,"isCustomFooter":true}"
+          data-testid="default-component"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+`;

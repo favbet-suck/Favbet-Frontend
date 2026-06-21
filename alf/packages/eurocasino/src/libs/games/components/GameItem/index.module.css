@@ -1,0 +1,111 @@
+.wrapper,
+.wideGameWrapper,
+.launchOnTapGameWrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-xs);
+}
+
+.launchOnTapGameWrapper img {
+  transition: transform 0.2s ease-in-out;
+}
+
+.content {
+  z-index: 1;
+}
+
+.link {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.favoriteWrap {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: var(--b-spacing-s);
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+.gameBottomInfoWrapper {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 70px;
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  background: linear-gradient(
+    180deg,
+    rgba(6, 1, 35, 0) 0%,
+    rgba(6, 1, 35, 0.8) 70.83%
+  );
+}
+
+.favoriteWrap:before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+}
+
+@media (--mobileTablet) {
+
+  .wrapperShowedGameContent .wideGameImageWrapper {
+    filter: blur(3px);
+  }
+}
+
+@media (--desktop) {
+
+  .wrapper:hover .wideGameImageWrapper,
+  .wideGameWrapper:hover .wideGameImageWrapper {
+    filter: blur(3px);
+  }
+
+  /* hiding regular game content */
+
+  .wrapper .content {
+    visibility: hidden;
+  }
+
+  .wrapper:hover .content {
+    visibility: visible;
+  }
+
+  /* hiding wide game content */
+
+  .wideGameWrapper .wideGameInfoDesktopWrapper,
+  .wideGameWrapper .controlsDesktopWrapper {
+    transform: translateX(calc(-100% * 2));
+    transition: transform 0.3s ease;
+  }
+
+  .wideGameWrapper .content {
+    background: transparent;
+  }
+
+  .wideGameWrapper:hover .wideGameInfoDesktopWrapper,
+  .wideGameWrapper:hover .controlsDesktopWrapper {
+    transform: translateX(0);
+  }
+
+  .wideGameWrapper:hover .content {
+    background-color: rgba(0, 0, 0, 0.45);
+  }
+
+  .launchOnTapGameWrapper:hover {
+    cursor: pointer;
+  }
+
+  .launchOnTapGameWrapper:hover img {
+    transform: scale(1.1);
+  }
+}

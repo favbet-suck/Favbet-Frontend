@@ -1,0 +1,9 @@
+.wrapper {
+  padding: var(--b-spacing-s);
+  border-radius: var(--b-border-radius-3xl);
+  background-color: rgba(199, 202, 255, 0.1);
+}
+
+.exchangeText {
+  text-wrap: nowrap;
+}

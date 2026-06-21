@@ -1,0 +1,43 @@
+.formBuilder {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-spacing-ms);
+}
+
+.step {
+  width: 100%;
+  margin-top: var(--b-spacing-m);
+}
+
+.helperText {
+  margin: 0;
+  margin-inline-start: -8px;
+  padding: 0;
+}
+
+.helperText span {
+  color: var(--input_label_txt);
+  font-size: var(--b-font-size-m);
+}
+
+.helperTextContent {
+  display: inline;
+}
+
+.helperTextContent > span {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.backButton {
+  box-sizing: content-box;
+  height: var(--b-spacing-m);
+  margin: 0;
+  padding: var(--b-spacing-s) var(--b-spacing-m);
+}
+
+@media (--mobileTablet) {
+
+  .step {
+    margin-top: 0;
+  }
+}

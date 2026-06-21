@@ -1,0 +1,75 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cell {
+  min-width: 24px;
+  padding: 0 3px;
+}
+
+.participant {
+  padding: 0 12px;
+}
+
+.firstColumn {
+  width: 150px;
+}
+
+.additionalInfo {
+  display: flex;
+  align-items: center;
+  height: 18px;
+  padding: 0 8px;
+  border-radius: 3px 3px 0 0;
+  background: rgba(38, 44, 51, 0.8);
+}
+
+.gamePoints {
+  display: flex;
+  margin: 0 6px;
+}
+
+.basesContainer {
+  position: relative;
+  width: 100%;
+}
+
+.base1,
+.base2,
+.base3 {
+  position: absolute;
+}
+
+.base1 {
+  top: -36px;
+  right: 30px;
+}
+
+.base2 {
+  top: -82px;
+  left: calc(50% - 21px);
+}
+
+.base3 {
+  top: -36px;
+  left: 30px;
+}
+
+@media (--mobile) {
+
+  .cell,
+  .tagTitle {
+    min-width: 22px;
+    padding: 0 3px;
+  }
+
+  .participant {
+    padding: 0 3px;
+  }
+
+  .firstColumn {
+    width: 80px;
+  }
+}

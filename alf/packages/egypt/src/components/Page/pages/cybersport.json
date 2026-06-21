@@ -1,0 +1,199 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "cybersport",
+      "pageTitle": "cybersport",
+      "pageNameTranslation": "head.title",
+      "pageTitleTranslation": "head.title",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": false,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "threeColumnFullHdSmallFooter",
+      "columns": [
+        ["sports-book-search-1", "presets-1", "cybersport-menu-1"],
+        [
+          "sports-book-submenu-1",
+          "sports-book-teasers-1",
+          "sports-book-cybersport-live-events-1",
+          "sports-book-cybersport-popular-events-1",
+          "sports-book-cybersport-preMatch-events-1"
+        ],
+        ["betslip-local-5"]
+      ],
+      "stickyComponents": ["betslip-local-5"],
+      "columnsWithIndependentScroll": [true, false, true]
+    },
+    "components": {
+      "sports-book-teasers-1": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": [85]
+        }
+      },
+      "sports-book-search-1": {
+        "type": "sports-book-search",
+        "config": {}
+      },
+      "sports-book-submenu-1": {
+        "type": "submenu",
+        "config": {
+          "mainMenu": [
+            {
+              "id": "cybersport",
+              "title": "cybersport",
+              "link": "/e-sports/all"
+            }
+          ],
+          "secondMenu": [
+            {
+              "id": "paymentSystems",
+              "title": "paymentSystems",
+              "link": "/deposits"
+            },
+            {
+              "id": "needHelp",
+              "title": "needHelp",
+              "link": "/help-center"
+            }
+          ]
+        }
+      },
+      "presets-1": {
+        "type": "presets",
+        "config": {
+          "slides": [
+            {
+              "id": "3441da34-cf46-44ab-9ea8-929c62c7e45d",
+              "presetName": "CounterStrike",
+              "userSegments": []
+            }
+          ]
+        }
+      },
+      "cybersport-menu-1": {
+        "type": "cybersport-menu",
+        "config": {
+          "showAll": true,
+          "showCategories": true
+        }
+      },
+      "sports-book-cybersport-live-events-1": {
+        "type": "sports-book-cybersport-live-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "sports-book-cybersport-preMatch-events-1": {
+        "type": "sports-book-cybersport-preMatch-events",
+        "config": {
+          "isShowEventGroup": false,
+          "paginationType": "showMore",
+          "filters": {
+            "hours": [180, 360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "startingSoon"
+          },
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "sports-book-cybersport-popular-events-1": {
+        "type": "sports-book-cybersport-popular-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "betslip-local-5": {
+        "type": "betslip-local"
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    },
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "sports-lobby-header",
+          "cyber-sport-slider-1",
+          "sports-book-teasers-2",
+          "sports-book-cybersport-live-events-2",
+          "sports-book-cybersport-popular-events-2",
+          "sports-book-cybersport-preMatch-events-2",
+          "betslip-global-1"
+        ]
+      ]
+    },
+    "components": {
+      "sports-lobby-header": {
+        "type": "sports-lobby-header",
+        "config": {
+          "title": "cybersport"
+        }
+      },
+      "cyber-sport-slider-1": {
+        "type": "cyber-sport-slider",
+        "config": {
+          "isShowAll": true
+        }
+      },
+      "sports-book-teasers-2": {
+        "type": "sports-book-teasers",
+        "config": {
+          "sportIds": [85]
+        }
+      },
+      "sports-book-cybersport-live-events-2": {
+        "type": "sports-book-cybersport-live-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "sports-book-cybersport-preMatch-events-2": {
+        "type": "sports-book-cybersport-preMatch-events",
+        "config": {
+          "isShowEventGroup": false,
+          "paginationType": "showMore",
+          "filters": {
+            "hours": [180, 360, 720],
+            "days": [0, 1, 2, 3, 4],
+            "isShowAll": true,
+            "isShowStartingSoon": true,
+            "default": "startingSoon"
+          },
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "sports-book-cybersport-popular-events-2": {
+        "type": "sports-book-cybersport-popular-events",
+        "config": {
+          "isShowEventGroup": false,
+          "isHeadGroupsSortingEnabled": true
+        }
+      },
+      "betslip-global-1": {
+        "type": "betslip-global"
+      }
+    }
+  }
+}

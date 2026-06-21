@@ -1,0 +1,20 @@
+.wrapper {
+  padding: var(--b-spacing-l);
+}
+
+.text {
+  margin-top: var(--b-spacing-lg);
+  font-size: var(--b-font-size-l);
+}
+
+.subText {
+  margin-top: var(--b-spacing-s);
+}
+
+.buttonLinkWrapper {
+  margin-top: var(--b-spacing-lg);
+}
+
+.image {
+  width: 120px;
+}

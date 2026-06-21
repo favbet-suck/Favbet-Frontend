@@ -1,0 +1,14 @@
+.gameBottomInfoWrapper {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 70px;
+  padding: var(--b-spacing-xs) var(--b-spacing-s);
+  background: linear-gradient(
+    180deg,
+    rgba(6, 1, 35, 0) 0%,
+    rgba(6, 1, 35, 0.8) 70.83%
+  );
+}

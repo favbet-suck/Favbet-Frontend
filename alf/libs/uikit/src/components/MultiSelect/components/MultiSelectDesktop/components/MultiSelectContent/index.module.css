@@ -1,0 +1,21 @@
+.general {
+  background-color: var(--input_dropdown_bg);
+  box-shadow: var(--b-box-shadow-3);
+  overflow-y: auto;
+}
+
+.general.secondary {
+  background-color: var(--input_02_dropdown_bg);
+}
+
+.xs {
+  max-height: 180px;
+}
+
+.s {
+  max-height: 240px;
+}
+
+.m {
+  max-height: 288px;
+}

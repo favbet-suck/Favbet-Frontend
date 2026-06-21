@@ -1,0 +1,39 @@
+.container {
+  display: grid;
+  grid-auto-flow: column;
+  width: 100%;
+  padding: var(--b-spacing-s);
+  overflow-y: scroll;
+  gap: var(--b-spacing-s);
+}
+
+.serviceItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 90px;
+  min-height: 80px;
+  border-radius: var(--b-border-radius-m);
+  background: var(--sm_bg_color_3);
+}
+
+.iconImage {
+  width: 32px;
+  height: 32px;
+  margin-bottom: var(--b-spacing-s);
+}
+
+.serviceName {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (--tabletL) {
+
+  .serviceItem {
+    min-width: 84px;
+  }
+}

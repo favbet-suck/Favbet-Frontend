@@ -1,0 +1,18 @@
+.form {
+  width: 100%;
+  max-width: 456px;
+}
+
+.fieldWrap + .fieldWrap {
+  margin-top: var(--b-spacing-ms);
+}
+
+.button,
+.button.noHover,
+.button:disabled {
+  margin-top: var(--b-spacing-ms);
+  border-radius: var(--b-border-radius-xs);
+  background: var(--btn_primary_bg_color_1);
+  color: var(--txt_color_1);
+  font-weight: bold;
+}

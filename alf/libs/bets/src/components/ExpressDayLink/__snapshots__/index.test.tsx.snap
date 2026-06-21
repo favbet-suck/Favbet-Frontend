@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`libs/bets/ExpressDayLink should render ExpressDayLink 1`] = `
+<div>
+  <div>
+    <div>
+      <div>
+        <div>
+          <span>
+            expressDay.teaser.title
+          </span>
+        </div>
+        <div>
+          expressDay.teaser.link
+        </div>
+      </div>
+      <span>
+        expressDay.teaser.content
+      </span>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,12 @@
+.wrapper {
+  width: 100%;
+  height: 100%;
+  padding: var(--b-spacing-ms) var(--b-spacing-m) var(--b-spacing-xxl);
+}
+
+@media (--mobileTablet) {
+
+  .wrapper {
+    padding: var(--b-spacing-s) var(--b-spacing-m) var(--b-spacing-l);
+  }
+}

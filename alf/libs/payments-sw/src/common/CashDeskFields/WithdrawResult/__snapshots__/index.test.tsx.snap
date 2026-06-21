@@ -1,0 +1,238 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@payments-sw/src/components/Deposit/PaymentForms/Poslovnica/WithdrawResult should render WithdrawResult 1`] = `
+<div>
+  <div
+    align="center"
+    class="wrapper"
+    direction="column"
+  >
+    <div
+      align="center"
+      class="formWrapper"
+      direction="column"
+    >
+      <img
+        alt="success"
+        class="img"
+        src="function _default() {
+  return 'svg';
+}"
+      />
+      <div
+        class="row"
+        padding="s 0"
+      >
+        <mocked
+          breed="R"
+          color="po_txt_color_3"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.withdraw.city
+        </mocked>
+        <mocked
+          breed="B"
+          color="po_txt_color_1"
+          originalcomponent="AText"
+        />
+      </div>
+      <div
+        class="row"
+        padding="s 0"
+      >
+        <mocked
+          breed="R"
+          color="po_txt_color_3"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.withdraw.address
+        </mocked>
+        <mocked
+          breed="B"
+          color="po_txt_color_1"
+          originalcomponent="AText"
+        />
+      </div>
+      <div
+        class="row"
+        padding="s 0"
+      >
+        <mocked
+          breed="R"
+          color="po_txt_color_3"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.withdraw.orderNumber
+        </mocked>
+        <mocked
+          breed="B"
+          color="po_txt_color_1"
+          originalcomponent="AText"
+        />
+      </div>
+      <div
+        class="row"
+        padding="s 0"
+      >
+        <mocked
+          breed="R"
+          color="po_txt_color_3"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.withdraw.secretCode
+        </mocked>
+        <mocked
+          breed="B"
+          color="po_txt_color_1"
+          originalcomponent="AText"
+        />
+      </div>
+      <div
+        class="notification"
+        padding="s 0"
+      >
+        <mocked
+          align="center"
+          breed="B"
+          color="po_txt_color_1"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.withdraw.cashdesk.withdrawNotification
+        </mocked>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`@payments-sw/src/components/Deposit/PaymentForms/Poslovnica/WithdrawResult should render WithdrawResult for Avaza 1`] = `
+<div>
+  <div
+    align="center"
+    class="wrapper"
+    direction="column"
+  >
+    <div
+      align="center"
+      class="formWrapper"
+      direction="column"
+    >
+      <img
+        alt="success"
+        class="img"
+        src="function _default() {
+  return 'svg';
+}"
+      />
+      <div
+        class="row"
+        padding="s 0"
+      >
+        <mocked
+          breed="R"
+          color="po_txt_color_3"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.withdraw.city
+        </mocked>
+        <mocked
+          breed="B"
+          color="po_txt_color_1"
+          originalcomponent="AText"
+        />
+      </div>
+      <div
+        class="row"
+        padding="s 0"
+      >
+        <mocked
+          breed="R"
+          color="po_txt_color_3"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.withdraw.address
+        </mocked>
+        <mocked
+          breed="B"
+          color="po_txt_color_1"
+          originalcomponent="AText"
+        />
+      </div>
+      <div
+        class="row"
+        padding="s 0"
+      >
+        <mocked
+          breed="R"
+          color="po_txt_color_3"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.withdraw.orderNumber
+        </mocked>
+        <mocked
+          breed="B"
+          color="po_txt_color_1"
+          originalcomponent="AText"
+        />
+      </div>
+      <div
+        class="row"
+        padding="s 0"
+      >
+        <mocked
+          breed="R"
+          color="po_txt_color_3"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.withdraw.secretCode
+        </mocked>
+        <mocked
+          breed="B"
+          color="po_txt_color_1"
+          originalcomponent="AText"
+        />
+      </div>
+      <div
+        class="notification"
+        padding="s 0"
+      >
+        <mocked
+          align="center"
+          breed="B"
+          color="po_txt_color_1"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.withdraw.cashdesk.withdrawNotification
+        </mocked>
+      </div>
+      <div
+        class="notification"
+        direction="column"
+        gap="m"
+        top="s"
+      >
+        <mocked
+          align="center"
+          breed="B"
+          color="po_txt_color_1"
+          originalcomponent="AText"
+        >
+          personalOffice.balance.withdraw.cashdesk.accepted
+        </mocked>
+        <mocked
+          intent="primary"
+          originalcomponent="Button"
+          to="sw-withdraw"
+        >
+          <div
+            breed="B"
+            originalcomponent="AText"
+          >
+            personalOffice.balance.withdraw.cashdesk.ok
+          </div>
+        </mocked>
+      </div>
+    </div>
+  </div>
+</div>
+`;

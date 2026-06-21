@@ -1,0 +1,12 @@
+.wrapper {
+  width: 100%;
+  max-width: 448px;
+}
+
+.form > *:not(:first-child) {
+  margin-top: var(--limits-gap, var(--b-spacing-ms));
+}
+
+.disabled {
+  opacity: 0.5;
+}

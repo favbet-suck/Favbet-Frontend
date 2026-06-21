@@ -1,0 +1,7 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`bets/components/SystemBetCalculator/EventOdds should render EventOdds 1`] = `
+<div>
+  <div />
+</div>
+`;

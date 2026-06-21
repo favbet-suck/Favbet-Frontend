@@ -1,0 +1,46 @@
+.root {
+  position: fixed;
+  z-index: 1001;
+  padding: var(--b-spacing-ms) var(--b-spacing-m);
+  background-color: var(--po_bg_body);
+}
+
+.close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  cursor: pointer;
+}
+
+.overlay {
+  position: fixed;
+  z-index: 23;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--popup_bg);
+}
+
+html[dir='rtl'] .close {
+  right: unset;
+  left: 0;
+}
+
+@media (--desktop), (--tablet) {
+
+  .root {
+    top: var(--header-height);
+    right: var(--b-spacing-xs);
+    width: 375px;
+  }
+}
+
+@media (--mobile) {
+
+  .root {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+  }
+}

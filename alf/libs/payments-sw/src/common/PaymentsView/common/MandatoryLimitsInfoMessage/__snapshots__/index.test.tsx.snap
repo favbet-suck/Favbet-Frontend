@@ -1,0 +1,34 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MandatoryLimitsInfoMessage should render correct layout 1`] = `
+<div>
+  <div
+    class="box infoBox align_center"
+    style="flex: 1;"
+  >
+    <div
+      class="icon"
+      color="notification_icon"
+      name="icons/user_menu/responsible"
+    >
+      Icon
+    </div>
+    <span
+      class="textWrapper base general f_m left"
+    >
+      <span
+        class="base general f_m left bold l_normal"
+      >
+        web.balance.deposit.mandatorylimits.error
+      </span>
+       
+      <span
+        class="base general f_m left bold l_normal"
+        to="/gamingActivity"
+      >
+        web.balance.deposit.mandatorylimits.error.link
+      </span>
+    </span>
+  </div>
+</div>
+`;

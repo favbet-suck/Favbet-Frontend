@@ -1,0 +1,32 @@
+.jackpotWrapper {
+  position: absolute;
+  z-index: 1;
+  bottom: 0;
+  width: 100%;
+  height: 28px;
+}
+
+.jackpotIcon {
+  width: 28px;
+  min-width: 28px;
+  height: 100%;
+  background: var(--accent_color_3);
+}
+
+.jackpotTextWrapper {
+  position: relative;
+  width: 100%;
+  padding: 0 var(--b-spacing-s);
+}
+
+.jackpotTextBg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0.6;
+  background-color: var(--bg_color_1);
+}
+
+.jackpotText {
+  z-index: 1;
+}

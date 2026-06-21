@@ -1,0 +1,69 @@
+{
+  "general": {
+    "pageConfig": {
+      "userSegments": [
+        "user"
+      ],
+      "pageTitleTranslation": "head.title",
+      "hasCreateWallet": true
+    }
+  },
+  "desktop": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "personal-office-menu-1"
+        ],
+        [
+          "gaming-activity"
+        ]
+      ]
+    },
+    "components": {
+      "personal-office-menu-1": {
+        "type": "personal-office-menu",
+        "config": {
+          "mode": "sidebar",
+          "direction": "column",
+          "showBalance": true,
+          "showDepositButton": true,
+          "showSupportLink": false
+        }
+      },
+      "gaming-activity": {
+        "type": "gaming-activity",
+        "config": {
+          "showCustomFormInfo": true
+        }
+      }
+    }
+  },
+  "mobile": {
+    "pageConfig": {},
+    "layout": {
+      "type": "personalOffice",
+      "columns": [
+        [
+          "page-back-1",
+          "gaming-activity"
+        ]
+      ]
+    },
+    "components": {
+      "gaming-activity": {
+        "type": "gaming-activity",
+        "config": {
+          "showCustomFormInfo": true
+        }
+      },
+      "page-back-1": {
+        "type": "page-back",
+        "config": {
+          "title": "web.responsiblegambling.gamingactivity.title"
+        }
+      }
+    }
+  }
+}

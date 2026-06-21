@@ -1,0 +1,18 @@
+.icon {
+  border-radius: var(--b-border-radius-s);
+  cursor: pointer;
+}
+
+.iconMargin {
+  margin-inline-end: var(--b-spacing-xs);
+}
+
+.xs .icon {
+  width: 24px;
+  height: 24px;
+}
+
+.m .icon {
+  width: 40px;
+  height: 40px;
+}

@@ -1,0 +1,10 @@
+.popularSportsSlider {
+  overflow: hidden;
+}
+
+.gridItem {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--b-border-radius-m);
+}

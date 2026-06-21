@@ -1,0 +1,25 @@
+.customFormWrapper {
+  margin-top: var(--b-spacing-s) !important;
+}
+
+.amountFieldWrapper {
+  max-width: 448px;
+}
+
+.autoAmountWrapper {
+  padding-top: var(--b-spacing-s);
+}
+
+.autoAmountButton {
+  margin-inline-end: var(--b-spacing-xs);
+  padding-top: var(--b-spacing-s);
+}
+
+.submitButton {
+  max-width: 448px;
+  margin-top: var(--b-spacing-m);
+}
+
+.labelClassName {
+  margin-bottom: var(--b-spacing-xs);
+}

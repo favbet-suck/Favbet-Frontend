@@ -1,0 +1,7 @@
+.infoMessage {
+  width: 100%;
+  max-width: none;
+  margin-top: var(--b-spacing-s);
+  padding: var(--b-spacing-s);
+  background-color: var(--bg_color_6);
+}

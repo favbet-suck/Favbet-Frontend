@@ -1,0 +1,17 @@
+.info {
+  max-width: 448px;
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.toggle {
+  margin-bottom: var(--b-spacing-ms);
+}
+
+.container {
+  flex-direction: column;
+  width: 100%;
+}
+
+.form + .form {
+  margin-top: var(--limits-gap, var(--b-spacing-ms));
+}

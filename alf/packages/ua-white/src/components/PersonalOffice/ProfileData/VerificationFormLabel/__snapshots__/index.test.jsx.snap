@@ -1,0 +1,58 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`VerificationFormLabel renders the icon when icon prop is provided 1`] = `
+<div>
+  <div
+    class="box justify_between align_center"
+  >
+    <div
+      class="box"
+      style="flex-direction: column;"
+    >
+      <span
+        class="base general f_m left bold l_normal"
+      >
+        test method
+      </span>
+    </div>
+    <div
+      class="box"
+    >
+      <i
+        class="xl"
+        data-testid="/test-icon"
+        style="color: red;"
+        title="test method"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VerificationFormLabel renders the image when image prop is provided 1`] = `
+<div>
+  <div
+    class="box justify_between align_center"
+  >
+    <div
+      class="box"
+      style="flex-direction: column;"
+    >
+      <span
+        class="base general f_m left bold l_normal"
+      >
+        test method
+      </span>
+    </div>
+    <div
+      class="box"
+    >
+      <img
+        alt="test method"
+        src="/test-img"
+        style="height: 32px;"
+      />
+    </div>
+  </div>
+</div>
+`;

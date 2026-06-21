@@ -1,0 +1,9 @@
+.general {
+  padding-top: var(--b-spacing-m);
+}
+
+.bonusBalanceBlock,
+.baseBalanceBlock {
+  flex: 1;
+  justify-content: space-between;
+}

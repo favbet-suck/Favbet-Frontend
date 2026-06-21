@@ -1,0 +1,298 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "instant-games",
+      "pageTitle": "Instant Games",
+      "pageTitleTranslation": "seo.page.name.casino",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumnFullHd",
+      "columns": [
+        [
+          "ff306a3b-7e72-41ea-b6d3-6a01533fee58",
+          "3d6584ec-8b92-4c33-a897-38cf56b172c6",
+          "f9c41102-fa49-481d-9a2d-67ba255e4aac"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "f9c41102-fa49-481d-9a2d-67ba255e4aac": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "f9c41102-fa49-481d-9a2d-67ba255e4aac",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-bread-crumbs-microdata",
+        "id": "f9c41102-fa49-481d-9a2d-67ba255e4aac"
+      },
+      "ff306a3b-7e72-41ea-b6d3-6a01533fee58": {
+        "target": [
+          "page"
+        ],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "350px",
+          "navigation": {
+            "arrows": true,
+            "dots": {
+              "background": false,
+              "position": "outside"
+            }
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": true,
+          "rotation": "pages",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/7/1920x300_desktop_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/7/1920x300_desktop_eng.png"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/images/casino/casino/banner/7/1920x300_desktop_ukr.png"
+                }
+              ],
+              "url": "/promos/promo/take_cash_before_the_crash/",
+              "userSegments": [],
+              "from": "2025-11-24T00:00:00.000Z",
+              "to": "2026-02-28T19:00:00.000Z"
+            }
+          ]
+        },
+        "id": "ff306a3b-7e72-41ea-b6d3-6a01533fee58",
+        "_id": "ff306a3b-7e72-41ea-b6d3-6a01533fee58"
+      },
+      "3d6584ec-8b92-4c33-a897-38cf56b172c6": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "_id": "3d6584ec-8b92-4c33-a897-38cf56b172c6",
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "instantGames",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "instant_casino_feed",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/lobbyinstant.png",
+            "lobbyActive": "/minio/games/categories-icons/lobbyinstantActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favorites.png",
+            "recentlyPlayed": "/",
+            "recentlyPlayedActive": "/",
+            "recommended": "/minio/games/categories-icons/recommended.png",
+            "recommendedActive": "/minio/games/categories-icons/recommendedActive.png"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "/",
+          "showRecommendedCategory": true,
+          "positionRecommendedCategory": 2,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": false,
+          "inhouseJackpotImage": "/",
+          "showJackpotTickers": false,
+          "showAnimation": false,
+          "showTags": true,
+          "showProvidersTags": true,
+          "showGameNames": false,
+          "showInstaGamesView": true,
+          "categoriesRows": [
+            {
+              "rows": 3,
+              "categoryName": "hot"
+            }
+          ],
+          "widgetsList": [
+            {
+              "numberOfCategoriesBefore": 1,
+              "type": "realTimeWins",
+              "casinoType": "instantGames",
+              "delay": 3
+            }
+          ]
+        },
+        "type": "casino-games",
+        "id": "3d6584ec-8b92-4c33-a897-38cf56b172c6"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "d0566bb2-28e7-4b06-809d-1e0acc908673",
+          "35249491-64f2-430b-b31b-eb19987392f7",
+          "fd16b625-c2e7-4493-82f4-fee3c4fa8dd9"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "35249491-64f2-430b-b31b-eb19987392f7": {
+        "target": [
+          "nativeScreen",
+          "page"
+        ],
+        "category": "Casino",
+        "title": "Casino Games",
+        "config": {
+          "casinoType": "instantGames",
+          "placeholderImage": "/minio/games/placeholders/game_placeholder_pic.svg",
+          "defaultFeed": "instant_casino_feed",
+          "categoryLogos": {
+            "default": "/minio/games/categories-icons/default.png",
+            "defaultActive": "/minio/games/categories-icons/defaultActive.png",
+            "lobby": "/minio/games/categories-icons/instant.png",
+            "lobbyActive": "/minio/games/categories-icons/instantActive.png",
+            "favorites": "/minio/games/categories-icons/favorites.png",
+            "favoritesActive": "/minio/games/categories-icons/favorites.png",
+            "recentlyPlayed": "/",
+            "recentlyPlayedActive": "/",
+            "recommended": "/minio/games/categories-icons/recommended.png",
+            "recommendedActive": "/minio/games/categories-icons/recommendedActive.png"
+          },
+          "showSearch": true,
+          "showLobbyCategory": true,
+          "showFavoritesCategory": true,
+          "favoritesPlaceholderImage": "/minio/games/placeholders/no_favorites.png",
+          "showProviders": true,
+          "showRecentlyPlayedCategory": true,
+          "positionRecentlyPlayedCategory": 1,
+          "recentlyPlayedPlaceholderImage": "/",
+          "showRecommendedCategory": true,
+          "positionRecommendedCategory": 2,
+          "segmentedFeeds": [],
+          "showGlobalJackpot": false,
+          "showInhouseJackpot": false,
+          "inhouseJackpotImage": "/minio/jackpot/jackpot-in-house-mobile.png",
+          "inhouseJackpotImageTablet": "/minio/jackpot/jackpot-in-house-tablet.png",
+          "showJackpotTickers": false,
+          "showAnimation": false,
+          "showTags": true,
+          "showProvidersTags": true,
+          "showGameNames": false,
+          "showInstaGamesView": true,
+          "widgetsList": [
+            {
+              "numberOfCategoriesBefore": 1,
+              "type": "realTimeWins",
+              "casinoType": "instantGames",
+              "delay": 3
+            }
+          ]
+        },
+        "type": "casino-games",
+        "id": "35249491-64f2-430b-b31b-eb19987392f7",
+        "_id": "35249491-64f2-430b-b31b-eb19987392f7"
+      },
+      "fd16b625-c2e7-4493-82f4-fee3c4fa8dd9": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-bread-crumbs-microdata",
+        "id": "fd16b625-c2e7-4493-82f4-fee3c4fa8dd9",
+        "_id": "fd16b625-c2e7-4493-82f4-fee3c4fa8dd9"
+      },
+      "d0566bb2-28e7-4b06-809d-1e0acc908673": {
+        "target": [
+          "page"
+        ],
+        "category": "General",
+        "title": "Banner",
+        "type": "banner",
+        "config": {
+          "height": "150px",
+          "navigation": {
+            "arrows": false,
+            "dots": false
+          },
+          "rotationInterval": 5,
+          "pauseRotationOnFocus": true,
+          "rotation": "slides",
+          "slides": [
+            {
+              "id": "1",
+              "source": "Image",
+              "action": "URL",
+              "defaultImageLink": "/images/casino/casino/banner/7/812x150_mobile_eng.png",
+              "images": [
+                {
+                  "lang": "en",
+                  "imagePath": "/images/casino/casino/banner/7/812x150_mobile_eng.png"
+                },
+                {
+                  "lang": "uk",
+                  "imagePath": "/images/casino/casino/banner/7/812x150_mobile_ukr.png"
+                }
+              ],
+              "tablet": {
+                "images": [
+                  {
+                    "lang": "en",
+                    "imagePath": "/images/casino/casino/banner/7/1366x150_tablet_eng.png"
+                  },
+                  {
+                    "lang": "uk",
+                    "imagePath": "/images/casino/casino/banner/7/1366x150_tablet_ukr.png"
+                  }
+                ]
+              },
+              "url": "/promos/promo/take_cash_before_the_crash/",
+              "userSegments": [],
+              "from": "2025-11-24T00:00:00.000Z",
+              "to": "2026-02-28T19:00:00.000Z"
+            }
+          ]
+        },
+        "id": "d0566bb2-28e7-4b06-809d-1e0acc908673",
+        "_id": "d0566bb2-28e7-4b06-809d-1e0acc908673"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true,
+      "headerColorScheme": "secondary"
+    }
+  }
+}

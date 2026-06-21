@@ -1,0 +1,22 @@
+.sliderArrow {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  padding: var(--b-spacing-xs);
+  cursor: pointer;
+  user-select: none;
+}
+
+.sliderArrow path {
+  fill: var(--input_txt);
+}
+
+.sliderArrowLeft {
+  left: -28px;
+  transform: translateY(-50%);
+}
+
+.sliderArrowRight {
+  right: -28px;
+  transform: translateY(-50%) rotate(180deg);
+}

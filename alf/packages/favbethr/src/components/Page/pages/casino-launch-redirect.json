@@ -1,0 +1,74 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "casino-gm-launch-redirect",
+      "pageTitle": "casino-gm-launch-redirect",
+      "pageTitleTranslation": "page.title.casino-gm-launch-redirect",
+      "userSegments": [],
+      "metaDescription": null,
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "339dc228-6fd7-4460-8488-7eee7b158fdf"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "339dc228-6fd7-4460-8488-7eee7b158fdf": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "_id": "339dc228-6fd7-4460-8488-7eee7b158fdf",
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-launch-redirect",
+        "id": "339dc228-6fd7-4460-8488-7eee7b158fdf"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "c1ec77ab-240c-4a7a-9535-ae7d2bc8ae05"
+        ]
+      ],
+      "columnsWithIndependentScroll": []
+    },
+    "components": {
+      "c1ec77ab-240c-4a7a-9535-ae7d2bc8ae05": {
+        "target": [
+          "nativeScreen",
+          "page",
+          "header",
+          "footer"
+        ],
+        "category": "General",
+        "config": {},
+        "title": "Custom",
+        "type": "casino-launch-redirect",
+        "id": "c1ec77ab-240c-4a7a-9535-ae7d2bc8ae05",
+        "_id": "c1ec77ab-240c-4a7a-9535-ae7d2bc8ae05"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "isFooterVisible": true
+    }
+  }
+}

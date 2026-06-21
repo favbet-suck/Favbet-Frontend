@@ -1,0 +1,21 @@
+.bonusDetailsContainer {
+  width: 100%;
+  max-width: 480px;
+  margin: 0;
+}
+
+@media (--desktop) {
+
+  .bonusDetailsContainer {
+    margin: var(--b-spacing-m) auto;
+  }
+}
+
+.bonusDetailsErrorPage {
+  position: absolute;
+  z-index: 3;
+  top: var(--header-height);
+  left: 0;
+  width: 100%;
+  min-height: calc(100vh - var(--header-height));
+}

@@ -1,0 +1,46 @@
+.gamesSearchModalWrapper {
+  overflow-y: hidden;
+}
+
+.gamesSearchWrapper {
+  width: 100%;
+  height: calc(721px - 40px - var(--b-spacing-m));
+}
+
+.searchFiltersBlock {
+  width: 100%;
+  margin-bottom: var(--b-spacing-mxxs);
+  padding-inline-start: var(--b-spacing-m);
+  padding-inline-end: var(--b-spacing-m);
+}
+
+.scrollableBlock {
+  width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.searchWrapper {
+  width: 100%;
+}
+
+.filtersBlock {
+  position: relative;
+}
+
+.filtersBlockWrapper {
+  width: 464px;
+}
+
+.searchGameSectionTitle {
+  font-size: var(--b-font-size-l);
+}
+
+@media (--desktop) {
+
+  .searchGamesList {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}

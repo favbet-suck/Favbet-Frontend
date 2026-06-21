@@ -1,0 +1,14 @@
+.inHouseJackpotWrapperCasino {
+  margin-top: var(--b-spacing-m);
+}
+
+.lobbyContainer > div:first-child {
+  margin-top: var(--b-spacing-m);
+}
+
+@media (--desktop) {
+
+  .lobbyContainer > div:first-child {
+    margin-top: var(--b-spacing-ms);
+  }
+}

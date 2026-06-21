@@ -1,0 +1,66 @@
+.container {
+  row-gap: var(--b-spacing-s);
+  flex-wrap: wrap;
+}
+
+.buttonsContainer,
+.container {
+  column-gap: var(--b-spacing-s);
+}
+
+.buttonsContainer {
+  flex: 1 1 100%;
+}
+
+.timeFilter {
+  font-size: var(--b-font-size-m);
+}
+
+.fieldContainerSports {
+  max-width: calc(50% - var(--b-spacing-xs));
+}
+
+.fieldContainer {
+  flex: 1 1 135px;
+}
+
+.checkboxLabel {
+  padding-inline-start: var(--b-spacing-xs);
+}
+
+.checkboxContainer {
+  margin-inline-start: auto;
+  margin-inline-end: var(--b-spacing-m);
+}
+
+.datePickerContainer {
+  width: 100%;
+}
+
+.resetButton {
+  padding: 0;
+}
+
+@media (--desktopL) {
+
+  .container {
+    flex-wrap: nowrap;
+  }
+
+  .buttonsContainer,
+  .container {
+    column-gap: var(--b-spacing-m);
+  }
+
+  .buttonsContainer {
+    flex-basis: auto;
+  }
+
+  .fieldContainerSports {
+    max-width: 100%;
+  }
+
+  .checkboxContainer {
+    margin: 0;
+  }
+}

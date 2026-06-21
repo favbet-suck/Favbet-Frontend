@@ -1,0 +1,11 @@
+.notification {
+  margin-top: var(--b-spacing-xl);
+  margin-bottom: var(--b-spacing-xl);
+}
+
+@media (--desktop) {
+
+  .notification {
+    margin-bottom: 0;
+  }
+}

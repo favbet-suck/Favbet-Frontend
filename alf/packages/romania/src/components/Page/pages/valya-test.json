@@ -1,0 +1,295 @@
+{
+  "general": {
+    "pageConfig": {
+      "pageName": "valya-test",
+      "pageTitle": "Informatii jocuri",
+      "pageNameTranslation": "page.name.informatii-jocuri",
+      "pageTitleTranslation": "page.title.informatii-jocuri",
+      "userSegments": [],
+      "canonicalTag": []
+    }
+  },
+  "desktop": {
+    "layout": {
+      "type": "twoColumn",
+      "columns": [
+        [
+          "bc891d21-a624-4bf5-8d98-80e49c753f62"
+        ],
+        [
+          "3c2a3ad1-0968-4548-850d-32d2345ceab5"
+        ]
+      ],
+      "stickyComponents": [
+        "bc891d21-a624-4bf5-8d98-80e49c753f62"
+      ]
+    },
+    "components": {
+      "3c2a3ad1-0968-4548-850d-32d2345ceab5": {
+        "target": [
+          "page",
+          "footer"
+        ],
+        "category": "General",
+        "title": "HTML Snippet",
+        "type": "html-snippet",
+        "config": {
+          "id": "CONTENT_test_valya",
+          "title": "contentPage.title.games-info"
+        },
+        "id": "3c2a3ad1-0968-4548-850d-32d2345ceab5"
+      },
+      "bc891d21-a624-4bf5-8d98-80e49c753f62": {
+        "target": [
+          "page"
+        ],
+        "_id": "5fa0086ff46bfa0024f4124c",
+        "category": "General",
+        "config": {
+          "items": [
+            {
+              "key": "541658ac-4a18-4dac-af6f-adab21ac8084",
+              "title": "content pages - 1l",
+              "link": "/valya",
+              "children": [
+                {
+                  "key": "fe1501ac-7cde-438e-811e-11d12ddaa263",
+                  "title": "am football",
+                  "link": "/valya#content.1.american-football"
+                },
+                {
+                  "key": "0ae0c4d3-4c5a-4a3c-9d22-0b6925c07646",
+                  "title": "archery - 2l",
+                  "children": [
+                    {
+                      "key": "fd31a580-9340-4960-bd6d-a9395178dd80",
+                      "title": "athletics",
+                      "link": "/valya#content.3.athletics"
+                    },
+                    {
+                      "key": "de458ae8-40f5-40be-bd5d-111bb4f18aca",
+                      "title": "afl",
+                      "link": "/valya#content.4.afl"
+                    }
+                  ],
+                  "link": "/valya#content.2.archery"
+                },
+                {
+                  "key": "3c3b0e3f-f770-4626-9bde-893cb8f9b497",
+                  "title": "racing - 2l",
+                  "link": "/valya#content.5.racing"
+                }
+              ]
+            },
+            {
+              "key": "d0413314-a5ce-42ec-a5b8-8d4858e70da5",
+              "title": "to other pages - 1l",
+              "children": [
+                {
+                  "key": "6f8903e8-6d31-473e-b626-a3116884358e",
+                  "title": "rules-greentube",
+                  "link": "/rules-greentube"
+                },
+                {
+                  "key": "0c85082c-74f7-40e9-936b-7220dbc1f100",
+                  "title": "rules-egt",
+                  "link": "/rules-egt"
+                }
+              ],
+              "link": "/valya#content.5.racing"
+            },
+            {
+              "key": "541658ac-4a18-4dac-af6f-adab21ac8084",
+              "title": "test - 1l",
+              "link": "/valya#test1l",
+              "children": [
+                {
+                  "key": "0ae0c4d3-4c5a-4a3c-9d22-0b6925c07646",
+                  "title": "test - 2l",
+                  "link": "/valya#test2l",
+                  "children": [
+                    {
+                      "key": "fd31a580-9340-4960-bd6d-a9395178dd80",
+                      "title": "test - 3l",
+                      "link": "/valya#test3l",
+                      "children": [
+                        {
+                          "key": "541658ac-4a18-4dac-af6f-adab21ac8084",
+                          "title": "test - 4l",
+                          "link": "/valya#test4l",
+                          "children": [
+                            {
+                              "key": "0ae0c4d3-4c5a-4a3c-9d22-0b6925c07646",
+                              "title": "test - 5l",
+                              "link": "/valya#test5l",
+                              "children": [
+                                {
+                                  "key": "fd31a580-9340-4960-bd6d-a9395178dd80",
+                                  "title": "test - 6l",
+                                  "link": "/valya#test6l"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "content pages - 1l no link",
+              "children": [
+                {
+                  "key": "0ae0c4d3-4c5a-4a3c-9d22-0b6925c07646",
+                  "title": "test - 2l",
+                  "link": "/valya#test2l",
+                  "children": [
+                    {
+                      "key": "fd31a580-9340-4960-bd6d-a9395178dd80",
+                      "title": "test - 3l",
+                      "link": "/valya#test3l",
+                      "children": [
+                        {
+                          "key": "541658ac-4a18-4dac-af6f-adab21ac8084",
+                          "title": "test - 4l",
+                          "link": "/valya#test4l",
+                          "children": [
+                            {
+                              "key": "0ae0c4d3-4c5a-4a3c-9d22-0b6925c07646",
+                              "title": "test - 5l",
+                              "link": "/valya#test5l",
+                              "children": [
+                                {
+                                  "key": "fd31a580-9340-4960-bd6d-a9395178dd80",
+                                  "title": "test - 6l",
+                                  "link": "/valya#test6l"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "title": "Content Page Menu",
+        "type": "content-page-menu",
+        "id": "bc891d21-a624-4bf5-8d98-80e49c753f62"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "menuIcon": "doubleArrowUp",
+      "profileMenuIcon": "doubleArrowUp",
+      "profileHelpPage": null
+    }
+  },
+  "mobile": {
+    "layout": {
+      "type": "oneColumn",
+      "columns": [
+        [
+          "8a3f340e-c53f-45b7-9e45-92f52ec3d2ed",
+          "93b0d536-fe32-4e87-9a47-4faf90cfad55"
+        ]
+      ]
+    },
+    "components": {
+      "93b0d536-fe32-4e87-9a47-4faf90cfad55": {
+        "target": [
+          "page",
+          "footer"
+        ],
+        "category": "General",
+        "title": "HTML Snippet",
+        "type": "html-snippet",
+        "config": {
+          "id": "CONTENT_test_valya",
+          "title": "contentPage.title.games-info"
+        },
+        "id": "93b0d536-fe32-4e87-9a47-4faf90cfad55"
+      },
+      "8a3f340e-c53f-45b7-9e45-92f52ec3d2ed": {
+        "target": [
+          "page"
+        ],
+        "_id": "5fa0086ff46bfa0024f4124c",
+        "category": "General",
+        "config": {
+          "items": [
+            {
+              "key": "541658ac-4a18-4dac-af6f-adab21ac8084",
+              "title": "content pages - 1l",
+              "link": "/valya",
+              "children": [
+                {
+                  "key": "fe1501ac-7cde-438e-811e-11d12ddaa263",
+                  "title": "am football",
+                  "link": "/valya#content.1.american-football"
+                },
+                {
+                  "key": "0ae0c4d3-4c5a-4a3c-9d22-0b6925c07646",
+                  "title": "archery - 2l",
+                  "children": [
+                    {
+                      "key": "fd31a580-9340-4960-bd6d-a9395178dd80",
+                      "title": "athletics",
+                      "link": "/valya#content.3.athletics"
+                    },
+                    {
+                      "key": "de458ae8-40f5-40be-bd5d-111bb4f18aca",
+                      "title": "afl",
+                      "link": "/valya#content.4.afl"
+                    }
+                  ],
+                  "link": "/valya#content.2.archery"
+                },
+                {
+                  "key": "3c3b0e3f-f770-4626-9bde-893cb8f9b497",
+                  "title": "racing - 2l",
+                  "link": "/valya#content.5.racing"
+                }
+              ]
+            },
+            {
+              "key": "d0413314-a5ce-42ec-a5b8-8d4858e70da5",
+              "title": "to other pages - 1l",
+              "children": [
+                {
+                  "key": "6f8903e8-6d31-473e-b626-a3116884358e",
+                  "title": "rules-greentube",
+                  "link": "/rules-greentube"
+                },
+                {
+                  "key": "0c85082c-74f7-40e9-936b-7220dbc1f100",
+                  "title": "rules-egt",
+                  "link": "/rules-egt"
+                }
+              ],
+              "link": "/valya#content.5.racing"
+            }
+          ]
+        },
+        "title": "Content Page Menu",
+        "type": "content-page-menu",
+        "id": "8a3f340e-c53f-45b7-9e45-92f52ec3d2ed"
+      }
+    },
+    "pageConfig": {
+      "isHeaderVisible": true,
+      "hideInMenu": false,
+      "showInProfileMenu": false,
+      "isFooterVisible": true,
+      "profileHelpPage": null
+    }
+  }
+}

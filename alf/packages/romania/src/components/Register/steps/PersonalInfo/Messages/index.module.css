@@ -1,0 +1,6 @@
+.messages {
+  flex-direction: column;
+  width: 100%;
+  max-width: 426px;
+  gap: var(--b-spacing-s);
+}

@@ -1,0 +1,35 @@
+.footer-socials {
+  display: flex;
+  padding: 15px 15px;
+  width: 95vw;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 0 auto;
+}
+
+.footer-socials__title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.footer-socials__list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.footer-socials__list li {
+  margin: 8px;
+}
+
+.footer-socials__list li img {
+  width: 40px;
+  height: 40px;
+  border-radius: 3px;
+}

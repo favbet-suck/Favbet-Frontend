@@ -1,0 +1,53 @@
+.general {
+  max-width: 100%;
+}
+
+.gamesWrapper {
+  padding-bottom: var(--b-spacing-l);
+  overflow-y: auto;
+  scrollbar-width: none; /* hide scroll bar for Firefox */
+}
+
+.gamesWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.cardItemClassName {
+  border-radius: var(--b-border-radius-xl);
+}
+
+.sectionClassName {
+  gap: 0 !important;
+  margin-bottom: calc(var(--b-spacing-s) * -1);
+}
+
+.gamesListClassName {
+  padding-top: var(--b-spacing-m);
+}
+
+.headerTitleWrapperClassName {
+  margin: var(--b-spacing-m) 0 0 0;
+}
+
+.searchPopupWrapper {
+  margin: var(--b-spacing-m) 0 var(--b-spacing-m) 0;
+}
+
+.input {
+  border-radius: var(--b-border-radius-xl);
+}
+
+@media (--desktop) {
+
+  .gamesWrapper {
+    padding-bottom: 0;
+  }
+
+  .searchPopupWrapper {
+    margin: var(--b-spacing-ms) 0 0 0;
+  }
+
+  .headerTitleWrapperClassName {
+    margin: var(--b-spacing-ms) 0 0;
+  }
+}

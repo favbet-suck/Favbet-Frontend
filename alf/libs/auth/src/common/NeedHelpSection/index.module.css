@@ -1,0 +1,10 @@
+.wrapper {
+  width: 100%;
+  margin-top: auto;
+  padding: var(--b-spacing-m) 0;
+  cursor: pointer;
+}
+
+.icon {
+  margin-inline-end: var(--b-spacing-s);
+}

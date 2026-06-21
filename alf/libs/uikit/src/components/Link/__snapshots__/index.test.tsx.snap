@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`@alf-uikit/src/components/Link should render Link with default params 1`] = `
+<div>
+  <a
+    class=""
+    target=""
+    to="test"
+  >
+    <span
+      class="general primary base general f_l left bold l_normal"
+    />
+  </a>
+</div>
+`;

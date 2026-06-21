@@ -1,0 +1,33 @@
+.closeIcon,
+.settingIcon {
+  cursor: pointer;
+}
+
+.settingPopup {
+  position: fixed;
+  z-index: 1;
+  top: var(--header-height);
+  right: 190px;
+  min-width: var(--header-settings-popup-width, unset);
+  max-width: var(--max-width-settings-popup, unset);
+  min-height: var(--header-settings-popup-height, 200px);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--po_bg_color_2);
+}
+
+.popupHeader {
+  width: 100%;
+  height: 20px;
+}
+
+.popupBody {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--b-border-radius-s);
+  background-color: var(--po_bg_body);
+}
+
+html[dir='rtl'] .settingPopup {
+  right: auto;
+  left: 190px;
+}

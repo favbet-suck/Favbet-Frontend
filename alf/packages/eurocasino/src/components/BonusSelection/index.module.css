@@ -1,0 +1,211 @@
+.container {
+  position: fixed;
+  z-index: 101;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.popupContainer {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  height: calc(100vh - var(--header-height));
+  max-height: 530px;
+  margin: 0 auto;
+  padding: var(--b-spacing-ms);
+  border-radius: var(--b-border-radius-l);
+  background: var(--body_color_1);
+}
+
+.activeUnderline {
+  position: absolute;
+  top: -1px;
+  left: 50%;
+  width: 100%;
+  max-width: 160px;
+  transform: translate(-50%, 0);
+}
+
+.activeBg {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 285px;
+  transform: translate(-50%, 0);
+}
+
+.closeIcon {
+  position: absolute;
+  z-index: 10;
+  top: 16px;
+  right: 16px;
+  cursor: pointer;
+}
+
+.mainTitle {
+  margin-bottom: var(--b-spacing-m);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.carouselWrapper {
+  width: 100%;
+  height: 100%;
+  max-height: 220px;
+  margin-top: var(--b-spacing-ms);
+}
+
+.carousel {
+  width: 100%;
+}
+
+.slide {
+  height: 100%;
+  transform: scale(0.75);
+  transform-origin: top center;
+  transition: transform 0.3s ease;
+}
+
+.currentSlide {
+  transform: scale(1);
+  transform-origin: top center;
+}
+
+.indicatorsWrapper {
+  gap: var(--b-spacing-m);
+}
+
+.indicatorBonus {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  padding: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.indicatorPromo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 25px;
+  height: 25px;
+  padding: 4px 6px;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+.activeIndicator {
+  background-color: var(--btn_tertiary_color_4);
+}
+
+.promoCodeInput {
+  width: 100%;
+  max-width: 300px;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hiddenImage {
+  position: absolute;
+  top: -9999px;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.bonusImage {
+  width: 100%;
+  height: 100%;
+  padding: 40%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.button {
+  align-self: center;
+  width: 100%;
+  max-width: 200px;
+  margin-top: auto;
+}
+
+.cancelButton {
+  width: 100%;
+  max-width: 300px;
+}
+
+.bonusInfo {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80px;
+  margin-top: var(--b-spacing-ms);
+  transition: opacity 0.3s ease;
+}
+
+@media (--mobileTablet) {
+
+  .popupContainer {
+    justify-content: center;
+    width: 100%;
+    max-width: 100%;
+    height: 100vh;
+    border-radius: 0;
+  }
+
+  .slide {
+    min-height: 250px;
+  }
+}
+
+.bonusSelectionContainer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.stepContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+}
+
+.stepContainer.active {
+  visibility: visible;
+  opacity: 1;
+}
+
+.stepContainer.hidden {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.bg {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+}
+
+@media (--tabletS), (--mobile) {
+
+  .stepContainer {
+    align-items: start;
+  }
+}

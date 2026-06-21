@@ -1,0 +1,19 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--b-spacing-s);
+}
+
+.submitButton {
+  margin-top: var(--b-spacing-m);
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.wrapperPopover {
+  flex: 1;
+}

@@ -1,0 +1,19 @@
+.general {
+  cursor: pointer;
+}
+
+.primary {
+  color: var(--txt_color_1);
+}
+
+.primary:hover {
+  color: var(--txt_color_2);
+}
+
+.secondary {
+  color: var(--txt_color_6);
+}
+
+.secondary:hover {
+  color: var(--txt_color_4);
+}

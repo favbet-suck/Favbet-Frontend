@@ -1,0 +1,17 @@
+.container {
+  position: absolute;
+  z-index: 6;
+  top: var(--b-spacing-xs);
+  left: 0;
+  width: 100%;
+  height: calc(100vh - var(--b-spacing-s));
+  padding: var(--b-spacing-m) var(--b-spacing-s);
+  background: var(--betslip_bg_color_2);
+}
+
+@media (--desktop) {
+
+  .container {
+    height: calc(100% - var(--b-spacing-s));
+  }
+}

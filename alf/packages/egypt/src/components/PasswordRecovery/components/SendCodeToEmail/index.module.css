@@ -1,0 +1,15 @@
+.labelClassName {
+  margin-top: var(--b-spacing-m);
+  color: var(--input_label_txt);
+}
+
+.captchaClassName {
+  margin: var(--b-spacing-s) 0 var(--b-spacing-m);
+  padding: 0 var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xl);
+  background-color: var(--captcha_bg);
+}
+
+.infoMessageWrapperClassName {
+  margin-top: var(--b-spacing-s);
+}

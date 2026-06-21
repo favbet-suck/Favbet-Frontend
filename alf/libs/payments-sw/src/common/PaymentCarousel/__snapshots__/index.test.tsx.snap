@@ -1,0 +1,65 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`payments-sw/src/common/PaymentCarousel should render slide 1`] = `
+<div>
+  <div
+    class="carouselWrapper"
+  >
+    <div
+      animationduration="500"
+      arrow="[object Object]"
+      class="sliderContainer"
+      navigation="[object Object]"
+      slidesperview="auto"
+      spacebetween="8"
+    >
+      <div
+        data-testid="10119"
+        gap="8px"
+        icon=""
+        name="Epay"
+        paymentslength="2"
+      />
+      <div
+        data-testid="10122"
+        gap="8px"
+        icon=""
+        name="Google Pay"
+        paymentslength="2"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`payments-sw/src/common/PaymentCarousel should render without props 1`] = `
+<div>
+  <div
+    class="carouselWrapper"
+  >
+    <div
+      animationduration="500"
+      arrow="[object Object]"
+      class="sliderContainer"
+      navigation="[object Object]"
+      slidesperview="auto"
+      spacebetween="8"
+    >
+      <div
+        data-testid="10119"
+        gap="8px"
+        icon=""
+        name="Epay"
+        paymentslength="2"
+      />
+      <div
+        data-testid="10122"
+        gap="8px"
+        icon=""
+        name="Google Pay"
+        paymentslength="2"
+      />
+    </div>
+  </div>
+</div>
+`;

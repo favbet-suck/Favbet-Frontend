@@ -1,0 +1,26 @@
+.wrapper {
+  align-items: center;
+}
+
+.content {
+  width: 100%;
+  max-width: 456px;
+  padding: 0;
+}
+
+.button {
+  margin-top: var(--b-spacing-s);
+}
+
+.title {
+  margin-bottom: var(--b-spacing-m);
+  padding-bottom: var(--b-spacing-m);
+  border-bottom: var(--b-border-width-s) solid var(--po_line_1);
+}
+
+@media (--tablet), (--desktop) {
+
+  .content {
+    padding: var(--b-spacing-m);
+  }
+}

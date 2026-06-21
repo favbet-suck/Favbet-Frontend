@@ -1,0 +1,275 @@
+.submitButton,
+.submitButtonAddCard,
+.submitButtonAddDetails {
+  display: flex;
+  width: 100%;
+  /* max-width: 398px; */
+  margin: var(--b-spacing-m) auto 0;
+}
+
+.submitButton {
+  height: 48px;
+}
+
+.cvvLabelClassNameAdd {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: var(--b-spacing-m);
+  transform: translate(0, -50%);
+  cursor: text;
+}
+
+.cvvLabelClassName {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 45%;
+  transform: translate(-50%, -50%);
+  cursor: text;
+}
+
+.inputCVV {
+  padding-inline-start: var(--b-spacing-m);
+  padding-inline-end: var(--b-spacing-l);
+  -webkit-text-security: disc;
+}
+
+.inputCVV::placeholder {
+  opacity: 0;
+}
+
+.fieldsWrapper {
+  margin-top: var(--b-spacing-m);
+}
+
+.inputClass {
+  padding-inline-start: var(--b-spacing-m);
+  padding-inline-end: var(--b-spacing-l);
+}
+
+.inputCVV::-webkit-input-placeholder {
+  opacity: 0;
+}
+
+.inputCVV::-moz-placeholder {
+  opacity: 0;
+}
+
+.inputCVV:-ms-input-placeholder {
+  opacity: 0;
+}
+
+.inputCVV:not(:placeholder-shown) + .cvvLabelClassName {
+  display: none;
+}
+
+.inputCVV:not(:placeholder-shown) + .cvvLabelClassNameAdd {
+  display: none;
+}
+
+.fieldWrapperM {
+  margin: var(--b-spacing-m) auto 0;
+}
+
+.fieldWrapperS {
+  margin: var(--b-spacing-m) auto 0;
+}
+
+.cardNameWrapper {
+  margin-top: var(--b-spacing-m);
+}
+
+.cvvRowWrapper {
+  margin-top: var(--b-spacing-s);
+}
+
+.shortFieldWrapper {
+  width: 100px;
+  max-width: 100px;
+}
+
+.shortFieldWrapperS {
+  width: 70px;
+  max-width: 70px;
+}
+
+.shortFieldContainer {
+  margin-top: calc(
+    var(--b-spacing-xs) + (var(--b-font-size-m) * var(--b-line-height-normal))
+  );
+}
+
+.rowContainer {
+  gap: var(--b-spacing-s);
+  align-items: center;
+}
+
+.rowContainer > div:first-child {
+  min-width: 0;
+}
+
+.bonusWrapper {
+  margin-top: var(--b-spacing-s);
+}
+
+.labelClassName {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.autoAmountWrapper {
+  padding-top: var(--b-spacing-s);
+}
+
+.modalFormWrapper {
+  width: 100%;
+}
+
+.dropdownIcon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.autoAmount {
+  justify-content: space-between;
+  margin-top: var(--b-spacing-m);
+  column-gap: var(--b-spacing-s);
+}
+
+.wrapper {
+  align-items: center;
+}
+
+.wrapperForm {
+  width: 100%;
+}
+
+.newCardWrapper {
+  width: 100%;
+  margin: var(--b-spacing-m) auto 0;
+}
+
+.amountInputWrapper {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.autoAmountButton {
+  flex-grow: 1;
+  padding: 0;
+}
+
+.hintClassName {
+  padding: 0 var(--b-spacing-s);
+  color: var(--po_txt_color_3) !important;
+  font-size: var(--b-font-size-xs) !important;
+}
+
+.hintErrorClassName {
+  padding: 0 var(--b-spacing-s);
+  font-size: var(--b-font-size-xs) !important;
+}
+
+.arrow {
+  right: var(--b-spacing-m) !important;
+}
+
+.icon {
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.title {
+  color: var(--input_dropdown_txt_1) !important;
+}
+
+.item {
+  padding: 0 var(--b-spacing-m);
+}
+
+.activeCheck {
+  color: var(--input_dropdown_txt_2) !important;
+  font-weight: var(--b-font-weight-bold);
+}
+
+.labelClass {
+  margin-bottom: var(--b-spacing-xs);
+}
+
+.modalClassNames {
+  max-width: 455px;
+}
+
+.headerClassNames {
+  background-color: var(--bg_color_6);
+}
+
+.buttonsRow {
+  margin-top: var(--b-spacing-ms);
+  gap: var(--b-spacing-mxs);
+}
+
+.button {
+  width: 100%;
+  max-width: calc(50% - var(--b-spacing-s));
+}
+
+.moreOptionsItem {
+  align-items: center;
+  padding: var(--b-spacing-m) var(--b-spacing-s);
+  border-bottom: 1px solid var(--input_dropdown_border);
+  gap: 0 var(--b-spacing-s);
+}
+
+.moreOptionsWrapper {
+  width: 100%;
+  background-color: var(--input_dropdown_bg);
+}
+
+.deleteButtonWrapper {
+  gap: var(--b-spacing-m);
+}
+
+.dateAndCvv {
+  width: 100%;
+}
+
+.paymentsLogo {
+  max-height: 16px;
+  margin-inline-end: var(--b-spacing-s);
+}
+
+.pciCertifiedImage {
+  width: 70px;
+}
+
+@media (--tablet), (--desktop) {
+
+  .submitButton,
+  .amountInputWrapper {
+    /* max-width: 400px; */
+  }
+
+  .newCardWrapper,
+  .submitButtonAddCard,
+  .submitButtonEdit,
+  .submitButtonAddDetails {
+    max-width: 450px;
+  }
+}
+
+@media (--mobileTablet) {
+
+  .wrapperForm {
+    width: 100%;
+  }
+}
+
+@keyframes rotate {
+
+  from {
+    transform: translate(-50%, -50%) scale(1.4) rotate(0deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) scale(1.4) rotate(360deg);
+  }
+}

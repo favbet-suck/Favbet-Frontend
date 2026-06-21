@@ -1,0 +1,42 @@
+.inputsWrapper {
+  width: 100%;
+  gap: var(--b-spacing-m);
+}
+
+.inputWrapper {
+  flex: 1;
+}
+
+.currencySelect {
+  padding: 0 var(--b-spacing-ms) 0 var(--b-spacing-s);
+  border: var(--b-border-width-xs) solid var(--input_border_color_1);
+  border-radius: var(--b-border-radius-custom, var(--b-border-radius-xs));
+  background-color: var(--input_bg_color_1);
+}
+
+.currencySelect > * {
+  border: none;
+  border-radius: unset;
+}
+
+@media (--tablet), (--desktop) {
+
+  .currencySelect {
+    padding: 0;
+  }
+}
+
+@media (--mobile) {
+
+  .inputsWrapper {
+    gap: var(--b-spacing-xs);
+  }
+
+  .inputWrapper {
+    max-width: calc(50% - var(--b-spacing-xs) / 2);
+  }
+
+  .currencySelect {
+    padding-inline: 0;
+  }
+}

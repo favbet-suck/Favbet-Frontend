@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+  outline: none;
+  font-family: 'Roboto Condensed', Arial, Helvetica, SimSun, sans-serif;
+
+  /* global scrollbar styling */
+  scrollbar-width: thin;
+}
+
+html {
+  text-size-adjust: 100%; /* Prevent font scaling in landscape while allowing user zoom */
+  scrollbar-gutter: stable; /* Prevent scrollbar from shifting content */
+}
+
+html,
+body {
+  min-height: var(--100dvh);
+  margin: 0;
+  padding: 0;
+  border: none;
+  background-attachment: fixed;
+  background-color: var(--body_color_1);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: var(--txt_color_1);
+}
+
+body {
+  position: relative;
+}
+
+#root {
+  width: 100%;
+}
+
+/* TODO: remove global styles for tag <a> */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:root {
+  --fontFamily: 'Roboto Condensed', Roboto, Arial, Helvetica, sans-serif;
+  --opacityDisabled: 0.3;
+  --header-height: 48px;
+  --oneColumnLayoutWidth: 1355px;
+  --isNavBarEnabled: 0; /* NavBar on/off indicator */
+  --navbar-height: calc(var(--isNavBarEnabled) * 56px);
+
+  --100dvh: 100vh;
+  --page-height: calc(
+    var(--100dvh) - var(--header-height) - var(--navbar-height)
+  );
+}
+
+@supports (height: 100dvh) {
+
+  :root {
+    --100dvh: 100dvh;
+  }
+}
+
+@media (width >= 1024px) {
+  /* hack for :root */
+
+  :root {
+    --header-height: 60px;
+  }
+}
+
+.no-header {
+  --header-height: 0px; /* 0px is important as just '0' doesn't work with calc() */
+}
+
+.grecaptcha-badge {
+  visibility: hidden !important;
+}

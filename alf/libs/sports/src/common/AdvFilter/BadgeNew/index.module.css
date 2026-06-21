@@ -1,0 +1,9 @@
+.root {
+  padding: 1px var(--b-spacing-xs);
+  border-radius: var(--b-border-radius-xs);
+  background-color: var(--accent_color_5);
+}
+
+.text {
+  line-height: var(--b-line-height-normal);
+}

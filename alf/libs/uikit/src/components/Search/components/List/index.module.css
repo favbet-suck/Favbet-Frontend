@@ -1,0 +1,8 @@
+.general {
+  margin-top: var(--b-spacing-xs);
+}
+
+.title {
+  height: 32px;
+  background-color: var(--search_bg_header_color);
+}
